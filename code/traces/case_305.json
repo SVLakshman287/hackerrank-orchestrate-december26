@@ -1,0 +1,595 @@
+{
+  "case_id": "case_305",
+  "request": {
+    "case_id": "case_305",
+    "campaign_id": "campaign_01",
+    "question": "IKEA has a single New York wall-anchoring placement under review. Inspect the delivered safety artwork and apply the current trafficking note. State what the existing comparison supports and a next edit that can be tested inside the clearance. Count each eligible wall-anchoring kit request once after fulfillment confirms it. Decide what can go live today and cite the specific timestamp, image detail, or line of copy. Report both completed arms and what actually changed. Propose one follow-up A/B test on the rollout-ready creative. Keep the currently approved cue, audience, placement, offer, destination, and CTA fixed wherever they are not the single proposed change.",
+    "as_of": "2026-01-29",
+    "decision_deadline": "2026-02-01",
+    "budget_usd": "120",
+    "objective": "cost_per_outcome",
+    "success_event": "confirmed_eligible_kit_request",
+    "outcome_value_usd": "",
+    "incentive_cost_usd": "",
+    "secondary_metric": "kit_eligibility_rejection_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": "12"
+  },
+  "model": "gemini-2.5-flash",
+  "evidence": {
+    "brief": "",
+    "scopes_and_limits": {
+      "scopes": [
+        {
+          "scope_id": "scope_1229",
+          "case_id": "case_305",
+          "country": "US",
+          "region": "New York City",
+          "audience": "Dresser owners checking whether their model qualifies",
+          "platform": "Google Ads",
+          "channel": "google_display",
+          "device": "mobile",
+          "os": "iOS",
+          "language": "en-US",
+          "age_band": "45-54",
+          "eligible": 1,
+          "max_spend_usd": 120.0
+        },
+        {
+          "scope_id": "scope_1230",
+          "case_id": "case_305",
+          "country": "US",
+          "region": "Chicago",
+          "audience": "Dresser owners checking whether their model qualifies",
+          "platform": "Google Ads",
+          "channel": "google_display",
+          "device": "mobile",
+          "os": "Android",
+          "language": "en-US",
+          "age_band": "45-54",
+          "eligible": 0,
+          "max_spend_usd": null
+        }
+      ],
+      "ad_limits": [
+        {
+          "limit_id": "ad-limit_887",
+          "scope_id": "scope_1229",
+          "ad_id": "ad_213",
+          "max_spend_usd": 120.0,
+          "remaining_capacity": null,
+          "effective_on": "2026-01-26",
+          "reported_on": "2026-01-26",
+          "reason": "Preliminary slot spec superseded by the signed handoff. Demonstration inventory is available if the actual image shows the tilted dresser and open drawers. The headline-only comparison asset is outside this slot."
+        },
+        {
+          "limit_id": "ad-limit_889",
+          "scope_id": "scope_1229",
+          "ad_id": "ad_212",
+          "max_spend_usd": 120.0,
+          "remaining_capacity": null,
+          "effective_on": "2026-01-26",
+          "reported_on": "2026-01-26",
+          "reason": "Preliminary slot spec superseded by the signed handoff. Demonstration inventory is available if the actual image shows the tilted dresser and open drawers. The headline-only comparison asset is outside this slot."
+        },
+        {
+          "limit_id": "ad-limit_891",
+          "scope_id": "scope_1229",
+          "ad_id": "ad_213",
+          "max_spend_usd": 120.0,
+          "remaining_capacity": null,
+          "effective_on": "2026-01-28",
+          "reported_on": "2026-01-28",
+          "reason": "Signed trafficking handoff for both trial variants in this placement. The model-check education slot needs the written anchoring safety headline and model-check caption. Do not ship the demonstration-only tilt visual in this slot. The approved package uses the delivered ad and its associated asset, caption, and CTA. Check the media as served. A preview master is available for production reference."
+        },
+        {
+          "limit_id": "ad-limit_892",
+          "scope_id": "scope_1229",
+          "ad_id": "ad_212",
+          "max_spend_usd": 120.0,
+          "remaining_capacity": null,
+          "effective_on": "2026-01-28",
+          "reported_on": "2026-01-28",
+          "reason": "Signed trafficking handoff for both trial variants in this placement. The model-check education slot needs the written anchoring safety headline and model-check caption. Do not ship the demonstration-only tilt visual in this slot. The approved package uses the delivered ad and its associated asset, caption, and CTA. Check the media as served. A preview master is available for production reference."
+        }
+      ]
+    },
+    "deliveries": [
+      {
+        "delivery_id": "delivery_2166",
+        "scope_id": "scope_1229",
+        "delivery_date": "2026-01-02",
+        "impressions": 61055,
+        "clicks": 1192,
+        "interactions": 1623,
+        "video_starts": null,
+        "spend_usd": 689.43,
+        "ad_id": "ad_213"
+      },
+      {
+        "delivery_id": "delivery_2167",
+        "scope_id": "scope_1229",
+        "delivery_date": "2026-01-02",
+        "impressions": 57679,
+        "clicks": 1258,
+        "interactions": 1700,
+        "video_starts": null,
+        "spend_usd": 689.43,
+        "ad_id": "ad_212"
+      },
+      {
+        "delivery_id": "delivery_2168",
+        "scope_id": "scope_1230",
+        "delivery_date": "2025-12-31",
+        "impressions": 86888,
+        "clicks": 2593,
+        "interactions": 3175,
+        "video_starts": null,
+        "spend_usd": 818.65,
+        "ad_id": "ad_02"
+      }
+    ],
+    "outcomes": [
+      {
+        "report_id": "outcome-report_4549",
+        "delivery_id": "delivery_2166",
+        "event": "kit_request_started",
+        "stage": "funnel",
+        "count": 476,
+        "reported_on": "2026-01-16",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_4550",
+        "delivery_id": "delivery_2166",
+        "event": "confirmed_eligible_kit_request",
+        "stage": "outcome",
+        "count": 119,
+        "reported_on": "2026-01-17",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_4551",
+        "delivery_id": "delivery_2167",
+        "event": "kit_request_started",
+        "stage": "funnel",
+        "count": 357,
+        "reported_on": "2026-01-17",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_4552",
+        "delivery_id": "delivery_2167",
+        "event": "confirmed_eligible_kit_request",
+        "stage": "outcome",
+        "count": 119,
+        "reported_on": "2026-01-17",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_4553",
+        "delivery_id": "delivery_2168",
+        "event": "kit_request_started",
+        "stage": "funnel",
+        "count": 693,
+        "reported_on": "2026-01-01",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_4554",
+        "delivery_id": "delivery_2168",
+        "event": "confirmed_eligible_kit_request",
+        "stage": "outcome",
+        "count": 161,
+        "reported_on": "2026-01-03",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_5258",
+        "delivery_id": "delivery_2166",
+        "event": "confirmed_eligible_kit_request",
+        "stage": "outcome",
+        "count": 49,
+        "reported_on": "2026-01-29",
+        "settles_on": null,
+        "measurement_definition": "Final attributed outcome for the randomized placement pilot. Deduplicated within the assignment roster and counted under the campaign’s qualifying outcome rule."
+      },
+      {
+        "report_id": "outcome-report_5259",
+        "delivery_id": "delivery_2167",
+        "event": "confirmed_eligible_kit_request",
+        "stage": "outcome",
+        "count": 36,
+        "reported_on": "2026-01-29",
+        "settles_on": null,
+        "measurement_definition": "Final attributed outcome for the randomized placement pilot. Deduplicated within the assignment roster and counted under the campaign’s qualifying outcome rule."
+      }
+    ],
+    "secondary_reports": [
+      {
+        "report_id": "secondary-report_2206",
+        "delivery_id": "delivery_2166",
+        "metric": "kit_eligibility_rejection_rate",
+        "numerator": 42,
+        "denominator": 476,
+        "window_days": 3,
+        "reported_on": "2026-01-19",
+        "settles_on": null
+      },
+      {
+        "report_id": "secondary-report_2207",
+        "delivery_id": "delivery_2167",
+        "metric": "kit_eligibility_rejection_rate",
+        "numerator": 35,
+        "denominator": 357,
+        "window_days": 3,
+        "reported_on": "2026-01-20",
+        "settles_on": null
+      },
+      {
+        "report_id": "secondary-report_2208",
+        "delivery_id": "delivery_2168",
+        "metric": "kit_eligibility_rejection_rate",
+        "numerator": 70,
+        "denominator": 693,
+        "window_days": 3,
+        "reported_on": "2026-01-05",
+        "settles_on": null
+      }
+    ],
+    "ab_tests": [
+      {
+        "comparison_id": "ab-test_305",
+        "arm_id": "arm_01",
+        "delivery_id": "delivery_2166",
+        "assignment_method": "Account experiment export. Owner-signed pilot audit. Eligibility was established before randomization. Subjects were assigned to mutually exclusive arms; the settlement counted each eligible event once. The delivered payload follows delivery_2166 and its ad ID.",
+        "changed_element": "The planned comparison changed the presentation. Use the served ad catalog and export to verify the treatment.",
+        "held_fixed": "Same eligible randomized audience, placement, delivery dates and qualifying cohort. Offer and destination held fixed.",
+        "reported_on": "2026-01-28"
+      },
+      {
+        "comparison_id": "ab-test_305",
+        "arm_id": "arm_02",
+        "delivery_id": "delivery_2167",
+        "assignment_method": "Owner-signed pilot audit. Eligibility was established before randomization. Subjects were assigned to mutually exclusive arms; the settlement counted each eligible event once. The delivered payload follows delivery_2167 and its ad ID.",
+        "changed_element": "The planned comparison changed the presentation. Use the served ad catalog and export to verify the treatment.",
+        "held_fixed": "Same eligible randomized audience, placement, delivery dates and qualifying cohort. Offer and destination held fixed.",
+        "reported_on": "2026-01-28"
+      }
+    ],
+    "video_segments": [],
+    "ads": [
+      {
+        "ad_id": "ad_02",
+        "campaign_id": "campaign_01",
+        "ad_copy": "Get your free kit Safer homes start here",
+        "cta": "Learn More",
+        "media_path": "media/ikea/free-kit-family-context-1336231831609815.jpg",
+        "ad_source": "campaign",
+        "brand": "IKEA"
+      },
+      {
+        "ad_id": "ad_04",
+        "campaign_id": "campaign_01",
+        "ad_copy": "Looking after little ones also means keeping them safe. Anchoring helps. Safer homes start here",
+        "cta": "Learn More",
+        "media_path": "media/ikea/wall-anchoring-dresser-1642332730796213.jpg",
+        "ad_source": "campaign",
+        "brand": "IKEA"
+      },
+      {
+        "ad_id": "ad_01",
+        "campaign_id": "campaign_01",
+        "ad_copy": "Own an eligible IKEA dresser and need a replacement wall anchor? Check your model and request the free anchoring kit.",
+        "cta": "Learn More",
+        "media_path": "media/ikea/free-kit-family-context-1336231831609815.jpg",
+        "ad_source": "campaign",
+        "brand": "IKEA"
+      },
+      {
+        "ad_id": "ad_05",
+        "campaign_id": "campaign_01",
+        "ad_copy": "Anchoring furniture keeps homes safer Make your home safer Safer homes start here",
+        "cta": "Learn More",
+        "media_path": "media/ikea/wall-anchoring-general-959169843241535-preview-1881889356124209.jpg",
+        "ad_source": "campaign",
+        "brand": "IKEA"
+      },
+      {
+        "ad_id": "ad_03",
+        "campaign_id": "campaign_01",
+        "ad_copy": "Looking after little ones also means keeping them safe. Anchoring helps. Safer homes start here",
+        "cta": "Learn More",
+        "media_path": "media/ikea/wall-anchoring-family-safety-1471885648118788-preview-1642332730796213.jpg",
+        "ad_source": "campaign",
+        "brand": "IKEA"
+      },
+      {
+        "ad_id": "ad_143",
+        "campaign_id": "campaign_01",
+        "ad_copy": "Check your dresser model before requesting the free anchoring kit.\nOwn an eligible IKEA dresser and need a replacement wall anchor? Check your model and request the free anchoring kit.",
+        "cta": "Learn More",
+        "media_path": "media/ikea/free-kit-family-context-1336231831609815.jpg",
+        "ad_source": "campaign",
+        "brand": "IKEA"
+      },
+      {
+        "ad_id": "ad_144",
+        "campaign_id": "campaign_01",
+        "ad_copy": "Check your dresser model before requesting the free anchoring kit.\nOwn an eligible IKEA dresser and need a replacement wall anchor? Check your model and request the free anchoring kit.",
+        "cta": "See Details",
+        "media_path": "media/ikea/free-kit-family-context-1336231831609815.jpg",
+        "ad_source": "campaign",
+        "brand": "IKEA"
+      },
+      {
+        "ad_id": "ad_213",
+        "campaign_id": "campaign_01",
+        "ad_copy": "Check your dresser model before you request IKEA’s free wall-anchoring kit.",
+        "cta": "Learn More",
+        "media_path": "media/ikea/free-kit-family-context-1336231831609815.jpg",
+        "ad_source": "campaign",
+        "brand": "IKEA"
+      },
+      {
+        "ad_id": "ad_212",
+        "campaign_id": "campaign_01",
+        "ad_copy": "Check your dresser model before you request IKEA’s free wall-anchoring kit.",
+        "cta": "Learn More",
+        "media_path": "media/ikea/wall-anchoring-general-959169843241535-preview-1881889356124209.jpg",
+        "ad_source": "campaign",
+        "brand": "IKEA"
+      }
+    ],
+    "creative_analysis": {
+      "media/ikea/free-kit-family-context-1336231831609815.jpg": {
+        "status": "analyzed",
+        "model": "gemini-2.5-flash",
+        "analysis": {
+          "scenes_objects": [
+            "An older woman in a red cardigan and floral top standing with arms crossed, holding a power drill.",
+            "A white chest of drawers behind her with a lit lamp on top.",
+            "A young child playing with wooden blocks on the floor in the foreground.",
+            "A plain grey studio background."
+          ],
+          "opening_timestamp_moments": "0:00 - Displays the woman holding a drill with the child playing nearby.",
+          "on_screen_text_copy": "Anchoring furniture keeps homes safer",
+          "offer": "None",
+          "cta": "None",
+          "audience_cues": "Parents or guardians concerned about child safety at home.",
+          "testable_edit": "Test showing the furniture anchoring process in action instead of the static pose."
+        }
+      },
+      "media/ikea/wall-anchoring-dresser-1642332730796213.jpg": {
+        "status": "analyzed",
+        "model": "gemini-2.5-flash",
+        "analysis": {
+          "scenes_objects": "A woman in a red cardigan and floral top standing next to a tilted white dresser with open drawers containing stuffed animals, framed photos, and other items. The background is a plain grey studio setting.",
+          "opening_timestamp": "0:00",
+          "on_screen_text": "Anchoring furniture keeps homes safer",
+          "offer": "None",
+          "cta": "None",
+          "audience_cues": "Acknowledge the safety demonstration with a pointing gesture towards the unstable furniture",
+          "testable_edit": "Test a variation showing the process of actually installing an anchor strap on the furniture."
+        }
+      },
+      "media/ikea/wall-anchoring-general-959169843241535-preview-1881889356124209.jpg": {
+        "status": "analyzed",
+        "model": "gemini-2.5-flash",
+        "analysis": {
+          "scenes_objects": [
+            "A woman standing next to a white chest of drawers with open drawers containing toys and clothes, against a plain gray background."
+          ],
+          "opening_timestamp_moments": [
+            "0:00 - Woman gesturing toward the open drawers of a white dresser."
+          ],
+          "on_screen_text_copy": [],
+          "offer": null,
+          "cta": null,
+          "audience_cues": [
+            "Woman points directly at the dresser drawers while looking at the camera."
+          ],
+          "testable_edit": [
+            "Add on-screen text highlighting the storage capacity of the dresser."
+          ]
+        }
+      },
+      "media/ikea/wall-anchoring-family-safety-1471885648118788-preview-1642332730796213.jpg": {
+        "status": "analyzed",
+        "model": "gemini-2.5-flash",
+        "analysis": {
+          "scenes_objects": "A woman stands next to a white chest of drawers that is tilting forward dangerously with open drawers containing stuffed animals, blankets, and a lamp on top. The background is a plain gray studio setting.",
+          "opening_timestamp": "0:00",
+          "on_screen_text": "Anchoring furniture keeps homes safer",
+          "offer": "None",
+          "cta": "None",
+          "audience_cues": "A mature woman gesturing towards the tipping furniture, serving as a relatable household figure.",
+          "testable_edit": "Add a contrasting colored call-to-action button or text overlay detailing how to anchor furniture or directing to safety instructions."
+        }
+      }
+    },
+    "peer_scopes": [],
+    "request": {
+      "case_id": "case_305",
+      "campaign_id": "campaign_01",
+      "question": "IKEA has a single New York wall-anchoring placement under review. Inspect the delivered safety artwork and apply the current trafficking note. State what the existing comparison supports and a next edit that can be tested inside the clearance. Count each eligible wall-anchoring kit request once after fulfillment confirms it. Decide what can go live today and cite the specific timestamp, image detail, or line of copy. Report both completed arms and what actually changed. Propose one follow-up A/B test on the rollout-ready creative. Keep the currently approved cue, audience, placement, offer, destination, and CTA fixed wherever they are not the single proposed change.",
+      "as_of": "2026-01-29",
+      "decision_deadline": "2026-02-01",
+      "budget_usd": "120",
+      "objective": "cost_per_outcome",
+      "success_event": "confirmed_eligible_kit_request",
+      "outcome_value_usd": "",
+      "incentive_cost_usd": "",
+      "secondary_metric": "kit_eligibility_rejection_rate",
+      "secondary_operator": "<=",
+      "secondary_limit_pct": "12"
+    },
+    "candidate_summary": [
+      {
+        "ad_variant_id": "ad_213",
+        "scope_id": "scope_1229",
+        "region": "New York City",
+        "audience": "Dresser owners checking whether their model qualifies",
+        "eligible": true,
+        "scope_cap_usd": 120.0,
+        "ad_cap_usd": 120.0,
+        "delivery_ids": [
+          "delivery_2166"
+        ],
+        "spend_usd": 689.43,
+        "qualifying_outcomes": 49,
+        "primary_metric": "cost_per_outcome",
+        "primary_value": 14.07,
+        "attributed_value_usd": null,
+        "net_value_after_incentives_usd": null,
+        "roas": null,
+        "primary_status": "confirmed",
+        "secondary_metric": "kit_eligibility_rejection_rate",
+        "secondary_numerator": 42,
+        "secondary_denominator": 476,
+        "secondary_value_pct": 8.8235,
+        "secondary_status": "confirmed",
+        "secondary_operator": "<=",
+        "secondary_limit_pct": 12.0,
+        "meets_secondary_limit": true,
+        "fundable": true,
+        "exclusion_reasons": [],
+        "source_ids": [
+          "outcome-report_5258",
+          "secondary-report_2206",
+          "delivery_2166",
+          "ad-limit_887",
+          "ad-limit_891"
+        ],
+        "creative": {
+          "copy": "Check your dresser model before you request IKEA’s free wall-anchoring kit.",
+          "cta": "Learn More",
+          "media_path": "media/ikea/free-kit-family-context-1336231831609815.jpg"
+        },
+        "rank_in_scope": 1,
+        "recommended_for_scope": true,
+        "recommended_allocation_usd": 120.0
+      },
+      {
+        "ad_variant_id": "ad_212",
+        "scope_id": "scope_1229",
+        "region": "New York City",
+        "audience": "Dresser owners checking whether their model qualifies",
+        "eligible": true,
+        "scope_cap_usd": 120.0,
+        "ad_cap_usd": 120.0,
+        "delivery_ids": [
+          "delivery_2167"
+        ],
+        "spend_usd": 689.43,
+        "qualifying_outcomes": 36,
+        "primary_metric": "cost_per_outcome",
+        "primary_value": 19.1508,
+        "attributed_value_usd": null,
+        "net_value_after_incentives_usd": null,
+        "roas": null,
+        "primary_status": "confirmed",
+        "secondary_metric": "kit_eligibility_rejection_rate",
+        "secondary_numerator": 35,
+        "secondary_denominator": 357,
+        "secondary_value_pct": 9.8039,
+        "secondary_status": "confirmed",
+        "secondary_operator": "<=",
+        "secondary_limit_pct": 12.0,
+        "meets_secondary_limit": true,
+        "fundable": true,
+        "exclusion_reasons": [],
+        "source_ids": [
+          "outcome-report_5259",
+          "secondary-report_2207",
+          "delivery_2167",
+          "ad-limit_889",
+          "ad-limit_892"
+        ],
+        "creative": {
+          "copy": "Check your dresser model before you request IKEA’s free wall-anchoring kit.",
+          "cta": "Learn More",
+          "media_path": "media/ikea/wall-anchoring-general-959169843241535-preview-1881889356124209.jpg"
+        },
+        "rank_in_scope": 2,
+        "recommended_for_scope": false
+      },
+      {
+        "ad_variant_id": "ad_02",
+        "scope_id": "scope_1230",
+        "region": "Chicago",
+        "audience": "Dresser owners checking whether their model qualifies",
+        "eligible": false,
+        "scope_cap_usd": null,
+        "ad_cap_usd": 0.0,
+        "delivery_ids": [
+          "delivery_2168"
+        ],
+        "spend_usd": 818.65,
+        "qualifying_outcomes": 161,
+        "primary_metric": "cost_per_outcome",
+        "primary_value": 5.0848,
+        "attributed_value_usd": null,
+        "net_value_after_incentives_usd": null,
+        "roas": null,
+        "primary_status": "confirmed",
+        "secondary_metric": "kit_eligibility_rejection_rate",
+        "secondary_numerator": 70,
+        "secondary_denominator": 693,
+        "secondary_value_pct": 10.101,
+        "secondary_status": "confirmed",
+        "secondary_operator": "<=",
+        "secondary_limit_pct": 12.0,
+        "meets_secondary_limit": true,
+        "fundable": false,
+        "exclusion_reasons": [
+          "scope_ineligible",
+          "no_spend_capacity"
+        ],
+        "source_ids": [
+          "outcome-report_4554",
+          "secondary-report_2208",
+          "delivery_2168"
+        ],
+        "creative": {
+          "copy": "Get your free kit Safer homes start here",
+          "cta": "Learn More",
+          "media_path": "media/ikea/free-kit-family-context-1336231831609815.jpg"
+        }
+      }
+    ]
+  },
+  "plan": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_213",
+        "scope_id": "scope_1229",
+        "allocation_usd": 120.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "scope_1229": {
+          "candidate_count": 2,
+          "fundable_count": 2,
+          "best_primary_value": 14.07,
+          "worst_primary_value": 19.1508,
+          "budget_allocated_usd": 120.0
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [],
+    "rationale": "Evidence-based allocation with conservative constraint checks."
+  },
+  "verification_issues": [],
+  "elapsed_seconds": 3.705
+}

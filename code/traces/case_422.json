@@ -1,0 +1,463 @@
+{
+  "case_id": "case_422",
+  "request": {
+    "case_id": "case_422",
+    "campaign_id": "campaign_01",
+    "question": "Can we commit the last $120 today? The client needs verified eligible kit requests and wants a plan before the booking deadline. Require at least 9 confirmed outcomes before funding an unproven option. Count each eligible wall-anchoring kit request once, after fulfillment confirms it.",
+    "as_of": "2026-01-27",
+    "decision_deadline": "2026-01-30",
+    "budget_usd": "120",
+    "objective": "cost_per_outcome",
+    "success_event": "confirmed_eligible_kit_request",
+    "outcome_value_usd": "",
+    "incentive_cost_usd": "",
+    "secondary_metric": "kit_eligibility_rejection_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": "12"
+  },
+  "model": "gemini-2.5-flash",
+  "evidence": {
+    "brief": "",
+    "scopes_and_limits": {
+      "scopes": [
+        {
+          "scope_id": "scope_547",
+          "case_id": "case_422",
+          "country": "US",
+          "region": "New York City",
+          "audience": "Dresser owners who opened the model checker",
+          "platform": "Facebook",
+          "channel": "facebook_feed",
+          "device": "mobile",
+          "os": "iOS",
+          "language": "en-US",
+          "age_band": "45-54",
+          "eligible": 1,
+          "max_spend_usd": null
+        }
+      ],
+      "ad_limits": [
+        {
+          "limit_id": "ad-limit_111",
+          "scope_id": "scope_547",
+          "ad_id": "ad_05",
+          "max_spend_usd": 60.0,
+          "remaining_capacity": null,
+          "effective_on": "2026-01-26",
+          "reported_on": "2026-01-26",
+          "reason": "Current approved ceiling for this delivery line."
+        }
+      ]
+    },
+    "deliveries": [
+      {
+        "delivery_id": "delivery_1146",
+        "scope_id": "scope_547",
+        "delivery_date": "2026-01-16",
+        "impressions": 6680,
+        "clicks": 253,
+        "interactions": 313,
+        "video_starts": null,
+        "spend_usd": 83.53,
+        "ad_id": "ad_01"
+      },
+      {
+        "delivery_id": "delivery_1147",
+        "scope_id": "scope_547",
+        "delivery_date": "2026-01-16",
+        "impressions": 8179,
+        "clicks": 325,
+        "interactions": 395,
+        "video_starts": null,
+        "spend_usd": 83.53,
+        "ad_id": "ad_05"
+      }
+    ],
+    "outcomes": [
+      {
+        "report_id": "outcome-report_2389",
+        "delivery_id": "delivery_1146",
+        "event": "kit_request_started",
+        "stage": "funnel",
+        "count": 105,
+        "reported_on": "2026-01-17",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_2390",
+        "delivery_id": "delivery_1147",
+        "event": "kit_request_started",
+        "stage": "funnel",
+        "count": 81,
+        "reported_on": "2026-01-18",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_2391",
+        "delivery_id": "delivery_1147",
+        "event": "confirmed_eligible_kit_request",
+        "stage": "outcome",
+        "count": 11,
+        "reported_on": "2026-01-19",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_2392",
+        "delivery_id": "delivery_1146",
+        "event": "confirmed_eligible_kit_request",
+        "stage": "outcome",
+        "count": null,
+        "reported_on": "2026-01-24",
+        "settles_on": "2026-01-26",
+        "measurement_definition": "Qualification review still open for this cohort."
+      },
+      {
+        "report_id": "outcome-report_2393",
+        "delivery_id": "delivery_1146",
+        "event": "confirmed_eligible_kit_request",
+        "stage": "outcome",
+        "count": 20,
+        "reported_on": "2026-01-27",
+        "settles_on": null,
+        "measurement_definition": "Final unique qualifying outcomes after reconciliation."
+      }
+    ],
+    "secondary_reports": [
+      {
+        "report_id": "secondary-report_1215",
+        "delivery_id": "delivery_1146",
+        "metric": "kit_eligibility_rejection_rate",
+        "numerator": 10,
+        "denominator": 105,
+        "window_days": 3,
+        "reported_on": "2026-01-19",
+        "settles_on": null
+      },
+      {
+        "report_id": "secondary-report_1216",
+        "delivery_id": "delivery_1147",
+        "metric": "kit_eligibility_rejection_rate",
+        "numerator": 8,
+        "denominator": 81,
+        "window_days": 3,
+        "reported_on": "2026-01-20",
+        "settles_on": null
+      }
+    ],
+    "ab_tests": [],
+    "video_segments": [],
+    "ads": [
+      {
+        "ad_id": "ad_02",
+        "campaign_id": "campaign_01",
+        "ad_copy": "Get your free kit Safer homes start here",
+        "cta": "Learn More",
+        "media_path": "media/ikea/free-kit-family-context-1336231831609815.jpg",
+        "ad_source": "campaign",
+        "brand": "IKEA"
+      },
+      {
+        "ad_id": "ad_04",
+        "campaign_id": "campaign_01",
+        "ad_copy": "Looking after little ones also means keeping them safe. Anchoring helps. Safer homes start here",
+        "cta": "Learn More",
+        "media_path": "media/ikea/wall-anchoring-dresser-1642332730796213.jpg",
+        "ad_source": "campaign",
+        "brand": "IKEA"
+      },
+      {
+        "ad_id": "ad_01",
+        "campaign_id": "campaign_01",
+        "ad_copy": "Own an eligible IKEA dresser and need a replacement wall anchor? Check your model and request the free anchoring kit.",
+        "cta": "Learn More",
+        "media_path": "media/ikea/free-kit-family-context-1336231831609815.jpg",
+        "ad_source": "campaign",
+        "brand": "IKEA"
+      },
+      {
+        "ad_id": "ad_05",
+        "campaign_id": "campaign_01",
+        "ad_copy": "Anchoring furniture keeps homes safer Make your home safer Safer homes start here",
+        "cta": "Learn More",
+        "media_path": "media/ikea/wall-anchoring-general-959169843241535-preview-1881889356124209.jpg",
+        "ad_source": "campaign",
+        "brand": "IKEA"
+      },
+      {
+        "ad_id": "ad_03",
+        "campaign_id": "campaign_01",
+        "ad_copy": "Looking after little ones also means keeping them safe. Anchoring helps. Safer homes start here",
+        "cta": "Learn More",
+        "media_path": "media/ikea/wall-anchoring-family-safety-1471885648118788-preview-1642332730796213.jpg",
+        "ad_source": "campaign",
+        "brand": "IKEA"
+      },
+      {
+        "ad_id": "ad_143",
+        "campaign_id": "campaign_01",
+        "ad_copy": "Check your dresser model before requesting the free anchoring kit.\nOwn an eligible IKEA dresser and need a replacement wall anchor? Check your model and request the free anchoring kit.",
+        "cta": "Learn More",
+        "media_path": "media/ikea/free-kit-family-context-1336231831609815.jpg",
+        "ad_source": "campaign",
+        "brand": "IKEA"
+      },
+      {
+        "ad_id": "ad_144",
+        "campaign_id": "campaign_01",
+        "ad_copy": "Check your dresser model before requesting the free anchoring kit.\nOwn an eligible IKEA dresser and need a replacement wall anchor? Check your model and request the free anchoring kit.",
+        "cta": "See Details",
+        "media_path": "media/ikea/free-kit-family-context-1336231831609815.jpg",
+        "ad_source": "campaign",
+        "brand": "IKEA"
+      },
+      {
+        "ad_id": "ad_213",
+        "campaign_id": "campaign_01",
+        "ad_copy": "Check your dresser model before you request IKEA’s free wall-anchoring kit.",
+        "cta": "Learn More",
+        "media_path": "media/ikea/free-kit-family-context-1336231831609815.jpg",
+        "ad_source": "campaign",
+        "brand": "IKEA"
+      },
+      {
+        "ad_id": "ad_212",
+        "campaign_id": "campaign_01",
+        "ad_copy": "Check your dresser model before you request IKEA’s free wall-anchoring kit.",
+        "cta": "Learn More",
+        "media_path": "media/ikea/wall-anchoring-general-959169843241535-preview-1881889356124209.jpg",
+        "ad_source": "campaign",
+        "brand": "IKEA"
+      }
+    ],
+    "creative_analysis": {
+      "media/ikea/free-kit-family-context-1336231831609815.jpg": {
+        "status": "analyzed",
+        "model": "gemini-2.5-flash",
+        "analysis": {
+          "scenes_objects": [
+            "An older woman in a red cardigan and floral top standing with arms crossed, holding a power drill.",
+            "A white chest of drawers behind her with a lit lamp on top.",
+            "A young child playing with wooden blocks on the floor in the foreground.",
+            "A plain grey studio background."
+          ],
+          "opening_timestamp_moments": "0:00 - Displays the woman holding a drill with the child playing nearby.",
+          "on_screen_text_copy": "Anchoring furniture keeps homes safer",
+          "offer": "None",
+          "cta": "None",
+          "audience_cues": "Parents or guardians concerned about child safety at home.",
+          "testable_edit": "Test showing the furniture anchoring process in action instead of the static pose."
+        }
+      },
+      "media/ikea/wall-anchoring-dresser-1642332730796213.jpg": {
+        "status": "analyzed",
+        "model": "gemini-2.5-flash",
+        "analysis": {
+          "scenes_objects": "A woman in a red cardigan and floral top standing next to a tilted white dresser with open drawers containing stuffed animals, framed photos, and other items. The background is a plain grey studio setting.",
+          "opening_timestamp": "0:00",
+          "on_screen_text": "Anchoring furniture keeps homes safer",
+          "offer": "None",
+          "cta": "None",
+          "audience_cues": "Acknowledge the safety demonstration with a pointing gesture towards the unstable furniture",
+          "testable_edit": "Test a variation showing the process of actually installing an anchor strap on the furniture."
+        }
+      },
+      "media/ikea/wall-anchoring-general-959169843241535-preview-1881889356124209.jpg": {
+        "status": "analyzed",
+        "model": "gemini-2.5-flash",
+        "analysis": {
+          "scenes_objects": [
+            "A woman standing next to a white chest of drawers with open drawers containing toys and clothes, against a plain gray background."
+          ],
+          "opening_timestamp_moments": [
+            "0:00 - Woman gesturing toward the open drawers of a white dresser."
+          ],
+          "on_screen_text_copy": [],
+          "offer": null,
+          "cta": null,
+          "audience_cues": [
+            "Woman points directly at the dresser drawers while looking at the camera."
+          ],
+          "testable_edit": [
+            "Add on-screen text highlighting the storage capacity of the dresser."
+          ]
+        }
+      },
+      "media/ikea/wall-anchoring-family-safety-1471885648118788-preview-1642332730796213.jpg": {
+        "status": "analyzed",
+        "model": "gemini-2.5-flash",
+        "analysis": {
+          "scenes_objects": "A woman stands next to a white chest of drawers that is tilting forward dangerously with open drawers containing stuffed animals, blankets, and a lamp on top. The background is a plain gray studio setting.",
+          "opening_timestamp": "0:00",
+          "on_screen_text": "Anchoring furniture keeps homes safer",
+          "offer": "None",
+          "cta": "None",
+          "audience_cues": "A mature woman gesturing towards the tipping furniture, serving as a relatable household figure.",
+          "testable_edit": "Add a contrasting colored call-to-action button or text overlay detailing how to anchor furniture or directing to safety instructions."
+        }
+      }
+    },
+    "peer_scopes": [],
+    "request": {
+      "case_id": "case_422",
+      "campaign_id": "campaign_01",
+      "question": "Can we commit the last $120 today? The client needs verified eligible kit requests and wants a plan before the booking deadline. Require at least 9 confirmed outcomes before funding an unproven option. Count each eligible wall-anchoring kit request once, after fulfillment confirms it.",
+      "as_of": "2026-01-27",
+      "decision_deadline": "2026-01-30",
+      "budget_usd": "120",
+      "objective": "cost_per_outcome",
+      "success_event": "confirmed_eligible_kit_request",
+      "outcome_value_usd": "",
+      "incentive_cost_usd": "",
+      "secondary_metric": "kit_eligibility_rejection_rate",
+      "secondary_operator": "<=",
+      "secondary_limit_pct": "12"
+    },
+    "candidate_summary": [
+      {
+        "ad_variant_id": "ad_01",
+        "scope_id": "scope_547",
+        "region": "New York City",
+        "audience": "Dresser owners who opened the model checker",
+        "eligible": true,
+        "scope_cap_usd": null,
+        "ad_cap_usd": 0.0,
+        "delivery_ids": [
+          "delivery_1146"
+        ],
+        "spend_usd": 83.53,
+        "qualifying_outcomes": 20,
+        "primary_metric": "cost_per_outcome",
+        "primary_value": 4.1765,
+        "attributed_value_usd": null,
+        "net_value_after_incentives_usd": null,
+        "roas": null,
+        "primary_status": "confirmed",
+        "secondary_metric": "kit_eligibility_rejection_rate",
+        "secondary_numerator": 10,
+        "secondary_denominator": 105,
+        "secondary_value_pct": 9.5238,
+        "secondary_status": "confirmed",
+        "secondary_operator": "<=",
+        "secondary_limit_pct": 12.0,
+        "meets_secondary_limit": true,
+        "fundable": false,
+        "exclusion_reasons": [
+          "no_spend_capacity"
+        ],
+        "source_ids": [
+          "outcome-report_2393",
+          "secondary-report_1215",
+          "delivery_1146"
+        ],
+        "creative": {
+          "copy": "Own an eligible IKEA dresser and need a replacement wall anchor? Check your model and request the free anchoring kit.",
+          "cta": "Learn More",
+          "media_path": "media/ikea/free-kit-family-context-1336231831609815.jpg"
+        }
+      },
+      {
+        "ad_variant_id": "ad_05",
+        "scope_id": "scope_547",
+        "region": "New York City",
+        "audience": "Dresser owners who opened the model checker",
+        "eligible": true,
+        "scope_cap_usd": null,
+        "ad_cap_usd": 0.0,
+        "delivery_ids": [
+          "delivery_1147"
+        ],
+        "spend_usd": 83.53,
+        "qualifying_outcomes": 11,
+        "primary_metric": "cost_per_outcome",
+        "primary_value": 7.5936,
+        "attributed_value_usd": null,
+        "net_value_after_incentives_usd": null,
+        "roas": null,
+        "primary_status": "confirmed",
+        "secondary_metric": "kit_eligibility_rejection_rate",
+        "secondary_numerator": 8,
+        "secondary_denominator": 81,
+        "secondary_value_pct": 9.8765,
+        "secondary_status": "confirmed",
+        "secondary_operator": "<=",
+        "secondary_limit_pct": 12.0,
+        "meets_secondary_limit": true,
+        "fundable": false,
+        "exclusion_reasons": [
+          "no_spend_capacity"
+        ],
+        "source_ids": [
+          "outcome-report_2391",
+          "secondary-report_1216",
+          "delivery_1147",
+          "ad-limit_111"
+        ],
+        "creative": {
+          "copy": "Anchoring furniture keeps homes safer Make your home safer Safer homes start here",
+          "cta": "Learn More",
+          "media_path": "media/ikea/wall-anchoring-general-959169843241535-preview-1881889356124209.jpg"
+        }
+      }
+    ]
+  },
+  "plan": {
+    "allocations": [],
+    "unallocated_budget_usd": 120.0,
+    "decision_metrics": [
+      {
+        "scope_547": {
+          "candidate_rankings": [
+            {
+              "ad_variant_id": "ad_01",
+              "rank": 1,
+              "spend_usd": 83.53,
+              "qualifying_outcomes": 20,
+              "cost_per_outcome": 4.1765,
+              "roas": null,
+              "secondary_value_pct": 9.5238,
+              "meets_secondary_limit": true,
+              "fundable": false,
+              "exclusion_reasons": [
+                "no_spend_capacity"
+              ],
+              "source_ids": [
+                "outcome-report_2393",
+                "secondary-report_1215",
+                "delivery_1146"
+              ]
+            },
+            {
+              "ad_variant_id": "ad_05",
+              "rank": 2,
+              "spend_usd": 83.53,
+              "qualifying_outcomes": 11,
+              "cost_per_outcome": 7.5936,
+              "roas": null,
+              "secondary_value_pct": 9.8765,
+              "meets_secondary_limit": true,
+              "fundable": false,
+              "exclusion_reasons": [
+                "no_spend_capacity"
+              ],
+              "source_ids": [
+                "outcome-report_2391",
+                "secondary-report_1216",
+                "delivery_1147",
+                "ad-limit_111"
+              ]
+            }
+          ]
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [],
+    "rationale": "Evidence-based allocation with conservative constraint checks."
+  },
+  "verification_issues": [],
+  "elapsed_seconds": 5.508
+}

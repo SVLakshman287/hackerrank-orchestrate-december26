@@ -1,0 +1,707 @@
+{
+  "case_id": "case_603",
+  "request": {
+    "case_id": "case_603",
+    "campaign_id": "campaign_15",
+    "question": "Where would the next spend be backed by the most efficient qualified delivery for fulfilled featured multipack orders? Explain which breakdown matters. Count each paid order for the featured multipack once it is fulfilled.",
+    "as_of": "2026-12-19",
+    "decision_deadline": "2026-12-22",
+    "budget_usd": "145",
+    "objective": "cost_per_outcome",
+    "success_event": "fulfilled_featured_multipack_order",
+    "outcome_value_usd": "",
+    "incentive_cost_usd": "",
+    "secondary_metric": "stock_related_cancellation_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": "8"
+  },
+  "model": "gemini-2.5-flash",
+  "evidence": {
+    "brief": "",
+    "scopes_and_limits": {
+      "scopes": [
+        {
+          "scope_id": "scope_1050",
+          "case_id": "case_603",
+          "country": "GB",
+          "region": "Greater London",
+          "audience": "Holiday hosts checking Red Bull multipack availability",
+          "platform": "Facebook",
+          "channel": "facebook_feed",
+          "device": "mobile",
+          "os": "iOS",
+          "language": "en-GB",
+          "age_band": "25-44",
+          "eligible": 1,
+          "max_spend_usd": 145.0
+        },
+        {
+          "scope_id": "scope_1051",
+          "case_id": "case_603",
+          "country": "GB",
+          "region": "Greater London",
+          "audience": "Holiday hosts checking Red Bull multipack availability",
+          "platform": "Facebook",
+          "channel": "facebook_feed",
+          "device": "desktop",
+          "os": "web",
+          "language": "en-GB",
+          "age_band": "25-44",
+          "eligible": 0,
+          "max_spend_usd": null
+        },
+        {
+          "scope_id": "scope_1052",
+          "case_id": "case_603",
+          "country": "GB",
+          "region": "West Midlands",
+          "audience": "Holiday hosts checking Red Bull multipack availability",
+          "platform": "Facebook",
+          "channel": "facebook_feed",
+          "device": "mobile",
+          "os": "Android",
+          "language": "en-GB",
+          "age_band": "25-44",
+          "eligible": 0,
+          "max_spend_usd": null
+        }
+      ],
+      "ad_limits": []
+    },
+    "deliveries": [
+      {
+        "delivery_id": "delivery_1911",
+        "scope_id": "scope_1050",
+        "delivery_date": "2026-12-06",
+        "impressions": 40813,
+        "clicks": 2722,
+        "interactions": 3168,
+        "video_starts": 15610,
+        "spend_usd": 430.25,
+        "ad_id": "ad_67"
+      },
+      {
+        "delivery_id": "delivery_1912",
+        "scope_id": "scope_1050",
+        "delivery_date": "2026-12-06",
+        "impressions": 32444,
+        "clicks": 1404,
+        "interactions": 1792,
+        "video_starts": 10145,
+        "spend_usd": 430.25,
+        "ad_id": "ad_68"
+      },
+      {
+        "delivery_id": "delivery_1913",
+        "scope_id": "scope_1051",
+        "delivery_date": "2026-12-06",
+        "impressions": 27494,
+        "clicks": 1304,
+        "interactions": 1609,
+        "video_starts": 5665,
+        "spend_usd": 430.25,
+        "ad_id": "ad_67"
+      },
+      {
+        "delivery_id": "delivery_1914",
+        "scope_id": "scope_1051",
+        "delivery_date": "2026-12-06",
+        "impressions": 26216,
+        "clicks": 1450,
+        "interactions": 1948,
+        "video_starts": 7350,
+        "spend_usd": 430.25,
+        "ad_id": "ad_68"
+      },
+      {
+        "delivery_id": "delivery_1915",
+        "scope_id": "scope_1052",
+        "delivery_date": "2026-12-06",
+        "impressions": 86365,
+        "clicks": 2616,
+        "interactions": 3409,
+        "video_starts": 28260,
+        "spend_usd": 1147.35,
+        "ad_id": "ad_67"
+      },
+      {
+        "delivery_id": "delivery_1916",
+        "scope_id": "scope_1052",
+        "delivery_date": "2026-12-06",
+        "impressions": 52626,
+        "clicks": 3306,
+        "interactions": 3876,
+        "video_starts": 21490,
+        "spend_usd": 812.7,
+        "ad_id": "ad_68"
+      }
+    ],
+    "outcomes": [
+      {
+        "report_id": "outcome-report_4017",
+        "delivery_id": "delivery_1911",
+        "event": "retailer_order_started",
+        "stage": "funnel",
+        "count": 935,
+        "reported_on": "2026-12-08",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_4018",
+        "delivery_id": "delivery_1911",
+        "event": "fulfilled_featured_multipack_order",
+        "stage": "outcome",
+        "count": 85,
+        "reported_on": "2026-12-11",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_4019",
+        "delivery_id": "delivery_1912",
+        "event": "retailer_order_started",
+        "stage": "funnel",
+        "count": 375,
+        "reported_on": "2026-12-07",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_4020",
+        "delivery_id": "delivery_1912",
+        "event": "fulfilled_featured_multipack_order",
+        "stage": "outcome",
+        "count": 45,
+        "reported_on": "2026-12-11",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_4021",
+        "delivery_id": "delivery_1913",
+        "event": "retailer_order_started",
+        "stage": "funnel",
+        "count": 432,
+        "reported_on": "2026-12-08",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_4022",
+        "delivery_id": "delivery_1913",
+        "event": "fulfilled_featured_multipack_order",
+        "stage": "outcome",
+        "count": 40,
+        "reported_on": "2026-12-11",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_4023",
+        "delivery_id": "delivery_1914",
+        "event": "retailer_order_started",
+        "stage": "funnel",
+        "count": 465,
+        "reported_on": "2026-12-07",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_4024",
+        "delivery_id": "delivery_1914",
+        "event": "fulfilled_featured_multipack_order",
+        "stage": "outcome",
+        "count": 105,
+        "reported_on": "2026-12-11",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_4025",
+        "delivery_id": "delivery_1915",
+        "event": "retailer_order_started",
+        "stage": "funnel",
+        "count": 455,
+        "reported_on": "2026-12-07",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_4026",
+        "delivery_id": "delivery_1915",
+        "event": "fulfilled_featured_multipack_order",
+        "stage": "outcome",
+        "count": 100,
+        "reported_on": "2026-12-11",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_4027",
+        "delivery_id": "delivery_1916",
+        "event": "retailer_order_started",
+        "stage": "funnel",
+        "count": 690,
+        "reported_on": "2026-12-07",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_4028",
+        "delivery_id": "delivery_1916",
+        "event": "fulfilled_featured_multipack_order",
+        "stage": "outcome",
+        "count": 145,
+        "reported_on": "2026-12-11",
+        "settles_on": null,
+        "measurement_definition": null
+      }
+    ],
+    "secondary_reports": [
+      {
+        "report_id": "secondary-report_1980",
+        "delivery_id": "delivery_1911",
+        "metric": "stock_related_cancellation_rate",
+        "numerator": 50,
+        "denominator": 935,
+        "window_days": 3,
+        "reported_on": "2026-12-09",
+        "settles_on": null
+      },
+      {
+        "report_id": "secondary-report_1981",
+        "delivery_id": "delivery_1912",
+        "metric": "stock_related_cancellation_rate",
+        "numerator": 20,
+        "denominator": 375,
+        "window_days": 3,
+        "reported_on": "2026-12-09",
+        "settles_on": null
+      },
+      {
+        "report_id": "secondary-report_1982",
+        "delivery_id": "delivery_1913",
+        "metric": "stock_related_cancellation_rate",
+        "numerator": 24,
+        "denominator": 432,
+        "window_days": 3,
+        "reported_on": "2026-12-10",
+        "settles_on": null
+      },
+      {
+        "report_id": "secondary-report_1983",
+        "delivery_id": "delivery_1914",
+        "metric": "stock_related_cancellation_rate",
+        "numerator": 25,
+        "denominator": 465,
+        "window_days": 3,
+        "reported_on": "2026-12-10",
+        "settles_on": null
+      },
+      {
+        "report_id": "secondary-report_1984",
+        "delivery_id": "delivery_1915",
+        "metric": "stock_related_cancellation_rate",
+        "numerator": 25,
+        "denominator": 455,
+        "window_days": 3,
+        "reported_on": "2026-12-09",
+        "settles_on": null
+      },
+      {
+        "report_id": "secondary-report_1985",
+        "delivery_id": "delivery_1916",
+        "metric": "stock_related_cancellation_rate",
+        "numerator": 40,
+        "denominator": 690,
+        "window_days": 3,
+        "reported_on": "2026-12-09",
+        "settles_on": null
+      }
+    ],
+    "ab_tests": [],
+    "video_segments": [],
+    "ads": [
+      {
+        "ad_id": "ad_67",
+        "campaign_id": "campaign_15",
+        "ad_copy": "Getting together over the holidays? Look for the featured Red Bull multipack at a participating retailer.",
+        "cta": "Learn more",
+        "media_path": "media/red-bull/festive-plans-1-1141689365129194.mp4",
+        "ad_source": "campaign",
+        "brand": "Red Bull"
+      },
+      {
+        "ad_id": "ad_70",
+        "campaign_id": "campaign_15",
+        "ad_copy": "A season full of plans? Red Bull gives you wiiings to do it all and make the most of every festive moment. Red Bull",
+        "cta": "Learn more",
+        "media_path": "media/red-bull/festive-plans-2-4732549503647523.mp4",
+        "ad_source": "campaign",
+        "brand": "Red Bull"
+      },
+      {
+        "ad_id": "ad_68",
+        "campaign_id": "campaign_15",
+        "ad_copy": "Picking up drinks for the weekend? Check whether the featured Red Bull multipack is available from your retailer.",
+        "cta": "Learn more",
+        "media_path": "media/red-bull/festive-plans-2-4732549503647523.mp4",
+        "ad_source": "campaign",
+        "brand": "Red Bull"
+      },
+      {
+        "ad_id": "ad_69",
+        "campaign_id": "campaign_15",
+        "ad_copy": "A season full of plans? Red Bull gives you wiiings to do it all and make the most of every festive moment. Red Bull",
+        "cta": "Learn more",
+        "media_path": "media/red-bull/festive-plans-1-1141689365129194.mp4",
+        "ad_source": "campaign",
+        "brand": "Red Bull"
+      },
+      {
+        "ad_id": "ad_166",
+        "campaign_id": "campaign_15",
+        "ad_copy": "Check participating retailers for the featured multipack before the holidays.\nGetting together over the holidays? Look for the featured Red Bull multipack at a participating retailer.",
+        "cta": "Learn more",
+        "media_path": "media/red-bull/festive-plans-1-1141689365129194.mp4",
+        "ad_source": "campaign",
+        "brand": "Red Bull"
+      }
+    ],
+    "creative_analysis": {
+      "media/red-bull/festive-plans-1-1141689365129194.mp4": {
+        "status": "analyzed",
+        "model": "gemini-2.5-flash",
+        "analysis": {
+          "scenes_objects": "Animated cartoon style video featuring people and reindeer dancing with Red Bull cans. Later scene shows Red Bull Zero and The Pink Edition cans in a sleigh.",
+          "opening_timestamp": "00:00",
+          "on_screen_text": "Red Bull gives you wiiings.",
+          "offer": "None",
+          "cta": "None",
+          "audience_cues": "Festive music playing throughout the video",
+          "testable_edit": "Change background music to a more upbeat holiday track"
+        }
+      },
+      "media/red-bull/festive-plans-2-4732549503647523.mp4": {
+        "status": "analyzed",
+        "model": "gemini-2.5-flash",
+        "analysis": {
+          "scenes_objects": [
+            "Animated illustration of people and reindeer dancing at a party with festive lights and music notes.",
+            "Transition to a close-up of a reindeer holding a Red Bull can.",
+            "Ending scene showing two Red Bull cans (Zero and Pink Edition) in a sleigh with text below."
+          ],
+          "opening_timestamp": "00:00",
+          "on_screen_text": [
+            "Red Bull gives you wiiings."
+          ],
+          "offer": "None",
+          "cta": "None",
+          "audience_cues": [
+            "Upbeat holiday music and cheerful party atmosphere"
+          ],
+          "possible_testable_edit": [
+            "Test featuring different Red Bull flavors in the sleigh at the end."
+          ]
+        }
+      }
+    },
+    "peer_scopes": [],
+    "request": {
+      "case_id": "case_603",
+      "campaign_id": "campaign_15",
+      "question": "Where would the next spend be backed by the most efficient qualified delivery for fulfilled featured multipack orders? Explain which breakdown matters. Count each paid order for the featured multipack once it is fulfilled.",
+      "as_of": "2026-12-19",
+      "decision_deadline": "2026-12-22",
+      "budget_usd": "145",
+      "objective": "cost_per_outcome",
+      "success_event": "fulfilled_featured_multipack_order",
+      "outcome_value_usd": "",
+      "incentive_cost_usd": "",
+      "secondary_metric": "stock_related_cancellation_rate",
+      "secondary_operator": "<=",
+      "secondary_limit_pct": "8"
+    },
+    "candidate_summary": [
+      {
+        "ad_variant_id": "ad_67",
+        "scope_id": "scope_1050",
+        "region": "Greater London",
+        "audience": "Holiday hosts checking Red Bull multipack availability",
+        "eligible": true,
+        "scope_cap_usd": 145.0,
+        "ad_cap_usd": 145.0,
+        "delivery_ids": [
+          "delivery_1911"
+        ],
+        "spend_usd": 430.25,
+        "qualifying_outcomes": 85,
+        "primary_metric": "cost_per_outcome",
+        "primary_value": 5.0618,
+        "attributed_value_usd": null,
+        "net_value_after_incentives_usd": null,
+        "roas": null,
+        "primary_status": "confirmed",
+        "secondary_metric": "stock_related_cancellation_rate",
+        "secondary_numerator": 50,
+        "secondary_denominator": 935,
+        "secondary_value_pct": 5.3476,
+        "secondary_status": "confirmed",
+        "secondary_operator": "<=",
+        "secondary_limit_pct": 8.0,
+        "meets_secondary_limit": true,
+        "fundable": true,
+        "exclusion_reasons": [],
+        "source_ids": [
+          "outcome-report_4018",
+          "secondary-report_1980",
+          "delivery_1911"
+        ],
+        "creative": {
+          "copy": "Getting together over the holidays? Look for the featured Red Bull multipack at a participating retailer.",
+          "cta": "Learn more",
+          "media_path": "media/red-bull/festive-plans-1-1141689365129194.mp4"
+        },
+        "rank_in_scope": 1,
+        "recommended_for_scope": true,
+        "recommended_allocation_usd": 145.0
+      },
+      {
+        "ad_variant_id": "ad_68",
+        "scope_id": "scope_1050",
+        "region": "Greater London",
+        "audience": "Holiday hosts checking Red Bull multipack availability",
+        "eligible": true,
+        "scope_cap_usd": 145.0,
+        "ad_cap_usd": 145.0,
+        "delivery_ids": [
+          "delivery_1912"
+        ],
+        "spend_usd": 430.25,
+        "qualifying_outcomes": 45,
+        "primary_metric": "cost_per_outcome",
+        "primary_value": 9.5611,
+        "attributed_value_usd": null,
+        "net_value_after_incentives_usd": null,
+        "roas": null,
+        "primary_status": "confirmed",
+        "secondary_metric": "stock_related_cancellation_rate",
+        "secondary_numerator": 20,
+        "secondary_denominator": 375,
+        "secondary_value_pct": 5.3333,
+        "secondary_status": "confirmed",
+        "secondary_operator": "<=",
+        "secondary_limit_pct": 8.0,
+        "meets_secondary_limit": true,
+        "fundable": true,
+        "exclusion_reasons": [],
+        "source_ids": [
+          "outcome-report_4020",
+          "secondary-report_1981",
+          "delivery_1912"
+        ],
+        "creative": {
+          "copy": "Picking up drinks for the weekend? Check whether the featured Red Bull multipack is available from your retailer.",
+          "cta": "Learn more",
+          "media_path": "media/red-bull/festive-plans-2-4732549503647523.mp4"
+        },
+        "rank_in_scope": 2,
+        "recommended_for_scope": false
+      },
+      {
+        "ad_variant_id": "ad_68",
+        "scope_id": "scope_1051",
+        "region": "Greater London",
+        "audience": "Holiday hosts checking Red Bull multipack availability",
+        "eligible": false,
+        "scope_cap_usd": null,
+        "ad_cap_usd": 0.0,
+        "delivery_ids": [
+          "delivery_1914"
+        ],
+        "spend_usd": 430.25,
+        "qualifying_outcomes": 105,
+        "primary_metric": "cost_per_outcome",
+        "primary_value": 4.0976,
+        "attributed_value_usd": null,
+        "net_value_after_incentives_usd": null,
+        "roas": null,
+        "primary_status": "confirmed",
+        "secondary_metric": "stock_related_cancellation_rate",
+        "secondary_numerator": 25,
+        "secondary_denominator": 465,
+        "secondary_value_pct": 5.3763,
+        "secondary_status": "confirmed",
+        "secondary_operator": "<=",
+        "secondary_limit_pct": 8.0,
+        "meets_secondary_limit": true,
+        "fundable": false,
+        "exclusion_reasons": [
+          "scope_ineligible",
+          "no_spend_capacity"
+        ],
+        "source_ids": [
+          "outcome-report_4024",
+          "secondary-report_1983",
+          "delivery_1914"
+        ],
+        "creative": {
+          "copy": "Picking up drinks for the weekend? Check whether the featured Red Bull multipack is available from your retailer.",
+          "cta": "Learn more",
+          "media_path": "media/red-bull/festive-plans-2-4732549503647523.mp4"
+        }
+      },
+      {
+        "ad_variant_id": "ad_68",
+        "scope_id": "scope_1052",
+        "region": "West Midlands",
+        "audience": "Holiday hosts checking Red Bull multipack availability",
+        "eligible": false,
+        "scope_cap_usd": null,
+        "ad_cap_usd": 0.0,
+        "delivery_ids": [
+          "delivery_1916"
+        ],
+        "spend_usd": 812.7,
+        "qualifying_outcomes": 145,
+        "primary_metric": "cost_per_outcome",
+        "primary_value": 5.6048,
+        "attributed_value_usd": null,
+        "net_value_after_incentives_usd": null,
+        "roas": null,
+        "primary_status": "confirmed",
+        "secondary_metric": "stock_related_cancellation_rate",
+        "secondary_numerator": 40,
+        "secondary_denominator": 690,
+        "secondary_value_pct": 5.7971,
+        "secondary_status": "confirmed",
+        "secondary_operator": "<=",
+        "secondary_limit_pct": 8.0,
+        "meets_secondary_limit": true,
+        "fundable": false,
+        "exclusion_reasons": [
+          "scope_ineligible",
+          "no_spend_capacity"
+        ],
+        "source_ids": [
+          "outcome-report_4028",
+          "secondary-report_1985",
+          "delivery_1916"
+        ],
+        "creative": {
+          "copy": "Picking up drinks for the weekend? Check whether the featured Red Bull multipack is available from your retailer.",
+          "cta": "Learn more",
+          "media_path": "media/red-bull/festive-plans-2-4732549503647523.mp4"
+        }
+      },
+      {
+        "ad_variant_id": "ad_67",
+        "scope_id": "scope_1051",
+        "region": "Greater London",
+        "audience": "Holiday hosts checking Red Bull multipack availability",
+        "eligible": false,
+        "scope_cap_usd": null,
+        "ad_cap_usd": 0.0,
+        "delivery_ids": [
+          "delivery_1913"
+        ],
+        "spend_usd": 430.25,
+        "qualifying_outcomes": 40,
+        "primary_metric": "cost_per_outcome",
+        "primary_value": 10.7562,
+        "attributed_value_usd": null,
+        "net_value_after_incentives_usd": null,
+        "roas": null,
+        "primary_status": "confirmed",
+        "secondary_metric": "stock_related_cancellation_rate",
+        "secondary_numerator": 24,
+        "secondary_denominator": 432,
+        "secondary_value_pct": 5.5556,
+        "secondary_status": "confirmed",
+        "secondary_operator": "<=",
+        "secondary_limit_pct": 8.0,
+        "meets_secondary_limit": true,
+        "fundable": false,
+        "exclusion_reasons": [
+          "scope_ineligible",
+          "no_spend_capacity"
+        ],
+        "source_ids": [
+          "outcome-report_4022",
+          "secondary-report_1982",
+          "delivery_1913"
+        ],
+        "creative": {
+          "copy": "Getting together over the holidays? Look for the featured Red Bull multipack at a participating retailer.",
+          "cta": "Learn more",
+          "media_path": "media/red-bull/festive-plans-1-1141689365129194.mp4"
+        }
+      },
+      {
+        "ad_variant_id": "ad_67",
+        "scope_id": "scope_1052",
+        "region": "West Midlands",
+        "audience": "Holiday hosts checking Red Bull multipack availability",
+        "eligible": false,
+        "scope_cap_usd": null,
+        "ad_cap_usd": 0.0,
+        "delivery_ids": [
+          "delivery_1915"
+        ],
+        "spend_usd": 1147.35,
+        "qualifying_outcomes": 100,
+        "primary_metric": "cost_per_outcome",
+        "primary_value": 11.4735,
+        "attributed_value_usd": null,
+        "net_value_after_incentives_usd": null,
+        "roas": null,
+        "primary_status": "confirmed",
+        "secondary_metric": "stock_related_cancellation_rate",
+        "secondary_numerator": 25,
+        "secondary_denominator": 455,
+        "secondary_value_pct": 5.4945,
+        "secondary_status": "confirmed",
+        "secondary_operator": "<=",
+        "secondary_limit_pct": 8.0,
+        "meets_secondary_limit": true,
+        "fundable": false,
+        "exclusion_reasons": [
+          "scope_ineligible",
+          "no_spend_capacity"
+        ],
+        "source_ids": [
+          "outcome-report_4026",
+          "secondary-report_1984",
+          "delivery_1915"
+        ],
+        "creative": {
+          "copy": "Getting together over the holidays? Look for the featured Red Bull multipack at a participating retailer.",
+          "cta": "Learn more",
+          "media_path": "media/red-bull/festive-plans-1-1141689365129194.mp4"
+        }
+      }
+    ]
+  },
+  "plan": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_67",
+        "scope_id": "scope_1050",
+        "allocation_usd": 145.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "scope_id": "scope_1050"
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [],
+    "rationale": "Only candidate ad_67 in scope_1050 is fundable (eligible=true, fundable=true, meets secondary limit stock_related_cancellation_rate of 5.35% <= 8%, and has valid spend/capacity). It achieves a cost_per_outcome of 5.0618 (source_ids: outcome-report_4018, secondary-report_1980, delivery_1911). Ad_68 in scope_1050 has a higher cost_per_outcome of 9.5611 (source_ids: outcome-report_4020, secondary-report_1981, delivery_1912) and is not recommended. Other scopes (scope_1051, scope_1052) are ineligible and have no spend capacity (exclusion_reasons: scope_ineligible, no_spend_capacity). The budget of 145 USD is fully allocated to ad_67 in scope_1050."
+  },
+  "verification_issues": [],
+  "elapsed_seconds": 5.052
+}

@@ -1,0 +1,436 @@
+{
+  "case_id": "case_47",
+  "request": {
+    "case_id": "case_47",
+    "campaign_id": "campaign_13",
+    "question": "The account team credits a single creative edit for the improvement in first verified two-channel cross-posts. What can we claim and where could we repeat it? A workspace counts once its first announcement is confirmed live on both assigned channels.",
+    "as_of": "2026-04-10",
+    "decision_deadline": "2026-04-13",
+    "budget_usd": "135",
+    "objective": "cost_per_outcome",
+    "success_event": "first_confirmed_two_channel_cross_post",
+    "outcome_value_usd": "",
+    "incentive_cost_usd": "",
+    "secondary_metric": "two_channel_publication_failure_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": "12"
+  },
+  "model": "gemini-2.5-flash",
+  "evidence": {
+    "brief": "",
+    "scopes_and_limits": {
+      "scopes": [
+        {
+          "scope_id": "scope_177",
+          "case_id": "case_47",
+          "country": "US",
+          "region": "US Eastern",
+          "audience": "Small marketing teams writing their first cross-post",
+          "platform": "Fanout",
+          "channel": "workspace_home_prompt",
+          "device": "desktop",
+          "os": "web",
+          "language": "en-US",
+          "age_band": "18-24",
+          "eligible": 1,
+          "max_spend_usd": 135.0
+        },
+        {
+          "scope_id": "scope_178",
+          "case_id": "case_47",
+          "country": "US",
+          "region": "US Pacific",
+          "audience": "Small marketing teams writing their first cross-post",
+          "platform": "Fanout",
+          "channel": "workspace_home_prompt",
+          "device": "desktop",
+          "os": "web",
+          "language": "en-US",
+          "age_band": "18-24",
+          "eligible": 0,
+          "max_spend_usd": null
+        }
+      ],
+      "ad_limits": []
+    },
+    "deliveries": [
+      {
+        "delivery_id": "delivery_599",
+        "scope_id": "scope_177",
+        "delivery_date": "2025-10-11",
+        "impressions": 28189,
+        "clicks": 911,
+        "interactions": 1061,
+        "video_starts": null,
+        "spend_usd": 453.12,
+        "ad_id": "ad_58"
+      },
+      {
+        "delivery_id": "delivery_600",
+        "scope_id": "scope_177",
+        "delivery_date": "2025-10-11",
+        "impressions": 28189,
+        "clicks": 1407,
+        "interactions": 1644,
+        "video_starts": null,
+        "spend_usd": 453.12,
+        "ad_id": "ad_162"
+      },
+      {
+        "delivery_id": "delivery_601",
+        "scope_id": "scope_178",
+        "delivery_date": "2025-10-11",
+        "impressions": 32278,
+        "clicks": 1738,
+        "interactions": 1973,
+        "video_starts": null,
+        "spend_usd": 385.16,
+        "ad_id": "ad_61"
+      }
+    ],
+    "outcomes": [
+      {
+        "report_id": "outcome-report_1253",
+        "delivery_id": "delivery_599",
+        "event": "announcement_scheduled",
+        "stage": "funnel",
+        "count": 492,
+        "reported_on": "2025-10-14",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_1254",
+        "delivery_id": "delivery_599",
+        "event": "first_confirmed_two_channel_cross_post",
+        "stage": "outcome",
+        "count": 48,
+        "reported_on": "2025-10-14",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_1255",
+        "delivery_id": "delivery_600",
+        "event": "announcement_scheduled",
+        "stage": "funnel",
+        "count": 649,
+        "reported_on": "2025-10-14",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_1256",
+        "delivery_id": "delivery_600",
+        "event": "first_confirmed_two_channel_cross_post",
+        "stage": "outcome",
+        "count": 104,
+        "reported_on": "2025-10-14",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_1257",
+        "delivery_id": "delivery_601",
+        "event": "announcement_scheduled",
+        "stage": "funnel",
+        "count": 934,
+        "reported_on": "2025-10-14",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_1258",
+        "delivery_id": "delivery_601",
+        "event": "first_confirmed_two_channel_cross_post",
+        "stage": "outcome",
+        "count": 124,
+        "reported_on": "2025-10-14",
+        "settles_on": null,
+        "measurement_definition": null
+      }
+    ],
+    "secondary_reports": [
+      {
+        "report_id": "secondary-report_691",
+        "delivery_id": "delivery_599",
+        "metric": "two_channel_publication_failure_rate",
+        "numerator": 40,
+        "denominator": 356,
+        "window_days": 3,
+        "reported_on": "2025-10-21",
+        "settles_on": null
+      },
+      {
+        "report_id": "secondary-report_692",
+        "delivery_id": "delivery_600",
+        "metric": "two_channel_publication_failure_rate",
+        "numerator": 40,
+        "denominator": 372,
+        "window_days": 3,
+        "reported_on": "2025-10-21",
+        "settles_on": null
+      },
+      {
+        "report_id": "secondary-report_693",
+        "delivery_id": "delivery_601",
+        "metric": "two_channel_publication_failure_rate",
+        "numerator": 44,
+        "denominator": 396,
+        "window_days": 3,
+        "reported_on": "2025-10-21",
+        "settles_on": null
+      }
+    ],
+    "ab_tests": [
+      {
+        "comparison_id": "ab-test_47",
+        "arm_id": "arm_01",
+        "delivery_id": "delivery_599",
+        "assignment_method": "Arm A drew its control group at random from “Small marketing teams writing their first cross-post”. Fanout ran this ad in US Eastern on 2025-10-11.",
+        "changed_element": "This is the Fanout control in US Eastern. The caption opens with “Schedule a test post”. The button reads “Schedule a test post”. Arm B contains the change. Added an opening line to the existing ad copy.",
+        "held_fixed": "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, CTA label, and total arm spend. The Fanout control ran on workspace home prompt in US Eastern on 2025-10-11.",
+        "reported_on": "2025-10-20"
+      },
+      {
+        "comparison_id": "ab-test_47",
+        "arm_id": "arm_02",
+        "delivery_id": "delivery_600",
+        "assignment_method": "Arm B received a randomized share of “Small marketing teams writing their first cross-post”. Fanout ran this ad in US Eastern on 2025-10-11.",
+        "changed_element": "This is the Fanout treatment in US Eastern. The caption opens with “Open the preview and check both publishing destinations.” The button reads “Schedule a test post”. Added an opening line to the existing ad copy.",
+        "held_fixed": "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, CTA label, and total arm spend. The Fanout treatment ran on workspace home prompt in US Eastern on 2025-10-11.",
+        "reported_on": "2025-10-20"
+      }
+    ],
+    "video_segments": [],
+    "ads": [
+      {
+        "ad_id": "ad_59",
+        "campaign_id": "campaign_13",
+        "ad_copy": "Schedule a test post\nOpen on the calendar\nScheduling checklist",
+        "cta": "Schedule a test post",
+        "media_path": "",
+        "ad_source": "campaign",
+        "brand": "Fanout"
+      },
+      {
+        "ad_id": "ad_62",
+        "campaign_id": "campaign_13",
+        "ad_copy": "Schedule your launch announcement once. Then check that it has gone live on both of your assigned channels.",
+        "cta": "Schedule a test post",
+        "media_path": "",
+        "ad_source": "campaign",
+        "brand": "Fanout"
+      },
+      {
+        "ad_id": "ad_58",
+        "campaign_id": "campaign_13",
+        "ad_copy": "Schedule a test post\nOpen on the calendar",
+        "cta": "Schedule a test post",
+        "media_path": "",
+        "ad_source": "campaign",
+        "brand": "Fanout"
+      },
+      {
+        "ad_id": "ad_61",
+        "campaign_id": "campaign_13",
+        "ad_copy": "Schedule a test post\nOpen on the scheduled post preview\nScheduling checklist",
+        "cta": "Schedule a test post",
+        "media_path": "",
+        "ad_source": "campaign",
+        "brand": "Fanout"
+      },
+      {
+        "ad_id": "ad_60",
+        "campaign_id": "campaign_13",
+        "ad_copy": "Schedule a test post\nOpen on the scheduled post preview",
+        "cta": "Schedule a test post",
+        "media_path": "",
+        "ad_source": "campaign",
+        "brand": "Fanout"
+      },
+      {
+        "ad_id": "ad_163",
+        "campaign_id": "campaign_13",
+        "ad_copy": "Open the preview and check both publishing destinations.\nSchedule a test post\nOpen on the calendar",
+        "cta": "Learn More",
+        "media_path": "",
+        "ad_source": "campaign",
+        "brand": "Fanout"
+      },
+      {
+        "ad_id": "ad_162",
+        "campaign_id": "campaign_13",
+        "ad_copy": "Open the preview and check both publishing destinations.\nSchedule a test post\nOpen on the calendar",
+        "cta": "Schedule a test post",
+        "media_path": "",
+        "ad_source": "campaign",
+        "brand": "Fanout"
+      }
+    ],
+    "creative_analysis": {},
+    "peer_scopes": [],
+    "request": {
+      "case_id": "case_47",
+      "campaign_id": "campaign_13",
+      "question": "The account team credits a single creative edit for the improvement in first verified two-channel cross-posts. What can we claim and where could we repeat it? A workspace counts once its first announcement is confirmed live on both assigned channels.",
+      "as_of": "2026-04-10",
+      "decision_deadline": "2026-04-13",
+      "budget_usd": "135",
+      "objective": "cost_per_outcome",
+      "success_event": "first_confirmed_two_channel_cross_post",
+      "outcome_value_usd": "",
+      "incentive_cost_usd": "",
+      "secondary_metric": "two_channel_publication_failure_rate",
+      "secondary_operator": "<=",
+      "secondary_limit_pct": "12"
+    },
+    "candidate_summary": [
+      {
+        "ad_variant_id": "ad_162",
+        "scope_id": "scope_177",
+        "region": "US Eastern",
+        "audience": "Small marketing teams writing their first cross-post",
+        "eligible": true,
+        "scope_cap_usd": 135.0,
+        "ad_cap_usd": 135.0,
+        "delivery_ids": [
+          "delivery_600"
+        ],
+        "spend_usd": 453.12,
+        "qualifying_outcomes": 104,
+        "primary_metric": "cost_per_outcome",
+        "primary_value": 4.3569,
+        "attributed_value_usd": null,
+        "net_value_after_incentives_usd": null,
+        "roas": null,
+        "primary_status": "confirmed",
+        "secondary_metric": "two_channel_publication_failure_rate",
+        "secondary_numerator": 40,
+        "secondary_denominator": 372,
+        "secondary_value_pct": 10.7527,
+        "secondary_status": "confirmed",
+        "secondary_operator": "<=",
+        "secondary_limit_pct": 12.0,
+        "meets_secondary_limit": true,
+        "fundable": true,
+        "exclusion_reasons": [],
+        "source_ids": [
+          "outcome-report_1256",
+          "secondary-report_692",
+          "delivery_600"
+        ],
+        "creative": {
+          "copy": "Open the preview and check both publishing destinations.\nSchedule a test post\nOpen on the calendar",
+          "cta": "Schedule a test post",
+          "media_path": ""
+        },
+        "rank_in_scope": 1,
+        "recommended_for_scope": true,
+        "recommended_allocation_usd": 135.0
+      },
+      {
+        "ad_variant_id": "ad_58",
+        "scope_id": "scope_177",
+        "region": "US Eastern",
+        "audience": "Small marketing teams writing their first cross-post",
+        "eligible": true,
+        "scope_cap_usd": 135.0,
+        "ad_cap_usd": 135.0,
+        "delivery_ids": [
+          "delivery_599"
+        ],
+        "spend_usd": 453.12,
+        "qualifying_outcomes": 48,
+        "primary_metric": "cost_per_outcome",
+        "primary_value": 9.44,
+        "attributed_value_usd": null,
+        "net_value_after_incentives_usd": null,
+        "roas": null,
+        "primary_status": "confirmed",
+        "secondary_metric": "two_channel_publication_failure_rate",
+        "secondary_numerator": 40,
+        "secondary_denominator": 356,
+        "secondary_value_pct": 11.236,
+        "secondary_status": "confirmed",
+        "secondary_operator": "<=",
+        "secondary_limit_pct": 12.0,
+        "meets_secondary_limit": true,
+        "fundable": true,
+        "exclusion_reasons": [],
+        "source_ids": [
+          "outcome-report_1254",
+          "secondary-report_691",
+          "delivery_599"
+        ],
+        "creative": {
+          "copy": "Schedule a test post\nOpen on the calendar",
+          "cta": "Schedule a test post",
+          "media_path": ""
+        },
+        "rank_in_scope": 2,
+        "recommended_for_scope": false
+      },
+      {
+        "ad_variant_id": "ad_61",
+        "scope_id": "scope_178",
+        "region": "US Pacific",
+        "audience": "Small marketing teams writing their first cross-post",
+        "eligible": false,
+        "scope_cap_usd": null,
+        "ad_cap_usd": 0.0,
+        "delivery_ids": [
+          "delivery_601"
+        ],
+        "spend_usd": 385.16,
+        "qualifying_outcomes": 124,
+        "primary_metric": "cost_per_outcome",
+        "primary_value": 3.1061,
+        "attributed_value_usd": null,
+        "net_value_after_incentives_usd": null,
+        "roas": null,
+        "primary_status": "confirmed",
+        "secondary_metric": "two_channel_publication_failure_rate",
+        "secondary_numerator": 44,
+        "secondary_denominator": 396,
+        "secondary_value_pct": 11.1111,
+        "secondary_status": "confirmed",
+        "secondary_operator": "<=",
+        "secondary_limit_pct": 12.0,
+        "meets_secondary_limit": true,
+        "fundable": false,
+        "exclusion_reasons": [
+          "scope_ineligible",
+          "no_spend_capacity"
+        ],
+        "source_ids": [
+          "outcome-report_1258",
+          "secondary-report_693",
+          "delivery_601"
+        ],
+        "creative": {
+          "copy": "Schedule a test post\nOpen on the scheduled post preview\nScheduling checklist",
+          "cta": "Schedule a test post",
+          "media_path": ""
+        }
+      }
+    ]
+  },
+  "plan": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_162",
+        "scope_id": "scope_177",
+        "allocation_usd": 135.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [],
+    "rationale": "Evidence-based allocation with conservative constraint checks."
+  },
+  "verification_issues": [],
+  "elapsed_seconds": 5.475
+}

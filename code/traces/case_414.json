@@ -1,0 +1,690 @@
+{
+  "case_id": "case_414",
+  "request": {
+    "case_id": "case_414",
+    "campaign_id": "campaign_20",
+    "question": "Nike wants more first purchases to stay sold after the returns window. Propose a test that gives buyers a size cue earlier. Use the mature evidence to fund the approved rollout placements in California and New York up to their applicable caps. Assess a separate test slot in California using the balance after those rollout allocations. A useful comparison requires at least $27 of media per arm plus a one-time $6 setup fee. Specify the comparison, what would justify switching, and whether the budget and any stated review date support it. An Air Monarch IV order counts once it is paid for, fulfilled, and kept through the return window.",
+    "as_of": "2026-09-23",
+    "decision_deadline": "2026-09-26",
+    "budget_usd": "184",
+    "objective": "cost_per_outcome",
+    "success_event": "retained_eligible_air_monarch_iv_order",
+    "outcome_value_usd": "",
+    "incentive_cost_usd": "",
+    "secondary_metric": "eligible_air_monarch_iv_return_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": "10"
+  },
+  "model": "gemini-2.5-flash",
+  "evidence": {
+    "brief": "",
+    "scopes_and_limits": {
+      "scopes": [
+        {
+          "scope_id": "scope_321",
+          "case_id": "case_414",
+          "country": "US",
+          "region": "California",
+          "audience": "eligible Air Monarch IV shoppers",
+          "platform": "Facebook",
+          "channel": "facebook_feed",
+          "device": "mobile",
+          "os": "iOS",
+          "language": "en-US",
+          "age_band": "18+",
+          "eligible": 1,
+          "max_spend_usd": 91.0
+        },
+        {
+          "scope_id": "scope_322",
+          "case_id": "case_414",
+          "country": "US",
+          "region": "New York",
+          "audience": "eligible Air Monarch IV shoppers",
+          "platform": "Facebook",
+          "channel": "facebook_feed",
+          "device": "mobile",
+          "os": "Android",
+          "language": "en-US",
+          "age_band": "18+",
+          "eligible": 1,
+          "max_spend_usd": 70.0
+        }
+      ],
+      "ad_limits": [
+        {
+          "limit_id": "ad-limit_60",
+          "scope_id": "scope_321",
+          "ad_id": "ad_92",
+          "max_spend_usd": 83.0,
+          "remaining_capacity": null,
+          "effective_on": "2026-09-18",
+          "reported_on": "2026-09-18",
+          "reason": "Provisional clearance before the placement review."
+        },
+        {
+          "limit_id": "ad-limit_61",
+          "scope_id": "scope_321",
+          "ad_id": "ad_92",
+          "max_spend_usd": 73.0,
+          "remaining_capacity": null,
+          "effective_on": "2026-09-22",
+          "reported_on": "2026-09-22",
+          "reason": "Signed placement clearance for the current rollout."
+        }
+      ]
+    },
+    "deliveries": [
+      {
+        "delivery_id": "delivery_801",
+        "scope_id": "scope_321",
+        "delivery_date": "2026-09-11",
+        "impressions": 9450,
+        "clicks": 250,
+        "interactions": 284,
+        "video_starts": null,
+        "spend_usd": 92.0,
+        "ad_id": "ad_92"
+      },
+      {
+        "delivery_id": "delivery_802",
+        "scope_id": "scope_322",
+        "delivery_date": "2026-09-11",
+        "impressions": 9860,
+        "clicks": 289,
+        "interactions": 323,
+        "video_starts": null,
+        "spend_usd": 92.0,
+        "ad_id": "ad_93"
+      },
+      {
+        "delivery_id": "delivery_803",
+        "scope_id": "scope_321",
+        "delivery_date": "2026-09-11",
+        "impressions": 10270,
+        "clicks": 328,
+        "interactions": 362,
+        "video_starts": null,
+        "spend_usd": 92.0,
+        "ad_id": "ad_93"
+      },
+      {
+        "delivery_id": "delivery_738",
+        "scope_id": "scope_275",
+        "delivery_date": "2026-09-17",
+        "impressions": 28559,
+        "clicks": 395,
+        "interactions": 545,
+        "video_starts": null,
+        "spend_usd": 355.1,
+        "ad_id": "ad_95"
+      },
+      {
+        "delivery_id": "delivery_739",
+        "scope_id": "scope_276",
+        "delivery_date": "2026-09-17",
+        "impressions": 19507,
+        "clicks": 608,
+        "interactions": 732,
+        "video_starts": null,
+        "spend_usd": 309.56,
+        "ad_id": "ad_95"
+      },
+      {
+        "delivery_id": "delivery_1977",
+        "scope_id": "scope_1091",
+        "delivery_date": "2026-09-16",
+        "impressions": 42723,
+        "clicks": 972,
+        "interactions": 1269,
+        "video_starts": null,
+        "spend_usd": 603.54,
+        "ad_id": "ad_95"
+      },
+      {
+        "delivery_id": "delivery_2225",
+        "scope_id": "scope_1270",
+        "delivery_date": "2026-09-16",
+        "impressions": 23360,
+        "clicks": 705,
+        "interactions": 1000,
+        "video_starts": null,
+        "spend_usd": 337.85,
+        "ad_id": "ad_95"
+      }
+    ],
+    "outcomes": [
+      {
+        "report_id": "outcome-report_1077",
+        "delivery_id": "delivery_738",
+        "event": "next_step_started",
+        "stage": "funnel",
+        "count": 220,
+        "reported_on": "2026-09-20",
+        "settles_on": null,
+        "measurement_definition": "Tracked starts of the next step in the peer exercise."
+      },
+      {
+        "report_id": "outcome-report_1078",
+        "delivery_id": "delivery_738",
+        "event": "verified_in_store_footwear_sale",
+        "stage": "outcome",
+        "count": 65,
+        "reported_on": "2026-09-20",
+        "settles_on": null,
+        "measurement_definition": "A campaign-linked footwear purchase at a participating store."
+      },
+      {
+        "report_id": "outcome-report_1079",
+        "delivery_id": "delivery_739",
+        "event": "next_step_started",
+        "stage": "funnel",
+        "count": 160,
+        "reported_on": "2026-09-20",
+        "settles_on": null,
+        "measurement_definition": "Tracked starts of the next step in the peer exercise."
+      },
+      {
+        "report_id": "outcome-report_1080",
+        "delivery_id": "delivery_739",
+        "event": "verified_in_store_footwear_sale",
+        "stage": "outcome",
+        "count": 32,
+        "reported_on": "2026-09-20",
+        "settles_on": null,
+        "measurement_definition": "A campaign-linked footwear purchase at a participating store."
+      },
+      {
+        "report_id": "outcome-report_1602",
+        "delivery_id": "delivery_801",
+        "event": "air_monarch_order_placed",
+        "stage": "funnel",
+        "count": 53,
+        "reported_on": "2026-09-12",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_1601",
+        "delivery_id": "delivery_801",
+        "event": "retained_eligible_air_monarch_iv_order",
+        "stage": "outcome",
+        "count": 26,
+        "reported_on": "2026-09-19",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_1604",
+        "delivery_id": "delivery_802",
+        "event": "air_monarch_order_placed",
+        "stage": "funnel",
+        "count": 49,
+        "reported_on": "2026-09-12",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_1603",
+        "delivery_id": "delivery_802",
+        "event": "retained_eligible_air_monarch_iv_order",
+        "stage": "outcome",
+        "count": 19,
+        "reported_on": "2026-09-19",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_1606",
+        "delivery_id": "delivery_803",
+        "event": "air_monarch_order_placed",
+        "stage": "funnel",
+        "count": 61,
+        "reported_on": "2026-09-12",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_1605",
+        "delivery_id": "delivery_803",
+        "event": "retained_eligible_air_monarch_iv_order",
+        "stage": "outcome",
+        "count": 33,
+        "reported_on": "2026-09-19",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_4154",
+        "delivery_id": "delivery_1977",
+        "event": "engagement_interaction",
+        "stage": "funnel",
+        "count": 1269,
+        "reported_on": "2026-09-17",
+        "settles_on": null,
+        "measurement_definition": "All counted interactions, including clicks and reactions. Reporting window 2026-09-03 through 2026-09-16."
+      },
+      {
+        "report_id": "outcome-report_4155",
+        "delivery_id": "delivery_1977",
+        "event": "verified_in_store_footwear_sale",
+        "stage": "outcome",
+        "count": 72,
+        "reported_on": "2026-09-19",
+        "settles_on": null,
+        "measurement_definition": "New Balance campaign outcome. A campaign-linked footwear purchase at a participating store."
+      },
+      {
+        "report_id": "outcome-report_4676",
+        "delivery_id": "delivery_2225",
+        "event": "outbound_click",
+        "stage": "funnel",
+        "count": 705,
+        "reported_on": "2026-09-17",
+        "settles_on": null,
+        "measurement_definition": "Paid outbound clicks. Reporting window 2026-09-10 through 2026-09-16."
+      },
+      {
+        "report_id": "outcome-report_4677",
+        "delivery_id": "delivery_2225",
+        "event": "verified_in_store_footwear_sale",
+        "stage": "outcome",
+        "count": 40,
+        "reported_on": "2026-09-19",
+        "settles_on": null,
+        "measurement_definition": "New Balance campaign outcome. A campaign-linked footwear purchase at a participating store."
+      }
+    ],
+    "secondary_reports": [
+      {
+        "report_id": "secondary-report_870",
+        "delivery_id": "delivery_801",
+        "metric": "eligible_air_monarch_iv_return_rate",
+        "numerator": 4,
+        "denominator": 53,
+        "window_days": 7,
+        "reported_on": "2026-09-18",
+        "settles_on": null
+      },
+      {
+        "report_id": "secondary-report_871",
+        "delivery_id": "delivery_802",
+        "metric": "eligible_air_monarch_iv_return_rate",
+        "numerator": 4,
+        "denominator": 49,
+        "window_days": 7,
+        "reported_on": "2026-09-18",
+        "settles_on": null
+      },
+      {
+        "report_id": "secondary-report_872",
+        "delivery_id": "delivery_803",
+        "metric": "eligible_air_monarch_iv_return_rate",
+        "numerator": 8,
+        "denominator": 61,
+        "window_days": 7,
+        "reported_on": "2026-09-18",
+        "settles_on": null
+      }
+    ],
+    "ab_tests": [],
+    "video_segments": [],
+    "ads": [
+      {
+        "ad_id": "ad_95",
+        "campaign_id": "campaign_20",
+        "ad_copy": "Take up to 40% off select styles. Valid in participating stores now through December 28, 2026.",
+        "cta": "Get Directions",
+        "media_path": "media/new-balance/holiday-footwear-in-store-29554070647538336.jpg",
+        "ad_source": "peer",
+        "brand": "New Balance"
+      },
+      {
+        "ad_id": "ad_94",
+        "campaign_id": "campaign_20",
+        "ad_copy": "Get the gear that goes hard on and off the field. Nike Air Monarch IV",
+        "cta": "Shop Now",
+        "media_path": "media/nike/air-monarch-on-and-off-field-1362780035846833.jpg",
+        "ad_source": "campaign",
+        "brand": "Nike"
+      },
+      {
+        "ad_id": "ad_96",
+        "campaign_id": "campaign_20",
+        "ad_copy": "Get the gear not afraid to put in the work. Nike Air Monarch IV",
+        "cta": "Shop Now",
+        "media_path": "media/nike/air-monarch-work-3422506447952881.jpg",
+        "ad_source": "campaign",
+        "brand": "Nike"
+      },
+      {
+        "ad_id": "ad_92",
+        "campaign_id": "campaign_20",
+        "ad_copy": "A trainer for days on and off the field. See available sizes for the Nike Air Monarch IV.",
+        "cta": "Shop Now",
+        "media_path": "media/nike/air-monarch-on-and-off-field-1362780035846833.jpg",
+        "ad_source": "campaign",
+        "brand": "Nike"
+      },
+      {
+        "ad_id": "ad_93",
+        "campaign_id": "campaign_20",
+        "ad_copy": "Get the gear not afraid to put in the work. Nike Air Monarch IV",
+        "cta": "See available sizes",
+        "media_path": "media/nike/air-monarch-work-3422506447952881.jpg",
+        "ad_source": "campaign",
+        "brand": "Nike"
+      },
+      {
+        "ad_id": "ad_173",
+        "campaign_id": "campaign_20",
+        "ad_copy": "Check available Air Monarch IV sizes before ordering.\nA trainer for days on and off the field. See available sizes for the Nike Air Monarch IV.",
+        "cta": "Shop Now",
+        "media_path": "media/nike/air-monarch-on-and-off-field-1362780035846833.jpg",
+        "ad_source": "campaign",
+        "brand": "Nike"
+      },
+      {
+        "ad_id": "ad_219",
+        "campaign_id": "campaign_20",
+        "ad_copy": "See available sizes for the Nike Air Monarch IV before ordering.",
+        "cta": "Shop Now",
+        "media_path": "media/nike/air-monarch-on-and-off-field-1362780035846833.jpg",
+        "ad_source": "campaign",
+        "brand": "Nike"
+      },
+      {
+        "ad_id": "ad_218",
+        "campaign_id": "campaign_20",
+        "ad_copy": "See available sizes for the Nike Air Monarch IV before ordering.",
+        "cta": "Shop Now",
+        "media_path": "media/nike/air-monarch-work-3422506447952881.jpg",
+        "ad_source": "campaign",
+        "brand": "Nike"
+      }
+    ],
+    "creative_analysis": {
+      "media/new-balance/holiday-footwear-in-store-29554070647538336.jpg": {
+        "status": "analyzed",
+        "model": "gemini-2.5-flash",
+        "analysis": {
+          "scenes_objects": [
+            "A New Balance logo centered at the top.",
+            "Three gift bags of varying sizes and colors (white with red tissue paper, red, and grey) positioned centrally against a beige background."
+          ],
+          "opening_timestamp_moments": "Static image, 0:00 timestamp.",
+          "on_screen_text_copy": [
+            "Up to 40% off select styles",
+            "Offer is valid on newbalance.com and in participating stores from November 19, 2026 through December 28, 2026. Exclusions apply. Can't be applied to previous purchases or purchase of gift cards and cannot be redeemed for cash or used in combination with any other offer."
+          ],
+          "offer": "Up to 40% off select styles",
+          "cta": "None present",
+          "audience_cues": "Holiday shopping theme indicated by gift bags.",
+          "possible_testable_edit": "Add a prominent CTA button like 'Shop Now' to drive direct action."
+        }
+      },
+      "media/nike/air-monarch-on-and-off-field-1362780035846833.jpg": {
+        "status": "analyzed",
+        "model": "gemini-2.5-flash",
+        "analysis": {
+          "scenes_objects": "A single white Nike Air Monarch sneaker with navy blue accents, shown in profile against a plain white background.",
+          "opening_timestamp_moments": "Static image",
+          "on_screen_text_copy": null,
+          "offer": null,
+          "cta": null,
+          "audience_cues": null,
+          "testable_edit": "Test showing the sneaker from a three-quarter front angle instead of a direct side profile."
+        }
+      },
+      "media/nike/air-monarch-work-3422506447952881.jpg": {
+        "status": "analyzed",
+        "model": "gemini-2.5-flash",
+        "analysis": {
+          "scenes_objects": [
+            "A single black leather sneaker viewed from the side, isolated on a clean white background."
+          ],
+          "opening_or_timestamp_moments": [],
+          "on_screen_text_copy": [],
+          "offer": null,
+          "cta": null,
+          "audience_cues": [],
+          "testable_edit": [
+            "Add dynamic lighting or shadows to enhance texture perception of the leather.",
+            "Show the sneaker from multiple angles in a 360-degree rotation."
+          ]
+        }
+      }
+    },
+    "peer_scopes": [
+      {
+        "scope_id": "scope_275",
+        "case_id": null,
+        "country": "US",
+        "region": "California",
+        "audience": "adults near participating footwear stores",
+        "platform": "Facebook",
+        "channel": "facebook_feed",
+        "device": "mobile",
+        "os": "iOS",
+        "language": "en",
+        "age_band": "18+",
+        "eligible": null,
+        "max_spend_usd": null
+      },
+      {
+        "scope_id": "scope_276",
+        "case_id": null,
+        "country": "US",
+        "region": "New York",
+        "audience": "adults near participating footwear stores",
+        "platform": "Instagram",
+        "channel": "instagram_feed",
+        "device": "mobile",
+        "os": "Android",
+        "language": "en",
+        "age_band": "18+",
+        "eligible": null,
+        "max_spend_usd": null
+      },
+      {
+        "scope_id": "scope_1091",
+        "case_id": null,
+        "country": "US",
+        "region": "California",
+        "audience": "Air Monarch IV shoppers checking size availability",
+        "platform": "Facebook",
+        "channel": "facebook_feed",
+        "device": "mobile",
+        "os": "iOS",
+        "language": "en-US",
+        "age_band": "18+",
+        "eligible": null,
+        "max_spend_usd": null
+      },
+      {
+        "scope_id": "scope_1270",
+        "case_id": null,
+        "country": "US",
+        "region": "California",
+        "audience": "Air Monarch IV shoppers checking size availability",
+        "platform": "Facebook",
+        "channel": "facebook_feed",
+        "device": "mobile",
+        "os": "iOS",
+        "language": "en-US",
+        "age_band": "18+",
+        "eligible": null,
+        "max_spend_usd": null
+      }
+    ],
+    "request": {
+      "case_id": "case_414",
+      "campaign_id": "campaign_20",
+      "question": "Nike wants more first purchases to stay sold after the returns window. Propose a test that gives buyers a size cue earlier. Use the mature evidence to fund the approved rollout placements in California and New York up to their applicable caps. Assess a separate test slot in California using the balance after those rollout allocations. A useful comparison requires at least $27 of media per arm plus a one-time $6 setup fee. Specify the comparison, what would justify switching, and whether the budget and any stated review date support it. An Air Monarch IV order counts once it is paid for, fulfilled, and kept through the return window.",
+      "as_of": "2026-09-23",
+      "decision_deadline": "2026-09-26",
+      "budget_usd": "184",
+      "objective": "cost_per_outcome",
+      "success_event": "retained_eligible_air_monarch_iv_order",
+      "outcome_value_usd": "",
+      "incentive_cost_usd": "",
+      "secondary_metric": "eligible_air_monarch_iv_return_rate",
+      "secondary_operator": "<=",
+      "secondary_limit_pct": "10"
+    },
+    "candidate_summary": [
+      {
+        "ad_variant_id": "ad_92",
+        "scope_id": "scope_321",
+        "region": "California",
+        "audience": "eligible Air Monarch IV shoppers",
+        "eligible": true,
+        "scope_cap_usd": 91.0,
+        "ad_cap_usd": 73.0,
+        "delivery_ids": [
+          "delivery_801"
+        ],
+        "spend_usd": 92.0,
+        "qualifying_outcomes": 26,
+        "primary_metric": "cost_per_outcome",
+        "primary_value": 3.5385,
+        "attributed_value_usd": null,
+        "net_value_after_incentives_usd": null,
+        "roas": null,
+        "primary_status": "confirmed",
+        "secondary_metric": "eligible_air_monarch_iv_return_rate",
+        "secondary_numerator": 4,
+        "secondary_denominator": 53,
+        "secondary_value_pct": 7.5472,
+        "secondary_status": "confirmed",
+        "secondary_operator": "<=",
+        "secondary_limit_pct": 10.0,
+        "meets_secondary_limit": true,
+        "fundable": true,
+        "exclusion_reasons": [],
+        "source_ids": [
+          "outcome-report_1601",
+          "secondary-report_870",
+          "delivery_801",
+          "ad-limit_60",
+          "ad-limit_61"
+        ],
+        "creative": {
+          "copy": "A trainer for days on and off the field. See available sizes for the Nike Air Monarch IV.",
+          "cta": "Shop Now",
+          "media_path": "media/nike/air-monarch-on-and-off-field-1362780035846833.jpg"
+        },
+        "rank_in_scope": 1,
+        "recommended_for_scope": true,
+        "recommended_allocation_usd": 73.0
+      },
+      {
+        "ad_variant_id": "ad_93",
+        "scope_id": "scope_322",
+        "region": "New York",
+        "audience": "eligible Air Monarch IV shoppers",
+        "eligible": true,
+        "scope_cap_usd": 70.0,
+        "ad_cap_usd": 70.0,
+        "delivery_ids": [
+          "delivery_802"
+        ],
+        "spend_usd": 92.0,
+        "qualifying_outcomes": 19,
+        "primary_metric": "cost_per_outcome",
+        "primary_value": 4.8421,
+        "attributed_value_usd": null,
+        "net_value_after_incentives_usd": null,
+        "roas": null,
+        "primary_status": "confirmed",
+        "secondary_metric": "eligible_air_monarch_iv_return_rate",
+        "secondary_numerator": 4,
+        "secondary_denominator": 49,
+        "secondary_value_pct": 8.1633,
+        "secondary_status": "confirmed",
+        "secondary_operator": "<=",
+        "secondary_limit_pct": 10.0,
+        "meets_secondary_limit": true,
+        "fundable": true,
+        "exclusion_reasons": [],
+        "source_ids": [
+          "outcome-report_1603",
+          "secondary-report_871",
+          "delivery_802"
+        ],
+        "creative": {
+          "copy": "Get the gear not afraid to put in the work. Nike Air Monarch IV",
+          "cta": "See available sizes",
+          "media_path": "media/nike/air-monarch-work-3422506447952881.jpg"
+        },
+        "rank_in_scope": 1,
+        "recommended_for_scope": true,
+        "recommended_allocation_usd": 70.0
+      },
+      {
+        "ad_variant_id": "ad_93",
+        "scope_id": "scope_321",
+        "region": "California",
+        "audience": "eligible Air Monarch IV shoppers",
+        "eligible": true,
+        "scope_cap_usd": 91.0,
+        "ad_cap_usd": 91.0,
+        "delivery_ids": [
+          "delivery_803"
+        ],
+        "spend_usd": 92.0,
+        "qualifying_outcomes": 33,
+        "primary_metric": "cost_per_outcome",
+        "primary_value": 2.7879,
+        "attributed_value_usd": null,
+        "net_value_after_incentives_usd": null,
+        "roas": null,
+        "primary_status": "confirmed",
+        "secondary_metric": "eligible_air_monarch_iv_return_rate",
+        "secondary_numerator": 8,
+        "secondary_denominator": 61,
+        "secondary_value_pct": 13.1148,
+        "secondary_status": "confirmed",
+        "secondary_operator": "<=",
+        "secondary_limit_pct": 10.0,
+        "meets_secondary_limit": false,
+        "fundable": false,
+        "exclusion_reasons": [
+          "secondary_limit_violated"
+        ],
+        "source_ids": [
+          "outcome-report_1605",
+          "secondary-report_872",
+          "delivery_803"
+        ],
+        "creative": {
+          "copy": "Get the gear not afraid to put in the work. Nike Air Monarch IV",
+          "cta": "See available sizes",
+          "media_path": "media/nike/air-monarch-work-3422506447952881.jpg"
+        }
+      }
+    ]
+  },
+  "plan": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_92",
+        "scope_id": "scope_321",
+        "allocation_usd": 73.0
+      },
+      {
+        "ad_variant_id": "ad_93",
+        "scope_id": "scope_322",
+        "allocation_usd": 70.0
+      }
+    ],
+    "unallocated_budget_usd": 41.0,
+    "decision_metrics": [],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [],
+    "rationale": "Evidence-based allocation with conservative constraint checks."
+  },
+  "verification_issues": [],
+  "elapsed_seconds": 5.627
+}

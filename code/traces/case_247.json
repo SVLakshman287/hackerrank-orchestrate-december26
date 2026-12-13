@@ -1,0 +1,517 @@
+{
+  "case_id": "case_247",
+  "request": {
+    "case_id": "case_247",
+    "campaign_id": "campaign_28",
+    "question": "LinkedIn can buy one Texas placement block for the next Campaign Manager exercise. Which signed block should it reserve to get more organizations to their first verified sandbox publish? Count each eligible organization once when its first sandbox campaign is verified as published. Book at most one complete block at its signed amount. No partial blocks. For each block, divide its quoted budget by the historical spend on that ad and multiply by the qualifying outcomes from that same delivery. Round the projected count down to a whole outcome. Use the settled historical secondary rate to check eligibility.",
+    "as_of": "2026-08-27",
+    "decision_deadline": "2026-08-30",
+    "budget_usd": "120",
+    "objective": "max_confirmed_outcomes",
+    "success_event": "verified_first_sandbox_campaign_published",
+    "outcome_value_usd": "",
+    "incentive_cost_usd": "",
+    "secondary_metric": "first_sandbox_publish_failure_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": "10"
+  },
+  "model": "gemini-2.5-flash",
+  "evidence": {
+    "brief": "",
+    "scopes_and_limits": {
+      "scopes": [
+        {
+          "scope_id": "scope_451",
+          "case_id": "case_247",
+          "country": "US",
+          "region": "Texas",
+          "audience": "New advertiser teams who opened the setup checklist",
+          "platform": "LinkedIn",
+          "channel": "linkedin_feed",
+          "device": "desktop",
+          "os": "Windows",
+          "language": "en-US",
+          "age_band": "35-44",
+          "eligible": 1,
+          "max_spend_usd": 120.0
+        },
+        {
+          "scope_id": "scope_452",
+          "case_id": "case_247",
+          "country": "AU",
+          "region": "Sydney",
+          "audience": "New advertiser teams who opened the setup checklist",
+          "platform": "LinkedIn",
+          "channel": "linkedin_feed",
+          "device": "desktop",
+          "os": "Windows",
+          "language": "en-US",
+          "age_band": "35-44",
+          "eligible": 0,
+          "max_spend_usd": null
+        }
+      ],
+      "ad_limits": [
+        {
+          "limit_id": "ad-limit_731",
+          "scope_id": "scope_451",
+          "ad_id": "ad_131",
+          "max_spend_usd": 53.0,
+          "remaining_capacity": null,
+          "effective_on": "2026-08-26",
+          "reported_on": "2026-08-26",
+          "reason": "Signed indivisible booking for the next flight: $53 total, one market and ad. This is the full block price, not a per-arm test fee. Capacity is already included in the quote. No partial placement."
+        },
+        {
+          "limit_id": "ad-limit_732",
+          "scope_id": "scope_451",
+          "ad_id": "ad_131",
+          "max_spend_usd": 59.0,
+          "remaining_capacity": null,
+          "effective_on": "2026-08-24",
+          "reported_on": "2026-08-24",
+          "reason": "Earlier provisional booking quote. The signed quote supersedes it."
+        },
+        {
+          "limit_id": "ad-limit_733",
+          "scope_id": "scope_451",
+          "ad_id": "ad_132",
+          "max_spend_usd": 107.0,
+          "remaining_capacity": null,
+          "effective_on": "2026-08-26",
+          "reported_on": "2026-08-26",
+          "reason": "Signed indivisible booking for the next flight: $107 total, one market and ad. This is the full block price, not a per-arm test fee. Capacity is already included in the quote. No partial placement."
+        }
+      ]
+    },
+    "deliveries": [
+      {
+        "delivery_id": "delivery_1000",
+        "scope_id": "scope_451",
+        "delivery_date": "2026-08-12",
+        "impressions": 29888,
+        "clicks": 707,
+        "interactions": 1013,
+        "video_starts": null,
+        "spend_usd": 590.1,
+        "ad_id": "ad_131"
+      },
+      {
+        "delivery_id": "delivery_1001",
+        "scope_id": "scope_451",
+        "delivery_date": "2026-08-12",
+        "impressions": 34984,
+        "clicks": 1146,
+        "interactions": 1471,
+        "video_starts": null,
+        "spend_usd": 590.1,
+        "ad_id": "ad_132"
+      },
+      {
+        "delivery_id": "delivery_1002",
+        "scope_id": "scope_452",
+        "delivery_date": "2026-08-12",
+        "impressions": 29131,
+        "clicks": 730,
+        "interactions": 899,
+        "video_starts": null,
+        "spend_usd": 590.1,
+        "ad_id": "ad_131"
+      }
+    ],
+    "outcomes": [
+      {
+        "report_id": "outcome-report_2055",
+        "delivery_id": "delivery_1000",
+        "event": "sandbox_campaign_draft_created",
+        "stage": "funnel",
+        "count": 202,
+        "reported_on": "2026-08-17",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_2056",
+        "delivery_id": "delivery_1000",
+        "event": "verified_first_sandbox_campaign_published",
+        "stage": "outcome",
+        "count": 140,
+        "reported_on": "2026-08-20",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_2057",
+        "delivery_id": "delivery_1001",
+        "event": "sandbox_campaign_draft_created",
+        "stage": "funnel",
+        "count": 426,
+        "reported_on": "2026-08-17",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_2058",
+        "delivery_id": "delivery_1001",
+        "event": "verified_first_sandbox_campaign_published",
+        "stage": "outcome",
+        "count": 98,
+        "reported_on": "2026-08-20",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_2060",
+        "delivery_id": "delivery_1002",
+        "event": "sandbox_campaign_draft_created",
+        "stage": "funnel",
+        "count": 280,
+        "reported_on": "2026-08-17",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_2061",
+        "delivery_id": "delivery_1002",
+        "event": "verified_first_sandbox_campaign_published",
+        "stage": "outcome",
+        "count": 175,
+        "reported_on": "2026-08-20",
+        "settles_on": null,
+        "measurement_definition": null
+      }
+    ],
+    "secondary_reports": [
+      {
+        "report_id": "secondary-report_1069",
+        "delivery_id": "delivery_1000",
+        "metric": "first_sandbox_publish_failure_rate",
+        "numerator": 16,
+        "denominator": 202,
+        "window_days": 3,
+        "reported_on": "2026-08-19",
+        "settles_on": null
+      },
+      {
+        "report_id": "secondary-report_1070",
+        "delivery_id": "delivery_1001",
+        "metric": "first_sandbox_publish_failure_rate",
+        "numerator": 30,
+        "denominator": 426,
+        "window_days": 3,
+        "reported_on": "2026-08-19",
+        "settles_on": null
+      },
+      {
+        "report_id": "secondary-report_1071",
+        "delivery_id": "delivery_1002",
+        "metric": "first_sandbox_publish_failure_rate",
+        "numerator": 20,
+        "denominator": 280,
+        "window_days": 3,
+        "reported_on": "2026-08-19",
+        "settles_on": null
+      }
+    ],
+    "ab_tests": [],
+    "video_segments": [],
+    "ads": [
+      {
+        "ad_id": "ad_132",
+        "campaign_id": "campaign_28",
+        "ad_copy": "3M+ views and no conversions? Smells a lot like bullspend. LinkedIn Ads",
+        "cta": "Try the campaign exercise",
+        "media_path": "media/linkedin/views-without-conversions-1132163459198338.jpg",
+        "ad_source": "campaign",
+        "brand": "LinkedIn"
+      },
+      {
+        "ad_id": "ad_133",
+        "campaign_id": "campaign_28",
+        "ad_copy": "Some things are designed to look good. Others are designed to work. Most marketing budgets confuse the two. Drive revenue with LinkedIn Ads.",
+        "cta": "Learn More",
+        "media_path": "media/linkedin/designed-to-work-1117316390974202.jpg",
+        "ad_source": "campaign",
+        "brand": "LinkedIn"
+      },
+      {
+        "ad_id": "ad_134",
+        "campaign_id": "campaign_28",
+        "ad_copy": "3M+ views and no conversions? Smells a lot like bullspend. LinkedIn Ads",
+        "cta": "Learn More",
+        "media_path": "media/linkedin/views-without-conversions-1132163459198338.jpg",
+        "ad_source": "campaign",
+        "brand": "LinkedIn"
+      },
+      {
+        "ad_id": "ad_131",
+        "campaign_id": "campaign_28",
+        "ad_copy": "New to LinkedIn Campaign Manager? Use the sandbox exercise to take your first campaign from draft to published.",
+        "cta": "Learn More",
+        "media_path": "media/linkedin/designed-to-work-1117316390974202.jpg",
+        "ad_source": "campaign",
+        "brand": "LinkedIn"
+      },
+      {
+        "ad_id": "ad_184",
+        "campaign_id": "campaign_28",
+        "ad_copy": "Create a draft in the sandbox, then publish your first test campaign.\nNew to LinkedIn Campaign Manager? Use the sandbox exercise to take your first campaign from draft to published.",
+        "cta": "Learn More",
+        "media_path": "media/linkedin/designed-to-work-1117316390974202.jpg",
+        "ad_source": "campaign",
+        "brand": "LinkedIn"
+      }
+    ],
+    "creative_analysis": {
+      "media/linkedin/views-without-conversions-1132163459198338.jpg": {
+        "status": "analyzed",
+        "model": "gemini-2.5-flash",
+        "analysis": {
+          "scenes_objects": [
+            "A woman in a modern office kitchen setting holding a white coffee mug.",
+            "A steaming chemistry flask surrounded by coffee beans on a wooden tray in the foreground.",
+            "Smoke or steam rising past the woman's hand as she gestures."
+          ],
+          "opening_timestamp": "0:00",
+          "on_screen_text": "Cut the bull$pend. LinkedIn",
+          "offer": null,
+          "cta": null,
+          "audience_cues": [
+            "Office professional demographic",
+            "Casual workplace setting"
+          ],
+          "testable_edit": "Change the headline text to focus on a specific ROI statistic instead of the pun 'bull$pend'."
+        }
+      },
+      "media/linkedin/designed-to-work-1117316390974202.jpg": {
+        "status": "analyzed",
+        "model": "gemini-2.5-flash",
+        "analysis": {
+          "scenes_objects": "A man in an orange sweater and blue pants reclining awkwardly in a modern, light-green sculptural chair while typing on a laptop resting on his lap.",
+          "opening_timestamp": "0:00",
+          "on_screen_text": "Cut the bull$pend.",
+          "offer": "None",
+          "cta": "None",
+          "audience_cues": "Humorous depiction of unprofessional remote work setups to capture professional B2B audiences.",
+          "testable_edit": "Test a variation replacing 'bull$pend' with a clearer statement about marketing ROI."
+        }
+      }
+    },
+    "peer_scopes": [],
+    "request": {
+      "case_id": "case_247",
+      "campaign_id": "campaign_28",
+      "question": "LinkedIn can buy one Texas placement block for the next Campaign Manager exercise. Which signed block should it reserve to get more organizations to their first verified sandbox publish? Count each eligible organization once when its first sandbox campaign is verified as published. Book at most one complete block at its signed amount. No partial blocks. For each block, divide its quoted budget by the historical spend on that ad and multiply by the qualifying outcomes from that same delivery. Round the projected count down to a whole outcome. Use the settled historical secondary rate to check eligibility.",
+      "as_of": "2026-08-27",
+      "decision_deadline": "2026-08-30",
+      "budget_usd": "120",
+      "objective": "max_confirmed_outcomes",
+      "success_event": "verified_first_sandbox_campaign_published",
+      "outcome_value_usd": "",
+      "incentive_cost_usd": "",
+      "secondary_metric": "first_sandbox_publish_failure_rate",
+      "secondary_operator": "<=",
+      "secondary_limit_pct": "10"
+    },
+    "candidate_summary": [
+      {
+        "ad_variant_id": "ad_131",
+        "scope_id": "scope_451",
+        "region": "Texas",
+        "audience": "New advertiser teams who opened the setup checklist",
+        "eligible": true,
+        "scope_cap_usd": 120.0,
+        "ad_cap_usd": 53.0,
+        "delivery_ids": [
+          "delivery_1000"
+        ],
+        "spend_usd": 590.1,
+        "qualifying_outcomes": 140,
+        "primary_metric": "max_confirmed_outcomes",
+        "primary_value": 140,
+        "attributed_value_usd": null,
+        "net_value_after_incentives_usd": null,
+        "roas": null,
+        "primary_status": "confirmed",
+        "secondary_metric": "first_sandbox_publish_failure_rate",
+        "secondary_numerator": 16,
+        "secondary_denominator": 202,
+        "secondary_value_pct": 7.9208,
+        "secondary_status": "confirmed",
+        "secondary_operator": "<=",
+        "secondary_limit_pct": 10.0,
+        "meets_secondary_limit": true,
+        "fundable": true,
+        "exclusion_reasons": [],
+        "source_ids": [
+          "outcome-report_2056",
+          "secondary-report_1069",
+          "delivery_1000",
+          "ad-limit_731",
+          "ad-limit_732"
+        ],
+        "creative": {
+          "copy": "New to LinkedIn Campaign Manager? Use the sandbox exercise to take your first campaign from draft to published.",
+          "cta": "Learn More",
+          "media_path": "media/linkedin/designed-to-work-1117316390974202.jpg"
+        },
+        "rank_in_scope": 1,
+        "recommended_for_scope": true,
+        "recommended_allocation_usd": 53.0
+      },
+      {
+        "ad_variant_id": "ad_132",
+        "scope_id": "scope_451",
+        "region": "Texas",
+        "audience": "New advertiser teams who opened the setup checklist",
+        "eligible": true,
+        "scope_cap_usd": 120.0,
+        "ad_cap_usd": 107.0,
+        "delivery_ids": [
+          "delivery_1001"
+        ],
+        "spend_usd": 590.1,
+        "qualifying_outcomes": 98,
+        "primary_metric": "max_confirmed_outcomes",
+        "primary_value": 98,
+        "attributed_value_usd": null,
+        "net_value_after_incentives_usd": null,
+        "roas": null,
+        "primary_status": "confirmed",
+        "secondary_metric": "first_sandbox_publish_failure_rate",
+        "secondary_numerator": 30,
+        "secondary_denominator": 426,
+        "secondary_value_pct": 7.0423,
+        "secondary_status": "confirmed",
+        "secondary_operator": "<=",
+        "secondary_limit_pct": 10.0,
+        "meets_secondary_limit": true,
+        "fundable": true,
+        "exclusion_reasons": [],
+        "source_ids": [
+          "outcome-report_2058",
+          "secondary-report_1070",
+          "delivery_1001",
+          "ad-limit_733"
+        ],
+        "creative": {
+          "copy": "3M+ views and no conversions? Smells a lot like bullspend. LinkedIn Ads",
+          "cta": "Try the campaign exercise",
+          "media_path": "media/linkedin/views-without-conversions-1132163459198338.jpg"
+        },
+        "rank_in_scope": 2,
+        "recommended_for_scope": false
+      },
+      {
+        "ad_variant_id": "ad_131",
+        "scope_id": "scope_452",
+        "region": "Sydney",
+        "audience": "New advertiser teams who opened the setup checklist",
+        "eligible": false,
+        "scope_cap_usd": null,
+        "ad_cap_usd": 0.0,
+        "delivery_ids": [
+          "delivery_1002"
+        ],
+        "spend_usd": 590.1,
+        "qualifying_outcomes": 175,
+        "primary_metric": "max_confirmed_outcomes",
+        "primary_value": 175,
+        "attributed_value_usd": null,
+        "net_value_after_incentives_usd": null,
+        "roas": null,
+        "primary_status": "confirmed",
+        "secondary_metric": "first_sandbox_publish_failure_rate",
+        "secondary_numerator": 20,
+        "secondary_denominator": 280,
+        "secondary_value_pct": 7.1429,
+        "secondary_status": "confirmed",
+        "secondary_operator": "<=",
+        "secondary_limit_pct": 10.0,
+        "meets_secondary_limit": true,
+        "fundable": false,
+        "exclusion_reasons": [
+          "scope_ineligible",
+          "no_spend_capacity"
+        ],
+        "source_ids": [
+          "outcome-report_2061",
+          "secondary-report_1071",
+          "delivery_1002"
+        ],
+        "creative": {
+          "copy": "New to LinkedIn Campaign Manager? Use the sandbox exercise to take your first campaign from draft to published.",
+          "cta": "Learn More",
+          "media_path": "media/linkedin/designed-to-work-1117316390974202.jpg"
+        }
+      }
+    ]
+  },
+  "plan": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_131",
+        "scope_id": "scope_451",
+        "allocation_usd": 53.0
+      }
+    ],
+    "unallocated_budget_usd": 67.0,
+    "decision_metrics": [
+      {
+        "scope_id": "scope_451",
+        "leading_candidate": "ad_131",
+        "leading_spend_usd": 590.1,
+        "leading_outcomes": 140,
+        "leading_cost_per_outcome": 4.215,
+        "leading_roas": null,
+        "leading_secondary_value_pct": 7.9208,
+        "source_ids": [
+          "outcome-report_2056",
+          "secondary-report_1069",
+          "delivery_1000",
+          "ad-limit_731",
+          "ad-limit_732"
+        ],
+        "rejected_candidates": [
+          {
+            "ad_variant_id": "ad_132",
+            "scope_id": "scope_451",
+            "exclusion_reasons": [
+              "not_highest_ranked_in_scope"
+            ]
+          }
+        ]
+      },
+      {
+        "scope_id": "scope_452",
+        "leading_candidate": "ad_131",
+        "leading_spend_usd": 590.1,
+        "leading_outcomes": 175,
+        "leading_cost_per_outcome": 3.372,
+        "leading_roas": null,
+        "leading_secondary_value_pct": 7.1429,
+        "source_ids": [
+          "outcome-report_2061",
+          "secondary-report_1071",
+          "delivery_1002"
+        ],
+        "rejected_candidates": [
+          {
+            "ad_variant_id": "ad_131",
+            "scope_id": "scope_452",
+            "exclusion_reasons": [
+              "scope_ineligible",
+              "no_spend_capacity"
+            ]
+          }
+        ]
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [],
+    "rationale": "Evidence-based allocation with conservative constraint checks."
+  },
+  "verification_issues": [],
+  "elapsed_seconds": 5.289
+}

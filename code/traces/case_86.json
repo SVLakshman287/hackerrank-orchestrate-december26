@@ -1,0 +1,619 @@
+{
+  "case_id": "case_86",
+  "request": {
+    "case_id": "case_86",
+    "campaign_id": "campaign_27",
+    "question": "A Northeast retail partner wants one Hershey’s Creme Bar creative for the next placement. Match the delivered opening to the approved context, then tell the partner what the finished A/B result supports and what to test next. Count a paid fulfilled basket only while it retains an eligible featured Creme Bar after returns and substitutions. Decide what can go live today and cite the specific timestamp, image detail, or line of copy. Report both completed arms and what actually changed. Propose one follow-up A/B test on the rollout-ready creative. Keep the currently approved cue, audience, placement, offer, destination, and CTA fixed wherever they are not the single proposed change.",
+    "as_of": "2026-05-07",
+    "decision_deadline": "2026-05-11",
+    "budget_usd": "160",
+    "objective": "cost_per_outcome",
+    "success_event": "retained_order_with_featured_creme_bar",
+    "outcome_value_usd": "",
+    "incentive_cost_usd": "",
+    "secondary_metric": "featured_bar_substitution_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": "10"
+  },
+  "model": "gemini-2.5-flash",
+  "evidence": {
+    "brief": "",
+    "scopes_and_limits": {
+      "scopes": [
+        {
+          "scope_id": "scope_1106",
+          "case_id": "case_86",
+          "country": "US",
+          "region": "Northeast",
+          "audience": "Adults checking which featured Creme Bars are in stock nearby",
+          "platform": "YouTube",
+          "channel": "youtube_in_feed",
+          "device": "mobile",
+          "os": "iOS",
+          "language": "en-US",
+          "age_band": "55+",
+          "eligible": 1,
+          "max_spend_usd": 160.0
+        },
+        {
+          "scope_id": "scope_1107",
+          "case_id": "case_86",
+          "country": "US",
+          "region": "Midwest",
+          "audience": "Adults checking which featured Creme Bars are in stock nearby",
+          "platform": "YouTube",
+          "channel": "youtube_in_feed",
+          "device": "mobile",
+          "os": "Android",
+          "language": "en-US",
+          "age_band": "55+",
+          "eligible": 0,
+          "max_spend_usd": null
+        }
+      ],
+      "ad_limits": [
+        {
+          "limit_id": "ad-limit_863",
+          "scope_id": "scope_1106",
+          "ad_id": "ad_208",
+          "max_spend_usd": 160.0,
+          "remaining_capacity": null,
+          "effective_on": "2026-05-04",
+          "reported_on": "2026-05-04",
+          "reason": "Preliminary slot spec superseded by the signed handoff. The flavor-first retailer placement requires a legible Salted Caramel Creme wrapper in the opening second. A lifestyle shot with an uncertain flavor label is insufficient."
+        },
+        {
+          "limit_id": "ad-limit_865",
+          "scope_id": "scope_1106",
+          "ad_id": "ad_209",
+          "max_spend_usd": 160.0,
+          "remaining_capacity": null,
+          "effective_on": "2026-05-04",
+          "reported_on": "2026-05-04",
+          "reason": "Preliminary slot spec superseded by the signed handoff. The flavor-first retailer placement requires a legible Salted Caramel Creme wrapper in the opening second. A lifestyle shot with an uncertain flavor label is insufficient."
+        },
+        {
+          "limit_id": "ad-limit_867",
+          "scope_id": "scope_1106",
+          "ad_id": "ad_208",
+          "max_spend_usd": 160.0,
+          "remaining_capacity": null,
+          "effective_on": "2026-05-06",
+          "reported_on": "2026-05-06",
+          "reason": "Signed trafficking handoff for both trial variants in this placement. The commuter-story placement must introduce the bar with the train rider visibly holding it. An isolated pack shot cannot fill this reservation. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement."
+        },
+        {
+          "limit_id": "ad-limit_868",
+          "scope_id": "scope_1106",
+          "ad_id": "ad_209",
+          "max_spend_usd": 160.0,
+          "remaining_capacity": null,
+          "effective_on": "2026-05-06",
+          "reported_on": "2026-05-06",
+          "reason": "Signed trafficking handoff for both trial variants in this placement. The commuter-story placement must introduce the bar with the train rider visibly holding it. An isolated pack shot cannot fill this reservation. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement."
+        }
+      ]
+    },
+    "deliveries": [
+      {
+        "delivery_id": "delivery_1995",
+        "scope_id": "scope_1106",
+        "delivery_date": "2026-04-24",
+        "impressions": 65523,
+        "clicks": 1581,
+        "interactions": 2292,
+        "video_starts": 15070,
+        "spend_usd": 791.44,
+        "ad_id": "ad_208"
+      },
+      {
+        "delivery_id": "delivery_1996",
+        "scope_id": "scope_1106",
+        "delivery_date": "2026-04-24",
+        "impressions": 68196,
+        "clicks": 2059,
+        "interactions": 2719,
+        "video_starts": 15685,
+        "spend_usd": 791.44,
+        "ad_id": "ad_209"
+      },
+      {
+        "delivery_id": "delivery_1997",
+        "scope_id": "scope_1107",
+        "delivery_date": "2026-04-10",
+        "impressions": 78368,
+        "clicks": 3713,
+        "interactions": 4821,
+        "video_starts": 19536,
+        "spend_usd": 835.44,
+        "ad_id": "ad_130"
+      }
+    ],
+    "outcomes": [
+      {
+        "report_id": "outcome-report_4191",
+        "delivery_id": "delivery_1995",
+        "event": "featured_bar_order_placed",
+        "stage": "funnel",
+        "count": 368,
+        "reported_on": "2026-04-27",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_4192",
+        "delivery_id": "delivery_1995",
+        "event": "retained_order_with_featured_creme_bar",
+        "stage": "outcome",
+        "count": 120,
+        "reported_on": "2026-04-29",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_4193",
+        "delivery_id": "delivery_1996",
+        "event": "featured_bar_order_placed",
+        "stage": "funnel",
+        "count": 432,
+        "reported_on": "2026-04-26",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_4194",
+        "delivery_id": "delivery_1996",
+        "event": "retained_order_with_featured_creme_bar",
+        "stage": "outcome",
+        "count": 120,
+        "reported_on": "2026-04-29",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_4195",
+        "delivery_id": "delivery_1997",
+        "event": "featured_bar_order_placed",
+        "stage": "funnel",
+        "count": 1112,
+        "reported_on": "2026-04-13",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_4196",
+        "delivery_id": "delivery_1997",
+        "event": "retained_order_with_featured_creme_bar",
+        "stage": "outcome",
+        "count": 168,
+        "reported_on": "2026-04-15",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_5250",
+        "delivery_id": "delivery_1995",
+        "event": "retained_order_with_featured_creme_bar",
+        "stage": "outcome",
+        "count": 101,
+        "reported_on": "2026-05-07",
+        "settles_on": null,
+        "measurement_definition": "Final attributed outcome for the randomized placement pilot. Deduplicated within the assignment roster and counted under the campaign’s qualifying outcome rule."
+      },
+      {
+        "report_id": "outcome-report_5251",
+        "delivery_id": "delivery_1996",
+        "event": "retained_order_with_featured_creme_bar",
+        "stage": "outcome",
+        "count": 75,
+        "reported_on": "2026-05-07",
+        "settles_on": null,
+        "measurement_definition": "Final attributed outcome for the randomized placement pilot. Deduplicated within the assignment roster and counted under the campaign’s qualifying outcome rule."
+      }
+    ],
+    "secondary_reports": [
+      {
+        "report_id": "secondary-report_2059",
+        "delivery_id": "delivery_1995",
+        "metric": "featured_bar_substitution_rate",
+        "numerator": 24,
+        "denominator": 368,
+        "window_days": 3,
+        "reported_on": "2026-04-28",
+        "settles_on": null
+      },
+      {
+        "report_id": "secondary-report_2060",
+        "delivery_id": "delivery_1996",
+        "metric": "featured_bar_substitution_rate",
+        "numerator": 32,
+        "denominator": 432,
+        "window_days": 3,
+        "reported_on": "2026-04-28",
+        "settles_on": null
+      },
+      {
+        "report_id": "secondary-report_2061",
+        "delivery_id": "delivery_1997",
+        "metric": "featured_bar_substitution_rate",
+        "numerator": 80,
+        "denominator": 1112,
+        "window_days": 3,
+        "reported_on": "2026-04-13",
+        "settles_on": null
+      }
+    ],
+    "ab_tests": [
+      {
+        "comparison_id": "ab-test_86",
+        "arm_id": "arm_01",
+        "delivery_id": "delivery_1996",
+        "assignment_method": "Account experiment export. Owner-signed pilot audit. Eligibility was established before randomization. Subjects were assigned to mutually exclusive arms; the settlement counted each eligible event once. The delivered payload follows delivery_1996 and its ad ID.",
+        "changed_element": "The planned comparison changed the presentation. Use the ad catalog and the delivery playback window to verify the treatment.",
+        "held_fixed": "Same eligible randomized audience, placement, delivery dates and qualifying cohort. Offer and destination held fixed.",
+        "reported_on": "2026-05-06"
+      },
+      {
+        "comparison_id": "ab-test_86",
+        "arm_id": "arm_02",
+        "delivery_id": "delivery_1995",
+        "assignment_method": "Owner-signed pilot audit. Eligibility was established before randomization. Subjects were assigned to mutually exclusive arms; the settlement counted each eligible event once. The delivered payload follows delivery_1995 and its ad ID.",
+        "changed_element": "The planned comparison changed the presentation. Use the ad catalog and the delivery playback window to verify the treatment.",
+        "held_fixed": "Same eligible randomized audience, placement, delivery dates and qualifying cohort. Offer and destination held fixed.",
+        "reported_on": "2026-05-06"
+      }
+    ],
+    "video_segments": [
+      {
+        "segment_report_id": "video-segment_603",
+        "delivery_id": "delivery_1996",
+        "segment_start_ms": 0,
+        "segment_end_ms": 1000,
+        "playbacks_at_start": 15685,
+        "playbacks_at_end": 12391,
+        "cta_clicks": 61,
+        "reported_on": "2026-05-06"
+      },
+      {
+        "segment_report_id": "video-segment_604",
+        "delivery_id": "delivery_1996",
+        "segment_start_ms": 1000,
+        "segment_end_ms": 2220,
+        "playbacks_at_start": 12391,
+        "playbacks_at_end": 9724,
+        "cta_clicks": 102,
+        "reported_on": "2026-05-06"
+      },
+      {
+        "segment_report_id": "video-segment_605",
+        "delivery_id": "delivery_1996",
+        "segment_start_ms": 2220,
+        "segment_end_ms": 3100,
+        "playbacks_at_start": 9724,
+        "playbacks_at_end": 8626,
+        "cta_clicks": 82,
+        "reported_on": "2026-05-06"
+      },
+      {
+        "segment_report_id": "video-segment_606",
+        "delivery_id": "delivery_1995",
+        "segment_start_ms": 0,
+        "segment_end_ms": 1000,
+        "playbacks_at_start": 15070,
+        "playbacks_at_end": 11905,
+        "cta_clicks": 47,
+        "reported_on": "2026-05-06"
+      },
+      {
+        "segment_report_id": "video-segment_607",
+        "delivery_id": "delivery_1995",
+        "segment_start_ms": 1000,
+        "segment_end_ms": 2219,
+        "playbacks_at_start": 11905,
+        "playbacks_at_end": 9343,
+        "cta_clicks": 79,
+        "reported_on": "2026-05-06"
+      },
+      {
+        "segment_report_id": "video-segment_608",
+        "delivery_id": "delivery_1995",
+        "segment_start_ms": 2219,
+        "segment_end_ms": 3100,
+        "playbacks_at_start": 9343,
+        "playbacks_at_end": 8288,
+        "cta_clicks": 63,
+        "reported_on": "2026-05-06"
+      }
+    ],
+    "ads": [
+      {
+        "ad_id": "ad_130",
+        "campaign_id": "campaign_27",
+        "ad_copy": "Salted Caramel or Affogato? Take your pick. New HERSHEY’S Creme Bars, available now.",
+        "cta": "Shop Now",
+        "media_path": "media/hersheys/creme-bars-15s-1419606686685883.mp4",
+        "ad_source": "campaign",
+        "brand": "Hershey’s"
+      },
+      {
+        "ad_id": "ad_128",
+        "campaign_id": "campaign_27",
+        "ad_copy": "Trying the HERSHEY’S Creme Bars? Start with Salted Caramel, or look for Affogato at a participating retailer.",
+        "cta": "Shop Now",
+        "media_path": "media/hersheys/creme-bars-6s-1071196952278470.mp4",
+        "ad_source": "campaign",
+        "brand": "Hershey’s"
+      },
+      {
+        "ad_id": "ad_129",
+        "campaign_id": "campaign_27",
+        "ad_copy": "Salted Caramel or Affogato? Take your pick. New HERSHEY’S Creme Bars, available now.",
+        "cta": "Shop Now",
+        "media_path": "media/hersheys/creme-bars-6s-1071196952278470.mp4",
+        "ad_source": "campaign",
+        "brand": "Hershey’s"
+      },
+      {
+        "ad_id": "ad_127",
+        "campaign_id": "campaign_27",
+        "ad_copy": "Pick up an Affogato HERSHEY’S Creme Bar on your next grocery order. Check availability at a participating retailer.",
+        "cta": "Shop Now",
+        "media_path": "media/hersheys/creme-bars-15s-1419606686685883.mp4",
+        "ad_source": "campaign",
+        "brand": "Hershey’s"
+      },
+      {
+        "ad_id": "ad_183",
+        "campaign_id": "campaign_27",
+        "ad_copy": "Look for the Affogato Creme Bar in your retailer’s current stock.\nPick up an Affogato HERSHEY’S Creme Bar on your next grocery order. Check availability at a participating retailer.",
+        "cta": "Shop Now",
+        "media_path": "media/hersheys/creme-bars-15s-1419606686685883.mp4",
+        "ad_source": "campaign",
+        "brand": "Hershey’s"
+      },
+      {
+        "ad_id": "ad_208",
+        "campaign_id": "campaign_27",
+        "ad_copy": "Check which featured HERSHEY’S Creme Bars are available at a participating retailer.",
+        "cta": "Shop Now",
+        "media_path": "media/hersheys/creme-bars-15s-1419606686685883.mp4",
+        "ad_source": "campaign",
+        "brand": "Hershey’s"
+      },
+      {
+        "ad_id": "ad_209",
+        "campaign_id": "campaign_27",
+        "ad_copy": "Check which featured HERSHEY’S Creme Bars are available at a participating retailer.",
+        "cta": "Shop Now",
+        "media_path": "media/hersheys/creme-bars-6s-1071196952278470.mp4",
+        "ad_source": "campaign",
+        "brand": "Hershey’s"
+      }
+    ],
+    "creative_analysis": {
+      "media/hersheys/creme-bars-15s-1419606686685883.mp4": {
+        "status": "analyzed",
+        "model": "gemini-2.5-flash",
+        "analysis": {
+          "scenes/objects": [
+            "A blonde woman in a yellow shirt eating a chocolate bar on a subway.",
+            "A woman in a black jacket and white top dancing in a subway.",
+            "A woman and a man in a subway, the man holding a chocolate bar.",
+            "A woman with long black hair, a leather jacket and blue top on a subway platform.",
+            "Two hands holding two different Hershey's creme bars."
+          ],
+          "opening or timestamp moments": [
+            "00:00 - A blonde woman holding and eating a Hershey's chocolate bar on a subway."
+          ],
+          "on-screen text/copy": [
+            "NEW",
+            "HERSHEY'S",
+            "Creme Bars"
+          ],
+          "offer": [
+            "New Hershey's Creme Bars (Salted Caramel and Affogato)."
+          ],
+          "CTA": [
+            "None."
+          ],
+          "audience cues": [
+            "Upbeat music and dancing create a fun, energetic mood."
+          ],
+          "possible testable edit": [
+            "Test adding a Call-to-Action at the end to prompt purchase or trial."
+          ]
+        }
+      },
+      "media/hersheys/creme-bars-6s-1071196952278470.mp4": {
+        "status": "analyzed",
+        "model": "gemini-2.5-flash",
+        "analysis": {
+          "scenes_objects": [
+            "Person holding up a Hershey's Salted Caramel creme bar on a train at 0:00",
+            "Person holding up a Hershey's Affogato creme bar on a train at 0:01",
+            "Three people dancing on a train at 0:03"
+          ],
+          "opening_timestamp_moments": [
+            "0:00"
+          ],
+          "on_screen_text_copy": [
+            "NEW HERSHEY'S Creme Bars"
+          ],
+          "offer": [],
+          "cta": [],
+          "audience_cues": [],
+          "possible_testable_edit": [
+            "Add a clear call to action at the end of the video"
+          ]
+        }
+      }
+    },
+    "peer_scopes": [],
+    "request": {
+      "case_id": "case_86",
+      "campaign_id": "campaign_27",
+      "question": "A Northeast retail partner wants one Hershey’s Creme Bar creative for the next placement. Match the delivered opening to the approved context, then tell the partner what the finished A/B result supports and what to test next. Count a paid fulfilled basket only while it retains an eligible featured Creme Bar after returns and substitutions. Decide what can go live today and cite the specific timestamp, image detail, or line of copy. Report both completed arms and what actually changed. Propose one follow-up A/B test on the rollout-ready creative. Keep the currently approved cue, audience, placement, offer, destination, and CTA fixed wherever they are not the single proposed change.",
+      "as_of": "2026-05-07",
+      "decision_deadline": "2026-05-11",
+      "budget_usd": "160",
+      "objective": "cost_per_outcome",
+      "success_event": "retained_order_with_featured_creme_bar",
+      "outcome_value_usd": "",
+      "incentive_cost_usd": "",
+      "secondary_metric": "featured_bar_substitution_rate",
+      "secondary_operator": "<=",
+      "secondary_limit_pct": "10"
+    },
+    "candidate_summary": [
+      {
+        "ad_variant_id": "ad_208",
+        "scope_id": "scope_1106",
+        "region": "Northeast",
+        "audience": "Adults checking which featured Creme Bars are in stock nearby",
+        "eligible": true,
+        "scope_cap_usd": 160.0,
+        "ad_cap_usd": 160.0,
+        "delivery_ids": [
+          "delivery_1995"
+        ],
+        "spend_usd": 791.44,
+        "qualifying_outcomes": 101,
+        "primary_metric": "cost_per_outcome",
+        "primary_value": 7.836,
+        "attributed_value_usd": null,
+        "net_value_after_incentives_usd": null,
+        "roas": null,
+        "primary_status": "confirmed",
+        "secondary_metric": "featured_bar_substitution_rate",
+        "secondary_numerator": 24,
+        "secondary_denominator": 368,
+        "secondary_value_pct": 6.5217,
+        "secondary_status": "confirmed",
+        "secondary_operator": "<=",
+        "secondary_limit_pct": 10.0,
+        "meets_secondary_limit": true,
+        "fundable": true,
+        "exclusion_reasons": [],
+        "source_ids": [
+          "outcome-report_5250",
+          "secondary-report_2059",
+          "delivery_1995",
+          "ad-limit_863",
+          "ad-limit_867"
+        ],
+        "creative": {
+          "copy": "Check which featured HERSHEY’S Creme Bars are available at a participating retailer.",
+          "cta": "Shop Now",
+          "media_path": "media/hersheys/creme-bars-15s-1419606686685883.mp4"
+        },
+        "rank_in_scope": 1,
+        "recommended_for_scope": true,
+        "recommended_allocation_usd": 160.0
+      },
+      {
+        "ad_variant_id": "ad_209",
+        "scope_id": "scope_1106",
+        "region": "Northeast",
+        "audience": "Adults checking which featured Creme Bars are in stock nearby",
+        "eligible": true,
+        "scope_cap_usd": 160.0,
+        "ad_cap_usd": 160.0,
+        "delivery_ids": [
+          "delivery_1996"
+        ],
+        "spend_usd": 791.44,
+        "qualifying_outcomes": 75,
+        "primary_metric": "cost_per_outcome",
+        "primary_value": 10.5525,
+        "attributed_value_usd": null,
+        "net_value_after_incentives_usd": null,
+        "roas": null,
+        "primary_status": "confirmed",
+        "secondary_metric": "featured_bar_substitution_rate",
+        "secondary_numerator": 32,
+        "secondary_denominator": 432,
+        "secondary_value_pct": 7.4074,
+        "secondary_status": "confirmed",
+        "secondary_operator": "<=",
+        "secondary_limit_pct": 10.0,
+        "meets_secondary_limit": true,
+        "fundable": true,
+        "exclusion_reasons": [],
+        "source_ids": [
+          "outcome-report_5251",
+          "secondary-report_2060",
+          "delivery_1996",
+          "ad-limit_865",
+          "ad-limit_868"
+        ],
+        "creative": {
+          "copy": "Check which featured HERSHEY’S Creme Bars are available at a participating retailer.",
+          "cta": "Shop Now",
+          "media_path": "media/hersheys/creme-bars-6s-1071196952278470.mp4"
+        },
+        "rank_in_scope": 2,
+        "recommended_for_scope": false
+      },
+      {
+        "ad_variant_id": "ad_130",
+        "scope_id": "scope_1107",
+        "region": "Midwest",
+        "audience": "Adults checking which featured Creme Bars are in stock nearby",
+        "eligible": false,
+        "scope_cap_usd": null,
+        "ad_cap_usd": 0.0,
+        "delivery_ids": [
+          "delivery_1997"
+        ],
+        "spend_usd": 835.44,
+        "qualifying_outcomes": 168,
+        "primary_metric": "cost_per_outcome",
+        "primary_value": 4.9729,
+        "attributed_value_usd": null,
+        "net_value_after_incentives_usd": null,
+        "roas": null,
+        "primary_status": "confirmed",
+        "secondary_metric": "featured_bar_substitution_rate",
+        "secondary_numerator": 80,
+        "secondary_denominator": 1112,
+        "secondary_value_pct": 7.1942,
+        "secondary_status": "confirmed",
+        "secondary_operator": "<=",
+        "secondary_limit_pct": 10.0,
+        "meets_secondary_limit": true,
+        "fundable": false,
+        "exclusion_reasons": [
+          "scope_ineligible",
+          "no_spend_capacity"
+        ],
+        "source_ids": [
+          "outcome-report_4196",
+          "secondary-report_2061",
+          "delivery_1997"
+        ],
+        "creative": {
+          "copy": "Salted Caramel or Affogato? Take your pick. New HERSHEY’S Creme Bars, available now.",
+          "cta": "Shop Now",
+          "media_path": "media/hersheys/creme-bars-15s-1419606686685883.mp4"
+        }
+      }
+    ]
+  },
+  "plan": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_208",
+        "scope_id": "scope_1106",
+        "allocation_usd": 160.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [],
+    "rationale": "Candidate ad_208 in scope_1106 is fundable with confirmed primary status and a lower cost per outcome (7.836 via source_ids: outcome-report_5250, delivery_1995, ad-limit_863, ad-limit_867) compared to ad_209. It meets the secondary limit of 10% with a substitution rate of 6.5217% (source_id: secondary-report_2059). ad_209 is ranked second and not recommended for scope. ad_130 is ineligible due to scope_ineligible and no_spend_capacity. The full budget of 160.0 USD is allocated to ad_208 following its recommended allocation."
+  },
+  "verification_issues": [],
+  "elapsed_seconds": 4.373
+}

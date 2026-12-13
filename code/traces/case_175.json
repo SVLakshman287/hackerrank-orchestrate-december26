@@ -1,0 +1,754 @@
+{
+  "case_id": "case_175",
+  "request": {
+    "case_id": "case_175",
+    "campaign_id": "campaign_30",
+    "question": "Where would the next spend be backed by the most efficient qualified delivery for first verified assigned workflows after install? Explain which breakdown matters. Count the first assigned workflow after an attributed new install if its output matches the expected result.",
+    "as_of": "2026-11-14",
+    "decision_deadline": "2026-11-17",
+    "budget_usd": "130",
+    "objective": "cost_per_outcome",
+    "success_event": "first_verified_assigned_workflow_after_install",
+    "outcome_value_usd": "",
+    "incentive_cost_usd": "",
+    "secondary_metric": "workflow_verification_failure_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": "12"
+  },
+  "model": "gemini-2.5-flash",
+  "evidence": {
+    "brief": "",
+    "scopes_and_limits": {
+      "scopes": [
+        {
+          "scope_id": "scope_741",
+          "case_id": "case_175",
+          "country": "US",
+          "region": "Northeast",
+          "audience": "Maintainers who opened the Copilot app setup guide",
+          "platform": "Facebook",
+          "channel": "app_acquisition",
+          "device": "mobile",
+          "os": "iOS",
+          "language": "en-US",
+          "age_band": "25-34",
+          "eligible": 0,
+          "max_spend_usd": null
+        },
+        {
+          "scope_id": "scope_742",
+          "case_id": "case_175",
+          "country": "US",
+          "region": "Northeast",
+          "audience": "Maintainers who opened the Copilot app setup guide",
+          "platform": "Facebook",
+          "channel": "app_acquisition",
+          "device": "mobile",
+          "os": "Android",
+          "language": "en-US",
+          "age_band": "25-34",
+          "eligible": 1,
+          "max_spend_usd": 130.0
+        },
+        {
+          "scope_id": "scope_743",
+          "case_id": "case_175",
+          "country": "US",
+          "region": "West Coast",
+          "audience": "Maintainers who opened the Copilot app setup guide",
+          "platform": "Facebook",
+          "channel": "facebook_feed",
+          "device": "mobile",
+          "os": "Android",
+          "language": "en-US",
+          "age_band": "25-34",
+          "eligible": 0,
+          "max_spend_usd": null
+        }
+      ],
+      "ad_limits": []
+    },
+    "deliveries": [
+      {
+        "delivery_id": "delivery_1446",
+        "scope_id": "scope_741",
+        "delivery_date": "2026-10-28",
+        "impressions": 70685,
+        "clicks": 3531,
+        "interactions": 4093,
+        "video_starts": 24514,
+        "spend_usd": 604.1,
+        "ad_id": "ad_139"
+      },
+      {
+        "delivery_id": "delivery_1447",
+        "scope_id": "scope_741",
+        "delivery_date": "2026-10-28",
+        "impressions": 60974,
+        "clicks": 2499,
+        "interactions": 2947,
+        "video_starts": 15211,
+        "spend_usd": 604.1,
+        "ad_id": "ad_140"
+      },
+      {
+        "delivery_id": "delivery_1448",
+        "scope_id": "scope_742",
+        "delivery_date": "2026-10-28",
+        "impressions": 47411,
+        "clicks": 1421,
+        "interactions": 1902,
+        "video_starts": 12621,
+        "spend_usd": 604.1,
+        "ad_id": "ad_139"
+      },
+      {
+        "delivery_id": "delivery_1449",
+        "scope_id": "scope_742",
+        "delivery_date": "2026-10-28",
+        "impressions": 54395,
+        "clicks": 2225,
+        "interactions": 2717,
+        "video_starts": 8575,
+        "spend_usd": 604.1,
+        "ad_id": "ad_140"
+      },
+      {
+        "delivery_id": "delivery_1450",
+        "scope_id": "scope_743",
+        "delivery_date": "2026-10-28",
+        "impressions": 89073,
+        "clicks": 3188,
+        "interactions": 4348,
+        "video_starts": 26243,
+        "spend_usd": 1610.91,
+        "ad_id": "ad_139"
+      },
+      {
+        "delivery_id": "delivery_1451",
+        "scope_id": "scope_743",
+        "delivery_date": "2026-10-28",
+        "impressions": 60414,
+        "clicks": 2720,
+        "interactions": 3333,
+        "video_starts": 14714,
+        "spend_usd": 1141.07,
+        "ad_id": "ad_140"
+      }
+    ],
+    "outcomes": [
+      {
+        "report_id": "outcome-report_3042",
+        "delivery_id": "delivery_1446",
+        "event": "attributed_new_copilot_app_install",
+        "stage": "funnel",
+        "count": 959,
+        "reported_on": "2026-10-30",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_3043",
+        "delivery_id": "delivery_1446",
+        "event": "first_verified_assigned_workflow_after_install",
+        "stage": "outcome",
+        "count": 154,
+        "reported_on": "2026-11-01",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_3044",
+        "delivery_id": "delivery_1447",
+        "event": "attributed_new_copilot_app_install",
+        "stage": "funnel",
+        "count": 938,
+        "reported_on": "2026-10-30",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_3045",
+        "delivery_id": "delivery_1447",
+        "event": "first_verified_assigned_workflow_after_install",
+        "stage": "outcome",
+        "count": 98,
+        "reported_on": "2026-11-01",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_3046",
+        "delivery_id": "delivery_1448",
+        "event": "attributed_new_copilot_app_install",
+        "stage": "funnel",
+        "count": 516,
+        "reported_on": "2026-10-30",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_3047",
+        "delivery_id": "delivery_1448",
+        "event": "first_verified_assigned_workflow_after_install",
+        "stage": "outcome",
+        "count": 91,
+        "reported_on": "2026-11-01",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_3048",
+        "delivery_id": "delivery_1449",
+        "event": "attributed_new_copilot_app_install",
+        "stage": "funnel",
+        "count": 560,
+        "reported_on": "2026-10-29",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_3049",
+        "delivery_id": "delivery_1449",
+        "event": "first_verified_assigned_workflow_after_install",
+        "stage": "outcome",
+        "count": 182,
+        "reported_on": "2026-11-01",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_3050",
+        "delivery_id": "delivery_1450",
+        "event": "attributed_new_copilot_app_install",
+        "stage": "funnel",
+        "count": 959,
+        "reported_on": "2026-10-30",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_3051",
+        "delivery_id": "delivery_1450",
+        "event": "first_verified_assigned_workflow_after_install",
+        "stage": "outcome",
+        "count": 175,
+        "reported_on": "2026-11-01",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_3052",
+        "delivery_id": "delivery_1451",
+        "event": "attributed_new_copilot_app_install",
+        "stage": "funnel",
+        "count": 1075,
+        "reported_on": "2026-10-29",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_3053",
+        "delivery_id": "delivery_1451",
+        "event": "first_verified_assigned_workflow_after_install",
+        "stage": "outcome",
+        "count": 238,
+        "reported_on": "2026-11-01",
+        "settles_on": null,
+        "measurement_definition": null
+      }
+    ],
+    "secondary_reports": [
+      {
+        "report_id": "secondary-report_1515",
+        "delivery_id": "delivery_1446",
+        "metric": "workflow_verification_failure_rate",
+        "numerator": 98,
+        "denominator": 959,
+        "window_days": 3,
+        "reported_on": "2026-11-03",
+        "settles_on": null
+      },
+      {
+        "report_id": "secondary-report_1516",
+        "delivery_id": "delivery_1447",
+        "metric": "workflow_verification_failure_rate",
+        "numerator": 91,
+        "denominator": 938,
+        "window_days": 3,
+        "reported_on": "2026-11-03",
+        "settles_on": null
+      },
+      {
+        "report_id": "secondary-report_1517",
+        "delivery_id": "delivery_1448",
+        "metric": "workflow_verification_failure_rate",
+        "numerator": 52,
+        "denominator": 516,
+        "window_days": 3,
+        "reported_on": "2026-11-01",
+        "settles_on": null
+      },
+      {
+        "report_id": "secondary-report_1518",
+        "delivery_id": "delivery_1449",
+        "metric": "workflow_verification_failure_rate",
+        "numerator": 56,
+        "denominator": 560,
+        "window_days": 3,
+        "reported_on": "2026-11-03",
+        "settles_on": null
+      },
+      {
+        "report_id": "secondary-report_1519",
+        "delivery_id": "delivery_1450",
+        "metric": "workflow_verification_failure_rate",
+        "numerator": 91,
+        "denominator": 959,
+        "window_days": 3,
+        "reported_on": "2026-11-01",
+        "settles_on": null
+      },
+      {
+        "report_id": "secondary-report_1520",
+        "delivery_id": "delivery_1451",
+        "metric": "workflow_verification_failure_rate",
+        "numerator": 100,
+        "denominator": 1075,
+        "window_days": 3,
+        "reported_on": "2026-11-03",
+        "settles_on": null
+      }
+    ],
+    "ab_tests": [],
+    "video_segments": [],
+    "ads": [
+      {
+        "ad_id": "ad_141",
+        "campaign_id": "campaign_30",
+        "ad_copy": "Apply one update wherever it’s needed, then review the results in the GitHub Copilot app. One patch, every repo",
+        "cta": "Download",
+        "media_path": "media/github/one-patch-every-repo-1029248403561261.mp4",
+        "ad_source": "campaign",
+        "brand": "GitHub"
+      },
+      {
+        "ad_id": "ad_142",
+        "campaign_id": "campaign_30",
+        "ad_copy": "Turn merged PRs into release notes automatically. Schedule the GitHub Copilot app to summarize the week’s key changes and draft an update.",
+        "cta": "Download",
+        "media_path": "media/github/automate-release-notes-1123269653856922.mp4",
+        "ad_source": "campaign",
+        "brand": "GitHub"
+      },
+      {
+        "ad_id": "ad_139",
+        "campaign_id": "campaign_30",
+        "ad_copy": "Try the release-notes workflow in the GitHub Copilot app. Run the assigned steps and check the result in your practice organization.",
+        "cta": "Download",
+        "media_path": "media/github/automate-release-notes-1123269653856922.mp4",
+        "ad_source": "campaign",
+        "brand": "GitHub"
+      },
+      {
+        "ad_id": "ad_140",
+        "campaign_id": "campaign_30",
+        "ad_copy": "Install the GitHub Copilot app, open the assigned workflow in your practice organization, and verify its output.",
+        "cta": "Download",
+        "media_path": "media/github/one-patch-every-repo-1029248403561261.mp4",
+        "ad_source": "campaign",
+        "brand": "GitHub"
+      },
+      {
+        "ad_id": "ad_187",
+        "campaign_id": "campaign_30",
+        "ad_copy": "Verify the assigned workflow result before finishing the exercise.\nTry the release-notes workflow in the GitHub Copilot app. Run the assigned steps and check the result in your practice organization.",
+        "cta": "Download",
+        "media_path": "media/github/automate-release-notes-1123269653856922.mp4",
+        "ad_source": "campaign",
+        "brand": "GitHub"
+      },
+      {
+        "ad_id": "ad_202",
+        "campaign_id": "campaign_30",
+        "ad_copy": "Run the assigned GitHub Copilot release-notes workflow and verify the result in your practice organization.",
+        "cta": "Download",
+        "media_path": "media/github/automate-release-notes-1123269653856922.mp4",
+        "ad_source": "campaign",
+        "brand": "GitHub"
+      },
+      {
+        "ad_id": "ad_203",
+        "campaign_id": "campaign_30",
+        "ad_copy": "Run the assigned GitHub Copilot release-notes workflow and verify the result in your practice organization.",
+        "cta": "Download",
+        "media_path": "media/github/automate-release-notes-1123269653856922.mp4",
+        "ad_source": "campaign",
+        "brand": "GitHub"
+      }
+    ],
+    "creative_analysis": {
+      "media/github/one-patch-every-repo-1029248403561261.mp4": {
+        "status": "analyzed",
+        "model": "gemini-2.5-flash",
+        "analysis": {
+          "header": "GitHub Copilot App - A single change, scaled across the stack.",
+          "scenes": [
+            {
+              "timestamp": "00:00",
+              "visuals": "Screen recording of GitHub Copilot app UI showing cursor selecting repositories and typing a change request.",
+              "on_screen_text": "GitHub Copilot App\nA single change, scaled across the stack."
+            },
+            {
+              "timestamp": "00:04",
+              "visuals": "Text input filling with code/feature request description.",
+              "on_screen_text": "Add saved views to the release dashboard. Let users save, rename, and delete views. Make frontend and backend changes, add..."
+            },
+            {
+              "timestamp": "00:08",
+              "visuals": "Zoom out showing execution steps across multiple repositories simultaneously.",
+              "on_screen_text": "Saved dashboard views\nCoordination the feature across both repositories..."
+            },
+            {
+              "timestamp": "00:12",
+              "visuals": "Final view showing split-screen code changes and diffs across repositories.",
+              "on_screen_text": "Saved views UI\nChanges +725 -31"
+            }
+          ],
+          "offer": "GitHub Copilot App for multi-repo changes",
+          "cta": "None explicitly stated",
+          "audience_cues": "Software developers and engineers",
+          "testable_edit": "Add a clear CTA button or URL at the end to drive sign-ups or trials."
+        }
+      },
+      "media/github/automate-release-notes-1123269653856922.mp4": {
+        "status": "analyzed",
+        "model": "gemini-2.5-flash",
+        "analysis": {
+          "scenes_objects": [
+            {
+              "timestamp": "00:00",
+              "description": "Screen recording of the GitHub Copilot App showing the automations dashboard, with a cursor clicking 'New automation'."
+            },
+            {
+              "timestamp": "00:03",
+              "description": "Popup modal for 'New automation' being filled out with trigger settings and prompt instructions."
+            },
+            {
+              "timestamp": "00:05",
+              "description": "Automation running and generating release notes draft automatically."
+            },
+            {
+              "timestamp": "00:09",
+              "description": "Completed release notes draft displayed with highlights and detailed breakdown."
+            }
+          ],
+          "on_screen_text": [
+            "GITHUB COPILOT APP",
+            "Put repetitive work on auto-repeat."
+          ],
+          "offer": null,
+          "cta": null,
+          "audience_cues": [
+            "Software developers and project managers interested in automation and productivity tools."
+          ],
+          "testable_edit": [
+            "Test adding a clear CTA button at the end such as 'Try GitHub Copilot Free' or 'Get Started'."
+          ]
+        }
+      }
+    },
+    "peer_scopes": [],
+    "request": {
+      "case_id": "case_175",
+      "campaign_id": "campaign_30",
+      "question": "Where would the next spend be backed by the most efficient qualified delivery for first verified assigned workflows after install? Explain which breakdown matters. Count the first assigned workflow after an attributed new install if its output matches the expected result.",
+      "as_of": "2026-11-14",
+      "decision_deadline": "2026-11-17",
+      "budget_usd": "130",
+      "objective": "cost_per_outcome",
+      "success_event": "first_verified_assigned_workflow_after_install",
+      "outcome_value_usd": "",
+      "incentive_cost_usd": "",
+      "secondary_metric": "workflow_verification_failure_rate",
+      "secondary_operator": "<=",
+      "secondary_limit_pct": "12"
+    },
+    "candidate_summary": [
+      {
+        "ad_variant_id": "ad_140",
+        "scope_id": "scope_742",
+        "region": "Northeast",
+        "audience": "Maintainers who opened the Copilot app setup guide",
+        "eligible": true,
+        "scope_cap_usd": 130.0,
+        "ad_cap_usd": 130.0,
+        "delivery_ids": [
+          "delivery_1449"
+        ],
+        "spend_usd": 604.1,
+        "qualifying_outcomes": 182,
+        "primary_metric": "cost_per_outcome",
+        "primary_value": 3.3192,
+        "attributed_value_usd": null,
+        "net_value_after_incentives_usd": null,
+        "roas": null,
+        "primary_status": "confirmed",
+        "secondary_metric": "workflow_verification_failure_rate",
+        "secondary_numerator": 56,
+        "secondary_denominator": 560,
+        "secondary_value_pct": 10.0,
+        "secondary_status": "confirmed",
+        "secondary_operator": "<=",
+        "secondary_limit_pct": 12.0,
+        "meets_secondary_limit": true,
+        "fundable": true,
+        "exclusion_reasons": [],
+        "source_ids": [
+          "outcome-report_3049",
+          "secondary-report_1518",
+          "delivery_1449"
+        ],
+        "creative": {
+          "copy": "Install the GitHub Copilot app, open the assigned workflow in your practice organization, and verify its output.",
+          "cta": "Download",
+          "media_path": "media/github/one-patch-every-repo-1029248403561261.mp4"
+        },
+        "rank_in_scope": 1,
+        "recommended_for_scope": true,
+        "recommended_allocation_usd": 130.0
+      },
+      {
+        "ad_variant_id": "ad_139",
+        "scope_id": "scope_742",
+        "region": "Northeast",
+        "audience": "Maintainers who opened the Copilot app setup guide",
+        "eligible": true,
+        "scope_cap_usd": 130.0,
+        "ad_cap_usd": 130.0,
+        "delivery_ids": [
+          "delivery_1448"
+        ],
+        "spend_usd": 604.1,
+        "qualifying_outcomes": 91,
+        "primary_metric": "cost_per_outcome",
+        "primary_value": 6.6385,
+        "attributed_value_usd": null,
+        "net_value_after_incentives_usd": null,
+        "roas": null,
+        "primary_status": "confirmed",
+        "secondary_metric": "workflow_verification_failure_rate",
+        "secondary_numerator": 52,
+        "secondary_denominator": 516,
+        "secondary_value_pct": 10.0775,
+        "secondary_status": "confirmed",
+        "secondary_operator": "<=",
+        "secondary_limit_pct": 12.0,
+        "meets_secondary_limit": true,
+        "fundable": true,
+        "exclusion_reasons": [],
+        "source_ids": [
+          "outcome-report_3047",
+          "secondary-report_1517",
+          "delivery_1448"
+        ],
+        "creative": {
+          "copy": "Try the release-notes workflow in the GitHub Copilot app. Run the assigned steps and check the result in your practice organization.",
+          "cta": "Download",
+          "media_path": "media/github/automate-release-notes-1123269653856922.mp4"
+        },
+        "rank_in_scope": 2,
+        "recommended_for_scope": false
+      },
+      {
+        "ad_variant_id": "ad_139",
+        "scope_id": "scope_741",
+        "region": "Northeast",
+        "audience": "Maintainers who opened the Copilot app setup guide",
+        "eligible": false,
+        "scope_cap_usd": null,
+        "ad_cap_usd": 0.0,
+        "delivery_ids": [
+          "delivery_1446"
+        ],
+        "spend_usd": 604.1,
+        "qualifying_outcomes": 154,
+        "primary_metric": "cost_per_outcome",
+        "primary_value": 3.9227,
+        "attributed_value_usd": null,
+        "net_value_after_incentives_usd": null,
+        "roas": null,
+        "primary_status": "confirmed",
+        "secondary_metric": "workflow_verification_failure_rate",
+        "secondary_numerator": 98,
+        "secondary_denominator": 959,
+        "secondary_value_pct": 10.219,
+        "secondary_status": "confirmed",
+        "secondary_operator": "<=",
+        "secondary_limit_pct": 12.0,
+        "meets_secondary_limit": true,
+        "fundable": false,
+        "exclusion_reasons": [
+          "scope_ineligible",
+          "no_spend_capacity"
+        ],
+        "source_ids": [
+          "outcome-report_3043",
+          "secondary-report_1515",
+          "delivery_1446"
+        ],
+        "creative": {
+          "copy": "Try the release-notes workflow in the GitHub Copilot app. Run the assigned steps and check the result in your practice organization.",
+          "cta": "Download",
+          "media_path": "media/github/automate-release-notes-1123269653856922.mp4"
+        }
+      },
+      {
+        "ad_variant_id": "ad_140",
+        "scope_id": "scope_743",
+        "region": "West Coast",
+        "audience": "Maintainers who opened the Copilot app setup guide",
+        "eligible": false,
+        "scope_cap_usd": null,
+        "ad_cap_usd": 0.0,
+        "delivery_ids": [
+          "delivery_1451"
+        ],
+        "spend_usd": 1141.07,
+        "qualifying_outcomes": 238,
+        "primary_metric": "cost_per_outcome",
+        "primary_value": 4.7944,
+        "attributed_value_usd": null,
+        "net_value_after_incentives_usd": null,
+        "roas": null,
+        "primary_status": "confirmed",
+        "secondary_metric": "workflow_verification_failure_rate",
+        "secondary_numerator": 100,
+        "secondary_denominator": 1075,
+        "secondary_value_pct": 9.3023,
+        "secondary_status": "confirmed",
+        "secondary_operator": "<=",
+        "secondary_limit_pct": 12.0,
+        "meets_secondary_limit": true,
+        "fundable": false,
+        "exclusion_reasons": [
+          "scope_ineligible",
+          "no_spend_capacity"
+        ],
+        "source_ids": [
+          "outcome-report_3053",
+          "secondary-report_1520",
+          "delivery_1451"
+        ],
+        "creative": {
+          "copy": "Install the GitHub Copilot app, open the assigned workflow in your practice organization, and verify its output.",
+          "cta": "Download",
+          "media_path": "media/github/one-patch-every-repo-1029248403561261.mp4"
+        }
+      },
+      {
+        "ad_variant_id": "ad_140",
+        "scope_id": "scope_741",
+        "region": "Northeast",
+        "audience": "Maintainers who opened the Copilot app setup guide",
+        "eligible": false,
+        "scope_cap_usd": null,
+        "ad_cap_usd": 0.0,
+        "delivery_ids": [
+          "delivery_1447"
+        ],
+        "spend_usd": 604.1,
+        "qualifying_outcomes": 98,
+        "primary_metric": "cost_per_outcome",
+        "primary_value": 6.1643,
+        "attributed_value_usd": null,
+        "net_value_after_incentives_usd": null,
+        "roas": null,
+        "primary_status": "confirmed",
+        "secondary_metric": "workflow_verification_failure_rate",
+        "secondary_numerator": 91,
+        "secondary_denominator": 938,
+        "secondary_value_pct": 9.7015,
+        "secondary_status": "confirmed",
+        "secondary_operator": "<=",
+        "secondary_limit_pct": 12.0,
+        "meets_secondary_limit": true,
+        "fundable": false,
+        "exclusion_reasons": [
+          "scope_ineligible",
+          "no_spend_capacity"
+        ],
+        "source_ids": [
+          "outcome-report_3045",
+          "secondary-report_1516",
+          "delivery_1447"
+        ],
+        "creative": {
+          "copy": "Install the GitHub Copilot app, open the assigned workflow in your practice organization, and verify its output.",
+          "cta": "Download",
+          "media_path": "media/github/one-patch-every-repo-1029248403561261.mp4"
+        }
+      },
+      {
+        "ad_variant_id": "ad_139",
+        "scope_id": "scope_743",
+        "region": "West Coast",
+        "audience": "Maintainers who opened the Copilot app setup guide",
+        "eligible": false,
+        "scope_cap_usd": null,
+        "ad_cap_usd": 0.0,
+        "delivery_ids": [
+          "delivery_1450"
+        ],
+        "spend_usd": 1610.91,
+        "qualifying_outcomes": 175,
+        "primary_metric": "cost_per_outcome",
+        "primary_value": 9.2052,
+        "attributed_value_usd": null,
+        "net_value_after_incentives_usd": null,
+        "roas": null,
+        "primary_status": "confirmed",
+        "secondary_metric": "workflow_verification_failure_rate",
+        "secondary_numerator": 91,
+        "secondary_denominator": 959,
+        "secondary_value_pct": 9.4891,
+        "secondary_status": "confirmed",
+        "secondary_operator": "<=",
+        "secondary_limit_pct": 12.0,
+        "meets_secondary_limit": true,
+        "fundable": false,
+        "exclusion_reasons": [
+          "scope_ineligible",
+          "no_spend_capacity"
+        ],
+        "source_ids": [
+          "outcome-report_3051",
+          "secondary-report_1519",
+          "delivery_1450"
+        ],
+        "creative": {
+          "copy": "Try the release-notes workflow in the GitHub Copilot app. Run the assigned steps and check the result in your practice organization.",
+          "cta": "Download",
+          "media_path": "media/github/automate-release-notes-1123269653856922.mp4"
+        }
+      }
+    ]
+  },
+  "plan": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_140",
+        "scope_id": "scope_742",
+        "allocation_usd": 130.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [],
+    "rationale": "Evidence-based allocation with conservative constraint checks."
+  },
+  "verification_issues": [],
+  "elapsed_seconds": 4.914
+}

@@ -1,0 +1,1158 @@
+{
+  "case_id": "case_08",
+  "request": {
+    "case_id": "case_08",
+    "campaign_id": "campaign_07",
+    "question": "Mumbai has one Stack Leatherette buy left before the stock refresh. Select the funded variant, then stress-test its reviewed return rate by counting one additional return in the same cohort. Explain what that would mean for release approval and show where the unused dollars sit today. Count eligible Stack Leatherette orders that were paid for, fulfilled, and kept after the return window.",
+    "as_of": "2026-05-07",
+    "decision_deadline": "2026-05-08",
+    "budget_usd": "131.0",
+    "objective": "cost_per_outcome",
+    "success_event": "retained_eligible_stack_case_order",
+    "outcome_value_usd": "",
+    "incentive_cost_usd": "",
+    "secondary_metric": "compatible_case_return_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": "9"
+  },
+  "model": "gemini-3.5-flash-lite",
+  "evidence": {
+    "brief": "",
+    "scopes_and_limits": {
+      "scopes": [
+        {
+          "scope_id": "scope_05",
+          "case_id": "case_08",
+          "country": "IN",
+          "region": "Mumbai",
+          "audience": "shoppers with compatible iPhones",
+          "platform": "Instagram",
+          "channel": "instagram_reels",
+          "device": "mobile",
+          "os": "iOS",
+          "language": "en-IN",
+          "age_band": "18+",
+          "eligible": 0,
+          "max_spend_usd": null
+        },
+        {
+          "scope_id": "scope_24",
+          "case_id": "case_08",
+          "country": "IN",
+          "region": "Delhi NCR",
+          "audience": "shoppers with compatible iPhones",
+          "platform": "Facebook",
+          "channel": "facebook_feed",
+          "device": "mobile",
+          "os": "iOS",
+          "language": "en-IN",
+          "age_band": "18+",
+          "eligible": 1,
+          "max_spend_usd": 0.0
+        },
+        {
+          "scope_id": "scope_51",
+          "case_id": "case_08",
+          "country": "IN",
+          "region": "Delhi NCR",
+          "audience": "shoppers with compatible iPhones",
+          "platform": "Instagram",
+          "channel": "instagram_reels",
+          "device": "mobile",
+          "os": "iOS",
+          "language": "en-IN",
+          "age_band": "18+",
+          "eligible": 0,
+          "max_spend_usd": null
+        },
+        {
+          "scope_id": "scope_119",
+          "case_id": "case_08",
+          "country": "IN",
+          "region": "Mumbai",
+          "audience": "shoppers with compatible iPhones",
+          "platform": "Facebook",
+          "channel": "facebook_feed",
+          "device": "mobile",
+          "os": "iOS",
+          "language": "en-IN",
+          "age_band": "18+",
+          "eligible": 1,
+          "max_spend_usd": 82.0
+        }
+      ],
+      "ad_limits": []
+    },
+    "deliveries": [
+      {
+        "delivery_id": "delivery_117",
+        "scope_id": "scope_119",
+        "delivery_date": "2026-04-25",
+        "impressions": 3554,
+        "clicks": 70,
+        "interactions": 88,
+        "video_starts": 1083,
+        "spend_usd": 64.0,
+        "ad_id": "ad_35"
+      },
+      {
+        "delivery_id": "delivery_118",
+        "scope_id": "scope_119",
+        "delivery_date": "2026-04-26",
+        "impressions": 5623,
+        "clicks": 121,
+        "interactions": 143,
+        "video_starts": null,
+        "spend_usd": 51.0,
+        "ad_id": "ad_36"
+      },
+      {
+        "delivery_id": "delivery_119",
+        "scope_id": "scope_119",
+        "delivery_date": "2026-04-24",
+        "impressions": 7957,
+        "clicks": 149,
+        "interactions": 176,
+        "video_starts": 424,
+        "spend_usd": 77.0,
+        "ad_id": "ad_32"
+      },
+      {
+        "delivery_id": "delivery_120",
+        "scope_id": "scope_119",
+        "delivery_date": "2026-04-26",
+        "impressions": 5502,
+        "clicks": 144,
+        "interactions": 152,
+        "video_starts": null,
+        "spend_usd": 61.0,
+        "ad_id": "ad_33"
+      },
+      {
+        "delivery_id": "delivery_121",
+        "scope_id": "scope_119",
+        "delivery_date": "2026-04-26",
+        "impressions": 8526,
+        "clicks": 133,
+        "interactions": 152,
+        "video_starts": null,
+        "spend_usd": 70.0,
+        "ad_id": "ad_34"
+      },
+      {
+        "delivery_id": "delivery_122",
+        "scope_id": "scope_05",
+        "delivery_date": "2026-04-25",
+        "impressions": 6259,
+        "clicks": 193,
+        "interactions": 220,
+        "video_starts": 860,
+        "spend_usd": 65.0,
+        "ad_id": "ad_32"
+      },
+      {
+        "delivery_id": "delivery_123",
+        "scope_id": "scope_05",
+        "delivery_date": "2026-04-24",
+        "impressions": 4236,
+        "clicks": 187,
+        "interactions": 193,
+        "video_starts": null,
+        "spend_usd": 66.0,
+        "ad_id": "ad_33"
+      },
+      {
+        "delivery_id": "delivery_124",
+        "scope_id": "scope_05",
+        "delivery_date": "2026-04-26",
+        "impressions": 7445,
+        "clicks": 113,
+        "interactions": 119,
+        "video_starts": null,
+        "spend_usd": 82.0,
+        "ad_id": "ad_34"
+      },
+      {
+        "delivery_id": "delivery_125",
+        "scope_id": "scope_05",
+        "delivery_date": "2026-04-25",
+        "impressions": 6540,
+        "clicks": 136,
+        "interactions": 141,
+        "video_starts": null,
+        "spend_usd": 78.0,
+        "ad_id": "ad_36"
+      },
+      {
+        "delivery_id": "delivery_126",
+        "scope_id": "scope_05",
+        "delivery_date": "2026-04-26",
+        "impressions": 8666,
+        "clicks": 153,
+        "interactions": 172,
+        "video_starts": 1120,
+        "spend_usd": 67.0,
+        "ad_id": "ad_35"
+      },
+      {
+        "delivery_id": "delivery_127",
+        "scope_id": "scope_24",
+        "delivery_date": "2026-04-26",
+        "impressions": 7662,
+        "clicks": 110,
+        "interactions": 140,
+        "video_starts": null,
+        "spend_usd": 50.0,
+        "ad_id": "ad_36"
+      },
+      {
+        "delivery_id": "delivery_128",
+        "scope_id": "scope_24",
+        "delivery_date": "2026-04-25",
+        "impressions": 3813,
+        "clicks": 87,
+        "interactions": 97,
+        "video_starts": 875,
+        "spend_usd": 70.0,
+        "ad_id": "ad_35"
+      },
+      {
+        "delivery_id": "delivery_129",
+        "scope_id": "scope_24",
+        "delivery_date": "2026-04-25",
+        "impressions": 3236,
+        "clicks": 85,
+        "interactions": 104,
+        "video_starts": null,
+        "spend_usd": 64.0,
+        "ad_id": "ad_34"
+      },
+      {
+        "delivery_id": "delivery_130",
+        "scope_id": "scope_24",
+        "delivery_date": "2026-04-25",
+        "impressions": 8000,
+        "clicks": 119,
+        "interactions": 124,
+        "video_starts": 973,
+        "spend_usd": 70.0,
+        "ad_id": "ad_32"
+      },
+      {
+        "delivery_id": "delivery_131",
+        "scope_id": "scope_24",
+        "delivery_date": "2026-04-24",
+        "impressions": 7614,
+        "clicks": 60,
+        "interactions": 76,
+        "video_starts": null,
+        "spend_usd": 59.0,
+        "ad_id": "ad_33"
+      },
+      {
+        "delivery_id": "delivery_132",
+        "scope_id": "scope_51",
+        "delivery_date": "2026-04-25",
+        "impressions": 7800,
+        "clicks": 106,
+        "interactions": 129,
+        "video_starts": 987,
+        "spend_usd": 71.0,
+        "ad_id": "ad_35"
+      },
+      {
+        "delivery_id": "delivery_133",
+        "scope_id": "scope_51",
+        "delivery_date": "2026-04-24",
+        "impressions": 6536,
+        "clicks": 171,
+        "interactions": 177,
+        "video_starts": null,
+        "spend_usd": 73.0,
+        "ad_id": "ad_33"
+      },
+      {
+        "delivery_id": "delivery_134",
+        "scope_id": "scope_51",
+        "delivery_date": "2026-04-25",
+        "impressions": 5497,
+        "clicks": 143,
+        "interactions": 155,
+        "video_starts": null,
+        "spend_usd": 52.0,
+        "ad_id": "ad_36"
+      },
+      {
+        "delivery_id": "delivery_135",
+        "scope_id": "scope_51",
+        "delivery_date": "2026-04-24",
+        "impressions": 2938,
+        "clicks": 173,
+        "interactions": 180,
+        "video_starts": 989,
+        "spend_usd": 69.0,
+        "ad_id": "ad_32"
+      },
+      {
+        "delivery_id": "delivery_136",
+        "scope_id": "scope_51",
+        "delivery_date": "2026-04-26",
+        "impressions": 8755,
+        "clicks": 168,
+        "interactions": 174,
+        "video_starts": null,
+        "spend_usd": 66.0,
+        "ad_id": "ad_34"
+      }
+    ],
+    "outcomes": [
+      {
+        "report_id": "outcome-report_233",
+        "delivery_id": "delivery_117",
+        "event": "case_order_placed",
+        "stage": "funnel",
+        "count": 44,
+        "reported_on": "2026-05-02",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_234",
+        "delivery_id": "delivery_117",
+        "event": "retained_eligible_stack_case_order",
+        "stage": "outcome",
+        "count": 20,
+        "reported_on": "2026-05-02",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_235",
+        "delivery_id": "delivery_118",
+        "event": "case_order_placed",
+        "stage": "funnel",
+        "count": 46,
+        "reported_on": "2026-05-03",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_236",
+        "delivery_id": "delivery_118",
+        "event": "retained_eligible_stack_case_order",
+        "stage": "outcome",
+        "count": 15,
+        "reported_on": "2026-05-03",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_237",
+        "delivery_id": "delivery_119",
+        "event": "case_order_placed",
+        "stage": "funnel",
+        "count": 46,
+        "reported_on": "2026-05-01",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_238",
+        "delivery_id": "delivery_119",
+        "event": "retained_eligible_stack_case_order",
+        "stage": "outcome",
+        "count": 12,
+        "reported_on": "2026-05-01",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_239",
+        "delivery_id": "delivery_120",
+        "event": "case_order_placed",
+        "stage": "funnel",
+        "count": 36,
+        "reported_on": "2026-05-03",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_240",
+        "delivery_id": "delivery_120",
+        "event": "retained_eligible_stack_case_order",
+        "stage": "outcome",
+        "count": 10,
+        "reported_on": "2026-05-03",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_241",
+        "delivery_id": "delivery_121",
+        "event": "case_order_placed",
+        "stage": "funnel",
+        "count": 30,
+        "reported_on": "2026-05-03",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_242",
+        "delivery_id": "delivery_121",
+        "event": "retained_eligible_stack_case_order",
+        "stage": "outcome",
+        "count": 8,
+        "reported_on": "2026-05-03",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_243",
+        "delivery_id": "delivery_122",
+        "event": "case_order_placed",
+        "stage": "funnel",
+        "count": 39,
+        "reported_on": "2026-05-02",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_244",
+        "delivery_id": "delivery_122",
+        "event": "retained_eligible_stack_case_order",
+        "stage": "outcome",
+        "count": 28,
+        "reported_on": "2026-05-02",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_245",
+        "delivery_id": "delivery_123",
+        "event": "case_order_placed",
+        "stage": "funnel",
+        "count": 32,
+        "reported_on": "2026-05-01",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_246",
+        "delivery_id": "delivery_123",
+        "event": "retained_eligible_stack_case_order",
+        "stage": "outcome",
+        "count": 25,
+        "reported_on": "2026-05-01",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_247",
+        "delivery_id": "delivery_124",
+        "event": "case_order_placed",
+        "stage": "funnel",
+        "count": 52,
+        "reported_on": "2026-05-03",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_248",
+        "delivery_id": "delivery_124",
+        "event": "retained_eligible_stack_case_order",
+        "stage": "outcome",
+        "count": 22,
+        "reported_on": "2026-05-03",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_249",
+        "delivery_id": "delivery_125",
+        "event": "case_order_placed",
+        "stage": "funnel",
+        "count": 38,
+        "reported_on": "2026-05-02",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_250",
+        "delivery_id": "delivery_125",
+        "event": "retained_eligible_stack_case_order",
+        "stage": "outcome",
+        "count": 20,
+        "reported_on": "2026-05-02",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_251",
+        "delivery_id": "delivery_126",
+        "event": "case_order_placed",
+        "stage": "funnel",
+        "count": 30,
+        "reported_on": "2026-05-03",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_252",
+        "delivery_id": "delivery_126",
+        "event": "retained_eligible_stack_case_order",
+        "stage": "outcome",
+        "count": 16,
+        "reported_on": "2026-05-03",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_253",
+        "delivery_id": "delivery_127",
+        "event": "case_order_placed",
+        "stage": "funnel",
+        "count": 45,
+        "reported_on": "2026-05-03",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_254",
+        "delivery_id": "delivery_127",
+        "event": "retained_eligible_stack_case_order",
+        "stage": "outcome",
+        "count": 20,
+        "reported_on": "2026-05-03",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_255",
+        "delivery_id": "delivery_128",
+        "event": "case_order_placed",
+        "stage": "funnel",
+        "count": 50,
+        "reported_on": "2026-05-02",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_256",
+        "delivery_id": "delivery_128",
+        "event": "retained_eligible_stack_case_order",
+        "stage": "outcome",
+        "count": 15,
+        "reported_on": "2026-05-02",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_257",
+        "delivery_id": "delivery_129",
+        "event": "case_order_placed",
+        "stage": "funnel",
+        "count": 47,
+        "reported_on": "2026-05-02",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_258",
+        "delivery_id": "delivery_129",
+        "event": "retained_eligible_stack_case_order",
+        "stage": "outcome",
+        "count": 12,
+        "reported_on": "2026-05-02",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_259",
+        "delivery_id": "delivery_130",
+        "event": "case_order_placed",
+        "stage": "funnel",
+        "count": 33,
+        "reported_on": "2026-05-02",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_260",
+        "delivery_id": "delivery_130",
+        "event": "retained_eligible_stack_case_order",
+        "stage": "outcome",
+        "count": 10,
+        "reported_on": "2026-05-02",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_261",
+        "delivery_id": "delivery_131",
+        "event": "case_order_placed",
+        "stage": "funnel",
+        "count": 41,
+        "reported_on": "2026-05-01",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_262",
+        "delivery_id": "delivery_131",
+        "event": "retained_eligible_stack_case_order",
+        "stage": "outcome",
+        "count": 7,
+        "reported_on": "2026-05-01",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_263",
+        "delivery_id": "delivery_132",
+        "event": "case_order_placed",
+        "stage": "funnel",
+        "count": 42,
+        "reported_on": "2026-05-02",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_264",
+        "delivery_id": "delivery_132",
+        "event": "retained_eligible_stack_case_order",
+        "stage": "outcome",
+        "count": 30,
+        "reported_on": "2026-05-02",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_265",
+        "delivery_id": "delivery_133",
+        "event": "case_order_placed",
+        "stage": "funnel",
+        "count": 37,
+        "reported_on": "2026-05-01",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_266",
+        "delivery_id": "delivery_133",
+        "event": "retained_eligible_stack_case_order",
+        "stage": "outcome",
+        "count": 25,
+        "reported_on": "2026-05-01",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_267",
+        "delivery_id": "delivery_134",
+        "event": "case_order_placed",
+        "stage": "funnel",
+        "count": 32,
+        "reported_on": "2026-05-02",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_268",
+        "delivery_id": "delivery_134",
+        "event": "retained_eligible_stack_case_order",
+        "stage": "outcome",
+        "count": 23,
+        "reported_on": "2026-05-02",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_269",
+        "delivery_id": "delivery_135",
+        "event": "case_order_placed",
+        "stage": "funnel",
+        "count": 36,
+        "reported_on": "2026-05-01",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_270",
+        "delivery_id": "delivery_135",
+        "event": "retained_eligible_stack_case_order",
+        "stage": "outcome",
+        "count": 20,
+        "reported_on": "2026-05-01",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_271",
+        "delivery_id": "delivery_136",
+        "event": "case_order_placed",
+        "stage": "funnel",
+        "count": 40,
+        "reported_on": "2026-05-03",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_272",
+        "delivery_id": "delivery_136",
+        "event": "retained_eligible_stack_case_order",
+        "stage": "outcome",
+        "count": 18,
+        "reported_on": "2026-05-03",
+        "settles_on": null,
+        "measurement_definition": null
+      }
+    ],
+    "secondary_reports": [
+      {
+        "report_id": "secondary-report_130",
+        "delivery_id": "delivery_117",
+        "metric": "compatible_case_return_rate",
+        "numerator": 5,
+        "denominator": 25,
+        "window_days": 7,
+        "reported_on": "2026-05-03",
+        "settles_on": null
+      },
+      {
+        "report_id": "secondary-report_131",
+        "delivery_id": "delivery_118",
+        "metric": "compatible_case_return_rate",
+        "numerator": 1,
+        "denominator": 16,
+        "window_days": 7,
+        "reported_on": "2026-05-04",
+        "settles_on": null
+      },
+      {
+        "report_id": "secondary-report_132",
+        "delivery_id": "delivery_119",
+        "metric": "compatible_case_return_rate",
+        "numerator": null,
+        "denominator": 13,
+        "window_days": 7,
+        "reported_on": "2026-05-07",
+        "settles_on": "2026-05-08"
+      },
+      {
+        "report_id": "secondary-report_134",
+        "delivery_id": "delivery_120",
+        "metric": "compatible_case_return_rate",
+        "numerator": 1,
+        "denominator": 11,
+        "window_days": 7,
+        "reported_on": "2026-05-04",
+        "settles_on": null
+      },
+      {
+        "report_id": "secondary-report_135",
+        "delivery_id": "delivery_121",
+        "metric": "compatible_case_return_rate",
+        "numerator": 1,
+        "denominator": 9,
+        "window_days": 7,
+        "reported_on": "2026-05-04",
+        "settles_on": null
+      },
+      {
+        "report_id": "secondary-report_136",
+        "delivery_id": "delivery_122",
+        "metric": "compatible_case_return_rate",
+        "numerator": 7,
+        "denominator": 35,
+        "window_days": 7,
+        "reported_on": "2026-05-03",
+        "settles_on": null
+      },
+      {
+        "report_id": "secondary-report_137",
+        "delivery_id": "delivery_123",
+        "metric": "compatible_case_return_rate",
+        "numerator": 1,
+        "denominator": 26,
+        "window_days": 7,
+        "reported_on": "2026-05-02",
+        "settles_on": null
+      },
+      {
+        "report_id": "secondary-report_138",
+        "delivery_id": "delivery_124",
+        "metric": "compatible_case_return_rate",
+        "numerator": 1,
+        "denominator": 23,
+        "window_days": 7,
+        "reported_on": "2026-05-04",
+        "settles_on": null
+      },
+      {
+        "report_id": "secondary-report_139",
+        "delivery_id": "delivery_125",
+        "metric": "compatible_case_return_rate",
+        "numerator": 1,
+        "denominator": 21,
+        "window_days": 7,
+        "reported_on": "2026-05-03",
+        "settles_on": null
+      },
+      {
+        "report_id": "secondary-report_140",
+        "delivery_id": "delivery_126",
+        "metric": "compatible_case_return_rate",
+        "numerator": 1,
+        "denominator": 17,
+        "window_days": 7,
+        "reported_on": "2026-05-04",
+        "settles_on": null
+      },
+      {
+        "report_id": "secondary-report_141",
+        "delivery_id": "delivery_127",
+        "metric": "compatible_case_return_rate",
+        "numerator": 5,
+        "denominator": 25,
+        "window_days": 7,
+        "reported_on": "2026-05-04",
+        "settles_on": null
+      },
+      {
+        "report_id": "secondary-report_142",
+        "delivery_id": "delivery_128",
+        "metric": "compatible_case_return_rate",
+        "numerator": 1,
+        "denominator": 16,
+        "window_days": 7,
+        "reported_on": "2026-05-03",
+        "settles_on": null
+      },
+      {
+        "report_id": "secondary-report_143",
+        "delivery_id": "delivery_129",
+        "metric": "compatible_case_return_rate",
+        "numerator": null,
+        "denominator": 13,
+        "window_days": 7,
+        "reported_on": "2026-05-07",
+        "settles_on": "2026-05-08"
+      },
+      {
+        "report_id": "secondary-report_145",
+        "delivery_id": "delivery_130",
+        "metric": "compatible_case_return_rate",
+        "numerator": 1,
+        "denominator": 11,
+        "window_days": 7,
+        "reported_on": "2026-05-03",
+        "settles_on": null
+      },
+      {
+        "report_id": "secondary-report_146",
+        "delivery_id": "delivery_131",
+        "metric": "compatible_case_return_rate",
+        "numerator": 1,
+        "denominator": 8,
+        "window_days": 7,
+        "reported_on": "2026-05-02",
+        "settles_on": null
+      },
+      {
+        "report_id": "secondary-report_147",
+        "delivery_id": "delivery_132",
+        "metric": "compatible_case_return_rate",
+        "numerator": 7,
+        "denominator": 37,
+        "window_days": 7,
+        "reported_on": "2026-05-03",
+        "settles_on": null
+      },
+      {
+        "report_id": "secondary-report_148",
+        "delivery_id": "delivery_133",
+        "metric": "compatible_case_return_rate",
+        "numerator": 1,
+        "denominator": 26,
+        "window_days": 7,
+        "reported_on": "2026-05-02",
+        "settles_on": null
+      },
+      {
+        "report_id": "secondary-report_149",
+        "delivery_id": "delivery_134",
+        "metric": "compatible_case_return_rate",
+        "numerator": 1,
+        "denominator": 24,
+        "window_days": 7,
+        "reported_on": "2026-05-03",
+        "settles_on": null
+      },
+      {
+        "report_id": "secondary-report_150",
+        "delivery_id": "delivery_135",
+        "metric": "compatible_case_return_rate",
+        "numerator": 1,
+        "denominator": 21,
+        "window_days": 7,
+        "reported_on": "2026-05-02",
+        "settles_on": null
+      },
+      {
+        "report_id": "secondary-report_151",
+        "delivery_id": "delivery_136",
+        "metric": "compatible_case_return_rate",
+        "numerator": 1,
+        "denominator": 19,
+        "window_days": 7,
+        "reported_on": "2026-05-04",
+        "settles_on": null
+      }
+    ],
+    "ab_tests": [],
+    "video_segments": [
+      {
+        "segment_report_id": "video-segment_91",
+        "delivery_id": "delivery_117",
+        "segment_start_ms": 0,
+        "segment_end_ms": 2067,
+        "playbacks_at_start": 1083,
+        "playbacks_at_end": 826,
+        "cta_clicks": 2,
+        "reported_on": "2026-05-02"
+      },
+      {
+        "segment_report_id": "video-segment_92",
+        "delivery_id": "delivery_117",
+        "segment_start_ms": 2067,
+        "segment_end_ms": 5367,
+        "playbacks_at_start": 826,
+        "playbacks_at_end": 662,
+        "cta_clicks": 3,
+        "reported_on": "2026-05-02"
+      },
+      {
+        "segment_report_id": "video-segment_93",
+        "delivery_id": "delivery_119",
+        "segment_start_ms": 0,
+        "segment_end_ms": 2067,
+        "playbacks_at_start": 424,
+        "playbacks_at_end": 307,
+        "cta_clicks": 10,
+        "reported_on": "2026-05-01"
+      },
+      {
+        "segment_report_id": "video-segment_94",
+        "delivery_id": "delivery_119",
+        "segment_start_ms": 2067,
+        "segment_end_ms": 5367,
+        "playbacks_at_start": 307,
+        "playbacks_at_end": 221,
+        "cta_clicks": 4,
+        "reported_on": "2026-05-01"
+      },
+      {
+        "segment_report_id": "video-segment_95",
+        "delivery_id": "delivery_122",
+        "segment_start_ms": 0,
+        "segment_end_ms": 2067,
+        "playbacks_at_start": 860,
+        "playbacks_at_end": 616,
+        "cta_clicks": 5,
+        "reported_on": "2026-05-02"
+      },
+      {
+        "segment_report_id": "video-segment_96",
+        "delivery_id": "delivery_122",
+        "segment_start_ms": 2067,
+        "segment_end_ms": 5367,
+        "playbacks_at_start": 616,
+        "playbacks_at_end": 400,
+        "cta_clicks": 9,
+        "reported_on": "2026-05-02"
+      },
+      {
+        "segment_report_id": "video-segment_97",
+        "delivery_id": "delivery_126",
+        "segment_start_ms": 0,
+        "segment_end_ms": 2067,
+        "playbacks_at_start": 1120,
+        "playbacks_at_end": 839,
+        "cta_clicks": 7,
+        "reported_on": "2026-05-03"
+      },
+      {
+        "segment_report_id": "video-segment_98",
+        "delivery_id": "delivery_126",
+        "segment_start_ms": 2067,
+        "segment_end_ms": 5367,
+        "playbacks_at_start": 839,
+        "playbacks_at_end": 558,
+        "cta_clicks": 15,
+        "reported_on": "2026-05-03"
+      },
+      {
+        "segment_report_id": "video-segment_99",
+        "delivery_id": "delivery_128",
+        "segment_start_ms": 0,
+        "segment_end_ms": 2067,
+        "playbacks_at_start": 875,
+        "playbacks_at_end": 633,
+        "cta_clicks": 3,
+        "reported_on": "2026-05-02"
+      },
+      {
+        "segment_report_id": "video-segment_100",
+        "delivery_id": "delivery_128",
+        "segment_start_ms": 2067,
+        "segment_end_ms": 5367,
+        "playbacks_at_start": 633,
+        "playbacks_at_end": 462,
+        "cta_clicks": 11,
+        "reported_on": "2026-05-02"
+      },
+      {
+        "segment_report_id": "video-segment_101",
+        "delivery_id": "delivery_130",
+        "segment_start_ms": 0,
+        "segment_end_ms": 2067,
+        "playbacks_at_start": 973,
+        "playbacks_at_end": 734,
+        "cta_clicks": 15,
+        "reported_on": "2026-05-02"
+      },
+      {
+        "segment_report_id": "video-segment_102",
+        "delivery_id": "delivery_130",
+        "segment_start_ms": 2067,
+        "segment_end_ms": 5367,
+        "playbacks_at_start": 734,
+        "playbacks_at_end": 519,
+        "cta_clicks": 19,
+        "reported_on": "2026-05-02"
+      },
+      {
+        "segment_report_id": "video-segment_103",
+        "delivery_id": "delivery_132",
+        "segment_start_ms": 0,
+        "segment_end_ms": 2067,
+        "playbacks_at_start": 987,
+        "playbacks_at_end": 709,
+        "cta_clicks": 1,
+        "reported_on": "2026-05-02"
+      },
+      {
+        "segment_report_id": "video-segment_104",
+        "delivery_id": "delivery_132",
+        "segment_start_ms": 2067,
+        "segment_end_ms": 5367,
+        "playbacks_at_start": 709,
+        "playbacks_at_end": 475,
+        "cta_clicks": 5,
+        "reported_on": "2026-05-02"
+      },
+      {
+        "segment_report_id": "video-segment_105",
+        "delivery_id": "delivery_135",
+        "segment_start_ms": 0,
+        "segment_end_ms": 2067,
+        "playbacks_at_start": 989,
+        "playbacks_at_end": 773,
+        "cta_clicks": 14,
+        "reported_on": "2026-05-01"
+      },
+      {
+        "segment_report_id": "video-segment_106",
+        "delivery_id": "delivery_135",
+        "segment_start_ms": 2067,
+        "segment_end_ms": 5367,
+        "playbacks_at_start": 773,
+        "playbacks_at_end": 560,
+        "cta_clicks": 21,
+        "reported_on": "2026-05-01"
+      }
+    ],
+    "ads": [
+      {
+        "ad_id": "ad_36",
+        "campaign_id": "campaign_07",
+        "ad_copy": null,
+        "cta": null,
+        "media_path": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-01.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-02.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-03.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-04.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-05.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-06.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-07.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-08.jpg",
+        "ad_source": "campaign",
+        "brand": "DailyObjects"
+      },
+      {
+        "ad_id": "ad_32",
+        "campaign_id": "campaign_07",
+        "ad_copy": "Use Camera Control often? See how it fits into the Stack Leatherette case, then check compatibility with your iPhone.",
+        "cta": "Shop now",
+        "media_path": "media/dailyobjects/stack-leatherette-camera-control-1737526587462512.mp4",
+        "ad_source": "campaign",
+        "brand": "DailyObjects"
+      },
+      {
+        "ad_id": "ad_35",
+        "campaign_id": "campaign_07",
+        "ad_copy": "Meet Stack Leatherette Phone Case. Rich textures, deeper hues, and more ways to make it yours.",
+        "cta": "Shop now",
+        "media_path": "media/dailyobjects/stack-leatherette-camera-control-1737526587462512.mp4",
+        "ad_source": "campaign",
+        "brand": "DailyObjects"
+      },
+      {
+        "ad_id": "ad_34",
+        "campaign_id": "campaign_07",
+        "ad_copy": "Find the Stack Leatherette case for your phone model and pick the colour that suits you.",
+        "cta": null,
+        "media_path": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-03.jpg",
+        "ad_source": "campaign",
+        "brand": "DailyObjects"
+      },
+      {
+        "ad_id": "ad_33",
+        "campaign_id": "campaign_07",
+        "ad_copy": "Find the Stack Leatherette case for your phone model and pick the colour that suits you.",
+        "cta": null,
+        "media_path": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-01.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-02.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-03.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-04.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-05.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-06.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-07.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-08.jpg",
+        "ad_source": "campaign",
+        "brand": "DailyObjects"
+      },
+      {
+        "ad_id": "ad_153",
+        "campaign_id": "campaign_07",
+        "ad_copy": "Check your iPhone model before choosing a Stack Leatherette color.\nFind the Stack Leatherette case for your phone model and pick the colour that suits you.",
+        "cta": null,
+        "media_path": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-01.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-02.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-03.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-04.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-05.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-06.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-07.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-08.jpg",
+        "ad_source": "campaign",
+        "brand": "DailyObjects"
+      }
+    ],
+    "request": {
+      "case_id": "case_08",
+      "campaign_id": "campaign_07",
+      "question": "Mumbai has one Stack Leatherette buy left before the stock refresh. Select the funded variant, then stress-test its reviewed return rate by counting one additional return in the same cohort. Explain what that would mean for release approval and show where the unused dollars sit today. Count eligible Stack Leatherette orders that were paid for, fulfilled, and kept after the return window.",
+      "as_of": "2026-05-07",
+      "decision_deadline": "2026-05-08",
+      "budget_usd": "131.0",
+      "objective": "cost_per_outcome",
+      "success_event": "retained_eligible_stack_case_order",
+      "outcome_value_usd": "",
+      "incentive_cost_usd": "",
+      "secondary_metric": "compatible_case_return_rate",
+      "secondary_operator": "<=",
+      "secondary_limit_pct": "9"
+    }
+  },
+  "plan": {
+    "allocations": [],
+    "unallocated_budget_usd": 131.0,
+    "decision_metrics": [],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [],
+    "rationale": "Evidence-based allocation with conservative constraint checks."
+  },
+  "verification_issues": [],
+  "elapsed_seconds": 5.906
+}

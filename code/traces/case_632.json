@@ -1,0 +1,813 @@
+{
+  "case_id": "case_632",
+  "request": {
+    "case_id": "case_632",
+    "campaign_id": "campaign_17",
+    "question": "The account team credits a single creative edit for the improvement in attended eligible Kangoo E-Tech test drives. What can we claim and where could we repeat it? Count one attended Kangoo E-Tech test drive in the featured trim per eligible business.",
+    "as_of": "2026-04-25",
+    "decision_deadline": "2026-04-29",
+    "budget_usd": "155",
+    "objective": "cost_per_outcome",
+    "success_event": "attended_eligible_kangoo_e_tech_test_drive",
+    "outcome_value_usd": "",
+    "incentive_cost_usd": "",
+    "secondary_metric": "dealer_no_show_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": "18"
+  },
+  "model": "gemini-2.5-flash",
+  "evidence": {
+    "brief": "",
+    "scopes_and_limits": {
+      "scopes": [
+        {
+          "scope_id": "scope_194",
+          "case_id": "case_632",
+          "country": "GB",
+          "region": "Greater London",
+          "audience": "Small fleet buyers planning a van replacement",
+          "platform": "Instagram",
+          "channel": "instagram_feed",
+          "device": "mobile",
+          "os": "iOS",
+          "language": "en-GB",
+          "age_band": "18+",
+          "eligible": 1,
+          "max_spend_usd": 155.0
+        },
+        {
+          "scope_id": "scope_195",
+          "case_id": "case_632",
+          "country": "GB",
+          "region": "West Midlands",
+          "audience": "Small fleet buyers planning a van replacement",
+          "platform": "Instagram",
+          "channel": "instagram_feed",
+          "device": "mobile",
+          "os": "Android",
+          "language": "en-GB",
+          "age_band": "18+",
+          "eligible": 0,
+          "max_spend_usd": null
+        }
+      ],
+      "ad_limits": []
+    },
+    "deliveries": [
+      {
+        "delivery_id": "delivery_625",
+        "scope_id": "scope_194",
+        "delivery_date": "2025-08-01",
+        "impressions": 32951,
+        "clicks": 1313,
+        "interactions": 1669,
+        "video_starts": null,
+        "spend_usd": 461.32,
+        "ad_id": "ad_75"
+      },
+      {
+        "delivery_id": "delivery_626",
+        "scope_id": "scope_194",
+        "delivery_date": "2025-08-01",
+        "impressions": 32951,
+        "clicks": 1411,
+        "interactions": 1791,
+        "video_starts": null,
+        "spend_usd": 461.32,
+        "ad_id": "ad_168"
+      },
+      {
+        "delivery_id": "delivery_627",
+        "scope_id": "scope_195",
+        "delivery_date": "2025-08-01",
+        "impressions": 27934,
+        "clicks": 1334,
+        "interactions": 1598,
+        "video_starts": null,
+        "spend_usd": 392.16,
+        "ad_id": "ad_76"
+      },
+      {
+        "delivery_id": "delivery_730",
+        "scope_id": "scope_267",
+        "delivery_date": "2026-04-16",
+        "impressions": 47616,
+        "clicks": 1010,
+        "interactions": 1460,
+        "video_starts": null,
+        "spend_usd": 516.1,
+        "ad_id": "ad_77"
+      },
+      {
+        "delivery_id": "delivery_731",
+        "scope_id": "scope_268",
+        "delivery_date": "2026-04-15",
+        "impressions": 34794,
+        "clicks": 830,
+        "interactions": 1145,
+        "video_starts": null,
+        "spend_usd": 441.55,
+        "ad_id": "ad_77"
+      },
+      {
+        "delivery_id": "delivery_732",
+        "scope_id": "scope_269",
+        "delivery_date": "2026-04-13",
+        "impressions": 8709,
+        "clicks": 102,
+        "interactions": 154,
+        "video_starts": null,
+        "spend_usd": 77.0,
+        "ad_id": "ad_78"
+      },
+      {
+        "delivery_id": "delivery_733",
+        "scope_id": "scope_270",
+        "delivery_date": "2026-04-16",
+        "impressions": 38112,
+        "clicks": 1024,
+        "interactions": 1472,
+        "video_starts": null,
+        "spend_usd": 566.08,
+        "ad_id": "ad_78"
+      },
+      {
+        "delivery_id": "delivery_2211",
+        "scope_id": "scope_1260",
+        "delivery_date": "2026-04-15",
+        "impressions": 9000,
+        "clicks": 270,
+        "interactions": 316,
+        "video_starts": null,
+        "spend_usd": 85.0,
+        "ad_id": "ad_78"
+      }
+    ],
+    "outcomes": [
+      {
+        "report_id": "outcome-report_1061",
+        "delivery_id": "delivery_730",
+        "event": "next_step_started",
+        "stage": "funnel",
+        "count": 360,
+        "reported_on": "2026-04-19",
+        "settles_on": null,
+        "measurement_definition": "Tracked starts of the next step in the peer exercise."
+      },
+      {
+        "report_id": "outcome-report_1062",
+        "delivery_id": "delivery_730",
+        "event": "attended_ranger_test_drive",
+        "stage": "outcome",
+        "count": 50,
+        "reported_on": "2026-04-19",
+        "settles_on": null,
+        "measurement_definition": "An eligible buyer attended a booked Ranger test drive."
+      },
+      {
+        "report_id": "outcome-report_1063",
+        "delivery_id": "delivery_731",
+        "event": "next_step_started",
+        "stage": "funnel",
+        "count": 210,
+        "reported_on": "2026-04-18",
+        "settles_on": null,
+        "measurement_definition": "Tracked starts of the next step in the peer exercise."
+      },
+      {
+        "report_id": "outcome-report_1064",
+        "delivery_id": "delivery_731",
+        "event": "attended_ranger_test_drive",
+        "stage": "outcome",
+        "count": 30,
+        "reported_on": "2026-04-18",
+        "settles_on": null,
+        "measurement_definition": "An eligible buyer attended a booked Ranger test drive."
+      },
+      {
+        "report_id": "outcome-report_1065",
+        "delivery_id": "delivery_732",
+        "event": "next_step_started",
+        "stage": "funnel",
+        "count": 59,
+        "reported_on": "2026-04-16",
+        "settles_on": null,
+        "measurement_definition": "Tracked starts of the next step in the peer exercise."
+      },
+      {
+        "report_id": "outcome-report_1066",
+        "delivery_id": "delivery_732",
+        "event": "qualified_e_transit_enquiry",
+        "stage": "outcome",
+        "count": 6,
+        "reported_on": "2026-04-16",
+        "settles_on": null,
+        "measurement_definition": "A company submitted an eligible E-Transit quote enquiry."
+      },
+      {
+        "report_id": "outcome-report_1067",
+        "delivery_id": "delivery_733",
+        "event": "next_step_started",
+        "stage": "funnel",
+        "count": 376,
+        "reported_on": "2026-04-19",
+        "settles_on": null,
+        "measurement_definition": "Tracked starts of the next step in the peer exercise."
+      },
+      {
+        "report_id": "outcome-report_1068",
+        "delivery_id": "delivery_733",
+        "event": "qualified_e_transit_enquiry",
+        "stage": "outcome",
+        "count": 144,
+        "reported_on": "2026-04-19",
+        "settles_on": null,
+        "measurement_definition": "A company submitted an eligible E-Transit quote enquiry."
+      },
+      {
+        "report_id": "outcome-report_1305",
+        "delivery_id": "delivery_625",
+        "event": "test_drive_booked",
+        "stage": "funnel",
+        "count": 379,
+        "reported_on": "2025-08-03",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_1306",
+        "delivery_id": "delivery_625",
+        "event": "attended_eligible_kangoo_e_tech_test_drive",
+        "stage": "outcome",
+        "count": 48,
+        "reported_on": "2025-08-07",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_1307",
+        "delivery_id": "delivery_626",
+        "event": "test_drive_booked",
+        "stage": "funnel",
+        "count": 420,
+        "reported_on": "2025-08-02",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_1308",
+        "delivery_id": "delivery_626",
+        "event": "attended_eligible_kangoo_e_tech_test_drive",
+        "stage": "outcome",
+        "count": 104,
+        "reported_on": "2025-08-07",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_1309",
+        "delivery_id": "delivery_627",
+        "event": "test_drive_booked",
+        "stage": "funnel",
+        "count": 374,
+        "reported_on": "2025-08-02",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_1310",
+        "delivery_id": "delivery_627",
+        "event": "attended_eligible_kangoo_e_tech_test_drive",
+        "stage": "outcome",
+        "count": 124,
+        "reported_on": "2025-08-07",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_4646",
+        "delivery_id": "delivery_2211",
+        "event": "outbound_click",
+        "stage": "funnel",
+        "count": 270,
+        "reported_on": "2026-04-16",
+        "settles_on": null,
+        "measurement_definition": "Paid outbound clicks. Reporting window 2026-04-09 through 2026-04-15."
+      },
+      {
+        "report_id": "outcome-report_4647",
+        "delivery_id": "delivery_2211",
+        "event": "qualified_e_transit_enquiry",
+        "stage": "outcome",
+        "count": 8,
+        "reported_on": "2026-04-18",
+        "settles_on": null,
+        "measurement_definition": "Ford Pro UK campaign outcome. A company submitted an eligible E-Transit quote enquiry."
+      }
+    ],
+    "secondary_reports": [
+      {
+        "report_id": "secondary-report_592",
+        "delivery_id": "delivery_730",
+        "metric": "test_drive_no_show_rate",
+        "numerator": 40,
+        "denominator": 210,
+        "window_days": 3,
+        "reported_on": "2026-04-20",
+        "settles_on": null
+      },
+      {
+        "report_id": "secondary-report_593",
+        "delivery_id": "delivery_731",
+        "metric": "test_drive_no_show_rate",
+        "numerator": 0,
+        "denominator": 105,
+        "window_days": 3,
+        "reported_on": "2026-04-19",
+        "settles_on": null
+      },
+      {
+        "report_id": "secondary-report_594",
+        "delivery_id": "delivery_732",
+        "metric": "invalid_enquiry_rate",
+        "numerator": 4,
+        "denominator": 21,
+        "window_days": 3,
+        "reported_on": "2026-04-17",
+        "settles_on": null
+      },
+      {
+        "report_id": "secondary-report_595",
+        "delivery_id": "delivery_733",
+        "metric": "invalid_enquiry_rate",
+        "numerator": 32,
+        "denominator": 168,
+        "window_days": 3,
+        "reported_on": "2026-04-20",
+        "settles_on": null
+      },
+      {
+        "report_id": "secondary-report_718",
+        "delivery_id": "delivery_625",
+        "metric": "dealer_no_show_rate",
+        "numerator": 63,
+        "denominator": 378,
+        "window_days": 3,
+        "reported_on": "2025-08-11",
+        "settles_on": null
+      },
+      {
+        "report_id": "secondary-report_719",
+        "delivery_id": "delivery_626",
+        "metric": "dealer_no_show_rate",
+        "numerator": 72,
+        "denominator": 420,
+        "window_days": 3,
+        "reported_on": "2025-08-11",
+        "settles_on": null
+      },
+      {
+        "report_id": "secondary-report_720",
+        "delivery_id": "delivery_627",
+        "metric": "dealer_no_show_rate",
+        "numerator": 55,
+        "denominator": 320,
+        "window_days": 3,
+        "reported_on": "2025-08-11",
+        "settles_on": null
+      }
+    ],
+    "ab_tests": [
+      {
+        "comparison_id": "ab-test_632",
+        "arm_id": "arm_01",
+        "delivery_id": "delivery_625",
+        "assignment_method": "Arm A drew its control group at random from “Small fleet buyers planning a van replacement”. Renault ran this ad in Greater London on 2025-08-01.",
+        "changed_element": "This is the Renault control in Greater London. The caption opens with “Could the Kangoo E-Tech electric work for your next route? Get a closer look at the van before you book…” The button reads “Learn More”. Arm B contains the change. Added an opening line to the existing ad copy.",
+        "held_fixed": "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, CTA label, and total arm spend. The Renault control ran on Instagram feed in Greater London on 2025-08-01.",
+        "reported_on": "2025-08-10"
+      },
+      {
+        "comparison_id": "ab-test_632",
+        "arm_id": "arm_02",
+        "delivery_id": "delivery_626",
+        "assignment_method": "Arm B received a randomized share of “Small fleet buyers planning a van replacement”. Renault ran this ad in Greater London on 2025-08-01.",
+        "changed_element": "This is the Renault treatment in Greater London. The caption opens with “Ask a participating dealer to book a Kangoo E-Tech electric test drive.” The button reads “Learn More”. Added an opening line to the existing ad copy.",
+        "held_fixed": "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, CTA label, and total arm spend. The Renault treatment ran on Instagram feed in Greater London on 2025-08-01.",
+        "reported_on": "2025-08-10"
+      }
+    ],
+    "video_segments": [],
+    "ads": [
+      {
+        "ad_id": "ad_79",
+        "campaign_id": "campaign_17",
+        "ad_copy": "discover Renault Kangoo Kangoo",
+        "cta": "Learn More",
+        "media_path": "media/renault/discover-kangoo-28046608111677272.jpg",
+        "ad_source": "campaign",
+        "brand": "Renault"
+      },
+      {
+        "ad_id": "ad_75",
+        "campaign_id": "campaign_17",
+        "ad_copy": "Could the Kangoo E-Tech electric work for your next route? Get a closer look at the van before you book a test drive.",
+        "cta": "Learn More",
+        "media_path": "media/renault/discover-kangoo-28046608111677272.jpg",
+        "ad_source": "campaign",
+        "brand": "Renault"
+      },
+      {
+        "ad_id": "ad_77",
+        "campaign_id": "campaign_17",
+        "ad_copy": "Take the road less paved. Experience a 72-hour test drive in the Ranger Plug-In Hybrid.",
+        "cta": "Book Now",
+        "media_path": "media/ford-pro-uk/ranger-72-hour-test-drive-1346224535237521.jpg",
+        "ad_source": "peer",
+        "brand": "Ford Pro UK"
+      },
+      {
+        "ad_id": "ad_78",
+        "campaign_id": "campaign_17",
+        "ad_copy": "The E-Transit Custom is the ultimate electrified workhorse. Eligible for the £5,000 Gov Plug-in Van Grant. Find out more today",
+        "cta": "Learn More",
+        "media_path": "media/ford-pro-uk/e-transit-custom-grant-1446723580690528.jpg",
+        "ad_source": "peer",
+        "brand": "Ford Pro UK"
+      },
+      {
+        "ad_id": "ad_76",
+        "campaign_id": "campaign_17",
+        "ad_copy": "Run a small fleet? Book a Kangoo E-Tech electric test drive with a participating Renault dealer and see how it fits your workday.",
+        "cta": "Book Now",
+        "media_path": "media/renault/kangoo-electric-test-drive-958576530566999.jpg",
+        "ad_source": "campaign",
+        "brand": "Renault"
+      },
+      {
+        "ad_id": "ad_80",
+        "campaign_id": "campaign_17",
+        "ad_copy": "book a test drive at a retailer near you Renault Kangoo E-Tech electric",
+        "cta": "Book Now",
+        "media_path": "media/renault/kangoo-electric-test-drive-958576530566999.jpg",
+        "ad_source": "campaign",
+        "brand": "Renault"
+      },
+      {
+        "ad_id": "ad_168",
+        "campaign_id": "campaign_17",
+        "ad_copy": "Ask a participating dealer to book a Kangoo E-Tech electric test drive.\nCould the Kangoo E-Tech electric work for your next route? Get a closer look at the van before you book a test drive.",
+        "cta": "Learn More",
+        "media_path": "media/renault/discover-kangoo-28046608111677272.jpg",
+        "ad_source": "campaign",
+        "brand": "Renault"
+      },
+      {
+        "ad_id": "ad_169",
+        "campaign_id": "campaign_17",
+        "ad_copy": "Ask a participating dealer to book a Kangoo E-Tech electric test drive.\nCould the Kangoo E-Tech electric work for your next route? Get a closer look at the van before you book a test drive.",
+        "cta": "See Details",
+        "media_path": "media/renault/discover-kangoo-28046608111677272.jpg",
+        "ad_source": "campaign",
+        "brand": "Renault"
+      }
+    ],
+    "creative_analysis": {
+      "media/renault/discover-kangoo-28046608111677272.jpg": {
+        "status": "analyzed",
+        "model": "gemini-2.5-flash",
+        "analysis": {
+          "scenes_objects": [
+            "A studio shot featuring a white Renault Kangoo Van against a neutral gradient background.",
+            "The Renault logo is prominently displayed in the bottom right corner."
+          ],
+          "opening_or_timestamp_moments": {
+            "0s": "Initial view of the Renault Kangoo Van with branding text at the top left."
+          },
+          "on_screen_text_copy": [
+            "RENAULT KANGOO VAN"
+          ],
+          "offer": null,
+          "cta": null,
+          "audience_cues": [
+            "Clean, minimalist aesthetic appealing to commercial vehicle buyers or business owners."
+          ],
+          "possible_testable_edit": [
+            "Add a call-to-action button such as 'Book a Test Drive' or 'Discover More'."
+          ]
+        }
+      },
+      "media/ford-pro-uk/ranger-72-hour-test-drive-1346224535237521.jpg": {
+        "status": "analyzed",
+        "model": "gemini-2.5-flash",
+        "analysis": {
+          "scenes_objects": [
+            "Orange Ford Ranger Plug-In Hybrid parked on a wet, rocky landscape with mountains in the background",
+            "Two award badges displayed on the upper left side of the image",
+            "Black section at the bottom containing text and branding"
+          ],
+          "opening_or_timestamp": "0:00 (Static image / first frame)",
+          "onscreen_text": [
+            "WHAT CAR? VAN OF THE YEAR AWARDS 2026: BEST PICK-UP TRUCK",
+            "2026 FORD RANGER PHEV",
+            "DO MORE. BOOK A 72HR TEST DRIVE.",
+            "FORD RANGER PLUG-IN HYBRID",
+            "Colour coded door handles not UK specification",
+            "READY SET Ford"
+          ],
+          "offer": "72hr test drive",
+          "cta": "Book a 72hr test drive",
+          "audience_cues": [
+            "Truck buyers looking for plug-in hybrid options",
+            "Commercial vehicle or van buyers seeking award-winning models"
+          ],
+          "testable_edit": "Test featuring a different background environment or landscape (e.g., urban setting vs. rugged mountains) to see which resonates better with the target audience."
+        }
+      },
+      "media/ford-pro-uk/e-transit-custom-grant-1446723580690528.jpg": {
+        "status": "analyzed",
+        "model": "gemini-2.5-flash",
+        "analysis": {
+          "scenes_objects": [
+            "Two women unloading boxes from the back of an illuminated white electric van parked on a city street at dusk or dawn."
+          ],
+          "timestamp_moments": [],
+          "on_screen_text": [
+            "CLOCK IN, FULLY CHARGED",
+            "Discover more today",
+            "ALL-ELECTRIC FORD E-TRANSIT CUSTOM",
+            "READY SET Ford"
+          ],
+          "offer": null,
+          "cta": "Discover more today",
+          "audience_cues": [
+            "Small business owners",
+            "Commercial van drivers",
+            "Delivery workers"
+          ],
+          "testable_edit": [
+            "Test replacing the static hero image with a short video clip showing the van plugging into a charger or driving through city streets."
+          ]
+        }
+      },
+      "media/renault/kangoo-electric-test-drive-958576530566999.jpg": {
+        "status": "analyzed",
+        "model": "gemini-2.5-flash",
+        "analysis": {
+          "scenes_objects": [
+            "A white Renault Kangoo E-Tech Electric van parked outdoors on an asphalt surface between a green wall and a blue brick building under a clear blue sky."
+          ],
+          "opening_timestamp": "0:00",
+          "on_screen_text": "RENAULT KANGOO E-TECH ELECTRIC",
+          "offer": null,
+          "cta": null,
+          "audience_cues": [
+            "Clean, urban exterior setting appealing to commercial vehicle buyers."
+          ],
+          "testable_edit": [
+            "Add a clear call-to-action button or website link at the bottom of the frame."
+          ]
+        }
+      }
+    },
+    "peer_scopes": [
+      {
+        "scope_id": "scope_267",
+        "case_id": null,
+        "country": "GB",
+        "region": "Greater London",
+        "audience": "eligible owner-operators and small fleets",
+        "platform": "Facebook",
+        "channel": "facebook_feed",
+        "device": "mobile",
+        "os": "iOS",
+        "language": "en",
+        "age_band": "18+",
+        "eligible": null,
+        "max_spend_usd": null
+      },
+      {
+        "scope_id": "scope_268",
+        "case_id": null,
+        "country": "GB",
+        "region": "West Midlands",
+        "audience": "eligible owner-operators and small fleets",
+        "platform": "Instagram",
+        "channel": "instagram_feed",
+        "device": "mobile",
+        "os": "Android",
+        "language": "en",
+        "age_band": "18+",
+        "eligible": null,
+        "max_spend_usd": null
+      },
+      {
+        "scope_id": "scope_269",
+        "case_id": null,
+        "country": "GB",
+        "region": "Greater London",
+        "audience": "eligible owner-operators and small fleets",
+        "platform": "Facebook",
+        "channel": "facebook_feed",
+        "device": "mobile",
+        "os": "iOS",
+        "language": "en",
+        "age_band": "18+",
+        "eligible": null,
+        "max_spend_usd": null
+      },
+      {
+        "scope_id": "scope_270",
+        "case_id": null,
+        "country": "GB",
+        "region": "West Midlands",
+        "audience": "eligible owner-operators and small fleets",
+        "platform": "Instagram",
+        "channel": "instagram_feed",
+        "device": "mobile",
+        "os": "Android",
+        "language": "en",
+        "age_band": "18+",
+        "eligible": null,
+        "max_spend_usd": null
+      },
+      {
+        "scope_id": "scope_1260",
+        "case_id": null,
+        "country": "GB",
+        "region": "Greater London",
+        "audience": "Owner-operators looking up a participating Renault dealer",
+        "platform": "Facebook",
+        "channel": "facebook_feed",
+        "device": "mobile",
+        "os": "iOS",
+        "language": "en-GB",
+        "age_band": "18+",
+        "eligible": null,
+        "max_spend_usd": null
+      }
+    ],
+    "request": {
+      "case_id": "case_632",
+      "campaign_id": "campaign_17",
+      "question": "The account team credits a single creative edit for the improvement in attended eligible Kangoo E-Tech test drives. What can we claim and where could we repeat it? Count one attended Kangoo E-Tech test drive in the featured trim per eligible business.",
+      "as_of": "2026-04-25",
+      "decision_deadline": "2026-04-29",
+      "budget_usd": "155",
+      "objective": "cost_per_outcome",
+      "success_event": "attended_eligible_kangoo_e_tech_test_drive",
+      "outcome_value_usd": "",
+      "incentive_cost_usd": "",
+      "secondary_metric": "dealer_no_show_rate",
+      "secondary_operator": "<=",
+      "secondary_limit_pct": "18"
+    },
+    "candidate_summary": [
+      {
+        "ad_variant_id": "ad_168",
+        "scope_id": "scope_194",
+        "region": "Greater London",
+        "audience": "Small fleet buyers planning a van replacement",
+        "eligible": true,
+        "scope_cap_usd": 155.0,
+        "ad_cap_usd": 155.0,
+        "delivery_ids": [
+          "delivery_626"
+        ],
+        "spend_usd": 461.32,
+        "qualifying_outcomes": 104,
+        "primary_metric": "cost_per_outcome",
+        "primary_value": 4.4358,
+        "attributed_value_usd": null,
+        "net_value_after_incentives_usd": null,
+        "roas": null,
+        "primary_status": "confirmed",
+        "secondary_metric": "dealer_no_show_rate",
+        "secondary_numerator": 72,
+        "secondary_denominator": 420,
+        "secondary_value_pct": 17.1429,
+        "secondary_status": "confirmed",
+        "secondary_operator": "<=",
+        "secondary_limit_pct": 18.0,
+        "meets_secondary_limit": true,
+        "fundable": true,
+        "exclusion_reasons": [],
+        "source_ids": [
+          "outcome-report_1308",
+          "secondary-report_719",
+          "delivery_626"
+        ],
+        "creative": {
+          "copy": "Ask a participating dealer to book a Kangoo E-Tech electric test drive.\nCould the Kangoo E-Tech electric work for your next route? Get a closer look at the van before you book a test drive.",
+          "cta": "Learn More",
+          "media_path": "media/renault/discover-kangoo-28046608111677272.jpg"
+        },
+        "rank_in_scope": 1,
+        "recommended_for_scope": true,
+        "recommended_allocation_usd": 155.0
+      },
+      {
+        "ad_variant_id": "ad_75",
+        "scope_id": "scope_194",
+        "region": "Greater London",
+        "audience": "Small fleet buyers planning a van replacement",
+        "eligible": true,
+        "scope_cap_usd": 155.0,
+        "ad_cap_usd": 155.0,
+        "delivery_ids": [
+          "delivery_625"
+        ],
+        "spend_usd": 461.32,
+        "qualifying_outcomes": 48,
+        "primary_metric": "cost_per_outcome",
+        "primary_value": 9.6108,
+        "attributed_value_usd": null,
+        "net_value_after_incentives_usd": null,
+        "roas": null,
+        "primary_status": "confirmed",
+        "secondary_metric": "dealer_no_show_rate",
+        "secondary_numerator": 63,
+        "secondary_denominator": 378,
+        "secondary_value_pct": 16.6667,
+        "secondary_status": "confirmed",
+        "secondary_operator": "<=",
+        "secondary_limit_pct": 18.0,
+        "meets_secondary_limit": true,
+        "fundable": true,
+        "exclusion_reasons": [],
+        "source_ids": [
+          "outcome-report_1306",
+          "secondary-report_718",
+          "delivery_625"
+        ],
+        "creative": {
+          "copy": "Could the Kangoo E-Tech electric work for your next route? Get a closer look at the van before you book a test drive.",
+          "cta": "Learn More",
+          "media_path": "media/renault/discover-kangoo-28046608111677272.jpg"
+        },
+        "rank_in_scope": 2,
+        "recommended_for_scope": false
+      },
+      {
+        "ad_variant_id": "ad_76",
+        "scope_id": "scope_195",
+        "region": "West Midlands",
+        "audience": "Small fleet buyers planning a van replacement",
+        "eligible": false,
+        "scope_cap_usd": null,
+        "ad_cap_usd": 0.0,
+        "delivery_ids": [
+          "delivery_627"
+        ],
+        "spend_usd": 392.16,
+        "qualifying_outcomes": 124,
+        "primary_metric": "cost_per_outcome",
+        "primary_value": 3.1626,
+        "attributed_value_usd": null,
+        "net_value_after_incentives_usd": null,
+        "roas": null,
+        "primary_status": "confirmed",
+        "secondary_metric": "dealer_no_show_rate",
+        "secondary_numerator": 55,
+        "secondary_denominator": 320,
+        "secondary_value_pct": 17.1875,
+        "secondary_status": "confirmed",
+        "secondary_operator": "<=",
+        "secondary_limit_pct": 18.0,
+        "meets_secondary_limit": true,
+        "fundable": false,
+        "exclusion_reasons": [
+          "scope_ineligible",
+          "no_spend_capacity"
+        ],
+        "source_ids": [
+          "outcome-report_1310",
+          "secondary-report_720",
+          "delivery_627"
+        ],
+        "creative": {
+          "copy": "Run a small fleet? Book a Kangoo E-Tech electric test drive with a participating Renault dealer and see how it fits your workday.",
+          "cta": "Book Now",
+          "media_path": "media/renault/kangoo-electric-test-drive-958576530566999.jpg"
+        }
+      }
+    ]
+  },
+  "plan": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_168",
+        "scope_id": "scope_194",
+        "allocation_usd": 155.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [],
+    "rationale": "Evidence-based allocation with conservative constraint checks."
+  },
+  "verification_issues": [],
+  "elapsed_seconds": 3.967
+}

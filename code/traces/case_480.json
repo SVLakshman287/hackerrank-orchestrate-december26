@@ -1,0 +1,368 @@
+{
+  "case_id": "case_480",
+  "request": {
+    "case_id": "case_480",
+    "campaign_id": "campaign_13",
+    "question": "Which additional spend can we actually use for first verified two-channel cross-posts before the next operating cutoff? A workspace counts once its first announcement is confirmed live on both assigned channels.",
+    "as_of": "2026-04-08",
+    "decision_deadline": "2026-04-11",
+    "budget_usd": "135",
+    "objective": "cost_per_outcome",
+    "success_event": "first_confirmed_two_channel_cross_post",
+    "outcome_value_usd": "",
+    "incentive_cost_usd": "",
+    "secondary_metric": "two_channel_publication_failure_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": "12"
+  },
+  "model": "gemini-2.5-flash",
+  "evidence": {
+    "brief": "",
+    "scopes_and_limits": {
+      "scopes": [
+        {
+          "scope_id": "scope_955",
+          "case_id": "case_480",
+          "country": "US",
+          "region": "US Eastern",
+          "audience": "Workspace admins preparing to publish the same update in two channels",
+          "platform": "Fanout",
+          "channel": "composer_setup_prompt",
+          "device": "desktop",
+          "os": "web",
+          "language": "en-US",
+          "age_band": "18+",
+          "eligible": 1,
+          "max_spend_usd": 135.0
+        },
+        {
+          "scope_id": "scope_956",
+          "case_id": "case_480",
+          "country": "US",
+          "region": "US Pacific",
+          "audience": "Workspace admins preparing to publish the same update in two channels",
+          "platform": "Fanout",
+          "channel": "composer_setup_prompt",
+          "device": "desktop",
+          "os": "web",
+          "language": "en-US",
+          "age_band": "18+",
+          "eligible": 1,
+          "max_spend_usd": 135.0
+        }
+      ],
+      "ad_limits": [
+        {
+          "limit_id": "ad-limit_378",
+          "scope_id": "scope_955",
+          "ad_id": "ad_58",
+          "max_spend_usd": 135.0,
+          "remaining_capacity": null,
+          "effective_on": "2026-04-02",
+          "reported_on": "2026-04-02",
+          "reason": "Provisional allocation before review of workspaces that can connect both assigned test channels."
+        },
+        {
+          "limit_id": "ad-limit_379",
+          "scope_id": "scope_955",
+          "ad_id": "ad_58",
+          "max_spend_usd": 135.0,
+          "remaining_capacity": null,
+          "effective_on": "2026-04-07",
+          "reported_on": "2026-04-07",
+          "reason": "Updated operations approval for workspaces that can connect both assigned test channels. Availability is local and cannot be transferred."
+        },
+        {
+          "limit_id": "ad-limit_381",
+          "scope_id": "scope_956",
+          "ad_id": "ad_61",
+          "max_spend_usd": 67.0,
+          "remaining_capacity": null,
+          "effective_on": "2026-04-07",
+          "reported_on": "2026-04-07",
+          "reason": "Approved local backup capacity."
+        }
+      ]
+    },
+    "deliveries": [
+      {
+        "delivery_id": "delivery_1773",
+        "scope_id": "scope_955",
+        "delivery_date": "2025-07-31",
+        "impressions": 32536,
+        "clicks": 1113,
+        "interactions": 1357,
+        "video_starts": null,
+        "spend_usd": 392.72,
+        "ad_id": "ad_58"
+      },
+      {
+        "delivery_id": "delivery_1774",
+        "scope_id": "scope_956",
+        "delivery_date": "2025-07-31",
+        "impressions": 38986,
+        "clicks": 1030,
+        "interactions": 1320,
+        "video_starts": null,
+        "spend_usd": 392.72,
+        "ad_id": "ad_61"
+      }
+    ],
+    "outcomes": [
+      {
+        "report_id": "outcome-report_3725",
+        "delivery_id": "delivery_1773",
+        "event": "announcement_scheduled",
+        "stage": "funnel",
+        "count": 320,
+        "reported_on": "2025-08-03",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_3726",
+        "delivery_id": "delivery_1773",
+        "event": "first_confirmed_two_channel_cross_post",
+        "stage": "outcome",
+        "count": 76,
+        "reported_on": "2025-08-03",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_3727",
+        "delivery_id": "delivery_1774",
+        "event": "announcement_scheduled",
+        "stage": "funnel",
+        "count": 304,
+        "reported_on": "2025-08-01",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_3728",
+        "delivery_id": "delivery_1774",
+        "event": "first_confirmed_two_channel_cross_post",
+        "stage": "outcome",
+        "count": 52,
+        "reported_on": "2025-08-03",
+        "settles_on": null,
+        "measurement_definition": null
+      }
+    ],
+    "secondary_reports": [
+      {
+        "report_id": "secondary-report_1842",
+        "delivery_id": "delivery_1773",
+        "metric": "two_channel_publication_failure_rate",
+        "numerator": 28,
+        "denominator": 320,
+        "window_days": 3,
+        "reported_on": "2025-08-05",
+        "settles_on": null
+      },
+      {
+        "report_id": "secondary-report_1843",
+        "delivery_id": "delivery_1774",
+        "metric": "two_channel_publication_failure_rate",
+        "numerator": 28,
+        "denominator": 304,
+        "window_days": 3,
+        "reported_on": "2025-08-06",
+        "settles_on": null
+      }
+    ],
+    "ab_tests": [],
+    "video_segments": [],
+    "ads": [
+      {
+        "ad_id": "ad_59",
+        "campaign_id": "campaign_13",
+        "ad_copy": "Schedule a test post\nOpen on the calendar\nScheduling checklist",
+        "cta": "Schedule a test post",
+        "media_path": "",
+        "ad_source": "campaign",
+        "brand": "Fanout"
+      },
+      {
+        "ad_id": "ad_62",
+        "campaign_id": "campaign_13",
+        "ad_copy": "Schedule your launch announcement once. Then check that it has gone live on both of your assigned channels.",
+        "cta": "Schedule a test post",
+        "media_path": "",
+        "ad_source": "campaign",
+        "brand": "Fanout"
+      },
+      {
+        "ad_id": "ad_58",
+        "campaign_id": "campaign_13",
+        "ad_copy": "Schedule a test post\nOpen on the calendar",
+        "cta": "Schedule a test post",
+        "media_path": "",
+        "ad_source": "campaign",
+        "brand": "Fanout"
+      },
+      {
+        "ad_id": "ad_61",
+        "campaign_id": "campaign_13",
+        "ad_copy": "Schedule a test post\nOpen on the scheduled post preview\nScheduling checklist",
+        "cta": "Schedule a test post",
+        "media_path": "",
+        "ad_source": "campaign",
+        "brand": "Fanout"
+      },
+      {
+        "ad_id": "ad_60",
+        "campaign_id": "campaign_13",
+        "ad_copy": "Schedule a test post\nOpen on the scheduled post preview",
+        "cta": "Schedule a test post",
+        "media_path": "",
+        "ad_source": "campaign",
+        "brand": "Fanout"
+      },
+      {
+        "ad_id": "ad_163",
+        "campaign_id": "campaign_13",
+        "ad_copy": "Open the preview and check both publishing destinations.\nSchedule a test post\nOpen on the calendar",
+        "cta": "Learn More",
+        "media_path": "",
+        "ad_source": "campaign",
+        "brand": "Fanout"
+      },
+      {
+        "ad_id": "ad_162",
+        "campaign_id": "campaign_13",
+        "ad_copy": "Open the preview and check both publishing destinations.\nSchedule a test post\nOpen on the calendar",
+        "cta": "Schedule a test post",
+        "media_path": "",
+        "ad_source": "campaign",
+        "brand": "Fanout"
+      }
+    ],
+    "creative_analysis": {},
+    "peer_scopes": [],
+    "request": {
+      "case_id": "case_480",
+      "campaign_id": "campaign_13",
+      "question": "Which additional spend can we actually use for first verified two-channel cross-posts before the next operating cutoff? A workspace counts once its first announcement is confirmed live on both assigned channels.",
+      "as_of": "2026-04-08",
+      "decision_deadline": "2026-04-11",
+      "budget_usd": "135",
+      "objective": "cost_per_outcome",
+      "success_event": "first_confirmed_two_channel_cross_post",
+      "outcome_value_usd": "",
+      "incentive_cost_usd": "",
+      "secondary_metric": "two_channel_publication_failure_rate",
+      "secondary_operator": "<=",
+      "secondary_limit_pct": "12"
+    },
+    "candidate_summary": [
+      {
+        "ad_variant_id": "ad_58",
+        "scope_id": "scope_955",
+        "region": "US Eastern",
+        "audience": "Workspace admins preparing to publish the same update in two channels",
+        "eligible": true,
+        "scope_cap_usd": 135.0,
+        "ad_cap_usd": 135.0,
+        "delivery_ids": [
+          "delivery_1773"
+        ],
+        "spend_usd": 392.72,
+        "qualifying_outcomes": 76,
+        "primary_metric": "cost_per_outcome",
+        "primary_value": 5.1674,
+        "attributed_value_usd": null,
+        "net_value_after_incentives_usd": null,
+        "roas": null,
+        "primary_status": "confirmed",
+        "secondary_metric": "two_channel_publication_failure_rate",
+        "secondary_numerator": 28,
+        "secondary_denominator": 320,
+        "secondary_value_pct": 8.75,
+        "secondary_status": "confirmed",
+        "secondary_operator": "<=",
+        "secondary_limit_pct": 12.0,
+        "meets_secondary_limit": true,
+        "fundable": true,
+        "exclusion_reasons": [],
+        "source_ids": [
+          "outcome-report_3726",
+          "secondary-report_1842",
+          "delivery_1773",
+          "ad-limit_378",
+          "ad-limit_379"
+        ],
+        "creative": {
+          "copy": "Schedule a test post\nOpen on the calendar",
+          "cta": "Schedule a test post",
+          "media_path": ""
+        },
+        "rank_in_scope": 1,
+        "recommended_for_scope": true,
+        "recommended_allocation_usd": 135.0
+      },
+      {
+        "ad_variant_id": "ad_61",
+        "scope_id": "scope_956",
+        "region": "US Pacific",
+        "audience": "Workspace admins preparing to publish the same update in two channels",
+        "eligible": true,
+        "scope_cap_usd": 135.0,
+        "ad_cap_usd": 67.0,
+        "delivery_ids": [
+          "delivery_1774"
+        ],
+        "spend_usd": 392.72,
+        "qualifying_outcomes": 52,
+        "primary_metric": "cost_per_outcome",
+        "primary_value": 7.5523,
+        "attributed_value_usd": null,
+        "net_value_after_incentives_usd": null,
+        "roas": null,
+        "primary_status": "confirmed",
+        "secondary_metric": "two_channel_publication_failure_rate",
+        "secondary_numerator": 28,
+        "secondary_denominator": 304,
+        "secondary_value_pct": 9.2105,
+        "secondary_status": "confirmed",
+        "secondary_operator": "<=",
+        "secondary_limit_pct": 12.0,
+        "meets_secondary_limit": true,
+        "fundable": true,
+        "exclusion_reasons": [],
+        "source_ids": [
+          "outcome-report_3728",
+          "secondary-report_1843",
+          "delivery_1774",
+          "ad-limit_381"
+        ],
+        "creative": {
+          "copy": "Schedule a test post\nOpen on the scheduled post preview\nScheduling checklist",
+          "cta": "Schedule a test post",
+          "media_path": ""
+        },
+        "rank_in_scope": 1,
+        "recommended_for_scope": true,
+        "recommended_allocation_usd": 0
+      }
+    ]
+  },
+  "plan": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_58",
+        "scope_id": "scope_955",
+        "allocation_usd": 135.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [],
+    "rationale": "Ad ad_58 in scope_955 is fundable (fundable=true) with a confirmed cost_per_outcome of 5.1674 and a secondary publication failure rate of 8.75% (meeting the <12% limit), backed by source_ids outcome-report_3726, secondary-report_1842, delivery_1773, ad-limit_378, and ad-limit_379. It is ranked #1 in its scope and receives its recommended allocation of 135.0 USD, exhausting the total budget of 135.0 USD. Ad ad_61 in scope_956, while also fundable, receives 0.0 USD due to the total budget limit having been reached by the higher-ranked scope."
+  },
+  "verification_issues": [],
+  "elapsed_seconds": 5.013
+}

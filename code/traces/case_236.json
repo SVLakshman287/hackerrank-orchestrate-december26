@@ -1,0 +1,817 @@
+{
+  "case_id": "case_236",
+  "request": {
+    "case_id": "case_236",
+    "campaign_id": "campaign_03",
+    "question": "Seattle has one pickup slot left. Which existing version can we book under the latest placement approval? Use the clip itself and the video segment report to recommend what to bring into the opening of a later test. Count only first paid app orders from attributed installs once a participating store fulfills them.",
+    "as_of": "2026-06-04",
+    "decision_deadline": "2026-06-06",
+    "budget_usd": "130",
+    "objective": "cost_per_outcome",
+    "success_event": "first_fulfilled_attributed_app_order",
+    "outcome_value_usd": "",
+    "incentive_cost_usd": "",
+    "secondary_metric": "seven_day_uninstall_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": "10"
+  },
+  "model": "gemini-2.5-flash",
+  "evidence": {
+    "brief": "",
+    "scopes_and_limits": {
+      "scopes": [
+        {
+          "scope_id": "scope_1179",
+          "case_id": "case_236",
+          "country": "US",
+          "region": "Seattle",
+          "audience": "iPhone users looking for coffee they can order ahead",
+          "platform": "Facebook",
+          "channel": "facebook_feed",
+          "device": "mobile",
+          "os": "iOS",
+          "language": "en-US",
+          "age_band": "25-34",
+          "eligible": 1,
+          "max_spend_usd": 130.0
+        },
+        {
+          "scope_id": "scope_1180",
+          "case_id": "case_236",
+          "country": "US",
+          "region": "Boston",
+          "audience": "iPhone users looking for coffee they can order ahead",
+          "platform": "Facebook",
+          "channel": "facebook_feed",
+          "device": "mobile",
+          "os": "iOS",
+          "language": "en-US",
+          "age_band": "25-34",
+          "eligible": 0,
+          "max_spend_usd": null
+        }
+      ],
+      "ad_limits": [
+        {
+          "limit_id": "ad-limit_625",
+          "scope_id": "scope_1179",
+          "ad_id": "ad_13",
+          "max_spend_usd": 130.0,
+          "remaining_capacity": null,
+          "effective_on": "2026-05-31",
+          "reported_on": "2026-05-31",
+          "reason": "The shared caption is enough during temporary text placement. Motion inventory is paused until the next review."
+        },
+        {
+          "limit_id": "ad-limit_626",
+          "scope_id": "scope_1179",
+          "ad_id": "ad_13",
+          "max_spend_usd": 105.0,
+          "remaining_capacity": null,
+          "effective_on": "2026-06-03",
+          "reported_on": "2026-06-03",
+          "reason": "Seattle mobile video clearance. Keep the app order-ahead message and show a working pickup-time choice in the video itself. The caption and destination must stay unchanged."
+        },
+        {
+          "limit_id": "ad-limit_628",
+          "scope_id": "scope_1179",
+          "ad_id": "ad_12",
+          "max_spend_usd": 130.0,
+          "remaining_capacity": null,
+          "effective_on": "2026-05-31",
+          "reported_on": "2026-05-31",
+          "reason": "The shared caption is enough during temporary text placement. Motion inventory is paused until the next review."
+        },
+        {
+          "limit_id": "ad-limit_629",
+          "scope_id": "scope_1179",
+          "ad_id": "ad_12",
+          "max_spend_usd": 130.0,
+          "remaining_capacity": null,
+          "effective_on": "2026-06-03",
+          "reported_on": "2026-06-03",
+          "reason": "Cross-check this unit against the same placement sign-off. Seattle mobile video clearance. Keep the app order-ahead message and show a working pickup-time choice in the video itself. The caption and destination must stay unchanged."
+        }
+      ]
+    },
+    "deliveries": [
+      {
+        "delivery_id": "delivery_2097",
+        "scope_id": "scope_1179",
+        "delivery_date": "2026-04-21",
+        "impressions": 54207,
+        "clicks": 1683,
+        "interactions": 2106,
+        "video_starts": 12736,
+        "spend_usd": 666.32,
+        "ad_id": "ad_13"
+      },
+      {
+        "delivery_id": "delivery_2098",
+        "scope_id": "scope_1179",
+        "delivery_date": "2026-04-21",
+        "impressions": 38848,
+        "clicks": 1136,
+        "interactions": 1583,
+        "video_starts": null,
+        "spend_usd": 666.32,
+        "ad_id": "ad_12"
+      },
+      {
+        "delivery_id": "delivery_2099",
+        "scope_id": "scope_1180",
+        "delivery_date": "2026-04-07",
+        "impressions": 50387,
+        "clicks": 1987,
+        "interactions": 2682,
+        "video_starts": 9296,
+        "spend_usd": 753.52,
+        "ad_id": "ad_146"
+      },
+      {
+        "delivery_id": "delivery_724",
+        "scope_id": "scope_261",
+        "delivery_date": "2026-05-26",
+        "impressions": 73965,
+        "clicks": 2054,
+        "interactions": 2925,
+        "video_starts": null,
+        "spend_usd": 840.19,
+        "ad_id": "ad_17"
+      },
+      {
+        "delivery_id": "delivery_725",
+        "scope_id": "scope_262",
+        "delivery_date": "2026-05-25",
+        "impressions": 72900,
+        "clicks": 1428,
+        "interactions": 1944,
+        "video_starts": null,
+        "spend_usd": 1058.64,
+        "ad_id": "ad_17"
+      },
+      {
+        "delivery_id": "delivery_2218",
+        "scope_id": "scope_1265",
+        "delivery_date": "2026-05-26",
+        "impressions": 37016,
+        "clicks": 808,
+        "interactions": 1296,
+        "video_starts": null,
+        "spend_usd": 555.2,
+        "ad_id": "ad_17"
+      },
+      {
+        "delivery_id": "delivery_2348",
+        "scope_id": "scope_1360",
+        "delivery_date": "2026-05-26",
+        "impressions": 32242,
+        "clicks": 1134,
+        "interactions": 1554,
+        "video_starts": null,
+        "spend_usd": 486.43,
+        "ad_id": "ad_17"
+      }
+    ],
+    "outcomes": [
+      {
+        "report_id": "outcome-report_1049",
+        "delivery_id": "delivery_724",
+        "event": "next_step_started",
+        "stage": "funnel",
+        "count": 572,
+        "reported_on": "2026-05-29",
+        "settles_on": null,
+        "measurement_definition": "Tracked starts of the next step in the peer exercise."
+      },
+      {
+        "report_id": "outcome-report_1050",
+        "delivery_id": "delivery_724",
+        "event": "first_fulfilled_attributed_app_order",
+        "stage": "outcome",
+        "count": 156,
+        "reported_on": "2026-05-29",
+        "settles_on": null,
+        "measurement_definition": "A first fulfilled order within 48 hours of the attributed new app install."
+      },
+      {
+        "report_id": "outcome-report_1051",
+        "delivery_id": "delivery_725",
+        "event": "next_step_started",
+        "stage": "funnel",
+        "count": 564,
+        "reported_on": "2026-05-28",
+        "settles_on": null,
+        "measurement_definition": "Tracked starts of the next step in the peer exercise."
+      },
+      {
+        "report_id": "outcome-report_1052",
+        "delivery_id": "delivery_725",
+        "event": "first_fulfilled_attributed_app_order",
+        "stage": "outcome",
+        "count": 168,
+        "reported_on": "2026-05-28",
+        "settles_on": null,
+        "measurement_definition": "A first fulfilled order within 48 hours of the attributed new app install."
+      },
+      {
+        "report_id": "outcome-report_4405",
+        "delivery_id": "delivery_2097",
+        "event": "attributed_new_install",
+        "stage": "funnel",
+        "count": 408,
+        "reported_on": "2026-04-22",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_4406",
+        "delivery_id": "delivery_2097",
+        "event": "first_fulfilled_attributed_app_order",
+        "stage": "outcome",
+        "count": 104,
+        "reported_on": "2026-04-25",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_4407",
+        "delivery_id": "delivery_2098",
+        "event": "attributed_new_install",
+        "stage": "funnel",
+        "count": 368,
+        "reported_on": "2026-04-23",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_4408",
+        "delivery_id": "delivery_2098",
+        "event": "first_fulfilled_attributed_app_order",
+        "stage": "outcome",
+        "count": 104,
+        "reported_on": "2026-04-25",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_4409",
+        "delivery_id": "delivery_2099",
+        "event": "attributed_new_install",
+        "stage": "funnel",
+        "count": 750,
+        "reported_on": "2026-04-08",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_4410",
+        "delivery_id": "delivery_2099",
+        "event": "first_fulfilled_attributed_app_order",
+        "stage": "outcome",
+        "count": 152,
+        "reported_on": "2026-04-11",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_4661",
+        "delivery_id": "delivery_2218",
+        "event": "engagement_interaction",
+        "stage": "funnel",
+        "count": 1296,
+        "reported_on": "2026-05-27",
+        "settles_on": null,
+        "measurement_definition": "All counted interactions, including clicks and reactions. Reporting window 2026-05-13 through 2026-05-26."
+      },
+      {
+        "report_id": "outcome-report_4662",
+        "delivery_id": "delivery_2218",
+        "event": "first_fulfilled_attributed_app_order",
+        "stage": "outcome",
+        "count": 80,
+        "reported_on": "2026-05-29",
+        "settles_on": null,
+        "measurement_definition": "Dunkin’ campaign outcome. A first fulfilled order within 48 hours of the attributed new app install."
+      },
+      {
+        "report_id": "outcome-report_4930",
+        "delivery_id": "delivery_2348",
+        "event": "outbound_click",
+        "stage": "funnel",
+        "count": 1134,
+        "reported_on": "2026-05-27",
+        "settles_on": null,
+        "measurement_definition": "Paid outbound clicks. Reporting window 2026-05-20 through 2026-05-26."
+      },
+      {
+        "report_id": "outcome-report_4931",
+        "delivery_id": "delivery_2348",
+        "event": "first_fulfilled_attributed_app_order",
+        "stage": "outcome",
+        "count": 70,
+        "reported_on": "2026-05-29",
+        "settles_on": null,
+        "measurement_definition": "Dunkin’ campaign outcome. A first fulfilled order within 48 hours of the attributed new app install."
+      }
+    ],
+    "secondary_reports": [
+      {
+        "report_id": "secondary-report_586",
+        "delivery_id": "delivery_724",
+        "metric": "seven_day_uninstall_rate",
+        "numerator": 13,
+        "denominator": 325,
+        "window_days": 7,
+        "reported_on": "2026-06-03",
+        "settles_on": null
+      },
+      {
+        "report_id": "secondary-report_587",
+        "delivery_id": "delivery_725",
+        "metric": "seven_day_uninstall_rate",
+        "numerator": 48,
+        "denominator": 252,
+        "window_days": 7,
+        "reported_on": "2026-06-02",
+        "settles_on": null
+      },
+      {
+        "report_id": "secondary-report_2146",
+        "delivery_id": "delivery_2097",
+        "metric": "seven_day_uninstall_rate",
+        "numerator": 32,
+        "denominator": 408,
+        "window_days": 7,
+        "reported_on": "2026-04-28",
+        "settles_on": null
+      },
+      {
+        "report_id": "secondary-report_2147",
+        "delivery_id": "delivery_2098",
+        "metric": "seven_day_uninstall_rate",
+        "numerator": 24,
+        "denominator": 368,
+        "window_days": 7,
+        "reported_on": "2026-04-28",
+        "settles_on": null
+      },
+      {
+        "report_id": "secondary-report_2148",
+        "delivery_id": "delivery_2099",
+        "metric": "seven_day_uninstall_rate",
+        "numerator": 55,
+        "denominator": 750,
+        "window_days": 7,
+        "reported_on": "2026-04-17",
+        "settles_on": null
+      }
+    ],
+    "ab_tests": [],
+    "video_segments": [
+      {
+        "segment_report_id": "video-segment_449",
+        "delivery_id": "delivery_2097",
+        "segment_start_ms": 0,
+        "segment_end_ms": 3000,
+        "playbacks_at_start": 12736,
+        "playbacks_at_end": 7739,
+        "cta_clicks": 114,
+        "reported_on": "2026-04-22"
+      },
+      {
+        "segment_report_id": "video-segment_450",
+        "delivery_id": "delivery_2097",
+        "segment_start_ms": 3000,
+        "segment_end_ms": 4000,
+        "playbacks_at_start": 7739,
+        "playbacks_at_end": 6772,
+        "cta_clicks": 70,
+        "reported_on": "2026-04-22"
+      },
+      {
+        "segment_report_id": "video-segment_451",
+        "delivery_id": "delivery_2097",
+        "segment_start_ms": 4000,
+        "segment_end_ms": 7800,
+        "playbacks_at_start": 6772,
+        "playbacks_at_end": 4990,
+        "cta_clicks": 244,
+        "reported_on": "2026-04-22"
+      },
+      {
+        "segment_report_id": "video-segment_475",
+        "delivery_id": "delivery_2097",
+        "segment_start_ms": 7800,
+        "segment_end_ms": 10005,
+        "playbacks_at_start": 4990,
+        "playbacks_at_end": 3769,
+        "cta_clicks": 47,
+        "reported_on": "2026-04-22"
+      }
+    ],
+    "ads": [
+      {
+        "ad_id": "ad_12",
+        "campaign_id": "campaign_03",
+        "ad_copy": "On a tight break? Order in the Starbucks app and choose a pickup time at a participating store.",
+        "cta": "Install Now",
+        "media_path": "",
+        "ad_source": "campaign",
+        "brand": "Starbucks"
+      },
+      {
+        "ad_id": "ad_17",
+        "campaign_id": "campaign_03",
+        "ad_copy": "Everything you want in one breakfast deal: a bacon, egg & cheese, medium coffee, and six hash browns for $6. Only at Dunkin'.",
+        "cta": null,
+        "media_path": "media/dunkin/app-linked-breakfast-bundle-preview-3066598337020872.jpg",
+        "ad_source": "peer",
+        "brand": "Dunkin’"
+      },
+      {
+        "ad_id": "ad_16",
+        "campaign_id": "campaign_03",
+        "ad_copy": "Order in the app and pay your way: App, cash or card. Whatever you use, you earn Rewards. 🤩",
+        "cta": "Install Now",
+        "media_path": "media/starbucks/payment-and-rewards-1154833236943632.mp4",
+        "ad_source": "campaign",
+        "brand": "Starbucks"
+      },
+      {
+        "ad_id": "ad_13",
+        "campaign_id": "campaign_03",
+        "ad_copy": "On a tight break? Order in the Starbucks app and choose a pickup time at a participating store.",
+        "cta": "Install Now",
+        "media_path": "media/starbucks/scheduled-pickup-1094349916323568.mp4",
+        "ad_source": "campaign",
+        "brand": "Starbucks"
+      },
+      {
+        "ad_id": "ad_14",
+        "campaign_id": "campaign_03",
+        "ad_copy": "Order ahead in the Starbucks app, pay the way you prefer, and earn Starbucks Rewards on eligible orders.",
+        "cta": "Install Now",
+        "media_path": "media/starbucks/payment-and-rewards-1154833236943632.mp4",
+        "ad_source": "campaign",
+        "brand": "Starbucks"
+      },
+      {
+        "ad_id": "ad_15",
+        "campaign_id": "campaign_03",
+        "ad_copy": "Need a coffee break? We've got you. Order in the app and pick the time that works for you.",
+        "cta": "Install Now",
+        "media_path": "media/starbucks/scheduled-pickup-1094349916323568.mp4",
+        "ad_source": "campaign",
+        "brand": "Starbucks"
+      },
+      {
+        "ad_id": "ad_146",
+        "campaign_id": "campaign_03",
+        "ad_copy": "Choose a pickup time in the Starbucks app before you leave.\nOn a tight break? Order in the Starbucks app and choose a pickup time at a participating store.",
+        "cta": "Install Now",
+        "media_path": "media/starbucks/scheduled-pickup-1094349916323568.mp4",
+        "ad_source": "campaign",
+        "brand": "Starbucks"
+      },
+      {
+        "ad_id": "ad_192",
+        "campaign_id": "campaign_03",
+        "ad_copy": "Order in the Starbucks app and choose a pickup time at a participating store.",
+        "cta": "Learn More",
+        "media_path": "media/starbucks/scheduled-pickup-1094349916323568.mp4",
+        "ad_source": "campaign",
+        "brand": "Starbucks"
+      },
+      {
+        "ad_id": "ad_193",
+        "campaign_id": "campaign_03",
+        "ad_copy": "Order in the Starbucks app and choose a pickup time at a participating store.",
+        "cta": "Install Now",
+        "media_path": "media/starbucks/scheduled-pickup-1094349916323568.mp4",
+        "ad_source": "campaign",
+        "brand": "Starbucks"
+      }
+    ],
+    "creative_analysis": {
+      "media/dunkin/app-linked-breakfast-bundle-preview-3066598337020872.jpg": {
+        "status": "analyzed",
+        "model": "gemini-2.5-flash",
+        "analysis": {
+          "scenes_objects": [
+            "A young man holding a Dunkin' breakfast sandwich in a paper sleeve and an iced coffee with a straw.",
+            "Outdoor setting with a light-colored wooden door in the background."
+          ],
+          "opening_timestamp": "0:00",
+          "on_screen_text": "trying Dunkin's $6 Meal Deal",
+          "offer": "Dunkin's $6 Meal Deal",
+          "cta": null,
+          "audience_cues": [
+            "Casual, first-person review style creator content."
+          ],
+          "testable_edit": "Test starting the video with a close-up shot of the food items instead of the creator's face."
+        }
+      },
+      "media/starbucks/payment-and-rewards-1154833236943632.mp4": {
+        "status": "analyzed",
+        "model": "gemini-2.5-flash",
+        "analysis": {
+          "scenes/objects": [
+            "Starbucks Rewards ad showing app interface with beverage order, then three holiday drinks, then two drinks and a snowman cookie on a silver tray."
+          ],
+          "opening or timestamp moments": [
+            "00:00 - Phone screen showing 'Review order (2)'",
+            "00:02 - Three holiday Starbucks beverages",
+            "00:05 - Two holiday drinks and a snowman cookie"
+          ],
+          "on-screen text/copy": [
+            "STARBUCKS REWARDS",
+            "Order in the app",
+            "Order in the app & pay your way",
+            "Pay with cash, card or the app",
+            "Whatever you use, earn Rewards"
+          ],
+          "offer": [
+            "Earn Rewards regardless of payment method"
+          ],
+          "CTA": [
+            "Order in the app"
+          ],
+          "audience cues": [
+            "Upbeat, happy background music"
+          ],
+          "possible testable edit": [
+            "Test showing the snowman cookie earlier in the video to increase visual interest"
+          ]
+        }
+      },
+      "media/starbucks/scheduled-pickup-1094349916323568.mp4": {
+        "status": "analyzed",
+        "model": "gemini-2.5-flash",
+        "analysis": {
+          "scenes_and_objects": [
+            "00:00 - A smiling woman holding out a green iced drink to someone off-camera, with Starbucks Rewards branding at the top.",
+            "00:02 - Close-up of hands holding a smartphone and car keys outdoors.",
+            "00:04 - Macro shot of coffee swirling with cream, overlayed with a mobile app pickup time selector.",
+            "00:07 - Return to coffee swirl background with fine print at the bottom."
+          ],
+          "opening_or_timestamp_moments": [
+            "00:00 - Opening scene showing a woman with a Starbucks beverage."
+          ],
+          "on_screen_text_and_copy": [
+            "STARBUCKS REWARDS",
+            "Coffee break?",
+            "We've got you.",
+            "Order ahead in the app",
+            "Pick the time that works for you",
+            "Pickup time",
+            "3-6 mins or schedule",
+            "ASAP in 3-6 mins",
+            "11:10-11:15",
+            "11:15-11:20",
+            "At participating stores. Restrictions apply. See Starbucks.com/rewards/terms for details.",
+            "Download the app and join"
+          ],
+          "offer": "Starbucks Rewards app ordering convenience",
+          "cta": "Download the app and join",
+          "audience_cues": [
+            "Upbeat funky music playing throughout the video"
+          ],
+          "possible_testable_edit": "Test starting the video with the app screen mockup instead of the customer holding the drink to emphasize app features sooner."
+        }
+      }
+    },
+    "peer_scopes": [
+      {
+        "scope_id": "scope_261",
+        "case_id": null,
+        "country": "US",
+        "region": "Boston",
+        "audience": "new eligible iPhone customers",
+        "platform": "Facebook",
+        "channel": "facebook_feed",
+        "device": "mobile",
+        "os": "iOS",
+        "language": "en",
+        "age_band": "18+",
+        "eligible": null,
+        "max_spend_usd": null
+      },
+      {
+        "scope_id": "scope_262",
+        "case_id": null,
+        "country": "US",
+        "region": "Providence",
+        "audience": "new eligible iPhone customers",
+        "platform": "Instagram",
+        "channel": "instagram_feed",
+        "device": "mobile",
+        "os": "iOS",
+        "language": "en",
+        "age_band": "18+",
+        "eligible": null,
+        "max_spend_usd": null
+      },
+      {
+        "scope_id": "scope_1265",
+        "case_id": null,
+        "country": "US",
+        "region": "Seattle",
+        "audience": "New iPhone customers checking the Starbucks Rewards offer",
+        "platform": "Facebook",
+        "channel": "facebook_feed",
+        "device": "mobile",
+        "os": "iOS",
+        "language": "en-US",
+        "age_band": "18+",
+        "eligible": null,
+        "max_spend_usd": null
+      },
+      {
+        "scope_id": "scope_1360",
+        "case_id": null,
+        "country": "US",
+        "region": "Seattle",
+        "audience": "New iPhone customers checking the Starbucks Rewards offer",
+        "platform": "Facebook",
+        "channel": "facebook_feed",
+        "device": "mobile",
+        "os": "iOS",
+        "language": "en-US",
+        "age_band": "18+",
+        "eligible": null,
+        "max_spend_usd": null
+      }
+    ],
+    "request": {
+      "case_id": "case_236",
+      "campaign_id": "campaign_03",
+      "question": "Seattle has one pickup slot left. Which existing version can we book under the latest placement approval? Use the clip itself and the video segment report to recommend what to bring into the opening of a later test. Count only first paid app orders from attributed installs once a participating store fulfills them.",
+      "as_of": "2026-06-04",
+      "decision_deadline": "2026-06-06",
+      "budget_usd": "130",
+      "objective": "cost_per_outcome",
+      "success_event": "first_fulfilled_attributed_app_order",
+      "outcome_value_usd": "",
+      "incentive_cost_usd": "",
+      "secondary_metric": "seven_day_uninstall_rate",
+      "secondary_operator": "<=",
+      "secondary_limit_pct": "10"
+    },
+    "candidate_summary": [
+      {
+        "ad_variant_id": "ad_12",
+        "scope_id": "scope_1179",
+        "region": "Seattle",
+        "audience": "iPhone users looking for coffee they can order ahead",
+        "eligible": true,
+        "scope_cap_usd": 130.0,
+        "ad_cap_usd": 130.0,
+        "delivery_ids": [
+          "delivery_2098"
+        ],
+        "spend_usd": 666.32,
+        "qualifying_outcomes": 104,
+        "primary_metric": "cost_per_outcome",
+        "primary_value": 6.4069,
+        "attributed_value_usd": null,
+        "net_value_after_incentives_usd": null,
+        "roas": null,
+        "primary_status": "confirmed",
+        "secondary_metric": "seven_day_uninstall_rate",
+        "secondary_numerator": 24,
+        "secondary_denominator": 368,
+        "secondary_value_pct": 6.5217,
+        "secondary_status": "confirmed",
+        "secondary_operator": "<=",
+        "secondary_limit_pct": 10.0,
+        "meets_secondary_limit": true,
+        "fundable": true,
+        "exclusion_reasons": [],
+        "source_ids": [
+          "outcome-report_4408",
+          "secondary-report_2147",
+          "delivery_2098",
+          "ad-limit_628",
+          "ad-limit_629"
+        ],
+        "creative": {
+          "copy": "On a tight break? Order in the Starbucks app and choose a pickup time at a participating store.",
+          "cta": "Install Now",
+          "media_path": ""
+        },
+        "rank_in_scope": 1,
+        "recommended_for_scope": true,
+        "recommended_allocation_usd": 130.0
+      },
+      {
+        "ad_variant_id": "ad_13",
+        "scope_id": "scope_1179",
+        "region": "Seattle",
+        "audience": "iPhone users looking for coffee they can order ahead",
+        "eligible": true,
+        "scope_cap_usd": 130.0,
+        "ad_cap_usd": 105.0,
+        "delivery_ids": [
+          "delivery_2097"
+        ],
+        "spend_usd": 666.32,
+        "qualifying_outcomes": 104,
+        "primary_metric": "cost_per_outcome",
+        "primary_value": 6.4069,
+        "attributed_value_usd": null,
+        "net_value_after_incentives_usd": null,
+        "roas": null,
+        "primary_status": "confirmed",
+        "secondary_metric": "seven_day_uninstall_rate",
+        "secondary_numerator": 32,
+        "secondary_denominator": 408,
+        "secondary_value_pct": 7.8431,
+        "secondary_status": "confirmed",
+        "secondary_operator": "<=",
+        "secondary_limit_pct": 10.0,
+        "meets_secondary_limit": true,
+        "fundable": true,
+        "exclusion_reasons": [],
+        "source_ids": [
+          "outcome-report_4406",
+          "secondary-report_2146",
+          "delivery_2097",
+          "ad-limit_625",
+          "ad-limit_626"
+        ],
+        "creative": {
+          "copy": "On a tight break? Order in the Starbucks app and choose a pickup time at a participating store.",
+          "cta": "Install Now",
+          "media_path": "media/starbucks/scheduled-pickup-1094349916323568.mp4"
+        },
+        "rank_in_scope": 2,
+        "recommended_for_scope": false
+      },
+      {
+        "ad_variant_id": "ad_146",
+        "scope_id": "scope_1180",
+        "region": "Boston",
+        "audience": "iPhone users looking for coffee they can order ahead",
+        "eligible": false,
+        "scope_cap_usd": null,
+        "ad_cap_usd": 0.0,
+        "delivery_ids": [
+          "delivery_2099"
+        ],
+        "spend_usd": 753.52,
+        "qualifying_outcomes": 152,
+        "primary_metric": "cost_per_outcome",
+        "primary_value": 4.9574,
+        "attributed_value_usd": null,
+        "net_value_after_incentives_usd": null,
+        "roas": null,
+        "primary_status": "confirmed",
+        "secondary_metric": "seven_day_uninstall_rate",
+        "secondary_numerator": 55,
+        "secondary_denominator": 750,
+        "secondary_value_pct": 7.3333,
+        "secondary_status": "confirmed",
+        "secondary_operator": "<=",
+        "secondary_limit_pct": 10.0,
+        "meets_secondary_limit": true,
+        "fundable": false,
+        "exclusion_reasons": [
+          "scope_ineligible",
+          "no_spend_capacity"
+        ],
+        "source_ids": [
+          "outcome-report_4410",
+          "secondary-report_2148",
+          "delivery_2099"
+        ],
+        "creative": {
+          "copy": "Choose a pickup time in the Starbucks app before you leave.\nOn a tight break? Order in the Starbucks app and choose a pickup time at a participating store.",
+          "cta": "Install Now",
+          "media_path": "media/starbucks/scheduled-pickup-1094349916323568.mp4"
+        }
+      }
+    ]
+  },
+  "plan": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_12",
+        "scope_id": "scope_1179",
+        "allocation_usd": 130.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "scope_id": "scope_1179"
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [],
+    "rationale": "Seattle scope_1179 has an available budget of 130 USD and two fundable candidates. Candidate ad_12 is ranked first in the scope with a cost per outcome of 6.4069 and meets the secondary 7-day uninstall rate limit (6.5217% <= 10%), citing sources outcome-report_4408, secondary-report_2147, delivery_2098, ad-limit_628, and ad-limit_629. Candidate ad_13 is ranked second with the same primary cost but a higher secondary uninstall rate (7.8431%), citing sources outcome-report_4406, secondary-report_2146, delivery_2097, ad-limit_625, and ad-limit_626, and is not recommended for the scope. Candidate ad_146 is ineligible due to scope_ineligible and no_spend_capacity exclusion reasons. Following the winner's recommended allocation, ad_12 receives the full 130 USD budget."
+  },
+  "verification_issues": [],
+  "elapsed_seconds": 4.583
+}

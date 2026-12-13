@@ -1,0 +1,2257 @@
+{
+  "case_id": "case_04",
+  "request": {
+    "case_id": "case_04",
+    "campaign_id": "campaign_03",
+    "question": "Store ops needs a Seattle Starbucks booking today. One uninstall report will arrive tomorrow. Using only today's evidence, choose the pickup ad and check whether tomorrow's pending variant would beat it on cost per fulfilled order if that variant cleared the uninstall limit. Boston is closed for this buy. For this buy, a new customer counts once their first paid app order from an attributed install is fulfilled.",
+    "as_of": "2026-05-26",
+    "decision_deadline": "2026-05-28",
+    "budget_usd": "165.0",
+    "objective": "cost_per_outcome",
+    "success_event": "first_fulfilled_attributed_app_order",
+    "outcome_value_usd": "",
+    "incentive_cost_usd": "",
+    "secondary_metric": "seven_day_uninstall_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": "14"
+  },
+  "model": "gemini-2.5-flash",
+  "evidence": {
+    "brief": "",
+    "scopes_and_limits": {
+      "scopes": [
+        {
+          "scope_id": "scope_04",
+          "case_id": "case_04",
+          "country": "US",
+          "region": "Boston",
+          "audience": "commuters who have already placed an app order",
+          "platform": "Facebook",
+          "channel": "facebook_feed",
+          "device": "mobile",
+          "os": "iOS",
+          "language": "en-US",
+          "age_band": "18+",
+          "eligible": 0,
+          "max_spend_usd": null
+        },
+        {
+          "scope_id": "scope_32",
+          "case_id": "case_04",
+          "country": "US",
+          "region": "Seattle",
+          "audience": "existing app users browsing afternoon pickup offers",
+          "platform": "Facebook",
+          "channel": "facebook_feed",
+          "device": "mobile",
+          "os": "iOS",
+          "language": "en-US",
+          "age_band": "18+",
+          "eligible": 0,
+          "max_spend_usd": null
+        },
+        {
+          "scope_id": "scope_69",
+          "case_id": "case_04",
+          "country": "US",
+          "region": "Seattle",
+          "audience": "new eligible iPhone customers",
+          "platform": "Facebook",
+          "channel": "facebook_feed",
+          "device": "mobile",
+          "os": "iOS",
+          "language": "en-US",
+          "age_band": "18+",
+          "eligible": 1,
+          "max_spend_usd": 81.0
+        },
+        {
+          "scope_id": "scope_103",
+          "case_id": "case_04",
+          "country": "US",
+          "region": "Boston",
+          "audience": "new eligible iPhone customers",
+          "platform": "Facebook",
+          "channel": "facebook_feed",
+          "device": "mobile",
+          "os": "iOS",
+          "language": "en-US",
+          "age_band": "18+",
+          "eligible": 1,
+          "max_spend_usd": 0.0
+        }
+      ],
+      "ad_limits": []
+    },
+    "deliveries": [
+      {
+        "delivery_id": "delivery_45",
+        "scope_id": "scope_69",
+        "delivery_date": "2026-05-13",
+        "impressions": 5689,
+        "clicks": 147,
+        "interactions": 173,
+        "video_starts": 567,
+        "spend_usd": 64.0,
+        "ad_id": "ad_14"
+      },
+      {
+        "delivery_id": "delivery_46",
+        "scope_id": "scope_69",
+        "delivery_date": "2026-05-13",
+        "impressions": 7490,
+        "clicks": 133,
+        "interactions": 162,
+        "video_starts": 893,
+        "spend_usd": 67.0,
+        "ad_id": "ad_16"
+      },
+      {
+        "delivery_id": "delivery_47",
+        "scope_id": "scope_69",
+        "delivery_date": "2026-05-14",
+        "impressions": 4659,
+        "clicks": 62,
+        "interactions": 79,
+        "video_starts": 738,
+        "spend_usd": 76.0,
+        "ad_id": "ad_15"
+      },
+      {
+        "delivery_id": "delivery_48",
+        "scope_id": "scope_69",
+        "delivery_date": "2026-05-15",
+        "impressions": 3185,
+        "clicks": 98,
+        "interactions": 106,
+        "video_starts": 519,
+        "spend_usd": 62.0,
+        "ad_id": "ad_13"
+      },
+      {
+        "delivery_id": "delivery_49",
+        "scope_id": "scope_69",
+        "delivery_date": "2026-05-15",
+        "impressions": 8222,
+        "clicks": 109,
+        "interactions": 141,
+        "video_starts": null,
+        "spend_usd": 68.0,
+        "ad_id": "ad_12"
+      },
+      {
+        "delivery_id": "delivery_50",
+        "scope_id": "scope_32",
+        "delivery_date": "2026-05-14",
+        "impressions": 6434,
+        "clicks": 110,
+        "interactions": 134,
+        "video_starts": 508,
+        "spend_usd": 78.0,
+        "ad_id": "ad_13"
+      },
+      {
+        "delivery_id": "delivery_51",
+        "scope_id": "scope_32",
+        "delivery_date": "2026-05-15",
+        "impressions": 6511,
+        "clicks": 116,
+        "interactions": 133,
+        "video_starts": null,
+        "spend_usd": 81.0,
+        "ad_id": "ad_12"
+      },
+      {
+        "delivery_id": "delivery_52",
+        "scope_id": "scope_32",
+        "delivery_date": "2026-05-15",
+        "impressions": 4761,
+        "clicks": 154,
+        "interactions": 162,
+        "video_starts": 749,
+        "spend_usd": 59.0,
+        "ad_id": "ad_16"
+      },
+      {
+        "delivery_id": "delivery_53",
+        "scope_id": "scope_32",
+        "delivery_date": "2026-05-13",
+        "impressions": 6725,
+        "clicks": 116,
+        "interactions": 131,
+        "video_starts": 853,
+        "spend_usd": 78.0,
+        "ad_id": "ad_14"
+      },
+      {
+        "delivery_id": "delivery_54",
+        "scope_id": "scope_32",
+        "delivery_date": "2026-05-15",
+        "impressions": 3447,
+        "clicks": 108,
+        "interactions": 127,
+        "video_starts": 654,
+        "spend_usd": 51.0,
+        "ad_id": "ad_15"
+      },
+      {
+        "delivery_id": "delivery_55",
+        "scope_id": "scope_103",
+        "delivery_date": "2026-05-14",
+        "impressions": 5671,
+        "clicks": 78,
+        "interactions": 84,
+        "video_starts": 1100,
+        "spend_usd": 80.0,
+        "ad_id": "ad_13"
+      },
+      {
+        "delivery_id": "delivery_56",
+        "scope_id": "scope_103",
+        "delivery_date": "2026-05-13",
+        "impressions": 6640,
+        "clicks": 118,
+        "interactions": 143,
+        "video_starts": null,
+        "spend_usd": 73.0,
+        "ad_id": "ad_12"
+      },
+      {
+        "delivery_id": "delivery_57",
+        "scope_id": "scope_103",
+        "delivery_date": "2026-05-13",
+        "impressions": 5285,
+        "clicks": 73,
+        "interactions": 87,
+        "video_starts": 1034,
+        "spend_usd": 78.0,
+        "ad_id": "ad_15"
+      },
+      {
+        "delivery_id": "delivery_58",
+        "scope_id": "scope_103",
+        "delivery_date": "2026-05-14",
+        "impressions": 5050,
+        "clicks": 130,
+        "interactions": 142,
+        "video_starts": 1092,
+        "spend_usd": 55.0,
+        "ad_id": "ad_16"
+      },
+      {
+        "delivery_id": "delivery_59",
+        "scope_id": "scope_103",
+        "delivery_date": "2026-05-13",
+        "impressions": 8259,
+        "clicks": 111,
+        "interactions": 123,
+        "video_starts": 1020,
+        "spend_usd": 72.0,
+        "ad_id": "ad_14"
+      },
+      {
+        "delivery_id": "delivery_60",
+        "scope_id": "scope_04",
+        "delivery_date": "2026-05-15",
+        "impressions": 3518,
+        "clicks": 112,
+        "interactions": 122,
+        "video_starts": 491,
+        "spend_usd": 71.0,
+        "ad_id": "ad_15"
+      },
+      {
+        "delivery_id": "delivery_61",
+        "scope_id": "scope_04",
+        "delivery_date": "2026-05-15",
+        "impressions": 4225,
+        "clicks": 184,
+        "interactions": 213,
+        "video_starts": 1107,
+        "spend_usd": 50.0,
+        "ad_id": "ad_16"
+      },
+      {
+        "delivery_id": "delivery_62",
+        "scope_id": "scope_04",
+        "delivery_date": "2026-05-13",
+        "impressions": 9018,
+        "clicks": 158,
+        "interactions": 174,
+        "video_starts": 970,
+        "spend_usd": 54.0,
+        "ad_id": "ad_13"
+      },
+      {
+        "delivery_id": "delivery_63",
+        "scope_id": "scope_04",
+        "delivery_date": "2026-05-14",
+        "impressions": 6152,
+        "clicks": 189,
+        "interactions": 214,
+        "video_starts": null,
+        "spend_usd": 75.0,
+        "ad_id": "ad_12"
+      },
+      {
+        "delivery_id": "delivery_64",
+        "scope_id": "scope_04",
+        "delivery_date": "2026-05-13",
+        "impressions": 7733,
+        "clicks": 186,
+        "interactions": 192,
+        "video_starts": 576,
+        "spend_usd": 72.0,
+        "ad_id": "ad_14"
+      },
+      {
+        "delivery_id": "delivery_724",
+        "scope_id": "scope_261",
+        "delivery_date": "2026-05-26",
+        "impressions": 73965,
+        "clicks": 2054,
+        "interactions": 2925,
+        "video_starts": null,
+        "spend_usd": 840.19,
+        "ad_id": "ad_17"
+      },
+      {
+        "delivery_id": "delivery_725",
+        "scope_id": "scope_262",
+        "delivery_date": "2026-05-25",
+        "impressions": 72900,
+        "clicks": 1428,
+        "interactions": 1944,
+        "video_starts": null,
+        "spend_usd": 1058.64,
+        "ad_id": "ad_17"
+      },
+      {
+        "delivery_id": "delivery_2218",
+        "scope_id": "scope_1265",
+        "delivery_date": "2026-05-26",
+        "impressions": 37016,
+        "clicks": 808,
+        "interactions": 1296,
+        "video_starts": null,
+        "spend_usd": 555.2,
+        "ad_id": "ad_17"
+      },
+      {
+        "delivery_id": "delivery_2348",
+        "scope_id": "scope_1360",
+        "delivery_date": "2026-05-26",
+        "impressions": 32242,
+        "clicks": 1134,
+        "interactions": 1554,
+        "video_starts": null,
+        "spend_usd": 486.43,
+        "ad_id": "ad_17"
+      }
+    ],
+    "outcomes": [
+      {
+        "report_id": "outcome-report_89",
+        "delivery_id": "delivery_45",
+        "event": "attributed_new_install",
+        "stage": "funnel",
+        "count": 38,
+        "reported_on": "2026-05-17",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_90",
+        "delivery_id": "delivery_45",
+        "event": "first_fulfilled_attributed_app_order",
+        "stage": "outcome",
+        "count": 19,
+        "reported_on": "2026-05-17",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_91",
+        "delivery_id": "delivery_46",
+        "event": "attributed_new_install",
+        "stage": "funnel",
+        "count": 30,
+        "reported_on": "2026-05-17",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_92",
+        "delivery_id": "delivery_46",
+        "event": "first_fulfilled_attributed_app_order",
+        "stage": "outcome",
+        "count": 17,
+        "reported_on": "2026-05-17",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_93",
+        "delivery_id": "delivery_47",
+        "event": "attributed_new_install",
+        "stage": "funnel",
+        "count": 48,
+        "reported_on": "2026-05-18",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_94",
+        "delivery_id": "delivery_47",
+        "event": "first_fulfilled_attributed_app_order",
+        "stage": "outcome",
+        "count": 13,
+        "reported_on": "2026-05-18",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_95",
+        "delivery_id": "delivery_48",
+        "event": "attributed_new_install",
+        "stage": "funnel",
+        "count": 39,
+        "reported_on": "2026-05-19",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_96",
+        "delivery_id": "delivery_48",
+        "event": "first_fulfilled_attributed_app_order",
+        "stage": "outcome",
+        "count": 10,
+        "reported_on": "2026-05-19",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_97",
+        "delivery_id": "delivery_49",
+        "event": "attributed_new_install",
+        "stage": "funnel",
+        "count": 39,
+        "reported_on": "2026-05-19",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_98",
+        "delivery_id": "delivery_49",
+        "event": "first_fulfilled_attributed_app_order",
+        "stage": "outcome",
+        "count": 6,
+        "reported_on": "2026-05-19",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_99",
+        "delivery_id": "delivery_50",
+        "event": "attributed_new_install",
+        "stage": "funnel",
+        "count": 36,
+        "reported_on": "2026-05-18",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_100",
+        "delivery_id": "delivery_50",
+        "event": "first_fulfilled_attributed_app_order",
+        "stage": "outcome",
+        "count": 30,
+        "reported_on": "2026-05-18",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_101",
+        "delivery_id": "delivery_51",
+        "event": "attributed_new_install",
+        "stage": "funnel",
+        "count": 37,
+        "reported_on": "2026-05-19",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_102",
+        "delivery_id": "delivery_51",
+        "event": "first_fulfilled_attributed_app_order",
+        "stage": "outcome",
+        "count": 25,
+        "reported_on": "2026-05-19",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_103",
+        "delivery_id": "delivery_52",
+        "event": "attributed_new_install",
+        "stage": "funnel",
+        "count": 37,
+        "reported_on": "2026-05-19",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_104",
+        "delivery_id": "delivery_52",
+        "event": "first_fulfilled_attributed_app_order",
+        "stage": "outcome",
+        "count": 24,
+        "reported_on": "2026-05-19",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_105",
+        "delivery_id": "delivery_53",
+        "event": "attributed_new_install",
+        "stage": "funnel",
+        "count": 32,
+        "reported_on": "2026-05-17",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_106",
+        "delivery_id": "delivery_53",
+        "event": "first_fulfilled_attributed_app_order",
+        "stage": "outcome",
+        "count": 21,
+        "reported_on": "2026-05-17",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_107",
+        "delivery_id": "delivery_54",
+        "event": "attributed_new_install",
+        "stage": "funnel",
+        "count": 36,
+        "reported_on": "2026-05-19",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_108",
+        "delivery_id": "delivery_54",
+        "event": "first_fulfilled_attributed_app_order",
+        "stage": "outcome",
+        "count": 18,
+        "reported_on": "2026-05-19",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_109",
+        "delivery_id": "delivery_55",
+        "event": "attributed_new_install",
+        "stage": "funnel",
+        "count": 29,
+        "reported_on": "2026-05-18",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_110",
+        "delivery_id": "delivery_55",
+        "event": "first_fulfilled_attributed_app_order",
+        "stage": "outcome",
+        "count": 18,
+        "reported_on": "2026-05-18",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_111",
+        "delivery_id": "delivery_56",
+        "event": "attributed_new_install",
+        "stage": "funnel",
+        "count": 40,
+        "reported_on": "2026-05-17",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_112",
+        "delivery_id": "delivery_56",
+        "event": "first_fulfilled_attributed_app_order",
+        "stage": "outcome",
+        "count": 17,
+        "reported_on": "2026-05-17",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_113",
+        "delivery_id": "delivery_57",
+        "event": "attributed_new_install",
+        "stage": "funnel",
+        "count": 30,
+        "reported_on": "2026-05-17",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_114",
+        "delivery_id": "delivery_57",
+        "event": "first_fulfilled_attributed_app_order",
+        "stage": "outcome",
+        "count": 12,
+        "reported_on": "2026-05-17",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_115",
+        "delivery_id": "delivery_58",
+        "event": "attributed_new_install",
+        "stage": "funnel",
+        "count": 47,
+        "reported_on": "2026-05-18",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_116",
+        "delivery_id": "delivery_58",
+        "event": "first_fulfilled_attributed_app_order",
+        "stage": "outcome",
+        "count": 11,
+        "reported_on": "2026-05-18",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_117",
+        "delivery_id": "delivery_59",
+        "event": "attributed_new_install",
+        "stage": "funnel",
+        "count": 36,
+        "reported_on": "2026-05-17",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_118",
+        "delivery_id": "delivery_59",
+        "event": "first_fulfilled_attributed_app_order",
+        "stage": "outcome",
+        "count": 7,
+        "reported_on": "2026-05-17",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_119",
+        "delivery_id": "delivery_60",
+        "event": "attributed_new_install",
+        "stage": "funnel",
+        "count": 39,
+        "reported_on": "2026-05-19",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_120",
+        "delivery_id": "delivery_60",
+        "event": "first_fulfilled_attributed_app_order",
+        "stage": "outcome",
+        "count": 30,
+        "reported_on": "2026-05-19",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_121",
+        "delivery_id": "delivery_61",
+        "event": "attributed_new_install",
+        "stage": "funnel",
+        "count": 51,
+        "reported_on": "2026-05-19",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_122",
+        "delivery_id": "delivery_61",
+        "event": "first_fulfilled_attributed_app_order",
+        "stage": "outcome",
+        "count": 25,
+        "reported_on": "2026-05-19",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_123",
+        "delivery_id": "delivery_62",
+        "event": "attributed_new_install",
+        "stage": "funnel",
+        "count": 52,
+        "reported_on": "2026-05-17",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_124",
+        "delivery_id": "delivery_62",
+        "event": "first_fulfilled_attributed_app_order",
+        "stage": "outcome",
+        "count": 22,
+        "reported_on": "2026-05-17",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_125",
+        "delivery_id": "delivery_63",
+        "event": "attributed_new_install",
+        "stage": "funnel",
+        "count": 42,
+        "reported_on": "2026-05-18",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_126",
+        "delivery_id": "delivery_63",
+        "event": "first_fulfilled_attributed_app_order",
+        "stage": "outcome",
+        "count": 20,
+        "reported_on": "2026-05-18",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_127",
+        "delivery_id": "delivery_64",
+        "event": "attributed_new_install",
+        "stage": "funnel",
+        "count": 46,
+        "reported_on": "2026-05-17",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_128",
+        "delivery_id": "delivery_64",
+        "event": "first_fulfilled_attributed_app_order",
+        "stage": "outcome",
+        "count": 16,
+        "reported_on": "2026-05-17",
+        "settles_on": null,
+        "measurement_definition": null
+      }
+    ],
+    "secondary_reports": [
+      {
+        "report_id": "secondary-report_50",
+        "delivery_id": "delivery_45",
+        "metric": "seven_day_uninstall_rate",
+        "numerator": 7,
+        "denominator": 38,
+        "window_days": 7,
+        "reported_on": "2026-05-21",
+        "settles_on": null
+      },
+      {
+        "report_id": "secondary-report_51",
+        "delivery_id": "delivery_46",
+        "metric": "seven_day_uninstall_rate",
+        "numerator": 1,
+        "denominator": 30,
+        "window_days": 7,
+        "reported_on": "2026-05-21",
+        "settles_on": null
+      },
+      {
+        "report_id": "secondary-report_52",
+        "delivery_id": "delivery_47",
+        "metric": "seven_day_uninstall_rate",
+        "numerator": null,
+        "denominator": 48,
+        "window_days": 7,
+        "reported_on": "2026-05-26",
+        "settles_on": "2026-05-27"
+      },
+      {
+        "report_id": "secondary-report_54",
+        "delivery_id": "delivery_48",
+        "metric": "seven_day_uninstall_rate",
+        "numerator": 1,
+        "denominator": 39,
+        "window_days": 7,
+        "reported_on": "2026-05-23",
+        "settles_on": null
+      },
+      {
+        "report_id": "secondary-report_55",
+        "delivery_id": "delivery_49",
+        "metric": "seven_day_uninstall_rate",
+        "numerator": 1,
+        "denominator": 39,
+        "window_days": 7,
+        "reported_on": "2026-05-23",
+        "settles_on": null
+      },
+      {
+        "report_id": "secondary-report_56",
+        "delivery_id": "delivery_50",
+        "metric": "seven_day_uninstall_rate",
+        "numerator": 7,
+        "denominator": 36,
+        "window_days": 7,
+        "reported_on": "2026-05-22",
+        "settles_on": null
+      },
+      {
+        "report_id": "secondary-report_57",
+        "delivery_id": "delivery_51",
+        "metric": "seven_day_uninstall_rate",
+        "numerator": 1,
+        "denominator": 37,
+        "window_days": 7,
+        "reported_on": "2026-05-23",
+        "settles_on": null
+      },
+      {
+        "report_id": "secondary-report_58",
+        "delivery_id": "delivery_52",
+        "metric": "seven_day_uninstall_rate",
+        "numerator": 1,
+        "denominator": 37,
+        "window_days": 7,
+        "reported_on": "2026-05-23",
+        "settles_on": null
+      },
+      {
+        "report_id": "secondary-report_59",
+        "delivery_id": "delivery_53",
+        "metric": "seven_day_uninstall_rate",
+        "numerator": 1,
+        "denominator": 32,
+        "window_days": 7,
+        "reported_on": "2026-05-21",
+        "settles_on": null
+      },
+      {
+        "report_id": "secondary-report_60",
+        "delivery_id": "delivery_54",
+        "metric": "seven_day_uninstall_rate",
+        "numerator": 1,
+        "denominator": 36,
+        "window_days": 7,
+        "reported_on": "2026-05-23",
+        "settles_on": null
+      },
+      {
+        "report_id": "secondary-report_61",
+        "delivery_id": "delivery_55",
+        "metric": "seven_day_uninstall_rate",
+        "numerator": 5,
+        "denominator": 29,
+        "window_days": 7,
+        "reported_on": "2026-05-22",
+        "settles_on": null
+      },
+      {
+        "report_id": "secondary-report_62",
+        "delivery_id": "delivery_56",
+        "metric": "seven_day_uninstall_rate",
+        "numerator": 1,
+        "denominator": 40,
+        "window_days": 7,
+        "reported_on": "2026-05-21",
+        "settles_on": null
+      },
+      {
+        "report_id": "secondary-report_63",
+        "delivery_id": "delivery_57",
+        "metric": "seven_day_uninstall_rate",
+        "numerator": null,
+        "denominator": 30,
+        "window_days": 7,
+        "reported_on": "2026-05-26",
+        "settles_on": "2026-05-27"
+      },
+      {
+        "report_id": "secondary-report_65",
+        "delivery_id": "delivery_58",
+        "metric": "seven_day_uninstall_rate",
+        "numerator": 1,
+        "denominator": 47,
+        "window_days": 7,
+        "reported_on": "2026-05-22",
+        "settles_on": null
+      },
+      {
+        "report_id": "secondary-report_66",
+        "delivery_id": "delivery_59",
+        "metric": "seven_day_uninstall_rate",
+        "numerator": 1,
+        "denominator": 36,
+        "window_days": 7,
+        "reported_on": "2026-05-21",
+        "settles_on": null
+      },
+      {
+        "report_id": "secondary-report_67",
+        "delivery_id": "delivery_60",
+        "metric": "seven_day_uninstall_rate",
+        "numerator": 7,
+        "denominator": 39,
+        "window_days": 7,
+        "reported_on": "2026-05-23",
+        "settles_on": null
+      },
+      {
+        "report_id": "secondary-report_68",
+        "delivery_id": "delivery_61",
+        "metric": "seven_day_uninstall_rate",
+        "numerator": 1,
+        "denominator": 51,
+        "window_days": 7,
+        "reported_on": "2026-05-23",
+        "settles_on": null
+      },
+      {
+        "report_id": "secondary-report_69",
+        "delivery_id": "delivery_62",
+        "metric": "seven_day_uninstall_rate",
+        "numerator": 1,
+        "denominator": 52,
+        "window_days": 7,
+        "reported_on": "2026-05-21",
+        "settles_on": null
+      },
+      {
+        "report_id": "secondary-report_70",
+        "delivery_id": "delivery_63",
+        "metric": "seven_day_uninstall_rate",
+        "numerator": 1,
+        "denominator": 42,
+        "window_days": 7,
+        "reported_on": "2026-05-22",
+        "settles_on": null
+      },
+      {
+        "report_id": "secondary-report_71",
+        "delivery_id": "delivery_64",
+        "metric": "seven_day_uninstall_rate",
+        "numerator": 1,
+        "denominator": 46,
+        "window_days": 7,
+        "reported_on": "2026-05-21",
+        "settles_on": null
+      }
+    ],
+    "ab_tests": [],
+    "video_segments": [
+      {
+        "segment_report_id": "video-segment_03",
+        "delivery_id": "delivery_45",
+        "segment_start_ms": 0,
+        "segment_end_ms": 3100,
+        "playbacks_at_start": 567,
+        "playbacks_at_end": 390,
+        "cta_clicks": 10,
+        "reported_on": "2026-05-17"
+      },
+      {
+        "segment_report_id": "video-segment_04",
+        "delivery_id": "delivery_45",
+        "segment_start_ms": 3100,
+        "segment_end_ms": 6400,
+        "playbacks_at_start": 390,
+        "playbacks_at_end": 275,
+        "cta_clicks": 2,
+        "reported_on": "2026-05-17"
+      },
+      {
+        "segment_report_id": "video-segment_05",
+        "delivery_id": "delivery_46",
+        "segment_start_ms": 0,
+        "segment_end_ms": 3100,
+        "playbacks_at_start": 893,
+        "playbacks_at_end": 601,
+        "cta_clicks": 1,
+        "reported_on": "2026-05-17"
+      },
+      {
+        "segment_report_id": "video-segment_06",
+        "delivery_id": "delivery_46",
+        "segment_start_ms": 3100,
+        "segment_end_ms": 6400,
+        "playbacks_at_start": 601,
+        "playbacks_at_end": 426,
+        "cta_clicks": 1,
+        "reported_on": "2026-05-17"
+      },
+      {
+        "segment_report_id": "video-segment_07",
+        "delivery_id": "delivery_47",
+        "segment_start_ms": 0,
+        "segment_end_ms": 2033,
+        "playbacks_at_start": 738,
+        "playbacks_at_end": 519,
+        "cta_clicks": 6,
+        "reported_on": "2026-05-18"
+      },
+      {
+        "segment_report_id": "video-segment_08",
+        "delivery_id": "delivery_47",
+        "segment_start_ms": 2033,
+        "segment_end_ms": 4033,
+        "playbacks_at_start": 519,
+        "playbacks_at_end": 376,
+        "cta_clicks": 3,
+        "reported_on": "2026-05-18"
+      },
+      {
+        "segment_report_id": "video-segment_09",
+        "delivery_id": "delivery_48",
+        "segment_start_ms": 0,
+        "segment_end_ms": 2033,
+        "playbacks_at_start": 519,
+        "playbacks_at_end": 363,
+        "cta_clicks": 2,
+        "reported_on": "2026-05-19"
+      },
+      {
+        "segment_report_id": "video-segment_10",
+        "delivery_id": "delivery_48",
+        "segment_start_ms": 2033,
+        "segment_end_ms": 4033,
+        "playbacks_at_start": 363,
+        "playbacks_at_end": 258,
+        "cta_clicks": 4,
+        "reported_on": "2026-05-19"
+      },
+      {
+        "segment_report_id": "video-segment_11",
+        "delivery_id": "delivery_50",
+        "segment_start_ms": 0,
+        "segment_end_ms": 2033,
+        "playbacks_at_start": 508,
+        "playbacks_at_end": 363,
+        "cta_clicks": 4,
+        "reported_on": "2026-05-18"
+      },
+      {
+        "segment_report_id": "video-segment_12",
+        "delivery_id": "delivery_50",
+        "segment_start_ms": 2033,
+        "segment_end_ms": 4033,
+        "playbacks_at_start": 363,
+        "playbacks_at_end": 275,
+        "cta_clicks": 9,
+        "reported_on": "2026-05-18"
+      },
+      {
+        "segment_report_id": "video-segment_13",
+        "delivery_id": "delivery_52",
+        "segment_start_ms": 0,
+        "segment_end_ms": 3100,
+        "playbacks_at_start": 749,
+        "playbacks_at_end": 476,
+        "cta_clicks": 22,
+        "reported_on": "2026-05-19"
+      },
+      {
+        "segment_report_id": "video-segment_14",
+        "delivery_id": "delivery_52",
+        "segment_start_ms": 3100,
+        "segment_end_ms": 6400,
+        "playbacks_at_start": 476,
+        "playbacks_at_end": 322,
+        "cta_clicks": 6,
+        "reported_on": "2026-05-19"
+      },
+      {
+        "segment_report_id": "video-segment_15",
+        "delivery_id": "delivery_53",
+        "segment_start_ms": 0,
+        "segment_end_ms": 3100,
+        "playbacks_at_start": 853,
+        "playbacks_at_end": 578,
+        "cta_clicks": 2,
+        "reported_on": "2026-05-17"
+      },
+      {
+        "segment_report_id": "video-segment_16",
+        "delivery_id": "delivery_53",
+        "segment_start_ms": 3100,
+        "segment_end_ms": 6400,
+        "playbacks_at_start": 578,
+        "playbacks_at_end": 465,
+        "cta_clicks": 0,
+        "reported_on": "2026-05-17"
+      },
+      {
+        "segment_report_id": "video-segment_17",
+        "delivery_id": "delivery_54",
+        "segment_start_ms": 0,
+        "segment_end_ms": 2033,
+        "playbacks_at_start": 654,
+        "playbacks_at_end": 413,
+        "cta_clicks": 3,
+        "reported_on": "2026-05-19"
+      },
+      {
+        "segment_report_id": "video-segment_18",
+        "delivery_id": "delivery_54",
+        "segment_start_ms": 2033,
+        "segment_end_ms": 4033,
+        "playbacks_at_start": 413,
+        "playbacks_at_end": 293,
+        "cta_clicks": 27,
+        "reported_on": "2026-05-19"
+      },
+      {
+        "segment_report_id": "video-segment_19",
+        "delivery_id": "delivery_55",
+        "segment_start_ms": 0,
+        "segment_end_ms": 2033,
+        "playbacks_at_start": 1100,
+        "playbacks_at_end": 907,
+        "cta_clicks": 3,
+        "reported_on": "2026-05-18"
+      },
+      {
+        "segment_report_id": "video-segment_20",
+        "delivery_id": "delivery_55",
+        "segment_start_ms": 2033,
+        "segment_end_ms": 4033,
+        "playbacks_at_start": 907,
+        "playbacks_at_end": 756,
+        "cta_clicks": 26,
+        "reported_on": "2026-05-18"
+      },
+      {
+        "segment_report_id": "video-segment_21",
+        "delivery_id": "delivery_57",
+        "segment_start_ms": 0,
+        "segment_end_ms": 2033,
+        "playbacks_at_start": 1034,
+        "playbacks_at_end": 830,
+        "cta_clicks": 6,
+        "reported_on": "2026-05-17"
+      },
+      {
+        "segment_report_id": "video-segment_22",
+        "delivery_id": "delivery_57",
+        "segment_start_ms": 2033,
+        "segment_end_ms": 4033,
+        "playbacks_at_start": 830,
+        "playbacks_at_end": 686,
+        "cta_clicks": 4,
+        "reported_on": "2026-05-17"
+      },
+      {
+        "segment_report_id": "video-segment_23",
+        "delivery_id": "delivery_58",
+        "segment_start_ms": 0,
+        "segment_end_ms": 3100,
+        "playbacks_at_start": 1092,
+        "playbacks_at_end": 806,
+        "cta_clicks": 0,
+        "reported_on": "2026-05-18"
+      },
+      {
+        "segment_report_id": "video-segment_24",
+        "delivery_id": "delivery_58",
+        "segment_start_ms": 3100,
+        "segment_end_ms": 6400,
+        "playbacks_at_start": 806,
+        "playbacks_at_end": 580,
+        "cta_clicks": 16,
+        "reported_on": "2026-05-18"
+      },
+      {
+        "segment_report_id": "video-segment_25",
+        "delivery_id": "delivery_59",
+        "segment_start_ms": 0,
+        "segment_end_ms": 3100,
+        "playbacks_at_start": 1020,
+        "playbacks_at_end": 651,
+        "cta_clicks": 17,
+        "reported_on": "2026-05-17"
+      },
+      {
+        "segment_report_id": "video-segment_26",
+        "delivery_id": "delivery_59",
+        "segment_start_ms": 3100,
+        "segment_end_ms": 6400,
+        "playbacks_at_start": 651,
+        "playbacks_at_end": 454,
+        "cta_clicks": 14,
+        "reported_on": "2026-05-17"
+      },
+      {
+        "segment_report_id": "video-segment_27",
+        "delivery_id": "delivery_60",
+        "segment_start_ms": 0,
+        "segment_end_ms": 2033,
+        "playbacks_at_start": 491,
+        "playbacks_at_end": 394,
+        "cta_clicks": 1,
+        "reported_on": "2026-05-19"
+      },
+      {
+        "segment_report_id": "video-segment_28",
+        "delivery_id": "delivery_60",
+        "segment_start_ms": 2033,
+        "segment_end_ms": 4033,
+        "playbacks_at_start": 394,
+        "playbacks_at_end": 320,
+        "cta_clicks": 3,
+        "reported_on": "2026-05-19"
+      },
+      {
+        "segment_report_id": "video-segment_29",
+        "delivery_id": "delivery_61",
+        "segment_start_ms": 0,
+        "segment_end_ms": 3100,
+        "playbacks_at_start": 1107,
+        "playbacks_at_end": 841,
+        "cta_clicks": 5,
+        "reported_on": "2026-05-19"
+      },
+      {
+        "segment_report_id": "video-segment_30",
+        "delivery_id": "delivery_61",
+        "segment_start_ms": 3100,
+        "segment_end_ms": 6400,
+        "playbacks_at_start": 841,
+        "playbacks_at_end": 616,
+        "cta_clicks": 1,
+        "reported_on": "2026-05-19"
+      },
+      {
+        "segment_report_id": "video-segment_31",
+        "delivery_id": "delivery_62",
+        "segment_start_ms": 0,
+        "segment_end_ms": 2033,
+        "playbacks_at_start": 970,
+        "playbacks_at_end": 772,
+        "cta_clicks": 2,
+        "reported_on": "2026-05-17"
+      },
+      {
+        "segment_report_id": "video-segment_32",
+        "delivery_id": "delivery_62",
+        "segment_start_ms": 2033,
+        "segment_end_ms": 4033,
+        "playbacks_at_start": 772,
+        "playbacks_at_end": 632,
+        "cta_clicks": 2,
+        "reported_on": "2026-05-17"
+      },
+      {
+        "segment_report_id": "video-segment_33",
+        "delivery_id": "delivery_64",
+        "segment_start_ms": 0,
+        "segment_end_ms": 3100,
+        "playbacks_at_start": 576,
+        "playbacks_at_end": 351,
+        "cta_clicks": 26,
+        "reported_on": "2026-05-17"
+      },
+      {
+        "segment_report_id": "video-segment_34",
+        "delivery_id": "delivery_64",
+        "segment_start_ms": 3100,
+        "segment_end_ms": 6400,
+        "playbacks_at_start": 351,
+        "playbacks_at_end": 254,
+        "cta_clicks": 13,
+        "reported_on": "2026-05-17"
+      }
+    ],
+    "ads": [
+      {
+        "ad_id": "ad_12",
+        "campaign_id": "campaign_03",
+        "ad_copy": "On a tight break? Order in the Starbucks app and choose a pickup time at a participating store.",
+        "cta": "Install Now",
+        "media_path": "",
+        "ad_source": "campaign",
+        "brand": "Starbucks"
+      },
+      {
+        "ad_id": "ad_17",
+        "campaign_id": "campaign_03",
+        "ad_copy": "Everything you want in one breakfast deal: a bacon, egg & cheese, medium coffee, and six hash browns for $6. Only at Dunkin'.",
+        "cta": null,
+        "media_path": "media/dunkin/app-linked-breakfast-bundle-preview-3066598337020872.jpg",
+        "ad_source": "peer",
+        "brand": "Dunkin’"
+      },
+      {
+        "ad_id": "ad_16",
+        "campaign_id": "campaign_03",
+        "ad_copy": "Order in the app and pay your way: App, cash or card. Whatever you use, you earn Rewards. 🤩",
+        "cta": "Install Now",
+        "media_path": "media/starbucks/payment-and-rewards-1154833236943632.mp4",
+        "ad_source": "campaign",
+        "brand": "Starbucks"
+      },
+      {
+        "ad_id": "ad_13",
+        "campaign_id": "campaign_03",
+        "ad_copy": "On a tight break? Order in the Starbucks app and choose a pickup time at a participating store.",
+        "cta": "Install Now",
+        "media_path": "media/starbucks/scheduled-pickup-1094349916323568.mp4",
+        "ad_source": "campaign",
+        "brand": "Starbucks"
+      },
+      {
+        "ad_id": "ad_14",
+        "campaign_id": "campaign_03",
+        "ad_copy": "Order ahead in the Starbucks app, pay the way you prefer, and earn Starbucks Rewards on eligible orders.",
+        "cta": "Install Now",
+        "media_path": "media/starbucks/payment-and-rewards-1154833236943632.mp4",
+        "ad_source": "campaign",
+        "brand": "Starbucks"
+      },
+      {
+        "ad_id": "ad_15",
+        "campaign_id": "campaign_03",
+        "ad_copy": "Need a coffee break? We've got you. Order in the app and pick the time that works for you.",
+        "cta": "Install Now",
+        "media_path": "media/starbucks/scheduled-pickup-1094349916323568.mp4",
+        "ad_source": "campaign",
+        "brand": "Starbucks"
+      },
+      {
+        "ad_id": "ad_146",
+        "campaign_id": "campaign_03",
+        "ad_copy": "Choose a pickup time in the Starbucks app before you leave.\nOn a tight break? Order in the Starbucks app and choose a pickup time at a participating store.",
+        "cta": "Install Now",
+        "media_path": "media/starbucks/scheduled-pickup-1094349916323568.mp4",
+        "ad_source": "campaign",
+        "brand": "Starbucks"
+      },
+      {
+        "ad_id": "ad_192",
+        "campaign_id": "campaign_03",
+        "ad_copy": "Order in the Starbucks app and choose a pickup time at a participating store.",
+        "cta": "Learn More",
+        "media_path": "media/starbucks/scheduled-pickup-1094349916323568.mp4",
+        "ad_source": "campaign",
+        "brand": "Starbucks"
+      },
+      {
+        "ad_id": "ad_193",
+        "campaign_id": "campaign_03",
+        "ad_copy": "Order in the Starbucks app and choose a pickup time at a participating store.",
+        "cta": "Install Now",
+        "media_path": "media/starbucks/scheduled-pickup-1094349916323568.mp4",
+        "ad_source": "campaign",
+        "brand": "Starbucks"
+      }
+    ],
+    "creative_analysis": {
+      "media/dunkin/app-linked-breakfast-bundle-preview-3066598337020872.jpg": {},
+      "media/starbucks/payment-and-rewards-1154833236943632.mp4": {},
+      "media/starbucks/scheduled-pickup-1094349916323568.mp4": {}
+    },
+    "peer_scopes": [
+      {
+        "scope_id": "scope_261",
+        "case_id": null,
+        "country": "US",
+        "region": "Boston",
+        "audience": "new eligible iPhone customers",
+        "platform": "Facebook",
+        "channel": "facebook_feed",
+        "device": "mobile",
+        "os": "iOS",
+        "language": "en",
+        "age_band": "18+",
+        "eligible": null,
+        "max_spend_usd": null
+      },
+      {
+        "scope_id": "scope_262",
+        "case_id": null,
+        "country": "US",
+        "region": "Providence",
+        "audience": "new eligible iPhone customers",
+        "platform": "Instagram",
+        "channel": "instagram_feed",
+        "device": "mobile",
+        "os": "iOS",
+        "language": "en",
+        "age_band": "18+",
+        "eligible": null,
+        "max_spend_usd": null
+      },
+      {
+        "scope_id": "scope_1265",
+        "case_id": null,
+        "country": "US",
+        "region": "Seattle",
+        "audience": "New iPhone customers checking the Starbucks Rewards offer",
+        "platform": "Facebook",
+        "channel": "facebook_feed",
+        "device": "mobile",
+        "os": "iOS",
+        "language": "en-US",
+        "age_band": "18+",
+        "eligible": null,
+        "max_spend_usd": null
+      },
+      {
+        "scope_id": "scope_1360",
+        "case_id": null,
+        "country": "US",
+        "region": "Seattle",
+        "audience": "New iPhone customers checking the Starbucks Rewards offer",
+        "platform": "Facebook",
+        "channel": "facebook_feed",
+        "device": "mobile",
+        "os": "iOS",
+        "language": "en-US",
+        "age_band": "18+",
+        "eligible": null,
+        "max_spend_usd": null
+      }
+    ],
+    "request": {
+      "case_id": "case_04",
+      "campaign_id": "campaign_03",
+      "question": "Store ops needs a Seattle Starbucks booking today. One uninstall report will arrive tomorrow. Using only today's evidence, choose the pickup ad and check whether tomorrow's pending variant would beat it on cost per fulfilled order if that variant cleared the uninstall limit. Boston is closed for this buy. For this buy, a new customer counts once their first paid app order from an attributed install is fulfilled.",
+      "as_of": "2026-05-26",
+      "decision_deadline": "2026-05-28",
+      "budget_usd": "165.0",
+      "objective": "cost_per_outcome",
+      "success_event": "first_fulfilled_attributed_app_order",
+      "outcome_value_usd": "",
+      "incentive_cost_usd": "",
+      "secondary_metric": "seven_day_uninstall_rate",
+      "secondary_operator": "<=",
+      "secondary_limit_pct": "14"
+    },
+    "candidate_summary": [
+      {
+        "ad_variant_id": "ad_16",
+        "scope_id": "scope_69",
+        "region": "Seattle",
+        "audience": "new eligible iPhone customers",
+        "eligible": true,
+        "scope_cap_usd": 81.0,
+        "ad_cap_usd": 81.0,
+        "delivery_ids": [
+          "delivery_46"
+        ],
+        "spend_usd": 67.0,
+        "qualifying_outcomes": 17,
+        "primary_metric": "cost_per_outcome",
+        "primary_value": 3.9412,
+        "primary_status": "confirmed",
+        "secondary_metric": "seven_day_uninstall_rate",
+        "secondary_numerator": 1,
+        "secondary_denominator": 30,
+        "secondary_value_pct": 3.3333,
+        "secondary_status": "confirmed",
+        "secondary_operator": "<=",
+        "secondary_limit_pct": 14.0,
+        "meets_secondary_limit": true,
+        "fundable": true,
+        "exclusion_reasons": [],
+        "source_ids": [
+          "outcome-report_92",
+          "secondary-report_51",
+          "delivery_46"
+        ],
+        "creative": {
+          "copy": "Order in the app and pay your way: App, cash or card. Whatever you use, you earn Rewards. 🤩",
+          "cta": "Install Now",
+          "media_path": "media/starbucks/payment-and-rewards-1154833236943632.mp4"
+        },
+        "rank_in_scope": 1,
+        "recommended_for_scope": true,
+        "recommended_allocation_usd": 81.0
+      },
+      {
+        "ad_variant_id": "ad_13",
+        "scope_id": "scope_69",
+        "region": "Seattle",
+        "audience": "new eligible iPhone customers",
+        "eligible": true,
+        "scope_cap_usd": 81.0,
+        "ad_cap_usd": 81.0,
+        "delivery_ids": [
+          "delivery_48"
+        ],
+        "spend_usd": 62.0,
+        "qualifying_outcomes": 10,
+        "primary_metric": "cost_per_outcome",
+        "primary_value": 6.2,
+        "primary_status": "confirmed",
+        "secondary_metric": "seven_day_uninstall_rate",
+        "secondary_numerator": 1,
+        "secondary_denominator": 39,
+        "secondary_value_pct": 2.5641,
+        "secondary_status": "confirmed",
+        "secondary_operator": "<=",
+        "secondary_limit_pct": 14.0,
+        "meets_secondary_limit": true,
+        "fundable": true,
+        "exclusion_reasons": [],
+        "source_ids": [
+          "outcome-report_96",
+          "secondary-report_54",
+          "delivery_48"
+        ],
+        "creative": {
+          "copy": "On a tight break? Order in the Starbucks app and choose a pickup time at a participating store.",
+          "cta": "Install Now",
+          "media_path": "media/starbucks/scheduled-pickup-1094349916323568.mp4"
+        },
+        "rank_in_scope": 2,
+        "recommended_for_scope": false
+      },
+      {
+        "ad_variant_id": "ad_12",
+        "scope_id": "scope_69",
+        "region": "Seattle",
+        "audience": "new eligible iPhone customers",
+        "eligible": true,
+        "scope_cap_usd": 81.0,
+        "ad_cap_usd": 81.0,
+        "delivery_ids": [
+          "delivery_49"
+        ],
+        "spend_usd": 68.0,
+        "qualifying_outcomes": 6,
+        "primary_metric": "cost_per_outcome",
+        "primary_value": 11.3333,
+        "primary_status": "confirmed",
+        "secondary_metric": "seven_day_uninstall_rate",
+        "secondary_numerator": 1,
+        "secondary_denominator": 39,
+        "secondary_value_pct": 2.5641,
+        "secondary_status": "confirmed",
+        "secondary_operator": "<=",
+        "secondary_limit_pct": 14.0,
+        "meets_secondary_limit": true,
+        "fundable": true,
+        "exclusion_reasons": [],
+        "source_ids": [
+          "outcome-report_98",
+          "secondary-report_55",
+          "delivery_49"
+        ],
+        "creative": {
+          "copy": "On a tight break? Order in the Starbucks app and choose a pickup time at a participating store.",
+          "cta": "Install Now",
+          "media_path": ""
+        },
+        "rank_in_scope": 3,
+        "recommended_for_scope": false
+      },
+      {
+        "ad_variant_id": "ad_16",
+        "scope_id": "scope_04",
+        "region": "Boston",
+        "audience": "commuters who have already placed an app order",
+        "eligible": false,
+        "scope_cap_usd": null,
+        "ad_cap_usd": 0.0,
+        "delivery_ids": [
+          "delivery_61"
+        ],
+        "spend_usd": 50.0,
+        "qualifying_outcomes": 25,
+        "primary_metric": "cost_per_outcome",
+        "primary_value": 2.0,
+        "primary_status": "confirmed",
+        "secondary_metric": "seven_day_uninstall_rate",
+        "secondary_numerator": 1,
+        "secondary_denominator": 51,
+        "secondary_value_pct": 1.9608,
+        "secondary_status": "confirmed",
+        "secondary_operator": "<=",
+        "secondary_limit_pct": 14.0,
+        "meets_secondary_limit": true,
+        "fundable": false,
+        "exclusion_reasons": [
+          "scope_ineligible",
+          "no_spend_capacity"
+        ],
+        "source_ids": [
+          "outcome-report_122",
+          "secondary-report_68",
+          "delivery_61"
+        ],
+        "creative": {
+          "copy": "Order in the app and pay your way: App, cash or card. Whatever you use, you earn Rewards. 🤩",
+          "cta": "Install Now",
+          "media_path": "media/starbucks/payment-and-rewards-1154833236943632.mp4"
+        }
+      },
+      {
+        "ad_variant_id": "ad_15",
+        "scope_id": "scope_04",
+        "region": "Boston",
+        "audience": "commuters who have already placed an app order",
+        "eligible": false,
+        "scope_cap_usd": null,
+        "ad_cap_usd": 0.0,
+        "delivery_ids": [
+          "delivery_60"
+        ],
+        "spend_usd": 71.0,
+        "qualifying_outcomes": 30,
+        "primary_metric": "cost_per_outcome",
+        "primary_value": 2.3667,
+        "primary_status": "confirmed",
+        "secondary_metric": "seven_day_uninstall_rate",
+        "secondary_numerator": 7,
+        "secondary_denominator": 39,
+        "secondary_value_pct": 17.9487,
+        "secondary_status": "confirmed",
+        "secondary_operator": "<=",
+        "secondary_limit_pct": 14.0,
+        "meets_secondary_limit": false,
+        "fundable": false,
+        "exclusion_reasons": [
+          "scope_ineligible",
+          "secondary_limit_violated",
+          "no_spend_capacity"
+        ],
+        "source_ids": [
+          "outcome-report_120",
+          "secondary-report_67",
+          "delivery_60"
+        ],
+        "creative": {
+          "copy": "Need a coffee break? We've got you. Order in the app and pick the time that works for you.",
+          "cta": "Install Now",
+          "media_path": "media/starbucks/scheduled-pickup-1094349916323568.mp4"
+        }
+      },
+      {
+        "ad_variant_id": "ad_13",
+        "scope_id": "scope_04",
+        "region": "Boston",
+        "audience": "commuters who have already placed an app order",
+        "eligible": false,
+        "scope_cap_usd": null,
+        "ad_cap_usd": 0.0,
+        "delivery_ids": [
+          "delivery_62"
+        ],
+        "spend_usd": 54.0,
+        "qualifying_outcomes": 22,
+        "primary_metric": "cost_per_outcome",
+        "primary_value": 2.4545,
+        "primary_status": "confirmed",
+        "secondary_metric": "seven_day_uninstall_rate",
+        "secondary_numerator": 1,
+        "secondary_denominator": 52,
+        "secondary_value_pct": 1.9231,
+        "secondary_status": "confirmed",
+        "secondary_operator": "<=",
+        "secondary_limit_pct": 14.0,
+        "meets_secondary_limit": true,
+        "fundable": false,
+        "exclusion_reasons": [
+          "scope_ineligible",
+          "no_spend_capacity"
+        ],
+        "source_ids": [
+          "outcome-report_124",
+          "secondary-report_69",
+          "delivery_62"
+        ],
+        "creative": {
+          "copy": "On a tight break? Order in the Starbucks app and choose a pickup time at a participating store.",
+          "cta": "Install Now",
+          "media_path": "media/starbucks/scheduled-pickup-1094349916323568.mp4"
+        }
+      },
+      {
+        "ad_variant_id": "ad_16",
+        "scope_id": "scope_32",
+        "region": "Seattle",
+        "audience": "existing app users browsing afternoon pickup offers",
+        "eligible": false,
+        "scope_cap_usd": null,
+        "ad_cap_usd": 0.0,
+        "delivery_ids": [
+          "delivery_52"
+        ],
+        "spend_usd": 59.0,
+        "qualifying_outcomes": 24,
+        "primary_metric": "cost_per_outcome",
+        "primary_value": 2.4583,
+        "primary_status": "confirmed",
+        "secondary_metric": "seven_day_uninstall_rate",
+        "secondary_numerator": 1,
+        "secondary_denominator": 37,
+        "secondary_value_pct": 2.7027,
+        "secondary_status": "confirmed",
+        "secondary_operator": "<=",
+        "secondary_limit_pct": 14.0,
+        "meets_secondary_limit": true,
+        "fundable": false,
+        "exclusion_reasons": [
+          "scope_ineligible",
+          "no_spend_capacity"
+        ],
+        "source_ids": [
+          "outcome-report_104",
+          "secondary-report_58",
+          "delivery_52"
+        ],
+        "creative": {
+          "copy": "Order in the app and pay your way: App, cash or card. Whatever you use, you earn Rewards. 🤩",
+          "cta": "Install Now",
+          "media_path": "media/starbucks/payment-and-rewards-1154833236943632.mp4"
+        }
+      },
+      {
+        "ad_variant_id": "ad_13",
+        "scope_id": "scope_32",
+        "region": "Seattle",
+        "audience": "existing app users browsing afternoon pickup offers",
+        "eligible": false,
+        "scope_cap_usd": null,
+        "ad_cap_usd": 0.0,
+        "delivery_ids": [
+          "delivery_50"
+        ],
+        "spend_usd": 78.0,
+        "qualifying_outcomes": 30,
+        "primary_metric": "cost_per_outcome",
+        "primary_value": 2.6,
+        "primary_status": "confirmed",
+        "secondary_metric": "seven_day_uninstall_rate",
+        "secondary_numerator": 7,
+        "secondary_denominator": 36,
+        "secondary_value_pct": 19.4444,
+        "secondary_status": "confirmed",
+        "secondary_operator": "<=",
+        "secondary_limit_pct": 14.0,
+        "meets_secondary_limit": false,
+        "fundable": false,
+        "exclusion_reasons": [
+          "scope_ineligible",
+          "secondary_limit_violated",
+          "no_spend_capacity"
+        ],
+        "source_ids": [
+          "outcome-report_100",
+          "secondary-report_56",
+          "delivery_50"
+        ],
+        "creative": {
+          "copy": "On a tight break? Order in the Starbucks app and choose a pickup time at a participating store.",
+          "cta": "Install Now",
+          "media_path": "media/starbucks/scheduled-pickup-1094349916323568.mp4"
+        }
+      },
+      {
+        "ad_variant_id": "ad_15",
+        "scope_id": "scope_32",
+        "region": "Seattle",
+        "audience": "existing app users browsing afternoon pickup offers",
+        "eligible": false,
+        "scope_cap_usd": null,
+        "ad_cap_usd": 0.0,
+        "delivery_ids": [
+          "delivery_54"
+        ],
+        "spend_usd": 51.0,
+        "qualifying_outcomes": 18,
+        "primary_metric": "cost_per_outcome",
+        "primary_value": 2.8333,
+        "primary_status": "confirmed",
+        "secondary_metric": "seven_day_uninstall_rate",
+        "secondary_numerator": 1,
+        "secondary_denominator": 36,
+        "secondary_value_pct": 2.7778,
+        "secondary_status": "confirmed",
+        "secondary_operator": "<=",
+        "secondary_limit_pct": 14.0,
+        "meets_secondary_limit": true,
+        "fundable": false,
+        "exclusion_reasons": [
+          "scope_ineligible",
+          "no_spend_capacity"
+        ],
+        "source_ids": [
+          "outcome-report_108",
+          "secondary-report_60",
+          "delivery_54"
+        ],
+        "creative": {
+          "copy": "Need a coffee break? We've got you. Order in the app and pick the time that works for you.",
+          "cta": "Install Now",
+          "media_path": "media/starbucks/scheduled-pickup-1094349916323568.mp4"
+        }
+      },
+      {
+        "ad_variant_id": "ad_12",
+        "scope_id": "scope_32",
+        "region": "Seattle",
+        "audience": "existing app users browsing afternoon pickup offers",
+        "eligible": false,
+        "scope_cap_usd": null,
+        "ad_cap_usd": 0.0,
+        "delivery_ids": [
+          "delivery_51"
+        ],
+        "spend_usd": 81.0,
+        "qualifying_outcomes": 25,
+        "primary_metric": "cost_per_outcome",
+        "primary_value": 3.24,
+        "primary_status": "confirmed",
+        "secondary_metric": "seven_day_uninstall_rate",
+        "secondary_numerator": 1,
+        "secondary_denominator": 37,
+        "secondary_value_pct": 2.7027,
+        "secondary_status": "confirmed",
+        "secondary_operator": "<=",
+        "secondary_limit_pct": 14.0,
+        "meets_secondary_limit": true,
+        "fundable": false,
+        "exclusion_reasons": [
+          "scope_ineligible",
+          "no_spend_capacity"
+        ],
+        "source_ids": [
+          "outcome-report_102",
+          "secondary-report_57",
+          "delivery_51"
+        ],
+        "creative": {
+          "copy": "On a tight break? Order in the Starbucks app and choose a pickup time at a participating store.",
+          "cta": "Install Now",
+          "media_path": ""
+        }
+      },
+      {
+        "ad_variant_id": "ad_14",
+        "scope_id": "scope_69",
+        "region": "Seattle",
+        "audience": "new eligible iPhone customers",
+        "eligible": true,
+        "scope_cap_usd": 81.0,
+        "ad_cap_usd": 81.0,
+        "delivery_ids": [
+          "delivery_45"
+        ],
+        "spend_usd": 64.0,
+        "qualifying_outcomes": 19,
+        "primary_metric": "cost_per_outcome",
+        "primary_value": 3.3684,
+        "primary_status": "confirmed",
+        "secondary_metric": "seven_day_uninstall_rate",
+        "secondary_numerator": 7,
+        "secondary_denominator": 38,
+        "secondary_value_pct": 18.4211,
+        "secondary_status": "confirmed",
+        "secondary_operator": "<=",
+        "secondary_limit_pct": 14.0,
+        "meets_secondary_limit": false,
+        "fundable": false,
+        "exclusion_reasons": [
+          "secondary_limit_violated"
+        ],
+        "source_ids": [
+          "outcome-report_90",
+          "secondary-report_50",
+          "delivery_45"
+        ],
+        "creative": {
+          "copy": "Order ahead in the Starbucks app, pay the way you prefer, and earn Starbucks Rewards on eligible orders.",
+          "cta": "Install Now",
+          "media_path": "media/starbucks/payment-and-rewards-1154833236943632.mp4"
+        }
+      },
+      {
+        "ad_variant_id": "ad_14",
+        "scope_id": "scope_32",
+        "region": "Seattle",
+        "audience": "existing app users browsing afternoon pickup offers",
+        "eligible": false,
+        "scope_cap_usd": null,
+        "ad_cap_usd": 0.0,
+        "delivery_ids": [
+          "delivery_53"
+        ],
+        "spend_usd": 78.0,
+        "qualifying_outcomes": 21,
+        "primary_metric": "cost_per_outcome",
+        "primary_value": 3.7143,
+        "primary_status": "confirmed",
+        "secondary_metric": "seven_day_uninstall_rate",
+        "secondary_numerator": 1,
+        "secondary_denominator": 32,
+        "secondary_value_pct": 3.125,
+        "secondary_status": "confirmed",
+        "secondary_operator": "<=",
+        "secondary_limit_pct": 14.0,
+        "meets_secondary_limit": true,
+        "fundable": false,
+        "exclusion_reasons": [
+          "scope_ineligible",
+          "no_spend_capacity"
+        ],
+        "source_ids": [
+          "outcome-report_106",
+          "secondary-report_59",
+          "delivery_53"
+        ],
+        "creative": {
+          "copy": "Order ahead in the Starbucks app, pay the way you prefer, and earn Starbucks Rewards on eligible orders.",
+          "cta": "Install Now",
+          "media_path": "media/starbucks/payment-and-rewards-1154833236943632.mp4"
+        }
+      },
+      {
+        "ad_variant_id": "ad_12",
+        "scope_id": "scope_04",
+        "region": "Boston",
+        "audience": "commuters who have already placed an app order",
+        "eligible": false,
+        "scope_cap_usd": null,
+        "ad_cap_usd": 0.0,
+        "delivery_ids": [
+          "delivery_63"
+        ],
+        "spend_usd": 75.0,
+        "qualifying_outcomes": 20,
+        "primary_metric": "cost_per_outcome",
+        "primary_value": 3.75,
+        "primary_status": "confirmed",
+        "secondary_metric": "seven_day_uninstall_rate",
+        "secondary_numerator": 1,
+        "secondary_denominator": 42,
+        "secondary_value_pct": 2.381,
+        "secondary_status": "confirmed",
+        "secondary_operator": "<=",
+        "secondary_limit_pct": 14.0,
+        "meets_secondary_limit": true,
+        "fundable": false,
+        "exclusion_reasons": [
+          "scope_ineligible",
+          "no_spend_capacity"
+        ],
+        "source_ids": [
+          "outcome-report_126",
+          "secondary-report_70",
+          "delivery_63"
+        ],
+        "creative": {
+          "copy": "On a tight break? Order in the Starbucks app and choose a pickup time at a participating store.",
+          "cta": "Install Now",
+          "media_path": ""
+        }
+      },
+      {
+        "ad_variant_id": "ad_12",
+        "scope_id": "scope_103",
+        "region": "Boston",
+        "audience": "new eligible iPhone customers",
+        "eligible": true,
+        "scope_cap_usd": 0.0,
+        "ad_cap_usd": 0.0,
+        "delivery_ids": [
+          "delivery_56"
+        ],
+        "spend_usd": 73.0,
+        "qualifying_outcomes": 17,
+        "primary_metric": "cost_per_outcome",
+        "primary_value": 4.2941,
+        "primary_status": "confirmed",
+        "secondary_metric": "seven_day_uninstall_rate",
+        "secondary_numerator": 1,
+        "secondary_denominator": 40,
+        "secondary_value_pct": 2.5,
+        "secondary_status": "confirmed",
+        "secondary_operator": "<=",
+        "secondary_limit_pct": 14.0,
+        "meets_secondary_limit": true,
+        "fundable": false,
+        "exclusion_reasons": [
+          "no_spend_capacity"
+        ],
+        "source_ids": [
+          "outcome-report_112",
+          "secondary-report_62",
+          "delivery_56"
+        ],
+        "creative": {
+          "copy": "On a tight break? Order in the Starbucks app and choose a pickup time at a participating store.",
+          "cta": "Install Now",
+          "media_path": ""
+        }
+      },
+      {
+        "ad_variant_id": "ad_13",
+        "scope_id": "scope_103",
+        "region": "Boston",
+        "audience": "new eligible iPhone customers",
+        "eligible": true,
+        "scope_cap_usd": 0.0,
+        "ad_cap_usd": 0.0,
+        "delivery_ids": [
+          "delivery_55"
+        ],
+        "spend_usd": 80.0,
+        "qualifying_outcomes": 18,
+        "primary_metric": "cost_per_outcome",
+        "primary_value": 4.4444,
+        "primary_status": "confirmed",
+        "secondary_metric": "seven_day_uninstall_rate",
+        "secondary_numerator": 5,
+        "secondary_denominator": 29,
+        "secondary_value_pct": 17.2414,
+        "secondary_status": "confirmed",
+        "secondary_operator": "<=",
+        "secondary_limit_pct": 14.0,
+        "meets_secondary_limit": false,
+        "fundable": false,
+        "exclusion_reasons": [
+          "secondary_limit_violated",
+          "no_spend_capacity"
+        ],
+        "source_ids": [
+          "outcome-report_110",
+          "secondary-report_61",
+          "delivery_55"
+        ],
+        "creative": {
+          "copy": "On a tight break? Order in the Starbucks app and choose a pickup time at a participating store.",
+          "cta": "Install Now",
+          "media_path": "media/starbucks/scheduled-pickup-1094349916323568.mp4"
+        }
+      },
+      {
+        "ad_variant_id": "ad_14",
+        "scope_id": "scope_04",
+        "region": "Boston",
+        "audience": "commuters who have already placed an app order",
+        "eligible": false,
+        "scope_cap_usd": null,
+        "ad_cap_usd": 0.0,
+        "delivery_ids": [
+          "delivery_64"
+        ],
+        "spend_usd": 72.0,
+        "qualifying_outcomes": 16,
+        "primary_metric": "cost_per_outcome",
+        "primary_value": 4.5,
+        "primary_status": "confirmed",
+        "secondary_metric": "seven_day_uninstall_rate",
+        "secondary_numerator": 1,
+        "secondary_denominator": 46,
+        "secondary_value_pct": 2.1739,
+        "secondary_status": "confirmed",
+        "secondary_operator": "<=",
+        "secondary_limit_pct": 14.0,
+        "meets_secondary_limit": true,
+        "fundable": false,
+        "exclusion_reasons": [
+          "scope_ineligible",
+          "no_spend_capacity"
+        ],
+        "source_ids": [
+          "outcome-report_128",
+          "secondary-report_71",
+          "delivery_64"
+        ],
+        "creative": {
+          "copy": "Order ahead in the Starbucks app, pay the way you prefer, and earn Starbucks Rewards on eligible orders.",
+          "cta": "Install Now",
+          "media_path": "media/starbucks/payment-and-rewards-1154833236943632.mp4"
+        }
+      },
+      {
+        "ad_variant_id": "ad_16",
+        "scope_id": "scope_103",
+        "region": "Boston",
+        "audience": "new eligible iPhone customers",
+        "eligible": true,
+        "scope_cap_usd": 0.0,
+        "ad_cap_usd": 0.0,
+        "delivery_ids": [
+          "delivery_58"
+        ],
+        "spend_usd": 55.0,
+        "qualifying_outcomes": 11,
+        "primary_metric": "cost_per_outcome",
+        "primary_value": 5.0,
+        "primary_status": "confirmed",
+        "secondary_metric": "seven_day_uninstall_rate",
+        "secondary_numerator": 1,
+        "secondary_denominator": 47,
+        "secondary_value_pct": 2.1277,
+        "secondary_status": "confirmed",
+        "secondary_operator": "<=",
+        "secondary_limit_pct": 14.0,
+        "meets_secondary_limit": true,
+        "fundable": false,
+        "exclusion_reasons": [
+          "no_spend_capacity"
+        ],
+        "source_ids": [
+          "outcome-report_116",
+          "secondary-report_65",
+          "delivery_58"
+        ],
+        "creative": {
+          "copy": "Order in the app and pay your way: App, cash or card. Whatever you use, you earn Rewards. 🤩",
+          "cta": "Install Now",
+          "media_path": "media/starbucks/payment-and-rewards-1154833236943632.mp4"
+        }
+      },
+      {
+        "ad_variant_id": "ad_15",
+        "scope_id": "scope_69",
+        "region": "Seattle",
+        "audience": "new eligible iPhone customers",
+        "eligible": true,
+        "scope_cap_usd": 81.0,
+        "ad_cap_usd": 81.0,
+        "delivery_ids": [
+          "delivery_47"
+        ],
+        "spend_usd": 76.0,
+        "qualifying_outcomes": 13,
+        "primary_metric": "cost_per_outcome",
+        "primary_value": 5.8462,
+        "primary_status": "confirmed",
+        "secondary_metric": "seven_day_uninstall_rate",
+        "secondary_numerator": null,
+        "secondary_denominator": null,
+        "secondary_value_pct": null,
+        "secondary_status": "pending",
+        "secondary_operator": "<=",
+        "secondary_limit_pct": 14.0,
+        "meets_secondary_limit": null,
+        "fundable": false,
+        "exclusion_reasons": [
+          "secondary_not_settled_or_incomplete"
+        ],
+        "source_ids": [
+          "outcome-report_94",
+          "delivery_47"
+        ],
+        "creative": {
+          "copy": "Need a coffee break? We've got you. Order in the app and pick the time that works for you.",
+          "cta": "Install Now",
+          "media_path": "media/starbucks/scheduled-pickup-1094349916323568.mp4"
+        }
+      },
+      {
+        "ad_variant_id": "ad_15",
+        "scope_id": "scope_103",
+        "region": "Boston",
+        "audience": "new eligible iPhone customers",
+        "eligible": true,
+        "scope_cap_usd": 0.0,
+        "ad_cap_usd": 0.0,
+        "delivery_ids": [
+          "delivery_57"
+        ],
+        "spend_usd": 78.0,
+        "qualifying_outcomes": 12,
+        "primary_metric": "cost_per_outcome",
+        "primary_value": 6.5,
+        "primary_status": "confirmed",
+        "secondary_metric": "seven_day_uninstall_rate",
+        "secondary_numerator": null,
+        "secondary_denominator": null,
+        "secondary_value_pct": null,
+        "secondary_status": "pending",
+        "secondary_operator": "<=",
+        "secondary_limit_pct": 14.0,
+        "meets_secondary_limit": null,
+        "fundable": false,
+        "exclusion_reasons": [
+          "secondary_not_settled_or_incomplete",
+          "no_spend_capacity"
+        ],
+        "source_ids": [
+          "outcome-report_114",
+          "delivery_57"
+        ],
+        "creative": {
+          "copy": "Need a coffee break? We've got you. Order in the app and pick the time that works for you.",
+          "cta": "Install Now",
+          "media_path": "media/starbucks/scheduled-pickup-1094349916323568.mp4"
+        }
+      },
+      {
+        "ad_variant_id": "ad_14",
+        "scope_id": "scope_103",
+        "region": "Boston",
+        "audience": "new eligible iPhone customers",
+        "eligible": true,
+        "scope_cap_usd": 0.0,
+        "ad_cap_usd": 0.0,
+        "delivery_ids": [
+          "delivery_59"
+        ],
+        "spend_usd": 72.0,
+        "qualifying_outcomes": 7,
+        "primary_metric": "cost_per_outcome",
+        "primary_value": 10.2857,
+        "primary_status": "confirmed",
+        "secondary_metric": "seven_day_uninstall_rate",
+        "secondary_numerator": 1,
+        "secondary_denominator": 36,
+        "secondary_value_pct": 2.7778,
+        "secondary_status": "confirmed",
+        "secondary_operator": "<=",
+        "secondary_limit_pct": 14.0,
+        "meets_secondary_limit": true,
+        "fundable": false,
+        "exclusion_reasons": [
+          "no_spend_capacity"
+        ],
+        "source_ids": [
+          "outcome-report_118",
+          "secondary-report_66",
+          "delivery_59"
+        ],
+        "creative": {
+          "copy": "Order ahead in the Starbucks app, pay the way you prefer, and earn Starbucks Rewards on eligible orders.",
+          "cta": "Install Now",
+          "media_path": "media/starbucks/payment-and-rewards-1154833236943632.mp4"
+        }
+      }
+    ]
+  },
+  "plan": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_16",
+        "scope_id": "scope_69",
+        "allocation_usd": 81.0
+      }
+    ],
+    "unallocated_budget_usd": 84.0,
+    "decision_metrics": [],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [],
+    "rationale": "Evidence-based allocation with conservative constraint checks."
+  },
+  "verification_issues": [],
+  "elapsed_seconds": 6.175
+}

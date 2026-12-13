@@ -1,0 +1,578 @@
+{
+  "case_id": "case_413",
+  "request": {
+    "case_id": "case_413",
+    "campaign_id": "campaign_27",
+    "question": "A past campaign report looks stronger. Does it give us a usable benchmark for this client, and where should we spend for retained orders containing a featured Creme Bar? Use delivery_2244 as the reference extract for this review. Count a paid and fulfilled order only if it retains a featured Creme Bar after returns and substitutions.",
+    "as_of": "2026-05-09",
+    "decision_deadline": "2026-05-13",
+    "budget_usd": "160",
+    "objective": "cost_per_outcome",
+    "success_event": "retained_order_with_featured_creme_bar",
+    "outcome_value_usd": "",
+    "incentive_cost_usd": "",
+    "secondary_metric": "featured_bar_substitution_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": "10"
+  },
+  "model": "gemini-2.5-flash",
+  "evidence": {
+    "brief": "",
+    "scopes_and_limits": {
+      "scopes": [
+        {
+          "scope_id": "scope_1283",
+          "case_id": "case_413",
+          "country": "US",
+          "region": "Northeast",
+          "audience": "Chocolate shoppers comparing Salted Caramel and Affogato",
+          "platform": "Facebook",
+          "channel": "facebook_feed",
+          "device": "mobile",
+          "os": "iOS",
+          "language": "en-US",
+          "age_band": "18+",
+          "eligible": 0,
+          "max_spend_usd": null
+        },
+        {
+          "scope_id": "scope_1284",
+          "case_id": "case_413",
+          "country": "US",
+          "region": "Northeast",
+          "audience": "Chocolate shoppers comparing Salted Caramel and Affogato",
+          "platform": "Facebook",
+          "channel": "facebook_feed",
+          "device": "mobile",
+          "os": "iOS",
+          "language": "en-US",
+          "age_band": "18+",
+          "eligible": 1,
+          "max_spend_usd": 160.0
+        },
+        {
+          "scope_id": "scope_1285",
+          "case_id": "case_413",
+          "country": "US",
+          "region": "Midwest",
+          "audience": "Chocolate shoppers comparing Salted Caramel and Affogato",
+          "platform": "Facebook",
+          "channel": "facebook_feed",
+          "device": "mobile",
+          "os": "Android",
+          "language": "en-US",
+          "age_band": "18+",
+          "eligible": 0,
+          "max_spend_usd": null
+        }
+      ],
+      "ad_limits": []
+    },
+    "deliveries": [
+      {
+        "delivery_id": "delivery_2241",
+        "scope_id": "scope_1284",
+        "delivery_date": "2026-04-28",
+        "impressions": 74835,
+        "clicks": 1431,
+        "interactions": 1971,
+        "video_starts": 18207,
+        "spend_usd": 923.49,
+        "ad_id": "ad_127"
+      },
+      {
+        "delivery_id": "delivery_2242",
+        "scope_id": "scope_1284",
+        "delivery_date": "2026-04-28",
+        "impressions": 82692,
+        "clicks": 1664,
+        "interactions": 2339,
+        "video_starts": 24255,
+        "spend_usd": 923.49,
+        "ad_id": "ad_128"
+      },
+      {
+        "delivery_id": "delivery_2243",
+        "scope_id": "scope_1285",
+        "delivery_date": "2026-03-31",
+        "impressions": 105078,
+        "clicks": 3277,
+        "interactions": 4676,
+        "video_starts": 25227,
+        "spend_usd": 1087.65,
+        "ad_id": "ad_128"
+      },
+      {
+        "delivery_id": "delivery_2244",
+        "scope_id": "scope_1283",
+        "delivery_date": "2026-04-07",
+        "impressions": 70308,
+        "clicks": 1332,
+        "interactions": 2889,
+        "video_starts": 10377,
+        "spend_usd": 872.28,
+        "ad_id": "ad_127"
+      }
+    ],
+    "outcomes": [
+      {
+        "report_id": "outcome-report_4708",
+        "delivery_id": "delivery_2241",
+        "event": "featured_bar_order_placed",
+        "stage": "funnel",
+        "count": 333,
+        "reported_on": "2026-04-29",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_4709",
+        "delivery_id": "delivery_2241",
+        "event": "retained_order_with_featured_creme_bar",
+        "stage": "outcome",
+        "count": 198,
+        "reported_on": "2026-05-03",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_4710",
+        "delivery_id": "delivery_2242",
+        "event": "featured_bar_order_placed",
+        "stage": "funnel",
+        "count": 448,
+        "reported_on": "2026-04-29",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_4711",
+        "delivery_id": "delivery_2242",
+        "event": "retained_order_with_featured_creme_bar",
+        "stage": "outcome",
+        "count": 162,
+        "reported_on": "2026-05-03",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_4712",
+        "delivery_id": "delivery_2243",
+        "event": "featured_bar_order_placed",
+        "stage": "funnel",
+        "count": 819,
+        "reported_on": "2026-04-02",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_4713",
+        "delivery_id": "delivery_2243",
+        "event": "retained_order_with_featured_creme_bar",
+        "stage": "outcome",
+        "count": 288,
+        "reported_on": "2026-04-05",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_4714",
+        "delivery_id": "delivery_2241",
+        "event": "outbound_click",
+        "stage": "funnel",
+        "count": 1431,
+        "reported_on": "2026-04-29",
+        "settles_on": null,
+        "measurement_definition": "Paid outbound clicks. Reporting window 2026-04-22 through 2026-04-28."
+      },
+      {
+        "report_id": "outcome-report_4715",
+        "delivery_id": "delivery_2244",
+        "event": "landing_engaged_session",
+        "stage": "funnel",
+        "count": 225,
+        "reported_on": "2026-04-08",
+        "settles_on": null,
+        "measurement_definition": "Engaged sessions. The final day is a partial export. Reporting window 2026-04-01 through 2026-04-07."
+      },
+      {
+        "report_id": "outcome-report_4716",
+        "delivery_id": "delivery_2244",
+        "event": "landing_page_session",
+        "stage": "funnel",
+        "count": 6822,
+        "reported_on": "2026-04-08",
+        "settles_on": null,
+        "measurement_definition": "Session denominator for this dashboard. The final day is incomplete."
+      }
+    ],
+    "secondary_reports": [
+      {
+        "report_id": "secondary-report_2269",
+        "delivery_id": "delivery_2241",
+        "metric": "featured_bar_substitution_rate",
+        "numerator": 27,
+        "denominator": 333,
+        "window_days": 3,
+        "reported_on": "2026-05-03",
+        "settles_on": null
+      },
+      {
+        "report_id": "secondary-report_2270",
+        "delivery_id": "delivery_2242",
+        "metric": "featured_bar_substitution_rate",
+        "numerator": 35,
+        "denominator": 448,
+        "window_days": 3,
+        "reported_on": "2026-05-04",
+        "settles_on": null
+      },
+      {
+        "report_id": "secondary-report_2271",
+        "delivery_id": "delivery_2243",
+        "metric": "featured_bar_substitution_rate",
+        "numerator": 63,
+        "denominator": 819,
+        "window_days": 3,
+        "reported_on": "2026-04-03",
+        "settles_on": null
+      }
+    ],
+    "ab_tests": [],
+    "video_segments": [],
+    "ads": [
+      {
+        "ad_id": "ad_130",
+        "campaign_id": "campaign_27",
+        "ad_copy": "Salted Caramel or Affogato? Take your pick. New HERSHEY’S Creme Bars, available now.",
+        "cta": "Shop Now",
+        "media_path": "media/hersheys/creme-bars-15s-1419606686685883.mp4",
+        "ad_source": "campaign",
+        "brand": "Hershey’s"
+      },
+      {
+        "ad_id": "ad_128",
+        "campaign_id": "campaign_27",
+        "ad_copy": "Trying the HERSHEY’S Creme Bars? Start with Salted Caramel, or look for Affogato at a participating retailer.",
+        "cta": "Shop Now",
+        "media_path": "media/hersheys/creme-bars-6s-1071196952278470.mp4",
+        "ad_source": "campaign",
+        "brand": "Hershey’s"
+      },
+      {
+        "ad_id": "ad_129",
+        "campaign_id": "campaign_27",
+        "ad_copy": "Salted Caramel or Affogato? Take your pick. New HERSHEY’S Creme Bars, available now.",
+        "cta": "Shop Now",
+        "media_path": "media/hersheys/creme-bars-6s-1071196952278470.mp4",
+        "ad_source": "campaign",
+        "brand": "Hershey’s"
+      },
+      {
+        "ad_id": "ad_127",
+        "campaign_id": "campaign_27",
+        "ad_copy": "Pick up an Affogato HERSHEY’S Creme Bar on your next grocery order. Check availability at a participating retailer.",
+        "cta": "Shop Now",
+        "media_path": "media/hersheys/creme-bars-15s-1419606686685883.mp4",
+        "ad_source": "campaign",
+        "brand": "Hershey’s"
+      },
+      {
+        "ad_id": "ad_183",
+        "campaign_id": "campaign_27",
+        "ad_copy": "Look for the Affogato Creme Bar in your retailer’s current stock.\nPick up an Affogato HERSHEY’S Creme Bar on your next grocery order. Check availability at a participating retailer.",
+        "cta": "Shop Now",
+        "media_path": "media/hersheys/creme-bars-15s-1419606686685883.mp4",
+        "ad_source": "campaign",
+        "brand": "Hershey’s"
+      },
+      {
+        "ad_id": "ad_208",
+        "campaign_id": "campaign_27",
+        "ad_copy": "Check which featured HERSHEY’S Creme Bars are available at a participating retailer.",
+        "cta": "Shop Now",
+        "media_path": "media/hersheys/creme-bars-15s-1419606686685883.mp4",
+        "ad_source": "campaign",
+        "brand": "Hershey’s"
+      },
+      {
+        "ad_id": "ad_209",
+        "campaign_id": "campaign_27",
+        "ad_copy": "Check which featured HERSHEY’S Creme Bars are available at a participating retailer.",
+        "cta": "Shop Now",
+        "media_path": "media/hersheys/creme-bars-6s-1071196952278470.mp4",
+        "ad_source": "campaign",
+        "brand": "Hershey’s"
+      }
+    ],
+    "creative_analysis": {
+      "media/hersheys/creme-bars-15s-1419606686685883.mp4": {
+        "status": "analyzed",
+        "model": "gemini-2.5-flash",
+        "analysis": {
+          "scenes/objects": [
+            "A blonde woman in a yellow shirt eating a chocolate bar on a subway.",
+            "A woman in a black jacket and white top dancing in a subway.",
+            "A woman and a man in a subway, the man holding a chocolate bar.",
+            "A woman with long black hair, a leather jacket and blue top on a subway platform.",
+            "Two hands holding two different Hershey's creme bars."
+          ],
+          "opening or timestamp moments": [
+            "00:00 - A blonde woman holding and eating a Hershey's chocolate bar on a subway."
+          ],
+          "on-screen text/copy": [
+            "NEW",
+            "HERSHEY'S",
+            "Creme Bars"
+          ],
+          "offer": [
+            "New Hershey's Creme Bars (Salted Caramel and Affogato)."
+          ],
+          "CTA": [
+            "None."
+          ],
+          "audience cues": [
+            "Upbeat music and dancing create a fun, energetic mood."
+          ],
+          "possible testable edit": [
+            "Test adding a Call-to-Action at the end to prompt purchase or trial."
+          ]
+        }
+      },
+      "media/hersheys/creme-bars-6s-1071196952278470.mp4": {
+        "status": "analyzed",
+        "model": "gemini-2.5-flash",
+        "analysis": {
+          "scenes_objects": [
+            "Person holding up a Hershey's Salted Caramel creme bar on a train at 0:00",
+            "Person holding up a Hershey's Affogato creme bar on a train at 0:01",
+            "Three people dancing on a train at 0:03"
+          ],
+          "opening_timestamp_moments": [
+            "0:00"
+          ],
+          "on_screen_text_copy": [
+            "NEW HERSHEY'S Creme Bars"
+          ],
+          "offer": [],
+          "cta": [],
+          "audience_cues": [],
+          "possible_testable_edit": [
+            "Add a clear call to action at the end of the video"
+          ]
+        }
+      }
+    },
+    "peer_scopes": [],
+    "request": {
+      "case_id": "case_413",
+      "campaign_id": "campaign_27",
+      "question": "A past campaign report looks stronger. Does it give us a usable benchmark for this client, and where should we spend for retained orders containing a featured Creme Bar? Use delivery_2244 as the reference extract for this review. Count a paid and fulfilled order only if it retains a featured Creme Bar after returns and substitutions.",
+      "as_of": "2026-05-09",
+      "decision_deadline": "2026-05-13",
+      "budget_usd": "160",
+      "objective": "cost_per_outcome",
+      "success_event": "retained_order_with_featured_creme_bar",
+      "outcome_value_usd": "",
+      "incentive_cost_usd": "",
+      "secondary_metric": "featured_bar_substitution_rate",
+      "secondary_operator": "<=",
+      "secondary_limit_pct": "10"
+    },
+    "candidate_summary": [
+      {
+        "ad_variant_id": "ad_127",
+        "scope_id": "scope_1284",
+        "region": "Northeast",
+        "audience": "Chocolate shoppers comparing Salted Caramel and Affogato",
+        "eligible": true,
+        "scope_cap_usd": 160.0,
+        "ad_cap_usd": 160.0,
+        "delivery_ids": [
+          "delivery_2241"
+        ],
+        "spend_usd": 923.49,
+        "qualifying_outcomes": 198,
+        "primary_metric": "cost_per_outcome",
+        "primary_value": 4.6641,
+        "attributed_value_usd": null,
+        "net_value_after_incentives_usd": null,
+        "roas": null,
+        "primary_status": "confirmed",
+        "secondary_metric": "featured_bar_substitution_rate",
+        "secondary_numerator": 27,
+        "secondary_denominator": 333,
+        "secondary_value_pct": 8.1081,
+        "secondary_status": "confirmed",
+        "secondary_operator": "<=",
+        "secondary_limit_pct": 10.0,
+        "meets_secondary_limit": true,
+        "fundable": true,
+        "exclusion_reasons": [],
+        "source_ids": [
+          "outcome-report_4709",
+          "secondary-report_2269",
+          "delivery_2241"
+        ],
+        "creative": {
+          "copy": "Pick up an Affogato HERSHEY’S Creme Bar on your next grocery order. Check availability at a participating retailer.",
+          "cta": "Shop Now",
+          "media_path": "media/hersheys/creme-bars-15s-1419606686685883.mp4"
+        },
+        "rank_in_scope": 1,
+        "recommended_for_scope": true,
+        "recommended_allocation_usd": 160.0
+      },
+      {
+        "ad_variant_id": "ad_128",
+        "scope_id": "scope_1284",
+        "region": "Northeast",
+        "audience": "Chocolate shoppers comparing Salted Caramel and Affogato",
+        "eligible": true,
+        "scope_cap_usd": 160.0,
+        "ad_cap_usd": 160.0,
+        "delivery_ids": [
+          "delivery_2242"
+        ],
+        "spend_usd": 923.49,
+        "qualifying_outcomes": 162,
+        "primary_metric": "cost_per_outcome",
+        "primary_value": 5.7006,
+        "attributed_value_usd": null,
+        "net_value_after_incentives_usd": null,
+        "roas": null,
+        "primary_status": "confirmed",
+        "secondary_metric": "featured_bar_substitution_rate",
+        "secondary_numerator": 35,
+        "secondary_denominator": 448,
+        "secondary_value_pct": 7.8125,
+        "secondary_status": "confirmed",
+        "secondary_operator": "<=",
+        "secondary_limit_pct": 10.0,
+        "meets_secondary_limit": true,
+        "fundable": true,
+        "exclusion_reasons": [],
+        "source_ids": [
+          "outcome-report_4711",
+          "secondary-report_2270",
+          "delivery_2242"
+        ],
+        "creative": {
+          "copy": "Trying the HERSHEY’S Creme Bars? Start with Salted Caramel, or look for Affogato at a participating retailer.",
+          "cta": "Shop Now",
+          "media_path": "media/hersheys/creme-bars-6s-1071196952278470.mp4"
+        },
+        "rank_in_scope": 2,
+        "recommended_for_scope": false
+      },
+      {
+        "ad_variant_id": "ad_127",
+        "scope_id": "scope_1283",
+        "region": "Northeast",
+        "audience": "Chocolate shoppers comparing Salted Caramel and Affogato",
+        "eligible": false,
+        "scope_cap_usd": null,
+        "ad_cap_usd": 0.0,
+        "delivery_ids": [
+          "delivery_2244"
+        ],
+        "spend_usd": 872.28,
+        "qualifying_outcomes": null,
+        "primary_metric": "cost_per_outcome",
+        "primary_value": null,
+        "attributed_value_usd": null,
+        "net_value_after_incentives_usd": null,
+        "roas": null,
+        "primary_status": "unavailable",
+        "secondary_metric": "featured_bar_substitution_rate",
+        "secondary_numerator": null,
+        "secondary_denominator": null,
+        "secondary_value_pct": null,
+        "secondary_status": "unavailable",
+        "secondary_operator": "<=",
+        "secondary_limit_pct": 10.0,
+        "meets_secondary_limit": null,
+        "fundable": false,
+        "exclusion_reasons": [
+          "scope_ineligible",
+          "primary_outcome_incomplete",
+          "secondary_not_settled_or_incomplete",
+          "no_spend_capacity",
+          "no_confirmed_outcomes"
+        ],
+        "source_ids": [
+          "delivery_2244"
+        ],
+        "creative": {
+          "copy": "Pick up an Affogato HERSHEY’S Creme Bar on your next grocery order. Check availability at a participating retailer.",
+          "cta": "Shop Now",
+          "media_path": "media/hersheys/creme-bars-15s-1419606686685883.mp4"
+        }
+      },
+      {
+        "ad_variant_id": "ad_128",
+        "scope_id": "scope_1285",
+        "region": "Midwest",
+        "audience": "Chocolate shoppers comparing Salted Caramel and Affogato",
+        "eligible": false,
+        "scope_cap_usd": null,
+        "ad_cap_usd": 0.0,
+        "delivery_ids": [
+          "delivery_2243"
+        ],
+        "spend_usd": 1087.65,
+        "qualifying_outcomes": 288,
+        "primary_metric": "cost_per_outcome",
+        "primary_value": 3.7766,
+        "attributed_value_usd": null,
+        "net_value_after_incentives_usd": null,
+        "roas": null,
+        "primary_status": "confirmed",
+        "secondary_metric": "featured_bar_substitution_rate",
+        "secondary_numerator": 63,
+        "secondary_denominator": 819,
+        "secondary_value_pct": 7.6923,
+        "secondary_status": "confirmed",
+        "secondary_operator": "<=",
+        "secondary_limit_pct": 10.0,
+        "meets_secondary_limit": true,
+        "fundable": false,
+        "exclusion_reasons": [
+          "scope_ineligible",
+          "no_spend_capacity"
+        ],
+        "source_ids": [
+          "outcome-report_4713",
+          "secondary-report_2271",
+          "delivery_2243"
+        ],
+        "creative": {
+          "copy": "Trying the HERSHEY’S Creme Bars? Start with Salted Caramel, or look for Affogato at a participating retailer.",
+          "cta": "Shop Now",
+          "media_path": "media/hersheys/creme-bars-6s-1071196952278470.mp4"
+        }
+      }
+    ]
+  },
+  "plan": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_127",
+        "scope_id": "scope_1284",
+        "allocation_usd": 160.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "scope_id": "scope_1284"
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [],
+    "rationale": "delivery_2244 provides an unconfirmed/incomplete report for scope_1283 and cannot serve as a usable benchmark for fundable candidate selection. Only scope_1284 is eligible and fundable within the request parameters. Ad ad_127 in scope_1284 is ranked first with a cost_per_outcome of 4.6641, meeting the secondary limit with a substitution rate of 8.1081% (source_ids: outcome-report_4709, secondary-report_2269, delivery_2241). We allocate the full budget of 160.0 USD to ad_127 following its recommended allocation. Ad ad_128 is ranked second in scope_1284 and is not recommended. Scope_1283 and scope_1285 are ineligible."
+  },
+  "verification_issues": [],
+  "elapsed_seconds": 5.83
+}

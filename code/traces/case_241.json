@@ -1,0 +1,562 @@
+{
+  "case_id": "case_241",
+  "request": {
+    "case_id": "case_241",
+    "campaign_id": "campaign_05",
+    "question": "Postman needs one guide placement for its US engineering audience. The two thumbnails look almost the same at a glance. Inspect their covers and the active handoff, explain the completed comparison, and propose a clean audience-message test. Credit the first successful delivery of the exact guide advertised to each eligible person. Decide what can go live today and cite the specific timestamp, image detail, or line of copy. Report both completed arms and what actually changed. Propose one follow-up A/B test on the rollout-ready creative. Keep the currently approved cue, audience, placement, offer, destination, and CTA fixed wherever they are not the single proposed change.",
+    "as_of": "2026-02-20",
+    "decision_deadline": "2026-02-23",
+    "budget_usd": "140",
+    "objective": "cost_per_outcome",
+    "success_event": "unique_confirmed_intended_guide_download",
+    "outcome_value_usd": "",
+    "incentive_cost_usd": "",
+    "secondary_metric": "failed_guide_delivery_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": "8"
+  },
+  "model": "gemini-2.5-flash",
+  "evidence": {
+    "brief": "",
+    "scopes_and_limits": {
+      "scopes": [
+        {
+          "scope_id": "scope_1186",
+          "case_id": "case_241",
+          "country": "US",
+          "region": "United States",
+          "audience": "Engineering managers planning an API governance review",
+          "platform": "LinkedIn",
+          "channel": "linkedin_feed",
+          "device": "mobile",
+          "os": "iOS",
+          "language": "en-US",
+          "age_band": "25-44",
+          "eligible": 1,
+          "max_spend_usd": 140.0
+        },
+        {
+          "scope_id": "scope_1187",
+          "case_id": "case_241",
+          "country": "CA",
+          "region": "Canada",
+          "audience": "Engineering managers planning an API governance review",
+          "platform": "LinkedIn",
+          "channel": "linkedin_feed",
+          "device": "mobile",
+          "os": "Android",
+          "language": "en-CA",
+          "age_band": "25-44",
+          "eligible": 0,
+          "max_spend_usd": null
+        }
+      ],
+      "ad_limits": [
+        {
+          "limit_id": "ad-limit_875",
+          "scope_id": "scope_1186",
+          "ad_id": "ad_211",
+          "max_spend_usd": 140.0,
+          "remaining_capacity": null,
+          "effective_on": "2026-02-17",
+          "reported_on": "2026-02-17",
+          "reason": "Preliminary slot spec superseded by the signed handoff. The sponsor has cleared only the financial-services PDF and its matching cover. Keep the edition name visible in the delivered artwork."
+        },
+        {
+          "limit_id": "ad-limit_877",
+          "scope_id": "scope_1186",
+          "ad_id": "ad_210",
+          "max_spend_usd": 140.0,
+          "remaining_capacity": null,
+          "effective_on": "2026-02-17",
+          "reported_on": "2026-02-17",
+          "reason": "Preliminary slot spec superseded by the signed handoff. The sponsor has cleared only the financial-services PDF and its matching cover. Keep the edition name visible in the delivered artwork."
+        },
+        {
+          "limit_id": "ad-limit_879",
+          "scope_id": "scope_1186",
+          "ad_id": "ad_211",
+          "max_spend_usd": 140.0,
+          "remaining_capacity": null,
+          "effective_on": "2026-02-19",
+          "reported_on": "2026-02-19",
+          "reason": "Signed trafficking handoff for both trial variants in this placement. Use the general engineering PDF this flight. The visible cover must be the general edition, with no “for Financial Services” label. The approved package uses the delivered ad and its associated asset, caption, and CTA. Check the media as served. A preview master is available for production reference."
+        },
+        {
+          "limit_id": "ad-limit_880",
+          "scope_id": "scope_1186",
+          "ad_id": "ad_210",
+          "max_spend_usd": 140.0,
+          "remaining_capacity": null,
+          "effective_on": "2026-02-19",
+          "reported_on": "2026-02-19",
+          "reason": "Signed trafficking handoff for both trial variants in this placement. Use the general engineering PDF this flight. The visible cover must be the general edition, with no “for Financial Services” label. The approved package uses the delivered ad and its associated asset, caption, and CTA. Check the media as served. A preview master is available for production reference."
+        }
+      ]
+    },
+    "deliveries": [
+      {
+        "delivery_id": "delivery_2107",
+        "scope_id": "scope_1186",
+        "delivery_date": "2025-11-21",
+        "impressions": 31402,
+        "clicks": 821,
+        "interactions": 1067,
+        "video_starts": null,
+        "spend_usd": 558.46,
+        "ad_id": "ad_211"
+      },
+      {
+        "delivery_id": "delivery_2108",
+        "scope_id": "scope_1186",
+        "delivery_date": "2025-11-21",
+        "impressions": 25901,
+        "clicks": 638,
+        "interactions": 806,
+        "video_starts": null,
+        "spend_usd": 558.46,
+        "ad_id": "ad_210"
+      },
+      {
+        "delivery_id": "delivery_2109",
+        "scope_id": "scope_1187",
+        "delivery_date": "2025-11-17",
+        "impressions": 43124,
+        "clicks": 1947,
+        "interactions": 2417,
+        "video_starts": null,
+        "spend_usd": 602.98,
+        "ad_id": "ad_26"
+      }
+    ],
+    "outcomes": [
+      {
+        "report_id": "outcome-report_4426",
+        "delivery_id": "delivery_2107",
+        "event": "guide_form_submitted",
+        "stage": "funnel",
+        "count": 360,
+        "reported_on": "2025-12-03",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_4427",
+        "delivery_id": "delivery_2107",
+        "event": "unique_confirmed_intended_guide_download",
+        "stage": "outcome",
+        "count": 133,
+        "reported_on": "2025-12-04",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_4428",
+        "delivery_id": "delivery_2108",
+        "event": "guide_form_submitted",
+        "stage": "funnel",
+        "count": 289,
+        "reported_on": "2025-12-03",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_4429",
+        "delivery_id": "delivery_2108",
+        "event": "unique_confirmed_intended_guide_download",
+        "stage": "outcome",
+        "count": 133,
+        "reported_on": "2025-12-04",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_4430",
+        "delivery_id": "delivery_2109",
+        "event": "guide_form_submitted",
+        "stage": "funnel",
+        "count": 931,
+        "reported_on": "2025-11-19",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_4431",
+        "delivery_id": "delivery_2109",
+        "event": "unique_confirmed_intended_guide_download",
+        "stage": "outcome",
+        "count": 175,
+        "reported_on": "2025-11-20",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_5254",
+        "delivery_id": "delivery_2107",
+        "event": "unique_confirmed_intended_guide_download",
+        "stage": "outcome",
+        "count": 68,
+        "reported_on": "2026-02-20",
+        "settles_on": null,
+        "measurement_definition": "Final attributed outcome for the randomized placement pilot. Deduplicated within the assignment roster and counted under the campaign’s qualifying outcome rule."
+      },
+      {
+        "report_id": "outcome-report_5255",
+        "delivery_id": "delivery_2108",
+        "event": "unique_confirmed_intended_guide_download",
+        "stage": "outcome",
+        "count": 92,
+        "reported_on": "2026-02-20",
+        "settles_on": null,
+        "measurement_definition": "Final attributed outcome for the randomized placement pilot. Deduplicated within the assignment roster and counted under the campaign’s qualifying outcome rule."
+      }
+    ],
+    "secondary_reports": [
+      {
+        "report_id": "secondary-report_2155",
+        "delivery_id": "delivery_2107",
+        "metric": "failed_guide_delivery_rate",
+        "numerator": 20,
+        "denominator": 360,
+        "window_days": 3,
+        "reported_on": "2025-12-07",
+        "settles_on": null
+      },
+      {
+        "report_id": "secondary-report_2156",
+        "delivery_id": "delivery_2108",
+        "metric": "failed_guide_delivery_rate",
+        "numerator": 17,
+        "denominator": 289,
+        "window_days": 3,
+        "reported_on": "2025-12-06",
+        "settles_on": null
+      },
+      {
+        "report_id": "secondary-report_2157",
+        "delivery_id": "delivery_2109",
+        "metric": "failed_guide_delivery_rate",
+        "numerator": 56,
+        "denominator": 931,
+        "window_days": 3,
+        "reported_on": "2025-11-20",
+        "settles_on": null
+      }
+    ],
+    "ab_tests": [
+      {
+        "comparison_id": "ab-test_241",
+        "arm_id": "arm_01",
+        "delivery_id": "delivery_2107",
+        "assignment_method": "Account experiment export. Owner-signed pilot audit. Eligibility was established before randomization. Subjects were assigned to mutually exclusive arms; the settlement counted each eligible event once. The delivered payload follows delivery_2107 and its ad ID.",
+        "changed_element": "The planned comparison changed the presentation. The handoff confirms a different advertised PDF edition and destination. Use the served ad catalog and export to verify the treatment.",
+        "held_fixed": "Same eligible randomized audience, placement, delivery dates and qualifying cohort. The destination was chosen for the edition in the delivered asset.",
+        "reported_on": "2026-02-19"
+      },
+      {
+        "comparison_id": "ab-test_241",
+        "arm_id": "arm_02",
+        "delivery_id": "delivery_2108",
+        "assignment_method": "Owner-signed pilot audit. Eligibility was established before randomization. Subjects were assigned to mutually exclusive arms; the settlement counted each eligible event once. The delivered payload follows delivery_2108 and its ad ID.",
+        "changed_element": "The planned comparison changed the presentation. The handoff confirms a different advertised PDF edition and destination. Use the served ad catalog and export to verify the treatment.",
+        "held_fixed": "Same eligible randomized audience, placement, delivery dates and qualifying cohort. The destination was chosen for the edition in the delivered asset.",
+        "reported_on": "2026-02-19"
+      }
+    ],
+    "video_segments": [],
+    "ads": [
+      {
+        "ad_id": "ad_25",
+        "campaign_id": "campaign_05",
+        "ad_copy": "Building APIs in financial services? Get the FinServ edition of Postman's guide to managing API sprawl and avoiding unexpected changes.",
+        "cta": "Download",
+        "media_path": "media/postman/api-platform-finserv-guide-4126846444292440.jpg",
+        "ad_source": "campaign",
+        "brand": "Postman"
+      },
+      {
+        "ad_id": "ad_27",
+        "campaign_id": "campaign_05",
+        "ad_copy": "Platform engineering leaders! This playbook demonstrates how short-term efficiency creates long-term debt, resulting in multiple implementations to maintain, governance that developers avoid, and breaking changes",
+        "cta": "Download",
+        "media_path": "media/postman/api-platform-guide-908447204974668.jpg",
+        "ad_source": "campaign",
+        "brand": "Postman"
+      },
+      {
+        "ad_id": "ad_24",
+        "campaign_id": "campaign_05",
+        "ad_copy": "Teams building the same API twice? Download Postman's platform engineering guide for ways to improve API ownership and governance.",
+        "cta": "Download",
+        "media_path": "media/postman/api-platform-guide-908447204974668.jpg",
+        "ad_source": "campaign",
+        "brand": "Postman"
+      },
+      {
+        "ad_id": "ad_26",
+        "campaign_id": "campaign_05",
+        "ad_copy": "Short-term efficiency leads to long-term API debt. Learn how to avoid API sprawl, broken governance, and breaking changes that surprise everyone.",
+        "cta": "Download",
+        "media_path": "media/postman/api-platform-finserv-guide-4126846444292440.jpg",
+        "ad_source": "campaign",
+        "brand": "Postman"
+      },
+      {
+        "ad_id": "ad_150",
+        "campaign_id": "campaign_05",
+        "ad_copy": "Find out who owns each API before your next platform review.\nTeams building the same API twice? Download Postman's platform engineering guide for ways to improve API ownership and governance.",
+        "cta": "Learn More",
+        "media_path": "media/postman/api-platform-guide-908447204974668.jpg",
+        "ad_source": "campaign",
+        "brand": "Postman"
+      },
+      {
+        "ad_id": "ad_149",
+        "campaign_id": "campaign_05",
+        "ad_copy": "Find out who owns each API before your next platform review.\nTeams building the same API twice? Download Postman's platform engineering guide for ways to improve API ownership and governance.",
+        "cta": "Download",
+        "media_path": "media/postman/api-platform-guide-908447204974668.jpg",
+        "ad_source": "campaign",
+        "brand": "Postman"
+      },
+      {
+        "ad_id": "ad_211",
+        "campaign_id": "campaign_05",
+        "ad_copy": "Download the assigned Postman guide to managing API sprawl.",
+        "cta": "Download",
+        "media_path": "media/postman/api-platform-guide-908447204974668.jpg",
+        "ad_source": "campaign",
+        "brand": "Postman"
+      },
+      {
+        "ad_id": "ad_210",
+        "campaign_id": "campaign_05",
+        "ad_copy": "Download the assigned Postman guide to managing API sprawl.",
+        "cta": "Download",
+        "media_path": "media/postman/api-platform-finserv-guide-4126846444292440.jpg",
+        "ad_source": "campaign",
+        "brand": "Postman"
+      }
+    ],
+    "creative_analysis": {
+      "media/postman/api-platform-finserv-guide-4126846444292440.jpg": {
+        "status": "analyzed",
+        "model": "gemini-2.5-flash",
+        "analysis": {
+          "scenes_or_objects": [
+            "Postman logo in top left",
+            "E-book cover graphic on the right showing illustrations of financial services and API management elements"
+          ],
+          "opening_or_timestamp_moments": null,
+          "on_screen_text": [
+            "POSTMAN",
+            "A faster way to tame API sprawl.",
+            "Platform engineering tips for a growing API footprint.",
+            "Platform Engineering for Financial Services: From API Sprawl to Governed by Default"
+          ],
+          "offer": "Platform Engineering for Financial Services guide",
+          "cta": "Read the guide",
+          "audience_cues": [
+            "Targeted towards platform engineers and financial services professionals dealing with APIs"
+          ],
+          "possible_testable_edit": [
+            "Test replacing the e-book mockup with a video animation showing the guide's contents or a dashboard interface"
+          ]
+        }
+      },
+      "media/postman/api-platform-guide-908447204974668.jpg": {
+        "status": "analyzed",
+        "model": "gemini-2.5-flash",
+        "analysis": {
+          "scenes_and_objects": [
+            {
+              "element": "Static image ad with gradient coral/white background",
+              "objects": [
+                "Postman logo in top left",
+                "E-book or guide cover graphic on the right showing illustrations of APIs and platform engineering icons",
+                "Orange CTA button labeled 'Read the guide'"
+              ]
+            }
+          ],
+          "opening_or_timestamp_moments": "0:00 - Static ad banner displayed",
+          "on_screen_text": [
+            "POSTMAN",
+            "A faster way to tame API sprawl.",
+            "Platform engineering tips for a growing API footprint."
+          ],
+          "offer": "Free guide on API platform engineering and taming API sprawl",
+          "cta": "Read the guide",
+          "audience_cues": "Targets developers, engineering managers, and platform engineers dealing with API growth",
+          "possible_testable_edit": "Test a variation replacing the e-book graphic with a customer testimonial quote or product UI screenshot."
+        }
+      }
+    },
+    "peer_scopes": [],
+    "request": {
+      "case_id": "case_241",
+      "campaign_id": "campaign_05",
+      "question": "Postman needs one guide placement for its US engineering audience. The two thumbnails look almost the same at a glance. Inspect their covers and the active handoff, explain the completed comparison, and propose a clean audience-message test. Credit the first successful delivery of the exact guide advertised to each eligible person. Decide what can go live today and cite the specific timestamp, image detail, or line of copy. Report both completed arms and what actually changed. Propose one follow-up A/B test on the rollout-ready creative. Keep the currently approved cue, audience, placement, offer, destination, and CTA fixed wherever they are not the single proposed change.",
+      "as_of": "2026-02-20",
+      "decision_deadline": "2026-02-23",
+      "budget_usd": "140",
+      "objective": "cost_per_outcome",
+      "success_event": "unique_confirmed_intended_guide_download",
+      "outcome_value_usd": "",
+      "incentive_cost_usd": "",
+      "secondary_metric": "failed_guide_delivery_rate",
+      "secondary_operator": "<=",
+      "secondary_limit_pct": "8"
+    },
+    "candidate_summary": [
+      {
+        "ad_variant_id": "ad_210",
+        "scope_id": "scope_1186",
+        "region": "United States",
+        "audience": "Engineering managers planning an API governance review",
+        "eligible": true,
+        "scope_cap_usd": 140.0,
+        "ad_cap_usd": 140.0,
+        "delivery_ids": [
+          "delivery_2108"
+        ],
+        "spend_usd": 558.46,
+        "qualifying_outcomes": 92,
+        "primary_metric": "cost_per_outcome",
+        "primary_value": 6.0702,
+        "attributed_value_usd": null,
+        "net_value_after_incentives_usd": null,
+        "roas": null,
+        "primary_status": "confirmed",
+        "secondary_metric": "failed_guide_delivery_rate",
+        "secondary_numerator": 17,
+        "secondary_denominator": 289,
+        "secondary_value_pct": 5.8824,
+        "secondary_status": "confirmed",
+        "secondary_operator": "<=",
+        "secondary_limit_pct": 8.0,
+        "meets_secondary_limit": true,
+        "fundable": true,
+        "exclusion_reasons": [],
+        "source_ids": [
+          "outcome-report_5255",
+          "secondary-report_2156",
+          "delivery_2108",
+          "ad-limit_877",
+          "ad-limit_880"
+        ],
+        "creative": {
+          "copy": "Download the assigned Postman guide to managing API sprawl.",
+          "cta": "Download",
+          "media_path": "media/postman/api-platform-finserv-guide-4126846444292440.jpg"
+        },
+        "rank_in_scope": 1,
+        "recommended_for_scope": true,
+        "recommended_allocation_usd": 140.0
+      },
+      {
+        "ad_variant_id": "ad_211",
+        "scope_id": "scope_1186",
+        "region": "United States",
+        "audience": "Engineering managers planning an API governance review",
+        "eligible": true,
+        "scope_cap_usd": 140.0,
+        "ad_cap_usd": 140.0,
+        "delivery_ids": [
+          "delivery_2107"
+        ],
+        "spend_usd": 558.46,
+        "qualifying_outcomes": 68,
+        "primary_metric": "cost_per_outcome",
+        "primary_value": 8.2126,
+        "attributed_value_usd": null,
+        "net_value_after_incentives_usd": null,
+        "roas": null,
+        "primary_status": "confirmed",
+        "secondary_metric": "failed_guide_delivery_rate",
+        "secondary_numerator": 20,
+        "secondary_denominator": 360,
+        "secondary_value_pct": 5.5556,
+        "secondary_status": "confirmed",
+        "secondary_operator": "<=",
+        "secondary_limit_pct": 8.0,
+        "meets_secondary_limit": true,
+        "fundable": true,
+        "exclusion_reasons": [],
+        "source_ids": [
+          "outcome-report_5254",
+          "secondary-report_2155",
+          "delivery_2107",
+          "ad-limit_875",
+          "ad-limit_879"
+        ],
+        "creative": {
+          "copy": "Download the assigned Postman guide to managing API sprawl.",
+          "cta": "Download",
+          "media_path": "media/postman/api-platform-guide-908447204974668.jpg"
+        },
+        "rank_in_scope": 2,
+        "recommended_for_scope": false
+      },
+      {
+        "ad_variant_id": "ad_26",
+        "scope_id": "scope_1187",
+        "region": "Canada",
+        "audience": "Engineering managers planning an API governance review",
+        "eligible": false,
+        "scope_cap_usd": null,
+        "ad_cap_usd": 0.0,
+        "delivery_ids": [
+          "delivery_2109"
+        ],
+        "spend_usd": 602.98,
+        "qualifying_outcomes": 175,
+        "primary_metric": "cost_per_outcome",
+        "primary_value": 3.4456,
+        "attributed_value_usd": null,
+        "net_value_after_incentives_usd": null,
+        "roas": null,
+        "primary_status": "confirmed",
+        "secondary_metric": "failed_guide_delivery_rate",
+        "secondary_numerator": 56,
+        "secondary_denominator": 931,
+        "secondary_value_pct": 6.015,
+        "secondary_status": "confirmed",
+        "secondary_operator": "<=",
+        "secondary_limit_pct": 8.0,
+        "meets_secondary_limit": true,
+        "fundable": false,
+        "exclusion_reasons": [
+          "scope_ineligible",
+          "no_spend_capacity"
+        ],
+        "source_ids": [
+          "outcome-report_4431",
+          "secondary-report_2157",
+          "delivery_2109"
+        ],
+        "creative": {
+          "copy": "Short-term efficiency leads to long-term API debt. Learn how to avoid API sprawl, broken governance, and breaking changes that surprise everyone.",
+          "cta": "Download",
+          "media_path": "media/postman/api-platform-finserv-guide-4126846444292440.jpg"
+        }
+      }
+    ]
+  },
+  "plan": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_210",
+        "scope_id": "scope_1186",
+        "allocation_usd": 140.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [],
+    "rationale": "Evidence-based allocation with conservative constraint checks."
+  },
+  "verification_issues": [],
+  "elapsed_seconds": 7.122
+}

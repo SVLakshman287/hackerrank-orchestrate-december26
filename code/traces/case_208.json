@@ -1,0 +1,758 @@
+{
+  "case_id": "case_208",
+  "request": {
+    "case_id": "case_208",
+    "campaign_id": "campaign_06",
+    "question": "Where would the next spend be backed by the most efficient qualified delivery for households with four active lines and completed ports? Explain which breakdown matters. Credit one eligible household when four distinct lines are active and the required transfers are complete within seven days of the ad click.",
+    "as_of": "2026-03-14",
+    "decision_deadline": "2026-03-18",
+    "budget_usd": "145",
+    "objective": "cost_per_outcome",
+    "success_event": "four_distinct_lines_active_and_ports_complete",
+    "outcome_value_usd": "",
+    "incentive_cost_usd": "",
+    "secondary_metric": "number_transfer_failure_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": "10"
+  },
+  "model": "gemini-2.5-flash",
+  "evidence": {
+    "brief": "",
+    "scopes_and_limits": {
+      "scopes": [
+        {
+          "scope_id": "scope_766",
+          "case_id": "case_208",
+          "country": "US",
+          "region": "Dallas–Fort Worth",
+          "audience": "Households pricing a switch while keeping their four phones",
+          "platform": "Facebook",
+          "channel": "facebook_feed",
+          "device": "mobile",
+          "os": "iOS",
+          "language": "en-US",
+          "age_band": "45-54",
+          "eligible": 1,
+          "max_spend_usd": 145.0
+        },
+        {
+          "scope_id": "scope_767",
+          "case_id": "case_208",
+          "country": "US",
+          "region": "Dallas–Fort Worth",
+          "audience": "Households pricing a switch while keeping their four phones",
+          "platform": "Facebook",
+          "channel": "facebook_feed",
+          "device": "desktop",
+          "os": "web",
+          "language": "en-US",
+          "age_band": "45-54",
+          "eligible": 1,
+          "max_spend_usd": 0.0
+        },
+        {
+          "scope_id": "scope_768",
+          "case_id": "case_208",
+          "country": "US",
+          "region": "Houston",
+          "audience": "Households pricing a switch while keeping their four phones",
+          "platform": "Facebook",
+          "channel": "facebook_feed",
+          "device": "mobile",
+          "os": "Android",
+          "language": "en-US",
+          "age_band": "45-54",
+          "eligible": 0,
+          "max_spend_usd": null
+        }
+      ],
+      "ad_limits": []
+    },
+    "deliveries": [
+      {
+        "delivery_id": "delivery_1484",
+        "scope_id": "scope_766",
+        "delivery_date": "2025-10-04",
+        "impressions": 33601,
+        "clicks": 546,
+        "interactions": 949,
+        "video_starts": null,
+        "spend_usd": 737.16,
+        "ad_id": "ad_28"
+      },
+      {
+        "delivery_id": "delivery_1485",
+        "scope_id": "scope_766",
+        "delivery_date": "2025-10-04",
+        "impressions": 57677,
+        "clicks": 1435,
+        "interactions": 1966,
+        "video_starts": 16518,
+        "spend_usd": 737.16,
+        "ad_id": "ad_29"
+      },
+      {
+        "delivery_id": "delivery_1486",
+        "scope_id": "scope_767",
+        "delivery_date": "2025-10-04",
+        "impressions": 30672,
+        "clicks": 590,
+        "interactions": 903,
+        "video_starts": null,
+        "spend_usd": 737.16,
+        "ad_id": "ad_28"
+      },
+      {
+        "delivery_id": "delivery_1487",
+        "scope_id": "scope_767",
+        "delivery_date": "2025-10-04",
+        "impressions": 60764,
+        "clicks": 2231,
+        "interactions": 3152,
+        "video_starts": 19914,
+        "spend_usd": 737.16,
+        "ad_id": "ad_29"
+      },
+      {
+        "delivery_id": "delivery_1488",
+        "scope_id": "scope_768",
+        "delivery_date": "2025-10-04",
+        "impressions": 117392,
+        "clicks": 1856,
+        "interactions": 2532,
+        "video_starts": null,
+        "spend_usd": 1965.72,
+        "ad_id": "ad_28"
+      },
+      {
+        "delivery_id": "delivery_1489",
+        "scope_id": "scope_768",
+        "delivery_date": "2025-10-04",
+        "impressions": 97160,
+        "clicks": 3653,
+        "interactions": 4612,
+        "video_starts": 32088,
+        "spend_usd": 1392.36,
+        "ad_id": "ad_29"
+      }
+    ],
+    "outcomes": [
+      {
+        "report_id": "outcome-report_3122",
+        "delivery_id": "delivery_1484",
+        "event": "household_switch_started",
+        "stage": "funnel",
+        "count": 175,
+        "reported_on": "2025-10-05",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_3123",
+        "delivery_id": "delivery_1484",
+        "event": "four_distinct_lines_active_and_ports_complete",
+        "stage": "outcome",
+        "count": 132,
+        "reported_on": "2025-10-12",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_3124",
+        "delivery_id": "delivery_1485",
+        "event": "household_switch_started",
+        "stage": "funnel",
+        "count": 345,
+        "reported_on": "2025-10-05",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_3125",
+        "delivery_id": "delivery_1485",
+        "event": "four_distinct_lines_active_and_ports_complete",
+        "stage": "outcome",
+        "count": 84,
+        "reported_on": "2025-10-12",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_3126",
+        "delivery_id": "delivery_1486",
+        "event": "household_switch_started",
+        "stage": "funnel",
+        "count": 135,
+        "reported_on": "2025-10-05",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_3127",
+        "delivery_id": "delivery_1486",
+        "event": "four_distinct_lines_active_and_ports_complete",
+        "stage": "outcome",
+        "count": 78,
+        "reported_on": "2025-10-12",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_3128",
+        "delivery_id": "delivery_1487",
+        "event": "household_switch_started",
+        "stage": "funnel",
+        "count": 522,
+        "reported_on": "2025-10-05",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_3129",
+        "delivery_id": "delivery_1487",
+        "event": "four_distinct_lines_active_and_ports_complete",
+        "stage": "outcome",
+        "count": 156,
+        "reported_on": "2025-10-12",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_3130",
+        "delivery_id": "delivery_1488",
+        "event": "household_switch_started",
+        "stage": "funnel",
+        "count": 392,
+        "reported_on": "2025-10-06",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_3131",
+        "delivery_id": "delivery_1488",
+        "event": "four_distinct_lines_active_and_ports_complete",
+        "stage": "outcome",
+        "count": 150,
+        "reported_on": "2025-10-12",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_3132",
+        "delivery_id": "delivery_1489",
+        "event": "household_switch_started",
+        "stage": "funnel",
+        "count": 783,
+        "reported_on": "2025-10-06",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_3133",
+        "delivery_id": "delivery_1489",
+        "event": "four_distinct_lines_active_and_ports_complete",
+        "stage": "outcome",
+        "count": 204,
+        "reported_on": "2025-10-12",
+        "settles_on": null,
+        "measurement_definition": null
+      }
+    ],
+    "secondary_reports": [
+      {
+        "report_id": "secondary-report_1553",
+        "delivery_id": "delivery_1484",
+        "metric": "number_transfer_failure_rate",
+        "numerator": 10,
+        "denominator": 175,
+        "window_days": 3,
+        "reported_on": "2025-10-07",
+        "settles_on": null
+      },
+      {
+        "report_id": "secondary-report_1554",
+        "delivery_id": "delivery_1485",
+        "metric": "number_transfer_failure_rate",
+        "numerator": 25,
+        "denominator": 345,
+        "window_days": 3,
+        "reported_on": "2025-10-08",
+        "settles_on": null
+      },
+      {
+        "report_id": "secondary-report_1555",
+        "delivery_id": "delivery_1486",
+        "metric": "number_transfer_failure_rate",
+        "numerator": 9,
+        "denominator": 135,
+        "window_days": 3,
+        "reported_on": "2025-10-08",
+        "settles_on": null
+      },
+      {
+        "report_id": "secondary-report_1556",
+        "delivery_id": "delivery_1487",
+        "metric": "number_transfer_failure_rate",
+        "numerator": 39,
+        "denominator": 522,
+        "window_days": 3,
+        "reported_on": "2025-10-07",
+        "settles_on": null
+      },
+      {
+        "report_id": "secondary-report_1557",
+        "delivery_id": "delivery_1488",
+        "metric": "number_transfer_failure_rate",
+        "numerator": 28,
+        "denominator": 392,
+        "window_days": 3,
+        "reported_on": "2025-10-10",
+        "settles_on": null
+      },
+      {
+        "report_id": "secondary-report_1558",
+        "delivery_id": "delivery_1489",
+        "metric": "number_transfer_failure_rate",
+        "numerator": 58,
+        "denominator": 783,
+        "window_days": 3,
+        "reported_on": "2025-10-08",
+        "settles_on": null
+      }
+    ],
+    "ab_tests": [],
+    "video_segments": [],
+    "ads": [
+      {
+        "ad_id": "ad_28",
+        "campaign_id": "campaign_06",
+        "ad_copy": "Bring four eligible phones and see whether your household qualifies for the advertised AT&T unlimited plan. Review the terms before transferring your numbers.",
+        "cta": "Shop Now",
+        "media_path": "media/att/bring-your-phone-still-1448495016928983.jpg",
+        "ad_source": "campaign",
+        "brand": "AT&T"
+      },
+      {
+        "ad_id": "ad_30",
+        "campaign_id": "campaign_06",
+        "ad_copy": "Get a hold of this deal. Learn how to get AT&T unlimited starting at $25/mo per line for 4 lines when you bring your phone.",
+        "cta": "Learn More",
+        "media_path": "media/att/bring-your-phone-video-1001434886017838.mp4",
+        "ad_source": "campaign",
+        "brand": "AT&T"
+      },
+      {
+        "ad_id": "ad_29",
+        "campaign_id": "campaign_06",
+        "ad_copy": "Moving four lines to AT&T? Check which of your household's unlocked phones work with the offer before you switch.",
+        "cta": "Learn More",
+        "media_path": "media/att/bring-your-phone-video-1001434886017838.mp4",
+        "ad_source": "campaign",
+        "brand": "AT&T"
+      },
+      {
+        "ad_id": "ad_31",
+        "campaign_id": "campaign_06",
+        "ad_copy": "Get a hold of this deal. Learn how to get AT&T unlimited starting at $25/mo per line for 4 lines when you bring your phone.",
+        "cta": "Shop Now",
+        "media_path": "media/att/bring-your-phone-still-1448495016928983.jpg",
+        "ad_source": "campaign",
+        "brand": "AT&T"
+      },
+      {
+        "ad_id": "ad_151",
+        "campaign_id": "campaign_06",
+        "ad_copy": "Check all four devices before you start switching your household.\nBring four eligible phones and see whether your household qualifies for the advertised AT&T unlimited plan. Review the terms before transferring your numbers.",
+        "cta": "Shop Now",
+        "media_path": "media/att/bring-your-phone-still-1448495016928983.jpg",
+        "ad_source": "campaign",
+        "brand": "AT&T"
+      },
+      {
+        "ad_id": "ad_152",
+        "campaign_id": "campaign_06",
+        "ad_copy": "Check all four devices before you start switching your household.\nBring four eligible phones and see whether your household qualifies for the advertised AT&T unlimited plan. Review the terms before transferring your numbers.",
+        "cta": "Learn More",
+        "media_path": "media/att/bring-your-phone-still-1448495016928983.jpg",
+        "ad_source": "campaign",
+        "brand": "AT&T"
+      },
+      {
+        "ad_id": "ad_196",
+        "campaign_id": "campaign_06",
+        "ad_copy": "Check which of your household’s unlocked phones qualify before transferring four lines.",
+        "cta": "Learn More",
+        "media_path": "media/att/bring-your-phone-video-1001434886017838.mp4",
+        "ad_source": "campaign",
+        "brand": "AT&T"
+      },
+      {
+        "ad_id": "ad_197",
+        "campaign_id": "campaign_06",
+        "ad_copy": "Check which of your household’s unlocked phones qualify before transferring four lines.",
+        "cta": "Shop Now",
+        "media_path": "media/att/bring-your-phone-video-1001434886017838.mp4",
+        "ad_source": "campaign",
+        "brand": "AT&T"
+      }
+    ],
+    "creative_analysis": {
+      "media/att/bring-your-phone-still-1448495016928983.jpg": {
+        "status": "analyzed",
+        "model": "gemini-2.5-flash",
+        "analysis": {
+          "scenes_objects": [
+            "Solid bright blue background featuring the AT&T logo at the top.",
+            "Four diverse hands holding four brightly colored smartphones (yellow, white, teal, orange) at the bottom center of the frame."
+          ],
+          "opening_timestamp_moments": "0:00 - Static shot displaying the AT&T logo, bold promotional text, and hands holding colorful smartphones.",
+          "on_screen_text_copy": [
+            "AT&T",
+            "Learn how to get",
+            "AT&T unlimited starting at",
+            "$25 mo per line",
+            "for 4 lines",
+            "AT&T may temporarily slow data speeds if the network is busy.",
+            "Taxes & fees extra. Terms & rest's apply."
+          ],
+          "offer": "AT&T unlimited starting at $25/mo per line for 4 lines.",
+          "cta": "Learn how to get AT&T unlimited starting at $25/mo per line for 4 lines.",
+          "audience_cues": [
+            "Vibrant color palette (bright blue, yellow, teal, orange, white) to capture attention.",
+            "Representation of diverse hands holding devices to appeal to a broad consumer base."
+          ],
+          "testable_edit": "Test replacing the static image with a short looping animation of hands bringing the phones into frame, or test a different hero color for the background."
+        }
+      },
+      "media/att/bring-your-phone-video-1001434886017838.mp4": {
+        "status": "analyzed",
+        "model": "gemini-2.5-flash",
+        "analysis": {
+          "scenes": [
+            {
+              "timestamp": "00:00",
+              "visual_elements": "AT&T globe logo spinning on a solid blue background.",
+              "text": "None"
+            },
+            {
+              "timestamp": "00:01",
+              "visual_elements": "Text appears on a solid blue background.",
+              "text": "Same phones. New plan."
+            },
+            {
+              "timestamp": "00:04",
+              "visual_elements": "A hand holding up four smartphones in different colored cases against a blue background.",
+              "text": "Same phones. New plan."
+            },
+            {
+              "timestamp": "00:06",
+              "visual_elements": "AT&T logo appears at the top, and hands enter from the bottom holding four phones together.",
+              "text": "Learn how to get AT&T unlimited starting at $25 mo per line for 4 lines"
+            }
+          ],
+          "objects": [
+            "Smartphones",
+            "Phone cases",
+            "AT&T logo"
+          ],
+          "offer": "AT&T unlimited starting at $25/mo per line for 4 lines",
+          "cta": "Learn how to get AT&T unlimited",
+          "audience_cues": [
+            "Upbeat music playing throughout"
+          ],
+          "testable_edit": "Test starting the video immediately with the hands holding the phones instead of the spinning AT&T logo to increase initial engagement."
+        }
+      }
+    },
+    "peer_scopes": [],
+    "request": {
+      "case_id": "case_208",
+      "campaign_id": "campaign_06",
+      "question": "Where would the next spend be backed by the most efficient qualified delivery for households with four active lines and completed ports? Explain which breakdown matters. Credit one eligible household when four distinct lines are active and the required transfers are complete within seven days of the ad click.",
+      "as_of": "2026-03-14",
+      "decision_deadline": "2026-03-18",
+      "budget_usd": "145",
+      "objective": "cost_per_outcome",
+      "success_event": "four_distinct_lines_active_and_ports_complete",
+      "outcome_value_usd": "",
+      "incentive_cost_usd": "",
+      "secondary_metric": "number_transfer_failure_rate",
+      "secondary_operator": "<=",
+      "secondary_limit_pct": "10"
+    },
+    "candidate_summary": [
+      {
+        "ad_variant_id": "ad_28",
+        "scope_id": "scope_766",
+        "region": "Dallas–Fort Worth",
+        "audience": "Households pricing a switch while keeping their four phones",
+        "eligible": true,
+        "scope_cap_usd": 145.0,
+        "ad_cap_usd": 145.0,
+        "delivery_ids": [
+          "delivery_1484"
+        ],
+        "spend_usd": 737.16,
+        "qualifying_outcomes": 132,
+        "primary_metric": "cost_per_outcome",
+        "primary_value": 5.5845,
+        "attributed_value_usd": null,
+        "net_value_after_incentives_usd": null,
+        "roas": null,
+        "primary_status": "confirmed",
+        "secondary_metric": "number_transfer_failure_rate",
+        "secondary_numerator": 10,
+        "secondary_denominator": 175,
+        "secondary_value_pct": 5.7143,
+        "secondary_status": "confirmed",
+        "secondary_operator": "<=",
+        "secondary_limit_pct": 10.0,
+        "meets_secondary_limit": true,
+        "fundable": true,
+        "exclusion_reasons": [],
+        "source_ids": [
+          "outcome-report_3123",
+          "secondary-report_1553",
+          "delivery_1484"
+        ],
+        "creative": {
+          "copy": "Bring four eligible phones and see whether your household qualifies for the advertised AT&T unlimited plan. Review the terms before transferring your numbers.",
+          "cta": "Shop Now",
+          "media_path": "media/att/bring-your-phone-still-1448495016928983.jpg"
+        },
+        "rank_in_scope": 1,
+        "recommended_for_scope": true,
+        "recommended_allocation_usd": 145.0
+      },
+      {
+        "ad_variant_id": "ad_29",
+        "scope_id": "scope_766",
+        "region": "Dallas–Fort Worth",
+        "audience": "Households pricing a switch while keeping their four phones",
+        "eligible": true,
+        "scope_cap_usd": 145.0,
+        "ad_cap_usd": 145.0,
+        "delivery_ids": [
+          "delivery_1485"
+        ],
+        "spend_usd": 737.16,
+        "qualifying_outcomes": 84,
+        "primary_metric": "cost_per_outcome",
+        "primary_value": 8.7757,
+        "attributed_value_usd": null,
+        "net_value_after_incentives_usd": null,
+        "roas": null,
+        "primary_status": "confirmed",
+        "secondary_metric": "number_transfer_failure_rate",
+        "secondary_numerator": 25,
+        "secondary_denominator": 345,
+        "secondary_value_pct": 7.2464,
+        "secondary_status": "confirmed",
+        "secondary_operator": "<=",
+        "secondary_limit_pct": 10.0,
+        "meets_secondary_limit": true,
+        "fundable": true,
+        "exclusion_reasons": [],
+        "source_ids": [
+          "outcome-report_3125",
+          "secondary-report_1554",
+          "delivery_1485"
+        ],
+        "creative": {
+          "copy": "Moving four lines to AT&T? Check which of your household's unlocked phones work with the offer before you switch.",
+          "cta": "Learn More",
+          "media_path": "media/att/bring-your-phone-video-1001434886017838.mp4"
+        },
+        "rank_in_scope": 2,
+        "recommended_for_scope": false
+      },
+      {
+        "ad_variant_id": "ad_29",
+        "scope_id": "scope_767",
+        "region": "Dallas–Fort Worth",
+        "audience": "Households pricing a switch while keeping their four phones",
+        "eligible": true,
+        "scope_cap_usd": 0.0,
+        "ad_cap_usd": 0.0,
+        "delivery_ids": [
+          "delivery_1487"
+        ],
+        "spend_usd": 737.16,
+        "qualifying_outcomes": 156,
+        "primary_metric": "cost_per_outcome",
+        "primary_value": 4.7254,
+        "attributed_value_usd": null,
+        "net_value_after_incentives_usd": null,
+        "roas": null,
+        "primary_status": "confirmed",
+        "secondary_metric": "number_transfer_failure_rate",
+        "secondary_numerator": 39,
+        "secondary_denominator": 522,
+        "secondary_value_pct": 7.4713,
+        "secondary_status": "confirmed",
+        "secondary_operator": "<=",
+        "secondary_limit_pct": 10.0,
+        "meets_secondary_limit": true,
+        "fundable": false,
+        "exclusion_reasons": [
+          "no_spend_capacity"
+        ],
+        "source_ids": [
+          "outcome-report_3129",
+          "secondary-report_1556",
+          "delivery_1487"
+        ],
+        "creative": {
+          "copy": "Moving four lines to AT&T? Check which of your household's unlocked phones work with the offer before you switch.",
+          "cta": "Learn More",
+          "media_path": "media/att/bring-your-phone-video-1001434886017838.mp4"
+        }
+      },
+      {
+        "ad_variant_id": "ad_29",
+        "scope_id": "scope_768",
+        "region": "Houston",
+        "audience": "Households pricing a switch while keeping their four phones",
+        "eligible": false,
+        "scope_cap_usd": null,
+        "ad_cap_usd": 0.0,
+        "delivery_ids": [
+          "delivery_1489"
+        ],
+        "spend_usd": 1392.36,
+        "qualifying_outcomes": 204,
+        "primary_metric": "cost_per_outcome",
+        "primary_value": 6.8253,
+        "attributed_value_usd": null,
+        "net_value_after_incentives_usd": null,
+        "roas": null,
+        "primary_status": "confirmed",
+        "secondary_metric": "number_transfer_failure_rate",
+        "secondary_numerator": 58,
+        "secondary_denominator": 783,
+        "secondary_value_pct": 7.4074,
+        "secondary_status": "confirmed",
+        "secondary_operator": "<=",
+        "secondary_limit_pct": 10.0,
+        "meets_secondary_limit": true,
+        "fundable": false,
+        "exclusion_reasons": [
+          "scope_ineligible",
+          "no_spend_capacity"
+        ],
+        "source_ids": [
+          "outcome-report_3133",
+          "secondary-report_1558",
+          "delivery_1489"
+        ],
+        "creative": {
+          "copy": "Moving four lines to AT&T? Check which of your household's unlocked phones work with the offer before you switch.",
+          "cta": "Learn More",
+          "media_path": "media/att/bring-your-phone-video-1001434886017838.mp4"
+        }
+      },
+      {
+        "ad_variant_id": "ad_28",
+        "scope_id": "scope_767",
+        "region": "Dallas–Fort Worth",
+        "audience": "Households pricing a switch while keeping their four phones",
+        "eligible": true,
+        "scope_cap_usd": 0.0,
+        "ad_cap_usd": 0.0,
+        "delivery_ids": [
+          "delivery_1486"
+        ],
+        "spend_usd": 737.16,
+        "qualifying_outcomes": 78,
+        "primary_metric": "cost_per_outcome",
+        "primary_value": 9.4508,
+        "attributed_value_usd": null,
+        "net_value_after_incentives_usd": null,
+        "roas": null,
+        "primary_status": "confirmed",
+        "secondary_metric": "number_transfer_failure_rate",
+        "secondary_numerator": 9,
+        "secondary_denominator": 135,
+        "secondary_value_pct": 6.6667,
+        "secondary_status": "confirmed",
+        "secondary_operator": "<=",
+        "secondary_limit_pct": 10.0,
+        "meets_secondary_limit": true,
+        "fundable": false,
+        "exclusion_reasons": [
+          "no_spend_capacity"
+        ],
+        "source_ids": [
+          "outcome-report_3127",
+          "secondary-report_1555",
+          "delivery_1486"
+        ],
+        "creative": {
+          "copy": "Bring four eligible phones and see whether your household qualifies for the advertised AT&T unlimited plan. Review the terms before transferring your numbers.",
+          "cta": "Shop Now",
+          "media_path": "media/att/bring-your-phone-still-1448495016928983.jpg"
+        }
+      },
+      {
+        "ad_variant_id": "ad_28",
+        "scope_id": "scope_768",
+        "region": "Houston",
+        "audience": "Households pricing a switch while keeping their four phones",
+        "eligible": false,
+        "scope_cap_usd": null,
+        "ad_cap_usd": 0.0,
+        "delivery_ids": [
+          "delivery_1488"
+        ],
+        "spend_usd": 1965.72,
+        "qualifying_outcomes": 150,
+        "primary_metric": "cost_per_outcome",
+        "primary_value": 13.1048,
+        "attributed_value_usd": null,
+        "net_value_after_incentives_usd": null,
+        "roas": null,
+        "primary_status": "confirmed",
+        "secondary_metric": "number_transfer_failure_rate",
+        "secondary_numerator": 28,
+        "secondary_denominator": 392,
+        "secondary_value_pct": 7.1429,
+        "secondary_status": "confirmed",
+        "secondary_operator": "<=",
+        "secondary_limit_pct": 10.0,
+        "meets_secondary_limit": true,
+        "fundable": false,
+        "exclusion_reasons": [
+          "scope_ineligible",
+          "no_spend_capacity"
+        ],
+        "source_ids": [
+          "outcome-report_3131",
+          "secondary-report_1557",
+          "delivery_1488"
+        ],
+        "creative": {
+          "copy": "Bring four eligible phones and see whether your household qualifies for the advertised AT&T unlimited plan. Review the terms before transferring your numbers.",
+          "cta": "Shop Now",
+          "media_path": "media/att/bring-your-phone-still-1448495016928983.jpg"
+        }
+      }
+    ]
+  },
+  "plan": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_28",
+        "scope_id": "scope_766",
+        "allocation_usd": 145.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [],
+    "rationale": "Ad variant ad_28 in scope_766 is fundable with a confirmed cost per outcome of 5.5845, a secondary transfer failure rate of 5.7143% meeting the limit of 10%, and sufficient budget capacity up to its scope/ad cap of 145.0 USD. Other candidates are either unfundable due to zero spend capacity or scope ineligibility."
+  },
+  "verification_issues": [],
+  "elapsed_seconds": 4.958
+}

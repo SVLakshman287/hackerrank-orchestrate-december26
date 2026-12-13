@@ -1,0 +1,513 @@
+{
+  "case_id": "case_100",
+  "request": {
+    "case_id": "case_100",
+    "campaign_id": "campaign_27",
+    "question": "How should we split $160 across the two approved markets for retained orders containing a featured Creme Bar? Say whether the proposed creative comparison should affect today’s spend. The draft creative question is ‘could an isolated first-flavor shot improve qualified orders?’ The test is awaiting approval. Give the current rollout allocation and recommend a comparison if it addresses the question. Count a paid and fulfilled order only if it retains a featured Creme Bar after returns and substitutions.",
+    "as_of": "2026-05-05",
+    "decision_deadline": "2026-05-09",
+    "budget_usd": "160",
+    "objective": "cost_per_outcome",
+    "success_event": "retained_order_with_featured_creme_bar",
+    "outcome_value_usd": "",
+    "incentive_cost_usd": "",
+    "secondary_metric": "featured_bar_substitution_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": "10"
+  },
+  "model": "gemini-2.5-flash",
+  "evidence": {
+    "brief": "",
+    "scopes_and_limits": {
+      "scopes": [
+        {
+          "scope_id": "scope_1383",
+          "case_id": "case_100",
+          "country": "US",
+          "region": "Northeast",
+          "audience": "Shoppers browsing both featured Creme Bar flavors",
+          "platform": "Facebook",
+          "channel": "facebook_feed",
+          "device": "mobile",
+          "os": "iOS",
+          "language": "en-US",
+          "age_band": "35-44",
+          "eligible": 1,
+          "max_spend_usd": 160.0
+        },
+        {
+          "scope_id": "scope_1384",
+          "case_id": "case_100",
+          "country": "US",
+          "region": "Midwest",
+          "audience": "Shoppers browsing both featured Creme Bar flavors",
+          "platform": "Facebook",
+          "channel": "facebook_feed",
+          "device": "tablet",
+          "os": "Android",
+          "language": "en-US",
+          "age_band": "35-44",
+          "eligible": 1,
+          "max_spend_usd": 160.0
+        }
+      ],
+      "ad_limits": [
+        {
+          "limit_id": "ad-limit_493",
+          "scope_id": "scope_1383",
+          "ad_id": "ad_127",
+          "max_spend_usd": 75.0,
+          "remaining_capacity": null,
+          "effective_on": "2026-04-28",
+          "reported_on": "2026-04-28",
+          "reason": "Earlier provisional allocation limit."
+        },
+        {
+          "limit_id": "ad-limit_494",
+          "scope_id": "scope_1383",
+          "ad_id": "ad_127",
+          "max_spend_usd": 95.0,
+          "remaining_capacity": null,
+          "effective_on": "2026-05-04",
+          "reported_on": "2026-05-04",
+          "reason": "Current signed spend clearance for this placement."
+        },
+        {
+          "limit_id": "ad-limit_495",
+          "scope_id": "scope_1384",
+          "ad_id": "ad_128",
+          "max_spend_usd": 90.0,
+          "remaining_capacity": null,
+          "effective_on": "2026-05-04",
+          "reported_on": "2026-05-04",
+          "reason": "Current signed spend clearance for this placement."
+        }
+      ]
+    },
+    "deliveries": [
+      {
+        "delivery_id": "delivery_2378",
+        "scope_id": "scope_1383",
+        "delivery_date": "2026-04-24",
+        "impressions": 38057,
+        "clicks": 2068,
+        "interactions": 2890,
+        "video_starts": 12341,
+        "spend_usd": 661.71,
+        "ad_id": "ad_127"
+      },
+      {
+        "delivery_id": "delivery_2379",
+        "scope_id": "scope_1384",
+        "delivery_date": "2026-04-24",
+        "impressions": 52254,
+        "clicks": 2422,
+        "interactions": 3049,
+        "video_starts": 19740,
+        "spend_usd": 661.71,
+        "ad_id": "ad_128"
+      },
+      {
+        "delivery_id": "delivery_2380",
+        "scope_id": "scope_1383",
+        "delivery_date": "2026-04-24",
+        "impressions": 47478,
+        "clicks": 1532,
+        "interactions": 2127,
+        "video_starts": 12481,
+        "spend_usd": 661.71,
+        "ad_id": "ad_129"
+      }
+    ],
+    "outcomes": [
+      {
+        "report_id": "outcome-report_4991",
+        "delivery_id": "delivery_2378",
+        "event": "featured_bar_order_placed",
+        "stage": "funnel",
+        "count": 815,
+        "reported_on": "2026-04-25",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_4992",
+        "delivery_id": "delivery_2378",
+        "event": "retained_order_with_featured_creme_bar",
+        "stage": "outcome",
+        "count": 140,
+        "reported_on": "2026-04-29",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_4993",
+        "delivery_id": "delivery_2379",
+        "event": "featured_bar_order_placed",
+        "stage": "funnel",
+        "count": 840,
+        "reported_on": "2026-04-25",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_4994",
+        "delivery_id": "delivery_2379",
+        "event": "retained_order_with_featured_creme_bar",
+        "stage": "outcome",
+        "count": 91,
+        "reported_on": "2026-04-29",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_4995",
+        "delivery_id": "delivery_2380",
+        "event": "featured_bar_order_placed",
+        "stage": "funnel",
+        "count": 508,
+        "reported_on": "2026-04-25",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_4996",
+        "delivery_id": "delivery_2380",
+        "event": "retained_order_with_featured_creme_bar",
+        "stage": "outcome",
+        "count": 196,
+        "reported_on": "2026-04-29",
+        "settles_on": null,
+        "measurement_definition": null
+      }
+    ],
+    "secondary_reports": [
+      {
+        "report_id": "secondary-report_2389",
+        "delivery_id": "delivery_2378",
+        "metric": "featured_bar_substitution_rate",
+        "numerator": 65,
+        "denominator": 815,
+        "window_days": 3,
+        "reported_on": "2026-04-29",
+        "settles_on": null
+      },
+      {
+        "report_id": "secondary-report_2390",
+        "delivery_id": "delivery_2379",
+        "metric": "featured_bar_substitution_rate",
+        "numerator": 64,
+        "denominator": 840,
+        "window_days": 3,
+        "reported_on": "2026-04-27",
+        "settles_on": null
+      },
+      {
+        "report_id": "secondary-report_2391",
+        "delivery_id": "delivery_2380",
+        "metric": "featured_bar_substitution_rate",
+        "numerator": 78,
+        "denominator": 507,
+        "window_days": 3,
+        "reported_on": "2026-04-30",
+        "settles_on": null
+      }
+    ],
+    "ab_tests": [],
+    "video_segments": [],
+    "ads": [
+      {
+        "ad_id": "ad_130",
+        "campaign_id": "campaign_27",
+        "ad_copy": "Salted Caramel or Affogato? Take your pick. New HERSHEY’S Creme Bars, available now.",
+        "cta": "Shop Now",
+        "media_path": "media/hersheys/creme-bars-15s-1419606686685883.mp4",
+        "ad_source": "campaign",
+        "brand": "Hershey’s"
+      },
+      {
+        "ad_id": "ad_128",
+        "campaign_id": "campaign_27",
+        "ad_copy": "Trying the HERSHEY’S Creme Bars? Start with Salted Caramel, or look for Affogato at a participating retailer.",
+        "cta": "Shop Now",
+        "media_path": "media/hersheys/creme-bars-6s-1071196952278470.mp4",
+        "ad_source": "campaign",
+        "brand": "Hershey’s"
+      },
+      {
+        "ad_id": "ad_129",
+        "campaign_id": "campaign_27",
+        "ad_copy": "Salted Caramel or Affogato? Take your pick. New HERSHEY’S Creme Bars, available now.",
+        "cta": "Shop Now",
+        "media_path": "media/hersheys/creme-bars-6s-1071196952278470.mp4",
+        "ad_source": "campaign",
+        "brand": "Hershey’s"
+      },
+      {
+        "ad_id": "ad_127",
+        "campaign_id": "campaign_27",
+        "ad_copy": "Pick up an Affogato HERSHEY’S Creme Bar on your next grocery order. Check availability at a participating retailer.",
+        "cta": "Shop Now",
+        "media_path": "media/hersheys/creme-bars-15s-1419606686685883.mp4",
+        "ad_source": "campaign",
+        "brand": "Hershey’s"
+      },
+      {
+        "ad_id": "ad_183",
+        "campaign_id": "campaign_27",
+        "ad_copy": "Look for the Affogato Creme Bar in your retailer’s current stock.\nPick up an Affogato HERSHEY’S Creme Bar on your next grocery order. Check availability at a participating retailer.",
+        "cta": "Shop Now",
+        "media_path": "media/hersheys/creme-bars-15s-1419606686685883.mp4",
+        "ad_source": "campaign",
+        "brand": "Hershey’s"
+      },
+      {
+        "ad_id": "ad_208",
+        "campaign_id": "campaign_27",
+        "ad_copy": "Check which featured HERSHEY’S Creme Bars are available at a participating retailer.",
+        "cta": "Shop Now",
+        "media_path": "media/hersheys/creme-bars-15s-1419606686685883.mp4",
+        "ad_source": "campaign",
+        "brand": "Hershey’s"
+      },
+      {
+        "ad_id": "ad_209",
+        "campaign_id": "campaign_27",
+        "ad_copy": "Check which featured HERSHEY’S Creme Bars are available at a participating retailer.",
+        "cta": "Shop Now",
+        "media_path": "media/hersheys/creme-bars-6s-1071196952278470.mp4",
+        "ad_source": "campaign",
+        "brand": "Hershey’s"
+      }
+    ],
+    "creative_analysis": {
+      "media/hersheys/creme-bars-15s-1419606686685883.mp4": {
+        "status": "analyzed",
+        "model": "gemini-2.5-flash",
+        "analysis": {
+          "scenes/objects": [
+            "A blonde woman in a yellow shirt eating a chocolate bar on a subway.",
+            "A woman in a black jacket and white top dancing in a subway.",
+            "A woman and a man in a subway, the man holding a chocolate bar.",
+            "A woman with long black hair, a leather jacket and blue top on a subway platform.",
+            "Two hands holding two different Hershey's creme bars."
+          ],
+          "opening or timestamp moments": [
+            "00:00 - A blonde woman holding and eating a Hershey's chocolate bar on a subway."
+          ],
+          "on-screen text/copy": [
+            "NEW",
+            "HERSHEY'S",
+            "Creme Bars"
+          ],
+          "offer": [
+            "New Hershey's Creme Bars (Salted Caramel and Affogato)."
+          ],
+          "CTA": [
+            "None."
+          ],
+          "audience cues": [
+            "Upbeat music and dancing create a fun, energetic mood."
+          ],
+          "possible testable edit": [
+            "Test adding a Call-to-Action at the end to prompt purchase or trial."
+          ]
+        }
+      },
+      "media/hersheys/creme-bars-6s-1071196952278470.mp4": {
+        "status": "analyzed",
+        "model": "gemini-2.5-flash",
+        "analysis": {
+          "scenes_objects": [
+            "Person holding up a Hershey's Salted Caramel creme bar on a train at 0:00",
+            "Person holding up a Hershey's Affogato creme bar on a train at 0:01",
+            "Three people dancing on a train at 0:03"
+          ],
+          "opening_timestamp_moments": [
+            "0:00"
+          ],
+          "on_screen_text_copy": [
+            "NEW HERSHEY'S Creme Bars"
+          ],
+          "offer": [],
+          "cta": [],
+          "audience_cues": [],
+          "possible_testable_edit": [
+            "Add a clear call to action at the end of the video"
+          ]
+        }
+      }
+    },
+    "peer_scopes": [],
+    "request": {
+      "case_id": "case_100",
+      "campaign_id": "campaign_27",
+      "question": "How should we split $160 across the two approved markets for retained orders containing a featured Creme Bar? Say whether the proposed creative comparison should affect today’s spend. The draft creative question is ‘could an isolated first-flavor shot improve qualified orders?’ The test is awaiting approval. Give the current rollout allocation and recommend a comparison if it addresses the question. Count a paid and fulfilled order only if it retains a featured Creme Bar after returns and substitutions.",
+      "as_of": "2026-05-05",
+      "decision_deadline": "2026-05-09",
+      "budget_usd": "160",
+      "objective": "cost_per_outcome",
+      "success_event": "retained_order_with_featured_creme_bar",
+      "outcome_value_usd": "",
+      "incentive_cost_usd": "",
+      "secondary_metric": "featured_bar_substitution_rate",
+      "secondary_operator": "<=",
+      "secondary_limit_pct": "10"
+    },
+    "candidate_summary": [
+      {
+        "ad_variant_id": "ad_127",
+        "scope_id": "scope_1383",
+        "region": "Northeast",
+        "audience": "Shoppers browsing both featured Creme Bar flavors",
+        "eligible": true,
+        "scope_cap_usd": 160.0,
+        "ad_cap_usd": 75.0,
+        "delivery_ids": [
+          "delivery_2378"
+        ],
+        "spend_usd": 661.71,
+        "qualifying_outcomes": 140,
+        "primary_metric": "cost_per_outcome",
+        "primary_value": 4.7265,
+        "attributed_value_usd": null,
+        "net_value_after_incentives_usd": null,
+        "roas": null,
+        "primary_status": "confirmed",
+        "secondary_metric": "featured_bar_substitution_rate",
+        "secondary_numerator": 65,
+        "secondary_denominator": 815,
+        "secondary_value_pct": 7.9755,
+        "secondary_status": "confirmed",
+        "secondary_operator": "<=",
+        "secondary_limit_pct": 10.0,
+        "meets_secondary_limit": true,
+        "fundable": true,
+        "exclusion_reasons": [],
+        "source_ids": [
+          "outcome-report_4992",
+          "secondary-report_2389",
+          "delivery_2378",
+          "ad-limit_493",
+          "ad-limit_494"
+        ],
+        "creative": {
+          "copy": "Pick up an Affogato HERSHEY’S Creme Bar on your next grocery order. Check availability at a participating retailer.",
+          "cta": "Shop Now",
+          "media_path": "media/hersheys/creme-bars-15s-1419606686685883.mp4"
+        },
+        "rank_in_scope": 1,
+        "recommended_for_scope": true,
+        "recommended_allocation_usd": 75.0
+      },
+      {
+        "ad_variant_id": "ad_128",
+        "scope_id": "scope_1384",
+        "region": "Midwest",
+        "audience": "Shoppers browsing both featured Creme Bar flavors",
+        "eligible": true,
+        "scope_cap_usd": 160.0,
+        "ad_cap_usd": 90.0,
+        "delivery_ids": [
+          "delivery_2379"
+        ],
+        "spend_usd": 661.71,
+        "qualifying_outcomes": 91,
+        "primary_metric": "cost_per_outcome",
+        "primary_value": 7.2715,
+        "attributed_value_usd": null,
+        "net_value_after_incentives_usd": null,
+        "roas": null,
+        "primary_status": "confirmed",
+        "secondary_metric": "featured_bar_substitution_rate",
+        "secondary_numerator": 64,
+        "secondary_denominator": 840,
+        "secondary_value_pct": 7.619,
+        "secondary_status": "confirmed",
+        "secondary_operator": "<=",
+        "secondary_limit_pct": 10.0,
+        "meets_secondary_limit": true,
+        "fundable": true,
+        "exclusion_reasons": [],
+        "source_ids": [
+          "outcome-report_4994",
+          "secondary-report_2390",
+          "delivery_2379",
+          "ad-limit_495"
+        ],
+        "creative": {
+          "copy": "Trying the HERSHEY’S Creme Bars? Start with Salted Caramel, or look for Affogato at a participating retailer.",
+          "cta": "Shop Now",
+          "media_path": "media/hersheys/creme-bars-6s-1071196952278470.mp4"
+        },
+        "rank_in_scope": 1,
+        "recommended_for_scope": true,
+        "recommended_allocation_usd": 85.0
+      },
+      {
+        "ad_variant_id": "ad_129",
+        "scope_id": "scope_1383",
+        "region": "Northeast",
+        "audience": "Shoppers browsing both featured Creme Bar flavors",
+        "eligible": true,
+        "scope_cap_usd": 160.0,
+        "ad_cap_usd": 160.0,
+        "delivery_ids": [
+          "delivery_2380"
+        ],
+        "spend_usd": 661.71,
+        "qualifying_outcomes": 196,
+        "primary_metric": "cost_per_outcome",
+        "primary_value": 3.3761,
+        "attributed_value_usd": null,
+        "net_value_after_incentives_usd": null,
+        "roas": null,
+        "primary_status": "confirmed",
+        "secondary_metric": "featured_bar_substitution_rate",
+        "secondary_numerator": 78,
+        "secondary_denominator": 507,
+        "secondary_value_pct": 15.3846,
+        "secondary_status": "confirmed",
+        "secondary_operator": "<=",
+        "secondary_limit_pct": 10.0,
+        "meets_secondary_limit": false,
+        "fundable": false,
+        "exclusion_reasons": [
+          "secondary_limit_violated"
+        ],
+        "source_ids": [
+          "outcome-report_4996",
+          "secondary-report_2391",
+          "delivery_2380"
+        ],
+        "creative": {
+          "copy": "Salted Caramel or Affogato? Take your pick. New HERSHEY’S Creme Bars, available now.",
+          "cta": "Shop Now",
+          "media_path": "media/hersheys/creme-bars-6s-1071196952278470.mp4"
+        }
+      }
+    ]
+  },
+  "plan": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_127",
+        "scope_id": "scope_1383",
+        "allocation_usd": 75.0
+      },
+      {
+        "ad_variant_id": "ad_128",
+        "scope_id": "scope_1384",
+        "allocation_usd": 85.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [],
+    "rationale": "We evaluated the candidate ads across both approved markets (Northeast scope_1383 and Midwest scope_1384) against the $160 budget for retained orders containing a featured Creme Bar. For scope_1383, ad_127 is fundable (cost per outcome: 4.7265 USD, secondary substitution rate: 7.9755% satisfying the 10% limit, citing source_ids: outcome-report_4992, secondary-report_2389, delivery_2378, ad-limit_493, ad-limit_494) and receives its recommended allocation of $75.00. Ad_129 in scope_1383 is rejected due to violating the secondary limit (secondary substitution rate 15.3846%, exclusion reason: secondary_limit_violated, citing source_ids: outcome-report_4996, secondary-report_2391, delivery_2380). For scope_1384, ad_128 is fundable (cost per outcome: 7.2715 USD, secondary substitution rate: 7.619% satisfying the limit, citing source_ids: outcome-report_4994, secondary-report_2390, delivery_2379, ad-limit_495) and receives its recommended allocation of $85.00. The draft creative question ('could an isolated first-flavor shot improve qualified orders?') is awaiting approval and the test is not yet approved, so it should not affect today's spend. All allocations sum exactly to the $160 budget with $0.00 unallocated."
+  },
+  "verification_issues": [],
+  "elapsed_seconds": 8.82
+}

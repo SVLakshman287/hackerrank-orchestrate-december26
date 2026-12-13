@@ -1,0 +1,543 @@
+{
+  "case_id": "case_285",
+  "request": {
+    "case_id": "case_285",
+    "campaign_id": "campaign_26",
+    "question": "A past campaign report looks stronger. Does it give us a usable benchmark for this client, and where should we spend for net contribution from retained Coastal Collection orders? Use delivery_2147 as the reference extract for this review. Use paid, fulfilled orders for a featured Coastal Collection product after accounting for returns.",
+    "as_of": "2026-06-21",
+    "decision_deadline": "2026-06-24",
+    "budget_usd": "155",
+    "objective": "net_value",
+    "success_event": "retained_eligible_coastal_collection_order",
+    "outcome_value_usd": "42.0",
+    "incentive_cost_usd": "",
+    "secondary_metric": "coastal_collection_return_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": "8"
+  },
+  "model": "gemini-2.5-flash",
+  "evidence": {
+    "brief": "",
+    "scopes_and_limits": {
+      "scopes": [
+        {
+          "scope_id": "scope_1212",
+          "case_id": "case_285",
+          "country": "US",
+          "region": "New York",
+          "audience": "Audio shoppers comparing available Coastal Collection colors",
+          "platform": "Facebook",
+          "channel": "facebook_feed",
+          "device": "mobile",
+          "os": "iOS",
+          "language": "en-US",
+          "age_band": "18+",
+          "eligible": 0,
+          "max_spend_usd": null
+        },
+        {
+          "scope_id": "scope_1213",
+          "case_id": "case_285",
+          "country": "US",
+          "region": "New York",
+          "audience": "Audio shoppers comparing available Coastal Collection colors",
+          "platform": "Facebook",
+          "channel": "facebook_feed",
+          "device": "mobile",
+          "os": "iOS",
+          "language": "en-US",
+          "age_band": "18+",
+          "eligible": 1,
+          "max_spend_usd": 155.0
+        },
+        {
+          "scope_id": "scope_1214",
+          "case_id": "case_285",
+          "country": "US",
+          "region": "Massachusetts",
+          "audience": "Audio shoppers comparing available Coastal Collection colors",
+          "platform": "Facebook",
+          "channel": "facebook_feed",
+          "device": "mobile",
+          "os": "Android",
+          "language": "en-US",
+          "age_band": "18+",
+          "eligible": 0,
+          "max_spend_usd": null
+        }
+      ],
+      "ad_limits": []
+    },
+    "deliveries": [
+      {
+        "delivery_id": "delivery_2144",
+        "scope_id": "scope_1213",
+        "delivery_date": "2026-06-10",
+        "impressions": 65940,
+        "clicks": 1590,
+        "interactions": 2200,
+        "video_starts": null,
+        "spend_usd": 817.8,
+        "ad_id": "ad_123"
+      },
+      {
+        "delivery_id": "delivery_2145",
+        "scope_id": "scope_1213",
+        "delivery_date": "2026-06-10",
+        "impressions": 69226,
+        "clicks": 1665,
+        "interactions": 2257,
+        "video_starts": 11810,
+        "spend_usd": 817.8,
+        "ad_id": "ad_124"
+      },
+      {
+        "delivery_id": "delivery_2146",
+        "scope_id": "scope_1214",
+        "delivery_date": "2026-05-13",
+        "impressions": 81479,
+        "clicks": 2935,
+        "interactions": 3994,
+        "video_starts": 24620,
+        "spend_usd": 963.0,
+        "ad_id": "ad_124"
+      },
+      {
+        "delivery_id": "delivery_2147",
+        "scope_id": "scope_1212",
+        "delivery_date": "2026-05-20",
+        "impressions": 77210,
+        "clicks": 3360,
+        "interactions": 4790,
+        "video_starts": null,
+        "spend_usd": 772.2,
+        "ad_id": "ad_123"
+      }
+    ],
+    "outcomes": [
+      {
+        "report_id": "outcome-report_4502",
+        "delivery_id": "delivery_2144",
+        "event": "coastal_order_placed",
+        "stage": "funnel",
+        "count": 374,
+        "reported_on": "2026-06-11",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_4503",
+        "delivery_id": "delivery_2144",
+        "event": "retained_eligible_coastal_collection_order",
+        "stage": "outcome",
+        "count": 190,
+        "reported_on": "2026-06-18",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_4504",
+        "delivery_id": "delivery_2145",
+        "event": "coastal_order_placed",
+        "stage": "funnel",
+        "count": 441,
+        "reported_on": "2026-06-11",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_4505",
+        "delivery_id": "delivery_2145",
+        "event": "retained_eligible_coastal_collection_order",
+        "stage": "outcome",
+        "count": 150,
+        "reported_on": "2026-06-18",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_4506",
+        "delivery_id": "delivery_2146",
+        "event": "coastal_order_placed",
+        "stage": "funnel",
+        "count": 856,
+        "reported_on": "2026-05-17",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_4507",
+        "delivery_id": "delivery_2146",
+        "event": "retained_eligible_coastal_collection_order",
+        "stage": "outcome",
+        "count": 290,
+        "reported_on": "2026-05-21",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_4508",
+        "delivery_id": "delivery_2144",
+        "event": "outbound_click",
+        "stage": "funnel",
+        "count": 1590,
+        "reported_on": "2026-06-11",
+        "settles_on": null,
+        "measurement_definition": "Paid outbound clicks. Reporting window 2026-06-04 through 2026-06-10."
+      },
+      {
+        "report_id": "outcome-report_4509",
+        "delivery_id": "delivery_2147",
+        "event": "outbound_click",
+        "stage": "funnel",
+        "count": 3360,
+        "reported_on": "2026-05-21",
+        "settles_on": null,
+        "measurement_definition": "Paid outbound clicks. Reporting window 2026-05-14 through 2026-05-20."
+      }
+    ],
+    "secondary_reports": [
+      {
+        "report_id": "secondary-report_2188",
+        "delivery_id": "delivery_2144",
+        "metric": "coastal_collection_return_rate",
+        "numerator": 17,
+        "denominator": 374,
+        "window_days": 7,
+        "reported_on": "2026-06-18",
+        "settles_on": null
+      },
+      {
+        "report_id": "secondary-report_2189",
+        "delivery_id": "delivery_2145",
+        "metric": "coastal_collection_return_rate",
+        "numerator": 28,
+        "denominator": 441,
+        "window_days": 7,
+        "reported_on": "2026-06-17",
+        "settles_on": null
+      },
+      {
+        "report_id": "secondary-report_2190",
+        "delivery_id": "delivery_2146",
+        "metric": "coastal_collection_return_rate",
+        "numerator": 48,
+        "denominator": 856,
+        "window_days": 7,
+        "reported_on": "2026-05-21",
+        "settles_on": null
+      }
+    ],
+    "ab_tests": [],
+    "video_segments": [],
+    "ads": [
+      {
+        "ad_id": "ad_123",
+        "campaign_id": "campaign_26",
+        "ad_copy": "Looking for the open-ear option? Check availability for Bose Sport Open Earbuds in the Coastal Collection.",
+        "cta": "Shop Now",
+        "media_path": "media/bose/coastal-sport-open-earbuds-2400310990780695.jpg",
+        "ad_source": "campaign",
+        "brand": "Bose"
+      },
+      {
+        "ad_id": "ad_125",
+        "campaign_id": "campaign_26",
+        "ad_copy": "Shop Sport Open Earbuds in the limited-edition Coastal Collection. Limited-edition Coastal Collection",
+        "cta": "Shop Now",
+        "media_path": "media/bose/coastal-sport-open-earbuds-2400310990780695.jpg",
+        "ad_source": "campaign",
+        "brand": "Bose"
+      },
+      {
+        "ad_id": "ad_124",
+        "campaign_id": "campaign_26",
+        "ad_copy": "QuietComfort Headphones (2nd Gen). Limited-edition Coastal Collection. Limited-edition Coastal Collection",
+        "cta": "Check availability",
+        "media_path": "media/bose/coastal-quietcomfort-headphones-4530401040552792.mp4",
+        "ad_source": "campaign",
+        "brand": "Bose"
+      },
+      {
+        "ad_id": "ad_126",
+        "campaign_id": "campaign_26",
+        "ad_copy": "QuietComfort Headphones (2nd Gen). Limited-edition Coastal Collection. Limited-edition Coastal Collection",
+        "cta": "Shop Now",
+        "media_path": "media/bose/coastal-quietcomfort-headphones-4530401040552792.mp4",
+        "ad_source": "campaign",
+        "brand": "Bose"
+      },
+      {
+        "ad_id": "ad_182",
+        "campaign_id": "campaign_26",
+        "ad_copy": "Check availability for the Coastal Collection open earbuds first.\nLooking for the open-ear option? Check availability for Bose Sport Open Earbuds in the Coastal Collection.",
+        "cta": "Shop Now",
+        "media_path": "media/bose/coastal-sport-open-earbuds-2400310990780695.jpg",
+        "ad_source": "campaign",
+        "brand": "Bose"
+      }
+    ],
+    "creative_analysis": {
+      "media/bose/coastal-sport-open-earbuds-2400310990780695.jpg": {
+        "status": "analyzed",
+        "model": "gemini-2.5-flash",
+        "analysis": {
+          "scenes_objects": [
+            "Top split frame: A young man wearing a navy blue windbreaker jacket over a green and yellow t-shirt, adjusting the hood, featuring blue Bose Sport Open Earbuds on his ear against a light blue background.",
+            "Bottom split frame: A close-up shot of the same man's ear wearing the blue Bose Sport Open Earbuds with visible Bose branding."
+          ],
+          "opening_or_timestamp_moments": "0:00",
+          "on_screen_text_copy": [
+            "Flex a cool hue",
+            "Sport Open Earbuds",
+            "BOSE"
+          ],
+          "offer": null,
+          "cta": null,
+          "audience_cues": [
+            "Lifestyle-oriented imagery",
+            "Focus on activewear and modern tech accessories"
+          ],
+          "possible_testable_edit": "Test swapping the close-up ear shot to the top frame and the wider outfit shot to the bottom frame."
+        }
+      },
+      "media/bose/coastal-quietcomfort-headphones-4530401040552792.mp4": {
+        "status": "analyzed",
+        "model": "gemini-2.5-flash",
+        "analysis": {
+          "scenes_and_objects": [
+            "00:00 - Bose logo and blue coastal collection of headphones and earbuds",
+            "00:01 - Model wearing light blue over-ear headphones and denim jacket",
+            "00:05 - Model dancing while wearing light blue over-ear headphones",
+            "00:06 - Close-up of model wearing light blue over-ear headphones",
+            "00:08 - Headphones resting on folded denim jacket",
+            "00:09 - Split screen shot of model dancing with headphones and Bose logo overlay"
+          ],
+          "opening_timestamp_moments": [
+            "00:00 - Bose product collection display"
+          ],
+          "on_screen_text_and_copy": [
+            "Bose",
+            "Coastal Limited-Edition Collection",
+            "Soak up epic sound",
+            "QuietComfort Headphones (2nd Gen)"
+          ],
+          "offer": "Limited-edition coastal collection of headphones and earbuds",
+          "cta": "None explicitly stated",
+          "audience_cues": [
+            "Upbeat music playing throughout",
+            "Dynamic model movement"
+          ],
+          "testable_edit": "Add a direct 'Shop Now' call-to-action button or URL at the end of the video."
+        }
+      }
+    },
+    "peer_scopes": [],
+    "request": {
+      "case_id": "case_285",
+      "campaign_id": "campaign_26",
+      "question": "A past campaign report looks stronger. Does it give us a usable benchmark for this client, and where should we spend for net contribution from retained Coastal Collection orders? Use delivery_2147 as the reference extract for this review. Use paid, fulfilled orders for a featured Coastal Collection product after accounting for returns.",
+      "as_of": "2026-06-21",
+      "decision_deadline": "2026-06-24",
+      "budget_usd": "155",
+      "objective": "net_value",
+      "success_event": "retained_eligible_coastal_collection_order",
+      "outcome_value_usd": "42.0",
+      "incentive_cost_usd": "",
+      "secondary_metric": "coastal_collection_return_rate",
+      "secondary_operator": "<=",
+      "secondary_limit_pct": "8"
+    },
+    "candidate_summary": [
+      {
+        "ad_variant_id": "ad_123",
+        "scope_id": "scope_1213",
+        "region": "New York",
+        "audience": "Audio shoppers comparing available Coastal Collection colors",
+        "eligible": true,
+        "scope_cap_usd": 155.0,
+        "ad_cap_usd": 155.0,
+        "delivery_ids": [
+          "delivery_2144"
+        ],
+        "spend_usd": 817.8,
+        "qualifying_outcomes": 190,
+        "primary_metric": "net_value",
+        "primary_value": 190,
+        "attributed_value_usd": 7980.0,
+        "net_value_after_incentives_usd": 7980.0,
+        "roas": 9.7579,
+        "primary_status": "confirmed",
+        "secondary_metric": "coastal_collection_return_rate",
+        "secondary_numerator": 17,
+        "secondary_denominator": 374,
+        "secondary_value_pct": 4.5455,
+        "secondary_status": "confirmed",
+        "secondary_operator": "<=",
+        "secondary_limit_pct": 8.0,
+        "meets_secondary_limit": true,
+        "fundable": true,
+        "exclusion_reasons": [],
+        "source_ids": [
+          "outcome-report_4503",
+          "secondary-report_2188",
+          "delivery_2144"
+        ],
+        "creative": {
+          "copy": "Looking for the open-ear option? Check availability for Bose Sport Open Earbuds in the Coastal Collection.",
+          "cta": "Shop Now",
+          "media_path": "media/bose/coastal-sport-open-earbuds-2400310990780695.jpg"
+        },
+        "rank_in_scope": 1,
+        "recommended_for_scope": true,
+        "recommended_allocation_usd": 155.0
+      },
+      {
+        "ad_variant_id": "ad_124",
+        "scope_id": "scope_1213",
+        "region": "New York",
+        "audience": "Audio shoppers comparing available Coastal Collection colors",
+        "eligible": true,
+        "scope_cap_usd": 155.0,
+        "ad_cap_usd": 155.0,
+        "delivery_ids": [
+          "delivery_2145"
+        ],
+        "spend_usd": 817.8,
+        "qualifying_outcomes": 150,
+        "primary_metric": "net_value",
+        "primary_value": 150,
+        "attributed_value_usd": 6300.0,
+        "net_value_after_incentives_usd": 6300.0,
+        "roas": 7.7036,
+        "primary_status": "confirmed",
+        "secondary_metric": "coastal_collection_return_rate",
+        "secondary_numerator": 28,
+        "secondary_denominator": 441,
+        "secondary_value_pct": 6.3492,
+        "secondary_status": "confirmed",
+        "secondary_operator": "<=",
+        "secondary_limit_pct": 8.0,
+        "meets_secondary_limit": true,
+        "fundable": true,
+        "exclusion_reasons": [],
+        "source_ids": [
+          "outcome-report_4505",
+          "secondary-report_2189",
+          "delivery_2145"
+        ],
+        "creative": {
+          "copy": "QuietComfort Headphones (2nd Gen). Limited-edition Coastal Collection. Limited-edition Coastal Collection",
+          "cta": "Check availability",
+          "media_path": "media/bose/coastal-quietcomfort-headphones-4530401040552792.mp4"
+        },
+        "rank_in_scope": 2,
+        "recommended_for_scope": false
+      },
+      {
+        "ad_variant_id": "ad_124",
+        "scope_id": "scope_1214",
+        "region": "Massachusetts",
+        "audience": "Audio shoppers comparing available Coastal Collection colors",
+        "eligible": false,
+        "scope_cap_usd": null,
+        "ad_cap_usd": 0.0,
+        "delivery_ids": [
+          "delivery_2146"
+        ],
+        "spend_usd": 963.0,
+        "qualifying_outcomes": 290,
+        "primary_metric": "net_value",
+        "primary_value": 290,
+        "attributed_value_usd": 12180.0,
+        "net_value_after_incentives_usd": 12180.0,
+        "roas": 12.648,
+        "primary_status": "confirmed",
+        "secondary_metric": "coastal_collection_return_rate",
+        "secondary_numerator": 48,
+        "secondary_denominator": 856,
+        "secondary_value_pct": 5.6075,
+        "secondary_status": "confirmed",
+        "secondary_operator": "<=",
+        "secondary_limit_pct": 8.0,
+        "meets_secondary_limit": true,
+        "fundable": false,
+        "exclusion_reasons": [
+          "scope_ineligible",
+          "no_spend_capacity"
+        ],
+        "source_ids": [
+          "outcome-report_4507",
+          "secondary-report_2190",
+          "delivery_2146"
+        ],
+        "creative": {
+          "copy": "QuietComfort Headphones (2nd Gen). Limited-edition Coastal Collection. Limited-edition Coastal Collection",
+          "cta": "Check availability",
+          "media_path": "media/bose/coastal-quietcomfort-headphones-4530401040552792.mp4"
+        }
+      },
+      {
+        "ad_variant_id": "ad_123",
+        "scope_id": "scope_1212",
+        "region": "New York",
+        "audience": "Audio shoppers comparing available Coastal Collection colors",
+        "eligible": false,
+        "scope_cap_usd": null,
+        "ad_cap_usd": 0.0,
+        "delivery_ids": [
+          "delivery_2147"
+        ],
+        "spend_usd": 772.2,
+        "qualifying_outcomes": null,
+        "primary_metric": "net_value",
+        "primary_value": 0,
+        "attributed_value_usd": 0.0,
+        "net_value_after_incentives_usd": 0.0,
+        "roas": 0.0,
+        "primary_status": "unavailable",
+        "secondary_metric": "coastal_collection_return_rate",
+        "secondary_numerator": null,
+        "secondary_denominator": null,
+        "secondary_value_pct": null,
+        "secondary_status": "unavailable",
+        "secondary_operator": "<=",
+        "secondary_limit_pct": 8.0,
+        "meets_secondary_limit": null,
+        "fundable": false,
+        "exclusion_reasons": [
+          "scope_ineligible",
+          "primary_outcome_incomplete",
+          "secondary_not_settled_or_incomplete",
+          "no_spend_capacity",
+          "no_confirmed_outcomes"
+        ],
+        "source_ids": [
+          "delivery_2147"
+        ],
+        "creative": {
+          "copy": "Looking for the open-ear option? Check availability for Bose Sport Open Earbuds in the Coastal Collection.",
+          "cta": "Shop Now",
+          "media_path": "media/bose/coastal-sport-open-earbuds-2400310990780695.jpg"
+        }
+      }
+    ]
+  },
+  "plan": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_123",
+        "scope_id": "scope_1213",
+        "allocation_usd": 155.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [],
+    "rationale": "We evaluated the candidates based on scope eligibility, fundability, and performance metrics (ROAS and return rate limit <= 8.0%). Scope `scope_1212` using delivery_2147 is ineligible with incomplete primary outcomes and unsettled secondary reports (source_ids: [delivery_2147]). Scope `scope_1214` is ineligible with no spend capacity (source_ids: [outcome-report_4507, secondary-report_2190, delivery_2146]). `scope_1213` is eligible and has two fundable candidates. Ad variant `ad_123` in `scope_1213` is ranked #1 with a ROAS of 9.7579, a confirmed return rate of 4.5455% meeting the secondary limit, and is recommended for the scope with a recommended allocation of 155.0 USD (source_ids: [outcome-report_4503, secondary-report_2188, delivery_2144]). Ad variant `ad_124` in `scope_1213` is ranked #2 with a ROAS of 7.7036 and a return rate of 6.3492%, but is not recommended for the scope (source_ids: [outcome-report_4505, secondary-report_2189, delivery_2145]). Therefore, the full budget of 155.0 USD is allocated to `ad_123` on `scope_1213`."
+  },
+  "verification_issues": [],
+  "elapsed_seconds": 5.278
+}

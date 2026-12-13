@@ -1,0 +1,835 @@
+{
+  "case_id": "case_523",
+  "request": {
+    "case_id": "case_523",
+    "campaign_id": "campaign_19",
+    "question": "The client has $120 left. How many dollars can go into next week’s budget to support first paid delivered eligible app orders, and how would you test the second variant later? The shared cap covers ad_85 and ad_86 together. The shared cap published and effective on 2026-11-10 was $128. The shared cap published and effective on 2026-11-16 is $105. The draft creative question is ‘would stating PIN-code eligibility reduce mismatched clicks?’ The test is awaiting approval. Give the current rollout allocation and recommend a comparison if it addresses the question. A first app order counts after an attributed ad click if the order is paid, delivered, and eligible.",
+    "as_of": "2026-11-17",
+    "decision_deadline": "2026-11-20",
+    "budget_usd": "120",
+    "objective": "cost_per_outcome",
+    "success_event": "first_paid_delivered_eligible_app_order",
+    "outcome_value_usd": "",
+    "incentive_cost_usd": "",
+    "secondary_metric": "first_order_delivery_failure_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": "10"
+  },
+  "model": "gemini-2.5-flash",
+  "evidence": {
+    "brief": "",
+    "scopes_and_limits": {
+      "scopes": [
+        {
+          "scope_id": "scope_1439",
+          "case_id": "case_523",
+          "country": "IN",
+          "region": "Hyderabad",
+          "audience": "First-time Flipkart customers checking the offer against their postcode",
+          "platform": "Facebook",
+          "channel": "facebook_feed",
+          "device": "mobile",
+          "os": "iOS",
+          "language": "en-IN",
+          "age_band": "18+",
+          "eligible": 1,
+          "max_spend_usd": 120.0
+        },
+        {
+          "scope_id": "scope_1440",
+          "case_id": "case_523",
+          "country": "IN",
+          "region": "Pune",
+          "audience": "First-time Flipkart customers checking the offer against their postcode",
+          "platform": "Facebook",
+          "channel": "facebook_feed",
+          "device": "mobile",
+          "os": "Android",
+          "language": "en-IN",
+          "age_band": "18+",
+          "eligible": 1,
+          "max_spend_usd": 120.0
+        }
+      ],
+      "ad_limits": [
+        {
+          "limit_id": "ad-limit_601",
+          "scope_id": "scope_1439",
+          "ad_id": "ad_85",
+          "max_spend_usd": 82.0,
+          "remaining_capacity": null,
+          "effective_on": "2026-11-10",
+          "reported_on": "2026-11-10",
+          "reason": "Earlier provisional allocation limit."
+        },
+        {
+          "limit_id": "ad-limit_602",
+          "scope_id": "scope_1439",
+          "ad_id": "ad_85",
+          "max_spend_usd": 70.0,
+          "remaining_capacity": null,
+          "effective_on": "2026-11-16",
+          "reported_on": "2026-11-16",
+          "reason": "Current signed spend clearance for this placement."
+        },
+        {
+          "limit_id": "ad-limit_603",
+          "scope_id": "scope_1440",
+          "ad_id": "ad_86",
+          "max_spend_usd": 50.0,
+          "remaining_capacity": null,
+          "effective_on": "2026-11-16",
+          "reported_on": "2026-11-16",
+          "reason": "Current signed spend clearance for this placement."
+        }
+      ]
+    },
+    "deliveries": [
+      {
+        "delivery_id": "delivery_2447",
+        "scope_id": "scope_1439",
+        "delivery_date": "2026-03-26",
+        "impressions": 169257,
+        "clicks": 6849,
+        "interactions": 7828,
+        "video_starts": null,
+        "spend_usd": 591.4,
+        "ad_id": "ad_85"
+      },
+      {
+        "delivery_id": "delivery_2448",
+        "scope_id": "scope_1440",
+        "delivery_date": "2026-03-26",
+        "impressions": 117791,
+        "clicks": 4771,
+        "interactions": 6453,
+        "video_starts": null,
+        "spend_usd": 591.4,
+        "ad_id": "ad_86"
+      },
+      {
+        "delivery_id": "delivery_734",
+        "scope_id": "scope_271",
+        "delivery_date": "2026-11-12",
+        "impressions": 46832,
+        "clicks": 1108,
+        "interactions": 1408,
+        "video_starts": null,
+        "spend_usd": 353.96,
+        "ad_id": "ad_88"
+      },
+      {
+        "delivery_id": "delivery_735",
+        "scope_id": "scope_272",
+        "delivery_date": "2026-11-11",
+        "impressions": 60380,
+        "clicks": 1296,
+        "interactions": 1712,
+        "video_starts": null,
+        "spend_usd": 424.88,
+        "ad_id": "ad_88"
+      },
+      {
+        "delivery_id": "delivery_736",
+        "scope_id": "scope_273",
+        "delivery_date": "2026-11-12",
+        "impressions": 4578,
+        "clicks": 174,
+        "interactions": 227,
+        "video_starts": null,
+        "spend_usd": 68.0,
+        "ad_id": "ad_91"
+      },
+      {
+        "delivery_id": "delivery_737",
+        "scope_id": "scope_274",
+        "delivery_date": "2026-11-10",
+        "impressions": 100968,
+        "clicks": 1818,
+        "interactions": 2196,
+        "video_starts": null,
+        "spend_usd": 913.95,
+        "ad_id": "ad_91"
+      },
+      {
+        "delivery_id": "delivery_1984",
+        "scope_id": "scope_1096",
+        "delivery_date": "2026-11-10",
+        "impressions": 312970,
+        "clicks": 7098,
+        "interactions": 7868,
+        "video_starts": null,
+        "spend_usd": 1387.82,
+        "ad_id": "ad_91"
+      },
+      {
+        "delivery_id": "delivery_2187",
+        "scope_id": "scope_1242",
+        "delivery_date": "2026-11-10",
+        "impressions": 84552,
+        "clicks": 2248,
+        "interactions": 2696,
+        "video_starts": null,
+        "spend_usd": 438.52,
+        "ad_id": "ad_91"
+      }
+    ],
+    "outcomes": [
+      {
+        "report_id": "outcome-report_1069",
+        "delivery_id": "delivery_734",
+        "event": "next_step_started",
+        "stage": "funnel",
+        "count": 232,
+        "reported_on": "2026-11-15",
+        "settles_on": null,
+        "measurement_definition": "Tracked starts of the next step in the peer exercise."
+      },
+      {
+        "report_id": "outcome-report_1070",
+        "delivery_id": "delivery_734",
+        "event": "fulfilled_returning_shopper_order",
+        "stage": "outcome",
+        "count": 20,
+        "reported_on": "2026-11-15",
+        "settles_on": null,
+        "measurement_definition": "A paid delivered app order from an existing shopper."
+      },
+      {
+        "report_id": "outcome-report_1071",
+        "delivery_id": "delivery_735",
+        "event": "next_step_started",
+        "stage": "funnel",
+        "count": 464,
+        "reported_on": "2026-11-14",
+        "settles_on": null,
+        "measurement_definition": "Tracked starts of the next step in the peer exercise."
+      },
+      {
+        "report_id": "outcome-report_1072",
+        "delivery_id": "delivery_735",
+        "event": "fulfilled_returning_shopper_order",
+        "stage": "outcome",
+        "count": 72,
+        "reported_on": "2026-11-14",
+        "settles_on": null,
+        "measurement_definition": "A paid delivered app order from an existing shopper."
+      },
+      {
+        "report_id": "outcome-report_1073",
+        "delivery_id": "delivery_736",
+        "event": "next_step_started",
+        "stage": "funnel",
+        "count": 63,
+        "reported_on": "2026-11-15",
+        "settles_on": null,
+        "measurement_definition": "Tracked starts of the next step in the peer exercise."
+      },
+      {
+        "report_id": "outcome-report_1074",
+        "delivery_id": "delivery_736",
+        "event": "first_paid_delivered_eligible_app_order",
+        "stage": "outcome",
+        "count": 13,
+        "reported_on": "2026-11-15",
+        "settles_on": null,
+        "measurement_definition": "The first paid app order was delivered to an eligible new shopper."
+      },
+      {
+        "report_id": "outcome-report_1075",
+        "delivery_id": "delivery_737",
+        "event": "next_step_started",
+        "stage": "funnel",
+        "count": 558,
+        "reported_on": "2026-11-13",
+        "settles_on": null,
+        "measurement_definition": "Tracked starts of the next step in the peer exercise."
+      },
+      {
+        "report_id": "outcome-report_1076",
+        "delivery_id": "delivery_737",
+        "event": "first_paid_delivered_eligible_app_order",
+        "stage": "outcome",
+        "count": 45,
+        "reported_on": "2026-11-13",
+        "settles_on": null,
+        "measurement_definition": "The first paid app order was delivered to an eligible new shopper."
+      },
+      {
+        "report_id": "outcome-report_4169",
+        "delivery_id": "delivery_1984",
+        "event": "engagement_interaction",
+        "stage": "funnel",
+        "count": 7868,
+        "reported_on": "2026-11-11",
+        "settles_on": null,
+        "measurement_definition": "All counted interactions, including clicks and reactions. Reporting window 2026-10-28 through 2026-11-10."
+      },
+      {
+        "report_id": "outcome-report_4170",
+        "delivery_id": "delivery_1984",
+        "event": "first_paid_delivered_eligible_app_order",
+        "stage": "outcome",
+        "count": 154,
+        "reported_on": "2026-11-13",
+        "settles_on": null,
+        "measurement_definition": "Meesho campaign outcome. The first paid app order was delivered to an eligible new shopper."
+      },
+      {
+        "report_id": "outcome-report_4594",
+        "delivery_id": "delivery_2187",
+        "event": "outbound_click",
+        "stage": "funnel",
+        "count": 2248,
+        "reported_on": "2026-11-11",
+        "settles_on": null,
+        "measurement_definition": "Paid outbound clicks. Reporting window 2026-11-04 through 2026-11-10."
+      },
+      {
+        "report_id": "outcome-report_4595",
+        "delivery_id": "delivery_2187",
+        "event": "first_paid_delivered_eligible_app_order",
+        "stage": "outcome",
+        "count": 44,
+        "reported_on": "2026-11-13",
+        "settles_on": null,
+        "measurement_definition": "Meesho campaign outcome. The first paid app order was delivered to an eligible new shopper."
+      },
+      {
+        "report_id": "outcome-report_5129",
+        "delivery_id": "delivery_2447",
+        "event": "first_app_order_started",
+        "stage": "funnel",
+        "count": 1757,
+        "reported_on": "2026-03-27",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_5130",
+        "delivery_id": "delivery_2447",
+        "event": "first_paid_delivered_eligible_app_order",
+        "stage": "outcome",
+        "count": 270,
+        "reported_on": "2026-03-31",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_5131",
+        "delivery_id": "delivery_2448",
+        "event": "first_app_order_started",
+        "stage": "funnel",
+        "count": 770,
+        "reported_on": "2026-03-27",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_5132",
+        "delivery_id": "delivery_2448",
+        "event": "first_paid_delivered_eligible_app_order",
+        "stage": "outcome",
+        "count": 210,
+        "reported_on": "2026-03-31",
+        "settles_on": null,
+        "measurement_definition": null
+      }
+    ],
+    "secondary_reports": [
+      {
+        "report_id": "secondary-report_596",
+        "delivery_id": "delivery_734",
+        "metric": "order_cancellation_rate",
+        "numerator": 4,
+        "denominator": 84,
+        "window_days": 3,
+        "reported_on": "2026-11-16",
+        "settles_on": null
+      },
+      {
+        "report_id": "secondary-report_597",
+        "delivery_id": "delivery_735",
+        "metric": "order_cancellation_rate",
+        "numerator": 0,
+        "denominator": 168,
+        "window_days": 3,
+        "reported_on": "2026-11-15",
+        "settles_on": null
+      },
+      {
+        "report_id": "secondary-report_598",
+        "delivery_id": "delivery_736",
+        "metric": "order_cancellation_rate",
+        "numerator": 3,
+        "denominator": 21,
+        "window_days": 3,
+        "reported_on": "2026-11-16",
+        "settles_on": null
+      },
+      {
+        "report_id": "secondary-report_599",
+        "delivery_id": "delivery_737",
+        "metric": "order_cancellation_rate",
+        "numerator": 9,
+        "denominator": 189,
+        "window_days": 3,
+        "reported_on": "2026-11-14",
+        "settles_on": null
+      },
+      {
+        "report_id": "secondary-report_2458",
+        "delivery_id": "delivery_2447",
+        "metric": "first_order_delivery_failure_rate",
+        "numerator": 140,
+        "denominator": 1757,
+        "window_days": 3,
+        "reported_on": "2026-03-31",
+        "settles_on": null
+      },
+      {
+        "report_id": "secondary-report_2459",
+        "delivery_id": "delivery_2448",
+        "metric": "first_order_delivery_failure_rate",
+        "numerator": 60,
+        "denominator": 770,
+        "window_days": 3,
+        "reported_on": "2026-04-01",
+        "settles_on": null
+      }
+    ],
+    "ab_tests": [],
+    "video_segments": [],
+    "ads": [
+      {
+        "ad_id": "ad_86",
+        "campaign_id": "campaign_19",
+        "ad_copy": "Start with something for your home. Check delivery to your PIN code and review the first-order offer in the Flipkart app.",
+        "cta": "Shop Now",
+        "media_path": "media/flipkart/pet-accessory-first-order-4829636330599991.jpg",
+        "ad_source": "campaign",
+        "brand": "Flipkart"
+      },
+      {
+        "ad_id": "ad_85",
+        "campaign_id": "campaign_19",
+        "ad_copy": "New to Flipkart? Check the first-order offer in the app and shop styles that can be delivered to your PIN code.",
+        "cta": "Shop Now",
+        "media_path": "media/flipkart/apparel-first-order-2747340085716616.jpg",
+        "ad_source": "campaign",
+        "brand": "Flipkart"
+      },
+      {
+        "ad_id": "ad_88",
+        "campaign_id": "campaign_19",
+        "ad_copy": "Prices too good to scroll away 😎 Come back and shop your favourite items starting at just Rs.99. ✅COD ✅ Easy returns",
+        "cta": "Shop Now",
+        "media_path": "media/meesho/returning-shopper-offer-1452758810354364.jpg",
+        "ad_source": "peer",
+        "brand": "Meesho"
+      },
+      {
+        "ad_id": "ad_90",
+        "campaign_id": "campaign_19",
+        "ad_copy": "Must-Haves from ₹199 New user offer: Get 10% off upto Rs 100 on your first",
+        "cta": "Shop Now",
+        "media_path": "media/flipkart/pet-accessory-first-order-4829636330599991.jpg",
+        "ad_source": "campaign",
+        "brand": "Flipkart"
+      },
+      {
+        "ad_id": "ad_87",
+        "campaign_id": "campaign_19",
+        "ad_copy": "New to Flipkart? Check the first-order offer in the app and shop styles that can be delivered to your PIN code.",
+        "cta": "See first-order offer",
+        "media_path": "media/flipkart/apparel-first-order-2747340085716616.jpg",
+        "ad_source": "campaign",
+        "brand": "Flipkart"
+      },
+      {
+        "ad_id": "ad_91",
+        "campaign_id": "campaign_19",
+        "ad_copy": "Another reason to try Meesho? 🤩 Get up to 35% off on your first order! Also enjoy 🚚 Free Delivery 💸 Cash-on-delivery ↩️ Easy returns",
+        "cta": "Shop Now",
+        "media_path": "media/meesho/first-order-offer-953573607005202.jpg",
+        "ad_source": "peer",
+        "brand": "Meesho"
+      },
+      {
+        "ad_id": "ad_89",
+        "campaign_id": "campaign_19",
+        "ad_copy": "Lifestyle Must-Haves from ₹199 New user offer: Get 10% off upto Rs 100 on your first order!",
+        "cta": "Shop Now",
+        "media_path": "media/flipkart/apparel-first-order-2747340085716616.jpg",
+        "ad_source": "campaign",
+        "brand": "Flipkart"
+      },
+      {
+        "ad_id": "ad_171",
+        "campaign_id": "campaign_19",
+        "ad_copy": "Check delivery for your PIN code before browsing the first-order offer.\nNew to Flipkart? Check the first-order offer in the app and shop styles that can be delivered to your PIN code.",
+        "cta": "Shop Now",
+        "media_path": "media/flipkart/apparel-first-order-2747340085716616.jpg",
+        "ad_source": "campaign",
+        "brand": "Flipkart"
+      },
+      {
+        "ad_id": "ad_172",
+        "campaign_id": "campaign_19",
+        "ad_copy": "Check delivery for your PIN code before browsing the first-order offer.\nNew to Flipkart? Check the first-order offer in the app and shop styles that can be delivered to your PIN code.",
+        "cta": "Learn More",
+        "media_path": "media/flipkart/apparel-first-order-2747340085716616.jpg",
+        "ad_source": "campaign",
+        "brand": "Flipkart"
+      },
+      {
+        "ad_id": "ad_189",
+        "campaign_id": "campaign_19",
+        "ad_copy": "ఫ్లిప్‌కార్ట్‌లో కొత్తవారా? యాప్‌లో మొదటి ఆర్డర్ ఆఫర్ చూసి, మీ పిన్‌కోడ్‌కు డెలివరీ అయ్యే స్టైల్స్‌ను ఎంచుకోండి.",
+        "cta": "Shop Now",
+        "media_path": "media/flipkart/apparel-first-order-2747340085716616.jpg",
+        "ad_source": "campaign",
+        "brand": "Flipkart"
+      },
+      {
+        "ad_id": "ad_190",
+        "campaign_id": "campaign_19",
+        "ad_copy": "ఫ్లిప్‌కార్ట్‌లో కొత్తవారా? యాప్‌లో మొదటి ఆర్డర్ ఆఫర్ చూసి, మీ పిన్‌కోడ్‌కు డెలివరీ అయ్యే స్టైల్స్‌ను ఎంచుకోండి.",
+        "cta": "Learn More",
+        "media_path": "media/flipkart/apparel-first-order-2747340085716616.jpg",
+        "ad_source": "campaign",
+        "brand": "Flipkart"
+      },
+      {
+        "ad_id": "ad_216",
+        "campaign_id": "campaign_19",
+        "ad_copy": "New to Flipkart? Check the first-order offer in the app and shop styles that can be delivered to your PIN code.",
+        "cta": "Shop Now",
+        "media_path": "media/flipkart/apparel-first-order-2747340085716616.jpg",
+        "ad_source": "campaign",
+        "brand": "Flipkart"
+      },
+      {
+        "ad_id": "ad_217",
+        "campaign_id": "campaign_19",
+        "ad_copy": "ఫ్లిప్‌కార్ట్‌లో కొత్తవారా? యాప్‌లో మొదటి ఆర్డర్ ఆఫర్ చూసి, మీ పిన్‌కోడ్‌కు డెలివరీ అయ్యే స్టైల్స్‌ను ఎంచుకోండి.",
+        "cta": "Shop Now",
+        "media_path": "media/flipkart/apparel-first-order-2747340085716616.jpg",
+        "ad_source": "campaign",
+        "brand": "Flipkart"
+      }
+    ],
+    "creative_analysis": {
+      "media/flipkart/pet-accessory-first-order-4829636330599991.jpg": {
+        "status": "analyzed",
+        "model": "gemini-2.5-flash",
+        "analysis": {
+          "scenes_objects": [
+            "A bright red plastic waist twisting disc shown isolated on a pure white background",
+            "The disc features molded footprints with textured spikes and several embedded magnetic nodes",
+            "A central circular button-like feature is visible between the footprint patterns"
+          ],
+          "opening_or_timestamp_moments": [
+            "0:00 - Static shot of the red twist board angled slightly to show the textured surface and overall shape"
+          ],
+          "on_screen_text_copy": [],
+          "offer": [],
+          "cta": [],
+          "audience_cues": [],
+          "possible_testable_edit": [
+            "Add an in-action demonstration showing feet using the disc to twist",
+            "Include text overlay highlighting magnetic therapy or core workout benefits"
+          ]
+        }
+      },
+      "media/flipkart/apparel-first-order-2747340085716616.jpg": {
+        "status": "analyzed",
+        "model": "gemini-2.5-flash",
+        "analysis": {
+          "scenes_objects": [
+            "A male model with short dark hair standing against a plain white background.",
+            "The model is wearing a short-sleeved black polo shirt with a white Nike swoosh logo embroidered on the left chest area.",
+            "The model is wearing dark pants, positioned sideways with his head turned toward the viewer."
+          ],
+          "opening_timestamp": "0:00",
+          "on_screen_text": null,
+          "offer": null,
+          "cta": null,
+          "audience_cues": null,
+          "testable_edit": "Change background color from white to lifestyle/outdoor setting."
+        }
+      },
+      "media/meesho/returning-shopper-offer-1452758810354364.jpg": {
+        "status": "analyzed",
+        "model": "gemini-2.5-flash",
+        "analysis": {
+          "scenes_objects": [
+            "A bunch of metallic purple and gold balloons against a plain white background."
+          ],
+          "opening_or_timestamp_moments": [],
+          "on_screen_text_copy": [
+            "s-100891401"
+          ],
+          "offer": null,
+          "cta": null,
+          "audience_cues": [],
+          "testable_edit": [
+            "Test replacing the white background with a party or celebration setting."
+          ]
+        }
+      },
+      "media/meesho/first-order-offer-953573607005202.jpg": {
+        "status": "analyzed",
+        "model": "gemini-2.5-flash",
+        "analysis": {
+          "scenes_objects": [
+            "A flat lay image of a traditional Indian ethnic outfit for a child",
+            "Consists of a bright red short-sleeved top (blouse) with elaborate gold floral embroidery on the chest",
+            "A white pleated skirt (lehenga/pavadai) featuring a broad gold and red border at the hem and a drawstring with red tassels",
+            "A matching white folded shawl or dupatta with a gold border placed in the top-left corner",
+            "The entire outfit is arranged neatly on a plain white background"
+          ],
+          "opening_timestamp_moments": "0:00 - Static flat lay product display showing the complete ethnic wear set.",
+          "on_screen_text_copy": "s-10022669",
+          "offer": "None",
+          "cta": "None",
+          "audience_cues": "Parents looking for traditional Indian ethnic wear for young girls, particularly for festivals or cultural occasions.",
+          "possible_testable_edit": "Add a lifestyle shot showing a child wearing the outfit to demonstrate fit and styling."
+        }
+      }
+    },
+    "peer_scopes": [
+      {
+        "scope_id": "scope_271",
+        "case_id": null,
+        "country": "IN",
+        "region": "Hyderabad",
+        "audience": "returning app shoppers",
+        "platform": "Facebook",
+        "channel": "facebook_feed",
+        "device": "mobile",
+        "os": "iOS",
+        "language": "en",
+        "age_band": "18+",
+        "eligible": null,
+        "max_spend_usd": null
+      },
+      {
+        "scope_id": "scope_272",
+        "case_id": null,
+        "country": "IN",
+        "region": "Pune",
+        "audience": "returning app shoppers",
+        "platform": "Instagram",
+        "channel": "instagram_feed",
+        "device": "mobile",
+        "os": "Android",
+        "language": "en",
+        "age_band": "18+",
+        "eligible": null,
+        "max_spend_usd": null
+      },
+      {
+        "scope_id": "scope_273",
+        "case_id": null,
+        "country": "IN",
+        "region": "Hyderabad",
+        "audience": "eligible first-time app shoppers",
+        "platform": "Facebook",
+        "channel": "facebook_feed",
+        "device": "mobile",
+        "os": "iOS",
+        "language": "en",
+        "age_band": "18+",
+        "eligible": null,
+        "max_spend_usd": null
+      },
+      {
+        "scope_id": "scope_274",
+        "case_id": null,
+        "country": "IN",
+        "region": "Pune",
+        "audience": "eligible first-time app shoppers",
+        "platform": "Instagram",
+        "channel": "instagram_feed",
+        "device": "mobile",
+        "os": "Android",
+        "language": "en",
+        "age_band": "18+",
+        "eligible": null,
+        "max_spend_usd": null
+      },
+      {
+        "scope_id": "scope_1096",
+        "case_id": null,
+        "country": "IN",
+        "region": "Hyderabad",
+        "audience": "First-time app shoppers browsing clothes with the welcome offer",
+        "platform": "Facebook",
+        "channel": "facebook_feed",
+        "device": "mobile",
+        "os": "iOS",
+        "language": "en-IN",
+        "age_band": "18+",
+        "eligible": null,
+        "max_spend_usd": null
+      },
+      {
+        "scope_id": "scope_1242",
+        "case_id": null,
+        "country": "IN",
+        "region": "Hyderabad",
+        "audience": "First-time app shoppers browsing clothes with the welcome offer",
+        "platform": "Facebook",
+        "channel": "facebook_feed",
+        "device": "mobile",
+        "os": "iOS",
+        "language": "en-IN",
+        "age_band": "18+",
+        "eligible": null,
+        "max_spend_usd": null
+      }
+    ],
+    "request": {
+      "case_id": "case_523",
+      "campaign_id": "campaign_19",
+      "question": "The client has $120 left. How many dollars can go into next week’s budget to support first paid delivered eligible app orders, and how would you test the second variant later? The shared cap covers ad_85 and ad_86 together. The shared cap published and effective on 2026-11-10 was $128. The shared cap published and effective on 2026-11-16 is $105. The draft creative question is ‘would stating PIN-code eligibility reduce mismatched clicks?’ The test is awaiting approval. Give the current rollout allocation and recommend a comparison if it addresses the question. A first app order counts after an attributed ad click if the order is paid, delivered, and eligible.",
+      "as_of": "2026-11-17",
+      "decision_deadline": "2026-11-20",
+      "budget_usd": "120",
+      "objective": "cost_per_outcome",
+      "success_event": "first_paid_delivered_eligible_app_order",
+      "outcome_value_usd": "",
+      "incentive_cost_usd": "",
+      "secondary_metric": "first_order_delivery_failure_rate",
+      "secondary_operator": "<=",
+      "secondary_limit_pct": "10"
+    },
+    "candidate_summary": [
+      {
+        "ad_variant_id": "ad_85",
+        "scope_id": "scope_1439",
+        "region": "Hyderabad",
+        "audience": "First-time Flipkart customers checking the offer against their postcode",
+        "eligible": true,
+        "scope_cap_usd": 120.0,
+        "ad_cap_usd": 70.0,
+        "delivery_ids": [
+          "delivery_2447"
+        ],
+        "spend_usd": 591.4,
+        "qualifying_outcomes": 270,
+        "primary_metric": "cost_per_outcome",
+        "primary_value": 2.1904,
+        "attributed_value_usd": null,
+        "net_value_after_incentives_usd": null,
+        "roas": null,
+        "primary_status": "confirmed",
+        "secondary_metric": "first_order_delivery_failure_rate",
+        "secondary_numerator": 140,
+        "secondary_denominator": 1757,
+        "secondary_value_pct": 7.9681,
+        "secondary_status": "confirmed",
+        "secondary_operator": "<=",
+        "secondary_limit_pct": 10.0,
+        "meets_secondary_limit": true,
+        "fundable": true,
+        "exclusion_reasons": [],
+        "source_ids": [
+          "outcome-report_5130",
+          "secondary-report_2458",
+          "delivery_2447",
+          "ad-limit_601",
+          "ad-limit_602"
+        ],
+        "creative": {
+          "copy": "New to Flipkart? Check the first-order offer in the app and shop styles that can be delivered to your PIN code.",
+          "cta": "Shop Now",
+          "media_path": "media/flipkart/apparel-first-order-2747340085716616.jpg"
+        },
+        "rank_in_scope": 1,
+        "recommended_for_scope": true,
+        "recommended_allocation_usd": 70.0
+      },
+      {
+        "ad_variant_id": "ad_86",
+        "scope_id": "scope_1440",
+        "region": "Pune",
+        "audience": "First-time Flipkart customers checking the offer against their postcode",
+        "eligible": true,
+        "scope_cap_usd": 120.0,
+        "ad_cap_usd": 50.0,
+        "delivery_ids": [
+          "delivery_2448"
+        ],
+        "spend_usd": 591.4,
+        "qualifying_outcomes": 210,
+        "primary_metric": "cost_per_outcome",
+        "primary_value": 2.8162,
+        "attributed_value_usd": null,
+        "net_value_after_incentives_usd": null,
+        "roas": null,
+        "primary_status": "confirmed",
+        "secondary_metric": "first_order_delivery_failure_rate",
+        "secondary_numerator": 60,
+        "secondary_denominator": 770,
+        "secondary_value_pct": 7.7922,
+        "secondary_status": "confirmed",
+        "secondary_operator": "<=",
+        "secondary_limit_pct": 10.0,
+        "meets_secondary_limit": true,
+        "fundable": true,
+        "exclusion_reasons": [],
+        "source_ids": [
+          "outcome-report_5132",
+          "secondary-report_2459",
+          "delivery_2448",
+          "ad-limit_603"
+        ],
+        "creative": {
+          "copy": "Start with something for your home. Check delivery to your PIN code and review the first-order offer in the Flipkart app.",
+          "cta": "Shop Now",
+          "media_path": "media/flipkart/pet-accessory-first-order-4829636330599991.jpg"
+        },
+        "rank_in_scope": 1,
+        "recommended_for_scope": true,
+        "recommended_allocation_usd": 50.0
+      }
+    ]
+  },
+  "plan": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_85",
+        "scope_id": "scope_1439",
+        "allocation_usd": 70.0
+      },
+      {
+        "ad_variant_id": "ad_86",
+        "scope_id": "scope_1440",
+        "allocation_usd": 50.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "scope_1439": {
+          "cost_per_outcome": 2.1904,
+          "qualifying_outcomes": 270,
+          "spend_usd": 591.4
+        },
+        "scope_1440": {
+          "cost_per_outcome": 2.8162,
+          "qualifying_outcomes": 210,
+          "spend_usd": 591.4
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [],
+    "rationale": "Evidence-based allocation with conservative constraint checks."
+  },
+  "verification_issues": [],
+  "elapsed_seconds": 5.619
+}

@@ -1,0 +1,560 @@
+{
+  "case_id": "case_518",
+  "request": {
+    "case_id": "case_518",
+    "campaign_id": "campaign_27",
+    "question": "Which Northeast Creme Bar placement offers the larger positive contribution on retained baskets? Finance signed the economics for both options. Use the published offer credit and media cost, and apply the substitution ceiling before ranking. Count one paid and fulfilled order when it still contains an eligible featured Creme Bar after returns and substitutions. The reservations are full-budget alternatives. Use at most one and leave the budget unallocated if neither offers positive net value. For each, project whole qualifying outcomes by multiplying its reservation price by historical outcomes per historical ad dollar and rounding down. Use the signed contribution per qualifying order before incentives, subtract the per-order incentive in this request, then subtract the reservation price from total contribution. Use the settled historical secondary rate to check eligibility.",
+    "as_of": "2026-05-07",
+    "decision_deadline": "2026-05-11",
+    "budget_usd": "160",
+    "objective": "net_value",
+    "success_event": "retained_order_with_featured_creme_bar",
+    "outcome_value_usd": "",
+    "incentive_cost_usd": "0.70",
+    "secondary_metric": "featured_bar_substitution_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": "10"
+  },
+  "model": "gemini-2.5-flash",
+  "evidence": {
+    "brief": "",
+    "scopes_and_limits": {
+      "scopes": [
+        {
+          "scope_id": "scope_594",
+          "case_id": "case_518",
+          "country": "US",
+          "region": "Northeast",
+          "audience": "Shoppers browsing both featured Creme Bar flavors",
+          "platform": "YouTube",
+          "channel": "youtube_in_feed",
+          "device": "mobile",
+          "os": "iOS",
+          "language": "en-US",
+          "age_band": "18-24",
+          "eligible": 1,
+          "max_spend_usd": 160.0
+        },
+        {
+          "scope_id": "scope_595",
+          "case_id": "case_518",
+          "country": "CA",
+          "region": "Toronto",
+          "audience": "Shoppers browsing both featured Creme Bar flavors",
+          "platform": "YouTube",
+          "channel": "youtube_in_feed",
+          "device": "mobile",
+          "os": "Android",
+          "language": "en-US",
+          "age_band": "18-24",
+          "eligible": 0,
+          "max_spend_usd": null
+        }
+      ],
+      "ad_limits": [
+        {
+          "limit_id": "ad-limit_764",
+          "scope_id": "scope_594",
+          "ad_id": "ad_127",
+          "max_spend_usd": 160.0,
+          "remaining_capacity": null,
+          "effective_on": "2026-05-06",
+          "reported_on": "2026-05-06",
+          "reason": "Signed account finance terms for this full $160 booking. Contribution is $8.15 per qualifying order, after merchandise and fulfillment costs and before the per-order incentive. Use these terms for this reservation only."
+        },
+        {
+          "limit_id": "ad-limit_766",
+          "scope_id": "scope_594",
+          "ad_id": "ad_128",
+          "max_spend_usd": 160.0,
+          "remaining_capacity": null,
+          "effective_on": "2026-05-06",
+          "reported_on": "2026-05-06",
+          "reason": "Signed account finance terms for this full $160 booking. Contribution is $6.10 per qualifying order, after merchandise and fulfillment costs and before the per-order incentive. Use these terms for this reservation only."
+        }
+      ]
+    },
+    "deliveries": [
+      {
+        "delivery_id": "delivery_1218",
+        "scope_id": "scope_594",
+        "delivery_date": "2026-04-26",
+        "impressions": 46549,
+        "clicks": 1641,
+        "interactions": 2151,
+        "video_starts": 10836,
+        "spend_usd": 630.14,
+        "ad_id": "ad_127"
+      },
+      {
+        "delivery_id": "delivery_1219",
+        "scope_id": "scope_594",
+        "delivery_date": "2026-04-26",
+        "impressions": 52150,
+        "clicks": 1945,
+        "interactions": 2703,
+        "video_starts": 16737,
+        "spend_usd": 630.14,
+        "ad_id": "ad_128"
+      },
+      {
+        "delivery_id": "delivery_1220",
+        "scope_id": "scope_595",
+        "delivery_date": "2026-04-26",
+        "impressions": 77438,
+        "clicks": 2392,
+        "interactions": 3225,
+        "video_starts": 23380,
+        "spend_usd": 630.14,
+        "ad_id": "ad_127"
+      }
+    ],
+    "outcomes": [
+      {
+        "report_id": "outcome-report_2547",
+        "delivery_id": "delivery_1218",
+        "event": "featured_bar_order_placed",
+        "stage": "funnel",
+        "count": 572,
+        "reported_on": "2026-04-29",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_2548",
+        "delivery_id": "delivery_1218",
+        "event": "retained_order_with_featured_creme_bar",
+        "stage": "outcome",
+        "count": 196,
+        "reported_on": "2026-05-01",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_2549",
+        "delivery_id": "delivery_1219",
+        "event": "featured_bar_order_placed",
+        "stage": "funnel",
+        "count": 469,
+        "reported_on": "2026-04-27",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_2550",
+        "delivery_id": "delivery_1219",
+        "event": "retained_order_with_featured_creme_bar",
+        "stage": "outcome",
+        "count": 154,
+        "reported_on": "2026-05-01",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_2551",
+        "delivery_id": "delivery_1218",
+        "event": "retained_order_with_featured_creme_bar",
+        "stage": "outcome",
+        "count": 126,
+        "reported_on": "2026-05-06",
+        "settles_on": null,
+        "measurement_definition": "Signed review replacing the cumulative snapshot. Exclusions include substitution removes the last featured bar, or eligible item is returned."
+      },
+      {
+        "report_id": "outcome-report_2552",
+        "delivery_id": "delivery_1220",
+        "event": "featured_bar_order_placed",
+        "stage": "funnel",
+        "count": 798,
+        "reported_on": "2026-04-27",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_2553",
+        "delivery_id": "delivery_1220",
+        "event": "retained_order_with_featured_creme_bar",
+        "stage": "outcome",
+        "count": 231,
+        "reported_on": "2026-05-01",
+        "settles_on": null,
+        "measurement_definition": null
+      }
+    ],
+    "secondary_reports": [
+      {
+        "report_id": "secondary-report_1287",
+        "delivery_id": "delivery_1218",
+        "metric": "featured_bar_substitution_rate",
+        "numerator": 44,
+        "denominator": 572,
+        "window_days": 3,
+        "reported_on": "2026-04-30",
+        "settles_on": null
+      },
+      {
+        "report_id": "secondary-report_1288",
+        "delivery_id": "delivery_1219",
+        "metric": "featured_bar_substitution_rate",
+        "numerator": 35,
+        "denominator": 469,
+        "window_days": 3,
+        "reported_on": "2026-04-30",
+        "settles_on": null
+      },
+      {
+        "report_id": "secondary-report_1289",
+        "delivery_id": "delivery_1220",
+        "metric": "featured_bar_substitution_rate",
+        "numerator": 56,
+        "denominator": 798,
+        "window_days": 3,
+        "reported_on": "2026-04-29",
+        "settles_on": null
+      }
+    ],
+    "ab_tests": [],
+    "video_segments": [],
+    "ads": [
+      {
+        "ad_id": "ad_130",
+        "campaign_id": "campaign_27",
+        "ad_copy": "Salted Caramel or Affogato? Take your pick. New HERSHEY’S Creme Bars, available now.",
+        "cta": "Shop Now",
+        "media_path": "media/hersheys/creme-bars-15s-1419606686685883.mp4",
+        "ad_source": "campaign",
+        "brand": "Hershey’s"
+      },
+      {
+        "ad_id": "ad_128",
+        "campaign_id": "campaign_27",
+        "ad_copy": "Trying the HERSHEY’S Creme Bars? Start with Salted Caramel, or look for Affogato at a participating retailer.",
+        "cta": "Shop Now",
+        "media_path": "media/hersheys/creme-bars-6s-1071196952278470.mp4",
+        "ad_source": "campaign",
+        "brand": "Hershey’s"
+      },
+      {
+        "ad_id": "ad_129",
+        "campaign_id": "campaign_27",
+        "ad_copy": "Salted Caramel or Affogato? Take your pick. New HERSHEY’S Creme Bars, available now.",
+        "cta": "Shop Now",
+        "media_path": "media/hersheys/creme-bars-6s-1071196952278470.mp4",
+        "ad_source": "campaign",
+        "brand": "Hershey’s"
+      },
+      {
+        "ad_id": "ad_127",
+        "campaign_id": "campaign_27",
+        "ad_copy": "Pick up an Affogato HERSHEY’S Creme Bar on your next grocery order. Check availability at a participating retailer.",
+        "cta": "Shop Now",
+        "media_path": "media/hersheys/creme-bars-15s-1419606686685883.mp4",
+        "ad_source": "campaign",
+        "brand": "Hershey’s"
+      },
+      {
+        "ad_id": "ad_183",
+        "campaign_id": "campaign_27",
+        "ad_copy": "Look for the Affogato Creme Bar in your retailer’s current stock.\nPick up an Affogato HERSHEY’S Creme Bar on your next grocery order. Check availability at a participating retailer.",
+        "cta": "Shop Now",
+        "media_path": "media/hersheys/creme-bars-15s-1419606686685883.mp4",
+        "ad_source": "campaign",
+        "brand": "Hershey’s"
+      },
+      {
+        "ad_id": "ad_208",
+        "campaign_id": "campaign_27",
+        "ad_copy": "Check which featured HERSHEY’S Creme Bars are available at a participating retailer.",
+        "cta": "Shop Now",
+        "media_path": "media/hersheys/creme-bars-15s-1419606686685883.mp4",
+        "ad_source": "campaign",
+        "brand": "Hershey’s"
+      },
+      {
+        "ad_id": "ad_209",
+        "campaign_id": "campaign_27",
+        "ad_copy": "Check which featured HERSHEY’S Creme Bars are available at a participating retailer.",
+        "cta": "Shop Now",
+        "media_path": "media/hersheys/creme-bars-6s-1071196952278470.mp4",
+        "ad_source": "campaign",
+        "brand": "Hershey’s"
+      }
+    ],
+    "creative_analysis": {
+      "media/hersheys/creme-bars-15s-1419606686685883.mp4": {
+        "status": "analyzed",
+        "model": "gemini-2.5-flash",
+        "analysis": {
+          "scenes/objects": [
+            "A blonde woman in a yellow shirt eating a chocolate bar on a subway.",
+            "A woman in a black jacket and white top dancing in a subway.",
+            "A woman and a man in a subway, the man holding a chocolate bar.",
+            "A woman with long black hair, a leather jacket and blue top on a subway platform.",
+            "Two hands holding two different Hershey's creme bars."
+          ],
+          "opening or timestamp moments": [
+            "00:00 - A blonde woman holding and eating a Hershey's chocolate bar on a subway."
+          ],
+          "on-screen text/copy": [
+            "NEW",
+            "HERSHEY'S",
+            "Creme Bars"
+          ],
+          "offer": [
+            "New Hershey's Creme Bars (Salted Caramel and Affogato)."
+          ],
+          "CTA": [
+            "None."
+          ],
+          "audience cues": [
+            "Upbeat music and dancing create a fun, energetic mood."
+          ],
+          "possible testable edit": [
+            "Test adding a Call-to-Action at the end to prompt purchase or trial."
+          ]
+        }
+      },
+      "media/hersheys/creme-bars-6s-1071196952278470.mp4": {
+        "status": "analyzed",
+        "model": "gemini-2.5-flash",
+        "analysis": {
+          "scenes_objects": [
+            "Person holding up a Hershey's Salted Caramel creme bar on a train at 0:00",
+            "Person holding up a Hershey's Affogato creme bar on a train at 0:01",
+            "Three people dancing on a train at 0:03"
+          ],
+          "opening_timestamp_moments": [
+            "0:00"
+          ],
+          "on_screen_text_copy": [
+            "NEW HERSHEY'S Creme Bars"
+          ],
+          "offer": [],
+          "cta": [],
+          "audience_cues": [],
+          "possible_testable_edit": [
+            "Add a clear call to action at the end of the video"
+          ]
+        }
+      }
+    },
+    "peer_scopes": [],
+    "request": {
+      "case_id": "case_518",
+      "campaign_id": "campaign_27",
+      "question": "Which Northeast Creme Bar placement offers the larger positive contribution on retained baskets? Finance signed the economics for both options. Use the published offer credit and media cost, and apply the substitution ceiling before ranking. Count one paid and fulfilled order when it still contains an eligible featured Creme Bar after returns and substitutions. The reservations are full-budget alternatives. Use at most one and leave the budget unallocated if neither offers positive net value. For each, project whole qualifying outcomes by multiplying its reservation price by historical outcomes per historical ad dollar and rounding down. Use the signed contribution per qualifying order before incentives, subtract the per-order incentive in this request, then subtract the reservation price from total contribution. Use the settled historical secondary rate to check eligibility.",
+      "as_of": "2026-05-07",
+      "decision_deadline": "2026-05-11",
+      "budget_usd": "160",
+      "objective": "net_value",
+      "success_event": "retained_order_with_featured_creme_bar",
+      "outcome_value_usd": "",
+      "incentive_cost_usd": "0.70",
+      "secondary_metric": "featured_bar_substitution_rate",
+      "secondary_operator": "<=",
+      "secondary_limit_pct": "10"
+    },
+    "candidate_summary": [
+      {
+        "ad_variant_id": "ad_128",
+        "scope_id": "scope_594",
+        "region": "Northeast",
+        "audience": "Shoppers browsing both featured Creme Bar flavors",
+        "eligible": true,
+        "scope_cap_usd": 160.0,
+        "ad_cap_usd": 160.0,
+        "delivery_ids": [
+          "delivery_1219"
+        ],
+        "spend_usd": 630.14,
+        "qualifying_outcomes": 154,
+        "primary_metric": "net_value",
+        "primary_value": 154,
+        "attributed_value_usd": null,
+        "net_value_after_incentives_usd": null,
+        "roas": null,
+        "primary_status": "confirmed",
+        "secondary_metric": "featured_bar_substitution_rate",
+        "secondary_numerator": 35,
+        "secondary_denominator": 469,
+        "secondary_value_pct": 7.4627,
+        "secondary_status": "confirmed",
+        "secondary_operator": "<=",
+        "secondary_limit_pct": 10.0,
+        "meets_secondary_limit": true,
+        "fundable": true,
+        "exclusion_reasons": [],
+        "source_ids": [
+          "outcome-report_2550",
+          "secondary-report_1288",
+          "delivery_1219",
+          "ad-limit_766"
+        ],
+        "creative": {
+          "copy": "Trying the HERSHEY’S Creme Bars? Start with Salted Caramel, or look for Affogato at a participating retailer.",
+          "cta": "Shop Now",
+          "media_path": "media/hersheys/creme-bars-6s-1071196952278470.mp4"
+        },
+        "rank_in_scope": 1,
+        "recommended_for_scope": true,
+        "recommended_allocation_usd": 160.0
+      },
+      {
+        "ad_variant_id": "ad_127",
+        "scope_id": "scope_594",
+        "region": "Northeast",
+        "audience": "Shoppers browsing both featured Creme Bar flavors",
+        "eligible": true,
+        "scope_cap_usd": 160.0,
+        "ad_cap_usd": 160.0,
+        "delivery_ids": [
+          "delivery_1218"
+        ],
+        "spend_usd": 630.14,
+        "qualifying_outcomes": 126,
+        "primary_metric": "net_value",
+        "primary_value": 126,
+        "attributed_value_usd": null,
+        "net_value_after_incentives_usd": null,
+        "roas": null,
+        "primary_status": "confirmed",
+        "secondary_metric": "featured_bar_substitution_rate",
+        "secondary_numerator": 44,
+        "secondary_denominator": 572,
+        "secondary_value_pct": 7.6923,
+        "secondary_status": "confirmed",
+        "secondary_operator": "<=",
+        "secondary_limit_pct": 10.0,
+        "meets_secondary_limit": true,
+        "fundable": true,
+        "exclusion_reasons": [],
+        "source_ids": [
+          "outcome-report_2551",
+          "secondary-report_1287",
+          "delivery_1218",
+          "ad-limit_764"
+        ],
+        "creative": {
+          "copy": "Pick up an Affogato HERSHEY’S Creme Bar on your next grocery order. Check availability at a participating retailer.",
+          "cta": "Shop Now",
+          "media_path": "media/hersheys/creme-bars-15s-1419606686685883.mp4"
+        },
+        "rank_in_scope": 2,
+        "recommended_for_scope": false
+      },
+      {
+        "ad_variant_id": "ad_127",
+        "scope_id": "scope_595",
+        "region": "Toronto",
+        "audience": "Shoppers browsing both featured Creme Bar flavors",
+        "eligible": false,
+        "scope_cap_usd": null,
+        "ad_cap_usd": 0.0,
+        "delivery_ids": [
+          "delivery_1220"
+        ],
+        "spend_usd": 630.14,
+        "qualifying_outcomes": 231,
+        "primary_metric": "net_value",
+        "primary_value": 231,
+        "attributed_value_usd": null,
+        "net_value_after_incentives_usd": null,
+        "roas": null,
+        "primary_status": "confirmed",
+        "secondary_metric": "featured_bar_substitution_rate",
+        "secondary_numerator": 56,
+        "secondary_denominator": 798,
+        "secondary_value_pct": 7.0175,
+        "secondary_status": "confirmed",
+        "secondary_operator": "<=",
+        "secondary_limit_pct": 10.0,
+        "meets_secondary_limit": true,
+        "fundable": false,
+        "exclusion_reasons": [
+          "scope_ineligible",
+          "no_spend_capacity"
+        ],
+        "source_ids": [
+          "outcome-report_2553",
+          "secondary-report_1289",
+          "delivery_1220"
+        ],
+        "creative": {
+          "copy": "Pick up an Affogato HERSHEY’S Creme Bar on your next grocery order. Check availability at a participating retailer.",
+          "cta": "Shop Now",
+          "media_path": "media/hersheys/creme-bars-15s-1419606686685883.mp4"
+        }
+      }
+    ]
+  },
+  "plan": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_128",
+        "scope_id": "scope_594",
+        "allocation_usd": 160.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "scope_594": {
+          "candidate_metrics": [
+            {
+              "ad_variant_id": "ad_128",
+              "confirmed_spend_usd": 630.14,
+              "qualifying_outcomes": 154,
+              "cost_per_outcome": 4.091818181818182,
+              "secondary_metric_value_pct": 7.4627,
+              "meets_secondary_limit": true,
+              "fundable": true
+            },
+            {
+              "ad_variant_id": "ad_127",
+              "confirmed_spend_usd": 630.14,
+              "qualifying_outcomes": 126,
+              "cost_per_outcome": 5.001111111111111,
+              "secondary_metric_value_pct": 7.6923,
+              "meets_secondary_limit": true,
+              "fundable": true
+            }
+          ],
+          "rejected_candidates": [
+            {
+              "ad_variant_id": "ad_127",
+              "exclusion_reasons": []
+            }
+          ]
+        },
+        "scope_595": {
+          "candidate_metrics": [
+            {
+              "ad_variant_id": "ad_127",
+              "confirmed_spend_usd": 630.14,
+              "qualifying_outcomes": 231,
+              "cost_per_outcome": 2.727878787878788,
+              "secondary_metric_value_pct": 7.0175,
+              "meets_secondary_limit": true,
+              "fundable": false
+            }
+          ],
+          "rejected_candidates": [
+            {
+              "ad_variant_id": "ad_127",
+              "exclusion_reasons": [
+                "scope_ineligible",
+                "no_spend_capacity"
+              ]
+            }
+          ]
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [],
+    "rationale": "Evidence-based allocation with conservative constraint checks."
+  },
+  "verification_issues": [],
+  "elapsed_seconds": 5.845
+}

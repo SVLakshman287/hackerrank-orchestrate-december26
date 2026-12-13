@@ -1,0 +1,704 @@
+{
+  "case_id": "case_602",
+  "request": {
+    "case_id": "case_602",
+    "campaign_id": "campaign_28",
+    "question": "Where would the next spend be backed by the most efficient qualified delivery for verified first sandbox campaigns published? Explain which breakdown matters. Count each eligible organization once when its first campaign is verified as published in the sandbox.",
+    "as_of": "2026-08-28",
+    "decision_deadline": "2026-08-31",
+    "budget_usd": "120",
+    "objective": "cost_per_outcome",
+    "success_event": "verified_first_sandbox_campaign_published",
+    "outcome_value_usd": "",
+    "incentive_cost_usd": "",
+    "secondary_metric": "first_sandbox_publish_failure_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": "10"
+  },
+  "model": "gemini-2.5-flash",
+  "evidence": {
+    "brief": "",
+    "scopes_and_limits": {
+      "scopes": [
+        {
+          "scope_id": "scope_1047",
+          "case_id": "case_602",
+          "country": "US",
+          "region": "Texas",
+          "audience": "Marketing leads who have yet to publish their first sandbox ad",
+          "platform": "Facebook",
+          "channel": "facebook_feed",
+          "device": "mobile",
+          "os": "iOS",
+          "language": "en-US",
+          "age_band": "25-44",
+          "eligible": 1,
+          "max_spend_usd": 120.0
+        },
+        {
+          "scope_id": "scope_1048",
+          "case_id": "case_602",
+          "country": "US",
+          "region": "Texas",
+          "audience": "Marketing leads who have yet to publish their first sandbox ad",
+          "platform": "Facebook",
+          "channel": "facebook_feed",
+          "device": "desktop",
+          "os": "web",
+          "language": "en-US",
+          "age_band": "25-44",
+          "eligible": 0,
+          "max_spend_usd": null
+        },
+        {
+          "scope_id": "scope_1049",
+          "case_id": "case_602",
+          "country": "US",
+          "region": "New York",
+          "audience": "Marketing leads who have yet to publish their first sandbox ad",
+          "platform": "Facebook",
+          "channel": "facebook_feed",
+          "device": "desktop",
+          "os": "web",
+          "language": "en-US",
+          "age_band": "25-44",
+          "eligible": 0,
+          "max_spend_usd": null
+        }
+      ],
+      "ad_limits": []
+    },
+    "deliveries": [
+      {
+        "delivery_id": "delivery_1905",
+        "scope_id": "scope_1047",
+        "delivery_date": "2026-04-16",
+        "impressions": 28861,
+        "clicks": 1152,
+        "interactions": 1524,
+        "video_starts": null,
+        "spend_usd": 384.1,
+        "ad_id": "ad_131"
+      },
+      {
+        "delivery_id": "delivery_1906",
+        "scope_id": "scope_1047",
+        "delivery_date": "2026-04-16",
+        "impressions": 44000,
+        "clicks": 1776,
+        "interactions": 2227,
+        "video_starts": null,
+        "spend_usd": 384.1,
+        "ad_id": "ad_132"
+      },
+      {
+        "delivery_id": "delivery_1907",
+        "scope_id": "scope_1048",
+        "delivery_date": "2026-04-16",
+        "impressions": 33199,
+        "clicks": 2134,
+        "interactions": 2774,
+        "video_starts": null,
+        "spend_usd": 384.1,
+        "ad_id": "ad_131"
+      },
+      {
+        "delivery_id": "delivery_1908",
+        "scope_id": "scope_1048",
+        "delivery_date": "2026-04-16",
+        "impressions": 32548,
+        "clicks": 542,
+        "interactions": 783,
+        "video_starts": null,
+        "spend_usd": 384.1,
+        "ad_id": "ad_132"
+      },
+      {
+        "delivery_id": "delivery_1909",
+        "scope_id": "scope_1049",
+        "delivery_date": "2026-04-16",
+        "impressions": 75616,
+        "clicks": 3543,
+        "interactions": 4204,
+        "video_starts": null,
+        "spend_usd": 1024.25,
+        "ad_id": "ad_131"
+      },
+      {
+        "delivery_id": "delivery_1910",
+        "scope_id": "scope_1049",
+        "delivery_date": "2026-04-16",
+        "impressions": 50956,
+        "clicks": 2601,
+        "interactions": 3251,
+        "video_starts": null,
+        "spend_usd": 725.5,
+        "ad_id": "ad_132"
+      }
+    ],
+    "outcomes": [
+      {
+        "report_id": "outcome-report_4005",
+        "delivery_id": "delivery_1905",
+        "event": "sandbox_campaign_draft_created",
+        "stage": "funnel",
+        "count": 205,
+        "reported_on": "2026-04-18",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_4006",
+        "delivery_id": "delivery_1905",
+        "event": "verified_first_sandbox_campaign_published",
+        "stage": "outcome",
+        "count": 110,
+        "reported_on": "2026-04-20",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_4007",
+        "delivery_id": "delivery_1906",
+        "event": "sandbox_campaign_draft_created",
+        "stage": "funnel",
+        "count": 584,
+        "reported_on": "2026-04-18",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_4008",
+        "delivery_id": "delivery_1906",
+        "event": "verified_first_sandbox_campaign_published",
+        "stage": "outcome",
+        "count": 70,
+        "reported_on": "2026-04-20",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_4009",
+        "delivery_id": "delivery_1907",
+        "event": "sandbox_campaign_draft_created",
+        "stage": "funnel",
+        "count": 764,
+        "reported_on": "2026-04-19",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_4010",
+        "delivery_id": "delivery_1907",
+        "event": "verified_first_sandbox_campaign_published",
+        "stage": "outcome",
+        "count": 65,
+        "reported_on": "2026-04-20",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_4011",
+        "delivery_id": "delivery_1908",
+        "event": "sandbox_campaign_draft_created",
+        "stage": "funnel",
+        "count": 140,
+        "reported_on": "2026-04-17",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_4012",
+        "delivery_id": "delivery_1908",
+        "event": "verified_first_sandbox_campaign_published",
+        "stage": "outcome",
+        "count": 130,
+        "reported_on": "2026-04-20",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_4013",
+        "delivery_id": "delivery_1909",
+        "event": "sandbox_campaign_draft_created",
+        "stage": "funnel",
+        "count": 865,
+        "reported_on": "2026-04-18",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_4014",
+        "delivery_id": "delivery_1909",
+        "event": "verified_first_sandbox_campaign_published",
+        "stage": "outcome",
+        "count": 125,
+        "reported_on": "2026-04-20",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_4015",
+        "delivery_id": "delivery_1910",
+        "event": "sandbox_campaign_draft_created",
+        "stage": "funnel",
+        "count": 780,
+        "reported_on": "2026-04-18",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_4016",
+        "delivery_id": "delivery_1910",
+        "event": "verified_first_sandbox_campaign_published",
+        "stage": "outcome",
+        "count": 170,
+        "reported_on": "2026-04-20",
+        "settles_on": null,
+        "measurement_definition": null
+      }
+    ],
+    "secondary_reports": [
+      {
+        "report_id": "secondary-report_1974",
+        "delivery_id": "delivery_1905",
+        "metric": "first_sandbox_publish_failure_rate",
+        "numerator": 10,
+        "denominator": 205,
+        "window_days": 3,
+        "reported_on": "2026-04-22",
+        "settles_on": null
+      },
+      {
+        "report_id": "secondary-report_1975",
+        "delivery_id": "delivery_1906",
+        "metric": "first_sandbox_publish_failure_rate",
+        "numerator": 44,
+        "denominator": 584,
+        "window_days": 3,
+        "reported_on": "2026-04-21",
+        "settles_on": null
+      },
+      {
+        "report_id": "secondary-report_1976",
+        "delivery_id": "delivery_1907",
+        "metric": "first_sandbox_publish_failure_rate",
+        "numerator": 60,
+        "denominator": 764,
+        "window_days": 3,
+        "reported_on": "2026-04-23",
+        "settles_on": null
+      },
+      {
+        "report_id": "secondary-report_1977",
+        "delivery_id": "delivery_1908",
+        "metric": "first_sandbox_publish_failure_rate",
+        "numerator": 10,
+        "denominator": 140,
+        "window_days": 3,
+        "reported_on": "2026-04-22",
+        "settles_on": null
+      },
+      {
+        "report_id": "secondary-report_1978",
+        "delivery_id": "delivery_1909",
+        "metric": "first_sandbox_publish_failure_rate",
+        "numerator": 70,
+        "denominator": 865,
+        "window_days": 3,
+        "reported_on": "2026-04-22",
+        "settles_on": null
+      },
+      {
+        "report_id": "secondary-report_1979",
+        "delivery_id": "delivery_1910",
+        "metric": "first_sandbox_publish_failure_rate",
+        "numerator": 55,
+        "denominator": 780,
+        "window_days": 3,
+        "reported_on": "2026-04-20",
+        "settles_on": null
+      }
+    ],
+    "ab_tests": [],
+    "video_segments": [],
+    "ads": [
+      {
+        "ad_id": "ad_132",
+        "campaign_id": "campaign_28",
+        "ad_copy": "3M+ views and no conversions? Smells a lot like bullspend. LinkedIn Ads",
+        "cta": "Try the campaign exercise",
+        "media_path": "media/linkedin/views-without-conversions-1132163459198338.jpg",
+        "ad_source": "campaign",
+        "brand": "LinkedIn"
+      },
+      {
+        "ad_id": "ad_133",
+        "campaign_id": "campaign_28",
+        "ad_copy": "Some things are designed to look good. Others are designed to work. Most marketing budgets confuse the two. Drive revenue with LinkedIn Ads.",
+        "cta": "Learn More",
+        "media_path": "media/linkedin/designed-to-work-1117316390974202.jpg",
+        "ad_source": "campaign",
+        "brand": "LinkedIn"
+      },
+      {
+        "ad_id": "ad_134",
+        "campaign_id": "campaign_28",
+        "ad_copy": "3M+ views and no conversions? Smells a lot like bullspend. LinkedIn Ads",
+        "cta": "Learn More",
+        "media_path": "media/linkedin/views-without-conversions-1132163459198338.jpg",
+        "ad_source": "campaign",
+        "brand": "LinkedIn"
+      },
+      {
+        "ad_id": "ad_131",
+        "campaign_id": "campaign_28",
+        "ad_copy": "New to LinkedIn Campaign Manager? Use the sandbox exercise to take your first campaign from draft to published.",
+        "cta": "Learn More",
+        "media_path": "media/linkedin/designed-to-work-1117316390974202.jpg",
+        "ad_source": "campaign",
+        "brand": "LinkedIn"
+      },
+      {
+        "ad_id": "ad_184",
+        "campaign_id": "campaign_28",
+        "ad_copy": "Create a draft in the sandbox, then publish your first test campaign.\nNew to LinkedIn Campaign Manager? Use the sandbox exercise to take your first campaign from draft to published.",
+        "cta": "Learn More",
+        "media_path": "media/linkedin/designed-to-work-1117316390974202.jpg",
+        "ad_source": "campaign",
+        "brand": "LinkedIn"
+      }
+    ],
+    "creative_analysis": {
+      "media/linkedin/views-without-conversions-1132163459198338.jpg": {
+        "status": "analyzed",
+        "model": "gemini-2.5-flash",
+        "analysis": {
+          "scenes_objects": [
+            "A woman in a modern office kitchen setting holding a white coffee mug.",
+            "A steaming chemistry flask surrounded by coffee beans on a wooden tray in the foreground.",
+            "Smoke or steam rising past the woman's hand as she gestures."
+          ],
+          "opening_timestamp": "0:00",
+          "on_screen_text": "Cut the bull$pend. LinkedIn",
+          "offer": null,
+          "cta": null,
+          "audience_cues": [
+            "Office professional demographic",
+            "Casual workplace setting"
+          ],
+          "testable_edit": "Change the headline text to focus on a specific ROI statistic instead of the pun 'bull$pend'."
+        }
+      },
+      "media/linkedin/designed-to-work-1117316390974202.jpg": {
+        "status": "analyzed",
+        "model": "gemini-2.5-flash",
+        "analysis": {
+          "scenes_objects": "A man in an orange sweater and blue pants reclining awkwardly in a modern, light-green sculptural chair while typing on a laptop resting on his lap.",
+          "opening_timestamp": "0:00",
+          "on_screen_text": "Cut the bull$pend.",
+          "offer": "None",
+          "cta": "None",
+          "audience_cues": "Humorous depiction of unprofessional remote work setups to capture professional B2B audiences.",
+          "testable_edit": "Test a variation replacing 'bull$pend' with a clearer statement about marketing ROI."
+        }
+      }
+    },
+    "peer_scopes": [],
+    "request": {
+      "case_id": "case_602",
+      "campaign_id": "campaign_28",
+      "question": "Where would the next spend be backed by the most efficient qualified delivery for verified first sandbox campaigns published? Explain which breakdown matters. Count each eligible organization once when its first campaign is verified as published in the sandbox.",
+      "as_of": "2026-08-28",
+      "decision_deadline": "2026-08-31",
+      "budget_usd": "120",
+      "objective": "cost_per_outcome",
+      "success_event": "verified_first_sandbox_campaign_published",
+      "outcome_value_usd": "",
+      "incentive_cost_usd": "",
+      "secondary_metric": "first_sandbox_publish_failure_rate",
+      "secondary_operator": "<=",
+      "secondary_limit_pct": "10"
+    },
+    "candidate_summary": [
+      {
+        "ad_variant_id": "ad_131",
+        "scope_id": "scope_1047",
+        "region": "Texas",
+        "audience": "Marketing leads who have yet to publish their first sandbox ad",
+        "eligible": true,
+        "scope_cap_usd": 120.0,
+        "ad_cap_usd": 120.0,
+        "delivery_ids": [
+          "delivery_1905"
+        ],
+        "spend_usd": 384.1,
+        "qualifying_outcomes": 110,
+        "primary_metric": "cost_per_outcome",
+        "primary_value": 3.4918,
+        "attributed_value_usd": null,
+        "net_value_after_incentives_usd": null,
+        "roas": null,
+        "primary_status": "confirmed",
+        "secondary_metric": "first_sandbox_publish_failure_rate",
+        "secondary_numerator": 10,
+        "secondary_denominator": 205,
+        "secondary_value_pct": 4.878,
+        "secondary_status": "confirmed",
+        "secondary_operator": "<=",
+        "secondary_limit_pct": 10.0,
+        "meets_secondary_limit": true,
+        "fundable": true,
+        "exclusion_reasons": [],
+        "source_ids": [
+          "outcome-report_4006",
+          "secondary-report_1974",
+          "delivery_1905"
+        ],
+        "creative": {
+          "copy": "New to LinkedIn Campaign Manager? Use the sandbox exercise to take your first campaign from draft to published.",
+          "cta": "Learn More",
+          "media_path": "media/linkedin/designed-to-work-1117316390974202.jpg"
+        },
+        "rank_in_scope": 1,
+        "recommended_for_scope": true,
+        "recommended_allocation_usd": 120.0
+      },
+      {
+        "ad_variant_id": "ad_132",
+        "scope_id": "scope_1047",
+        "region": "Texas",
+        "audience": "Marketing leads who have yet to publish their first sandbox ad",
+        "eligible": true,
+        "scope_cap_usd": 120.0,
+        "ad_cap_usd": 120.0,
+        "delivery_ids": [
+          "delivery_1906"
+        ],
+        "spend_usd": 384.1,
+        "qualifying_outcomes": 70,
+        "primary_metric": "cost_per_outcome",
+        "primary_value": 5.4871,
+        "attributed_value_usd": null,
+        "net_value_after_incentives_usd": null,
+        "roas": null,
+        "primary_status": "confirmed",
+        "secondary_metric": "first_sandbox_publish_failure_rate",
+        "secondary_numerator": 44,
+        "secondary_denominator": 584,
+        "secondary_value_pct": 7.5342,
+        "secondary_status": "confirmed",
+        "secondary_operator": "<=",
+        "secondary_limit_pct": 10.0,
+        "meets_secondary_limit": true,
+        "fundable": true,
+        "exclusion_reasons": [],
+        "source_ids": [
+          "outcome-report_4008",
+          "secondary-report_1975",
+          "delivery_1906"
+        ],
+        "creative": {
+          "copy": "3M+ views and no conversions? Smells a lot like bullspend. LinkedIn Ads",
+          "cta": "Try the campaign exercise",
+          "media_path": "media/linkedin/views-without-conversions-1132163459198338.jpg"
+        },
+        "rank_in_scope": 2,
+        "recommended_for_scope": false
+      },
+      {
+        "ad_variant_id": "ad_132",
+        "scope_id": "scope_1048",
+        "region": "Texas",
+        "audience": "Marketing leads who have yet to publish their first sandbox ad",
+        "eligible": false,
+        "scope_cap_usd": null,
+        "ad_cap_usd": 0.0,
+        "delivery_ids": [
+          "delivery_1908"
+        ],
+        "spend_usd": 384.1,
+        "qualifying_outcomes": 130,
+        "primary_metric": "cost_per_outcome",
+        "primary_value": 2.9546,
+        "attributed_value_usd": null,
+        "net_value_after_incentives_usd": null,
+        "roas": null,
+        "primary_status": "confirmed",
+        "secondary_metric": "first_sandbox_publish_failure_rate",
+        "secondary_numerator": 10,
+        "secondary_denominator": 140,
+        "secondary_value_pct": 7.1429,
+        "secondary_status": "confirmed",
+        "secondary_operator": "<=",
+        "secondary_limit_pct": 10.0,
+        "meets_secondary_limit": true,
+        "fundable": false,
+        "exclusion_reasons": [
+          "scope_ineligible",
+          "no_spend_capacity"
+        ],
+        "source_ids": [
+          "outcome-report_4012",
+          "secondary-report_1977",
+          "delivery_1908"
+        ],
+        "creative": {
+          "copy": "3M+ views and no conversions? Smells a lot like bullspend. LinkedIn Ads",
+          "cta": "Try the campaign exercise",
+          "media_path": "media/linkedin/views-without-conversions-1132163459198338.jpg"
+        }
+      },
+      {
+        "ad_variant_id": "ad_132",
+        "scope_id": "scope_1049",
+        "region": "New York",
+        "audience": "Marketing leads who have yet to publish their first sandbox ad",
+        "eligible": false,
+        "scope_cap_usd": null,
+        "ad_cap_usd": 0.0,
+        "delivery_ids": [
+          "delivery_1910"
+        ],
+        "spend_usd": 725.5,
+        "qualifying_outcomes": 170,
+        "primary_metric": "cost_per_outcome",
+        "primary_value": 4.2676,
+        "attributed_value_usd": null,
+        "net_value_after_incentives_usd": null,
+        "roas": null,
+        "primary_status": "confirmed",
+        "secondary_metric": "first_sandbox_publish_failure_rate",
+        "secondary_numerator": 55,
+        "secondary_denominator": 780,
+        "secondary_value_pct": 7.0513,
+        "secondary_status": "confirmed",
+        "secondary_operator": "<=",
+        "secondary_limit_pct": 10.0,
+        "meets_secondary_limit": true,
+        "fundable": false,
+        "exclusion_reasons": [
+          "scope_ineligible",
+          "no_spend_capacity"
+        ],
+        "source_ids": [
+          "outcome-report_4016",
+          "secondary-report_1979",
+          "delivery_1910"
+        ],
+        "creative": {
+          "copy": "3M+ views and no conversions? Smells a lot like bullspend. LinkedIn Ads",
+          "cta": "Try the campaign exercise",
+          "media_path": "media/linkedin/views-without-conversions-1132163459198338.jpg"
+        }
+      },
+      {
+        "ad_variant_id": "ad_131",
+        "scope_id": "scope_1048",
+        "region": "Texas",
+        "audience": "Marketing leads who have yet to publish their first sandbox ad",
+        "eligible": false,
+        "scope_cap_usd": null,
+        "ad_cap_usd": 0.0,
+        "delivery_ids": [
+          "delivery_1907"
+        ],
+        "spend_usd": 384.1,
+        "qualifying_outcomes": 65,
+        "primary_metric": "cost_per_outcome",
+        "primary_value": 5.9092,
+        "attributed_value_usd": null,
+        "net_value_after_incentives_usd": null,
+        "roas": null,
+        "primary_status": "confirmed",
+        "secondary_metric": "first_sandbox_publish_failure_rate",
+        "secondary_numerator": 60,
+        "secondary_denominator": 764,
+        "secondary_value_pct": 7.8534,
+        "secondary_status": "confirmed",
+        "secondary_operator": "<=",
+        "secondary_limit_pct": 10.0,
+        "meets_secondary_limit": true,
+        "fundable": false,
+        "exclusion_reasons": [
+          "scope_ineligible",
+          "no_spend_capacity"
+        ],
+        "source_ids": [
+          "outcome-report_4010",
+          "secondary-report_1976",
+          "delivery_1907"
+        ],
+        "creative": {
+          "copy": "New to LinkedIn Campaign Manager? Use the sandbox exercise to take your first campaign from draft to published.",
+          "cta": "Learn More",
+          "media_path": "media/linkedin/designed-to-work-1117316390974202.jpg"
+        }
+      },
+      {
+        "ad_variant_id": "ad_131",
+        "scope_id": "scope_1049",
+        "region": "New York",
+        "audience": "Marketing leads who have yet to publish their first sandbox ad",
+        "eligible": false,
+        "scope_cap_usd": null,
+        "ad_cap_usd": 0.0,
+        "delivery_ids": [
+          "delivery_1909"
+        ],
+        "spend_usd": 1024.25,
+        "qualifying_outcomes": 125,
+        "primary_metric": "cost_per_outcome",
+        "primary_value": 8.194,
+        "attributed_value_usd": null,
+        "net_value_after_incentives_usd": null,
+        "roas": null,
+        "primary_status": "confirmed",
+        "secondary_metric": "first_sandbox_publish_failure_rate",
+        "secondary_numerator": 70,
+        "secondary_denominator": 865,
+        "secondary_value_pct": 8.0925,
+        "secondary_status": "confirmed",
+        "secondary_operator": "<=",
+        "secondary_limit_pct": 10.0,
+        "meets_secondary_limit": true,
+        "fundable": false,
+        "exclusion_reasons": [
+          "scope_ineligible",
+          "no_spend_capacity"
+        ],
+        "source_ids": [
+          "outcome-report_4014",
+          "secondary-report_1978",
+          "delivery_1909"
+        ],
+        "creative": {
+          "copy": "New to LinkedIn Campaign Manager? Use the sandbox exercise to take your first campaign from draft to published.",
+          "cta": "Learn More",
+          "media_path": "media/linkedin/designed-to-work-1117316390974202.jpg"
+        }
+      }
+    ]
+  },
+  "plan": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_131",
+        "scope_id": "scope_1047",
+        "allocation_usd": 120.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "scope_id": "scope_1047"
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [],
+    "rationale": "Only scope_1047 is eligible and fundable with available spend capacity. Within scope_1047, ad_131 is the highest-ranked fundable candidate based on cost_per_outcome, meeting the secondary limit for first_sandbox_publish_failure_rate. Ad_131 receives the recommended allocation of 120.00 USD, exhausting the campaign budget."
+  },
+  "verification_issues": [],
+  "elapsed_seconds": 4.807
+}

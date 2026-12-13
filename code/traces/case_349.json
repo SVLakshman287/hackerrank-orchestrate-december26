@@ -1,0 +1,510 @@
+{
+  "case_id": "case_349",
+  "request": {
+    "case_id": "case_349",
+    "campaign_id": "campaign_05",
+    "question": "Postman’s acquisition lead needs to justify the next US guide buy. Minimize cost per confirmed intended-guide download among ads whose delivered guides pass the audience audit. Credit the first confirmed delivery of the version advertised to that person. The audited rate must be at least 80%. Divide audited successful PDF deliveries to people whose role fits the advertised guide by all audited successful PDF deliveries. The audit combines role verification with the guide’s audience list. It excludes failed deliveries from the denominator.",
+    "as_of": "2026-02-20",
+    "decision_deadline": "2026-02-23",
+    "budget_usd": "140",
+    "objective": "cost_per_outcome",
+    "success_event": "unique_confirmed_intended_guide_download",
+    "outcome_value_usd": "",
+    "incentive_cost_usd": "",
+    "secondary_metric": "intended_audience_share_of_delivered_guides",
+    "secondary_operator": ">=",
+    "secondary_limit_pct": "80"
+  },
+  "model": "gemini-2.5-flash",
+  "evidence": {
+    "brief": "",
+    "scopes_and_limits": {
+      "scopes": [
+        {
+          "scope_id": "scope_507",
+          "case_id": "case_349",
+          "country": "US",
+          "region": "United States",
+          "audience": "API architects comparing ways to manage duplicate services",
+          "platform": "LinkedIn",
+          "channel": "linkedin_feed",
+          "device": "mobile",
+          "os": "iOS",
+          "language": "en-US",
+          "age_band": "25-44",
+          "eligible": 1,
+          "max_spend_usd": 140.0
+        },
+        {
+          "scope_id": "scope_508",
+          "case_id": "case_349",
+          "country": "DE",
+          "region": "Berlin",
+          "audience": "API architects comparing ways to manage duplicate services",
+          "platform": "LinkedIn",
+          "channel": "linkedin_feed",
+          "device": "mobile",
+          "os": "Android",
+          "language": "en-CA",
+          "age_band": "25-44",
+          "eligible": 0,
+          "max_spend_usd": null
+        }
+      ],
+      "ad_limits": []
+    },
+    "deliveries": [
+      {
+        "delivery_id": "delivery_1086",
+        "scope_id": "scope_507",
+        "delivery_date": "2026-02-06",
+        "impressions": 31735,
+        "clicks": 1077,
+        "interactions": 1508,
+        "video_starts": null,
+        "spend_usd": 631.08,
+        "ad_id": "ad_24"
+      },
+      {
+        "delivery_id": "delivery_1087",
+        "scope_id": "scope_507",
+        "delivery_date": "2026-02-06",
+        "impressions": 39109,
+        "clicks": 653,
+        "interactions": 921,
+        "video_starts": null,
+        "spend_usd": 631.08,
+        "ad_id": "ad_25"
+      },
+      {
+        "delivery_id": "delivery_1088",
+        "scope_id": "scope_508",
+        "delivery_date": "2026-02-06",
+        "impressions": 47476,
+        "clicks": 1115,
+        "interactions": 1551,
+        "video_starts": null,
+        "spend_usd": 631.08,
+        "ad_id": "ad_24"
+      }
+    ],
+    "outcomes": [
+      {
+        "report_id": "outcome-report_2255",
+        "delivery_id": "delivery_1086",
+        "event": "guide_form_submitted",
+        "stage": "funnel",
+        "count": 400,
+        "reported_on": "2026-02-10",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_2256",
+        "delivery_id": "delivery_1086",
+        "event": "unique_confirmed_intended_guide_download",
+        "stage": "outcome",
+        "count": 126,
+        "reported_on": "2026-02-12",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_2257",
+        "delivery_id": "delivery_1087",
+        "event": "guide_form_submitted",
+        "stage": "funnel",
+        "count": 261,
+        "reported_on": "2026-02-10",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_2258",
+        "delivery_id": "delivery_1087",
+        "event": "unique_confirmed_intended_guide_download",
+        "stage": "outcome",
+        "count": 90,
+        "reported_on": "2026-02-12",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_2260",
+        "delivery_id": "delivery_1088",
+        "event": "guide_form_submitted",
+        "stage": "funnel",
+        "count": 436,
+        "reported_on": "2026-02-10",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_2261",
+        "delivery_id": "delivery_1088",
+        "event": "unique_confirmed_intended_guide_download",
+        "stage": "outcome",
+        "count": 156,
+        "reported_on": "2026-02-12",
+        "settles_on": null,
+        "measurement_definition": null
+      }
+    ],
+    "secondary_reports": [
+      {
+        "report_id": "secondary-report_1155",
+        "delivery_id": "delivery_1086",
+        "metric": "failed_guide_delivery_rate",
+        "numerator": 24,
+        "denominator": 400,
+        "window_days": 3,
+        "reported_on": "2026-02-12",
+        "settles_on": null
+      },
+      {
+        "report_id": "secondary-report_1156",
+        "delivery_id": "delivery_1087",
+        "metric": "failed_guide_delivery_rate",
+        "numerator": 15,
+        "denominator": 261,
+        "window_days": 3,
+        "reported_on": "2026-02-12",
+        "settles_on": null
+      },
+      {
+        "report_id": "secondary-report_1157",
+        "delivery_id": "delivery_1088",
+        "metric": "failed_guide_delivery_rate",
+        "numerator": 24,
+        "denominator": 436,
+        "window_days": 3,
+        "reported_on": "2026-02-12",
+        "settles_on": null
+      },
+      {
+        "report_id": "secondary-report_2501",
+        "delivery_id": "delivery_1086",
+        "metric": "intended_audience_share_of_delivered_guides",
+        "numerator": 93,
+        "denominator": 120,
+        "window_days": 7,
+        "reported_on": "2026-02-19",
+        "settles_on": null
+      },
+      {
+        "report_id": "secondary-report_2502",
+        "delivery_id": "delivery_1087",
+        "metric": "intended_audience_share_of_delivered_guides",
+        "numerator": 104,
+        "denominator": 130,
+        "window_days": 7,
+        "reported_on": "2026-02-19",
+        "settles_on": null
+      }
+    ],
+    "ab_tests": [],
+    "video_segments": [],
+    "ads": [
+      {
+        "ad_id": "ad_25",
+        "campaign_id": "campaign_05",
+        "ad_copy": "Building APIs in financial services? Get the FinServ edition of Postman's guide to managing API sprawl and avoiding unexpected changes.",
+        "cta": "Download",
+        "media_path": "media/postman/api-platform-finserv-guide-4126846444292440.jpg",
+        "ad_source": "campaign",
+        "brand": "Postman"
+      },
+      {
+        "ad_id": "ad_27",
+        "campaign_id": "campaign_05",
+        "ad_copy": "Platform engineering leaders! This playbook demonstrates how short-term efficiency creates long-term debt, resulting in multiple implementations to maintain, governance that developers avoid, and breaking changes",
+        "cta": "Download",
+        "media_path": "media/postman/api-platform-guide-908447204974668.jpg",
+        "ad_source": "campaign",
+        "brand": "Postman"
+      },
+      {
+        "ad_id": "ad_24",
+        "campaign_id": "campaign_05",
+        "ad_copy": "Teams building the same API twice? Download Postman's platform engineering guide for ways to improve API ownership and governance.",
+        "cta": "Download",
+        "media_path": "media/postman/api-platform-guide-908447204974668.jpg",
+        "ad_source": "campaign",
+        "brand": "Postman"
+      },
+      {
+        "ad_id": "ad_26",
+        "campaign_id": "campaign_05",
+        "ad_copy": "Short-term efficiency leads to long-term API debt. Learn how to avoid API sprawl, broken governance, and breaking changes that surprise everyone.",
+        "cta": "Download",
+        "media_path": "media/postman/api-platform-finserv-guide-4126846444292440.jpg",
+        "ad_source": "campaign",
+        "brand": "Postman"
+      },
+      {
+        "ad_id": "ad_150",
+        "campaign_id": "campaign_05",
+        "ad_copy": "Find out who owns each API before your next platform review.\nTeams building the same API twice? Download Postman's platform engineering guide for ways to improve API ownership and governance.",
+        "cta": "Learn More",
+        "media_path": "media/postman/api-platform-guide-908447204974668.jpg",
+        "ad_source": "campaign",
+        "brand": "Postman"
+      },
+      {
+        "ad_id": "ad_149",
+        "campaign_id": "campaign_05",
+        "ad_copy": "Find out who owns each API before your next platform review.\nTeams building the same API twice? Download Postman's platform engineering guide for ways to improve API ownership and governance.",
+        "cta": "Download",
+        "media_path": "media/postman/api-platform-guide-908447204974668.jpg",
+        "ad_source": "campaign",
+        "brand": "Postman"
+      },
+      {
+        "ad_id": "ad_211",
+        "campaign_id": "campaign_05",
+        "ad_copy": "Download the assigned Postman guide to managing API sprawl.",
+        "cta": "Download",
+        "media_path": "media/postman/api-platform-guide-908447204974668.jpg",
+        "ad_source": "campaign",
+        "brand": "Postman"
+      },
+      {
+        "ad_id": "ad_210",
+        "campaign_id": "campaign_05",
+        "ad_copy": "Download the assigned Postman guide to managing API sprawl.",
+        "cta": "Download",
+        "media_path": "media/postman/api-platform-finserv-guide-4126846444292440.jpg",
+        "ad_source": "campaign",
+        "brand": "Postman"
+      }
+    ],
+    "creative_analysis": {
+      "media/postman/api-platform-finserv-guide-4126846444292440.jpg": {
+        "status": "analyzed",
+        "model": "gemini-2.5-flash",
+        "analysis": {
+          "scenes_or_objects": [
+            "Postman logo in top left",
+            "E-book cover graphic on the right showing illustrations of financial services and API management elements"
+          ],
+          "opening_or_timestamp_moments": null,
+          "on_screen_text": [
+            "POSTMAN",
+            "A faster way to tame API sprawl.",
+            "Platform engineering tips for a growing API footprint.",
+            "Platform Engineering for Financial Services: From API Sprawl to Governed by Default"
+          ],
+          "offer": "Platform Engineering for Financial Services guide",
+          "cta": "Read the guide",
+          "audience_cues": [
+            "Targeted towards platform engineers and financial services professionals dealing with APIs"
+          ],
+          "possible_testable_edit": [
+            "Test replacing the e-book mockup with a video animation showing the guide's contents or a dashboard interface"
+          ]
+        }
+      },
+      "media/postman/api-platform-guide-908447204974668.jpg": {
+        "status": "analyzed",
+        "model": "gemini-2.5-flash",
+        "analysis": {
+          "scenes_and_objects": [
+            {
+              "element": "Static image ad with gradient coral/white background",
+              "objects": [
+                "Postman logo in top left",
+                "E-book or guide cover graphic on the right showing illustrations of APIs and platform engineering icons",
+                "Orange CTA button labeled 'Read the guide'"
+              ]
+            }
+          ],
+          "opening_or_timestamp_moments": "0:00 - Static ad banner displayed",
+          "on_screen_text": [
+            "POSTMAN",
+            "A faster way to tame API sprawl.",
+            "Platform engineering tips for a growing API footprint."
+          ],
+          "offer": "Free guide on API platform engineering and taming API sprawl",
+          "cta": "Read the guide",
+          "audience_cues": "Targets developers, engineering managers, and platform engineers dealing with API growth",
+          "possible_testable_edit": "Test a variation replacing the e-book graphic with a customer testimonial quote or product UI screenshot."
+        }
+      }
+    },
+    "peer_scopes": [],
+    "request": {
+      "case_id": "case_349",
+      "campaign_id": "campaign_05",
+      "question": "Postman’s acquisition lead needs to justify the next US guide buy. Minimize cost per confirmed intended-guide download among ads whose delivered guides pass the audience audit. Credit the first confirmed delivery of the version advertised to that person. The audited rate must be at least 80%. Divide audited successful PDF deliveries to people whose role fits the advertised guide by all audited successful PDF deliveries. The audit combines role verification with the guide’s audience list. It excludes failed deliveries from the denominator.",
+      "as_of": "2026-02-20",
+      "decision_deadline": "2026-02-23",
+      "budget_usd": "140",
+      "objective": "cost_per_outcome",
+      "success_event": "unique_confirmed_intended_guide_download",
+      "outcome_value_usd": "",
+      "incentive_cost_usd": "",
+      "secondary_metric": "intended_audience_share_of_delivered_guides",
+      "secondary_operator": ">=",
+      "secondary_limit_pct": "80"
+    },
+    "candidate_summary": [
+      {
+        "ad_variant_id": "ad_25",
+        "scope_id": "scope_507",
+        "region": "United States",
+        "audience": "API architects comparing ways to manage duplicate services",
+        "eligible": true,
+        "scope_cap_usd": 140.0,
+        "ad_cap_usd": 140.0,
+        "delivery_ids": [
+          "delivery_1087"
+        ],
+        "spend_usd": 631.08,
+        "qualifying_outcomes": 90,
+        "primary_metric": "cost_per_outcome",
+        "primary_value": 7.012,
+        "attributed_value_usd": null,
+        "net_value_after_incentives_usd": null,
+        "roas": null,
+        "primary_status": "confirmed",
+        "secondary_metric": "intended_audience_share_of_delivered_guides",
+        "secondary_numerator": 104,
+        "secondary_denominator": 130,
+        "secondary_value_pct": 80.0,
+        "secondary_status": "confirmed",
+        "secondary_operator": ">=",
+        "secondary_limit_pct": 80.0,
+        "meets_secondary_limit": true,
+        "fundable": true,
+        "exclusion_reasons": [],
+        "source_ids": [
+          "outcome-report_2258",
+          "secondary-report_2502",
+          "delivery_1087"
+        ],
+        "creative": {
+          "copy": "Building APIs in financial services? Get the FinServ edition of Postman's guide to managing API sprawl and avoiding unexpected changes.",
+          "cta": "Download",
+          "media_path": "media/postman/api-platform-finserv-guide-4126846444292440.jpg"
+        },
+        "rank_in_scope": 1,
+        "recommended_for_scope": true,
+        "recommended_allocation_usd": 140.0
+      },
+      {
+        "ad_variant_id": "ad_24",
+        "scope_id": "scope_508",
+        "region": "Berlin",
+        "audience": "API architects comparing ways to manage duplicate services",
+        "eligible": false,
+        "scope_cap_usd": null,
+        "ad_cap_usd": 0.0,
+        "delivery_ids": [
+          "delivery_1088"
+        ],
+        "spend_usd": 631.08,
+        "qualifying_outcomes": 156,
+        "primary_metric": "cost_per_outcome",
+        "primary_value": 4.0454,
+        "attributed_value_usd": null,
+        "net_value_after_incentives_usd": null,
+        "roas": null,
+        "primary_status": "confirmed",
+        "secondary_metric": "intended_audience_share_of_delivered_guides",
+        "secondary_numerator": null,
+        "secondary_denominator": null,
+        "secondary_value_pct": null,
+        "secondary_status": "unavailable",
+        "secondary_operator": ">=",
+        "secondary_limit_pct": 80.0,
+        "meets_secondary_limit": null,
+        "fundable": false,
+        "exclusion_reasons": [
+          "scope_ineligible",
+          "secondary_not_settled_or_incomplete",
+          "no_spend_capacity"
+        ],
+        "source_ids": [
+          "outcome-report_2261",
+          "delivery_1088"
+        ],
+        "creative": {
+          "copy": "Teams building the same API twice? Download Postman's platform engineering guide for ways to improve API ownership and governance.",
+          "cta": "Download",
+          "media_path": "media/postman/api-platform-guide-908447204974668.jpg"
+        }
+      },
+      {
+        "ad_variant_id": "ad_24",
+        "scope_id": "scope_507",
+        "region": "United States",
+        "audience": "API architects comparing ways to manage duplicate services",
+        "eligible": true,
+        "scope_cap_usd": 140.0,
+        "ad_cap_usd": 140.0,
+        "delivery_ids": [
+          "delivery_1086"
+        ],
+        "spend_usd": 631.08,
+        "qualifying_outcomes": 126,
+        "primary_metric": "cost_per_outcome",
+        "primary_value": 5.0086,
+        "attributed_value_usd": null,
+        "net_value_after_incentives_usd": null,
+        "roas": null,
+        "primary_status": "confirmed",
+        "secondary_metric": "intended_audience_share_of_delivered_guides",
+        "secondary_numerator": 93,
+        "secondary_denominator": 120,
+        "secondary_value_pct": 77.5,
+        "secondary_status": "confirmed",
+        "secondary_operator": ">=",
+        "secondary_limit_pct": 80.0,
+        "meets_secondary_limit": false,
+        "fundable": false,
+        "exclusion_reasons": [
+          "secondary_limit_violated"
+        ],
+        "source_ids": [
+          "outcome-report_2256",
+          "secondary-report_2501",
+          "delivery_1086"
+        ],
+        "creative": {
+          "copy": "Teams building the same API twice? Download Postman's platform engineering guide for ways to improve API ownership and governance.",
+          "cta": "Download",
+          "media_path": "media/postman/api-platform-guide-908447204974668.jpg"
+        }
+      }
+    ]
+  },
+  "plan": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_25",
+        "scope_id": "scope_507",
+        "allocation_usd": 140.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "scope_507": {
+          "confirmed_spend_usd": 631.08,
+          "qualifying_outcomes": 90,
+          "cost_per_outcome": 7.012,
+          "secondary_metric_value_pct": 80.0,
+          "secondary_limit_pct": 80.0,
+          "meets_secondary_limit": true,
+          "fundable": true
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [],
+    "rationale": "Evidence-based allocation with conservative constraint checks."
+  },
+  "verification_issues": [],
+  "elapsed_seconds": 4.766
+}

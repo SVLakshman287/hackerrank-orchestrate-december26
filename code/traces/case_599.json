@@ -1,0 +1,417 @@
+{
+  "case_id": "case_599",
+  "request": {
+    "case_id": "case_599",
+    "campaign_id": "campaign_13",
+    "question": "Which existing ad can we fund under the placement review, and what exactly should we keep visible? Should the instruction point to the preview and both publishing statuses? Placement approval requires the shipped creative to use calendar-first text proof with no checklist. A workspace counts once its first announcement is confirmed live on both assigned channels.",
+    "as_of": "2026-04-09",
+    "decision_deadline": "2026-04-12",
+    "budget_usd": "135",
+    "objective": "cost_per_outcome",
+    "success_event": "first_confirmed_two_channel_cross_post",
+    "outcome_value_usd": "",
+    "incentive_cost_usd": "",
+    "secondary_metric": "two_channel_publication_failure_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": "12"
+  },
+  "model": "gemini-2.5-flash",
+  "evidence": {
+    "brief": "",
+    "scopes_and_limits": {
+      "scopes": [
+        {
+          "scope_id": "scope_1358",
+          "case_id": "case_599",
+          "country": "US",
+          "region": "US Eastern",
+          "audience": "Teams checking the preview before publishing to both channels",
+          "platform": "Fanout",
+          "channel": "workspace_prompt",
+          "device": "desktop",
+          "os": "macOS",
+          "language": "en-US",
+          "age_band": "25-34",
+          "eligible": 1,
+          "max_spend_usd": 135.0
+        },
+        {
+          "scope_id": "scope_1359",
+          "case_id": "case_599",
+          "country": "US",
+          "region": "US Pacific",
+          "audience": "Teams checking the preview before publishing to both channels",
+          "platform": "Fanout",
+          "channel": "workspace_prompt",
+          "device": "desktop",
+          "os": "macOS",
+          "language": "en-US",
+          "age_band": "25-34",
+          "eligible": 0,
+          "max_spend_usd": null
+        }
+      ],
+      "ad_limits": []
+    },
+    "deliveries": [
+      {
+        "delivery_id": "delivery_2342",
+        "scope_id": "scope_1358",
+        "delivery_date": "2026-02-19",
+        "impressions": 56301,
+        "clicks": 1486,
+        "interactions": 1741,
+        "video_starts": null,
+        "spend_usd": 581.98,
+        "ad_id": "ad_58"
+      },
+      {
+        "delivery_id": "delivery_2343",
+        "scope_id": "scope_1358",
+        "delivery_date": "2026-02-19",
+        "impressions": 52883,
+        "clicks": 1286,
+        "interactions": 1569,
+        "video_starts": null,
+        "spend_usd": 581.98,
+        "ad_id": "ad_61"
+      },
+      {
+        "delivery_id": "delivery_2344",
+        "scope_id": "scope_1359",
+        "delivery_date": "2026-02-05",
+        "impressions": 62999,
+        "clicks": 3850,
+        "interactions": 4266,
+        "video_starts": null,
+        "spend_usd": 614.25,
+        "ad_id": "ad_59"
+      }
+    ],
+    "outcomes": [
+      {
+        "report_id": "outcome-report_4917",
+        "delivery_id": "delivery_2342",
+        "event": "announcement_scheduled",
+        "stage": "funnel",
+        "count": 434,
+        "reported_on": "2026-02-21",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_4918",
+        "delivery_id": "delivery_2342",
+        "event": "first_confirmed_two_channel_cross_post",
+        "stage": "outcome",
+        "count": 105,
+        "reported_on": "2026-02-22",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_4919",
+        "delivery_id": "delivery_2343",
+        "event": "announcement_scheduled",
+        "stage": "funnel",
+        "count": 427,
+        "reported_on": "2026-02-20",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_4920",
+        "delivery_id": "delivery_2343",
+        "event": "first_confirmed_two_channel_cross_post",
+        "stage": "outcome",
+        "count": 105,
+        "reported_on": "2026-02-22",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_4921",
+        "delivery_id": "delivery_2344",
+        "event": "announcement_scheduled",
+        "stage": "funnel",
+        "count": 756,
+        "reported_on": "2026-02-06",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_4922",
+        "delivery_id": "delivery_2344",
+        "event": "first_confirmed_two_channel_cross_post",
+        "stage": "outcome",
+        "count": 147,
+        "reported_on": "2026-02-08",
+        "settles_on": null,
+        "measurement_definition": null
+      }
+    ],
+    "secondary_reports": [
+      {
+        "report_id": "secondary-report_2356",
+        "delivery_id": "delivery_2342",
+        "metric": "two_channel_publication_failure_rate",
+        "numerator": 42,
+        "denominator": 434,
+        "window_days": 3,
+        "reported_on": "2026-02-23",
+        "settles_on": null
+      },
+      {
+        "report_id": "secondary-report_2357",
+        "delivery_id": "delivery_2343",
+        "metric": "two_channel_publication_failure_rate",
+        "numerator": 35,
+        "denominator": 427,
+        "window_days": 3,
+        "reported_on": "2026-02-25",
+        "settles_on": null
+      },
+      {
+        "report_id": "secondary-report_2358",
+        "delivery_id": "delivery_2344",
+        "metric": "two_channel_publication_failure_rate",
+        "numerator": 77,
+        "denominator": 756,
+        "window_days": 3,
+        "reported_on": "2026-02-09",
+        "settles_on": null
+      }
+    ],
+    "ab_tests": [],
+    "video_segments": [],
+    "ads": [
+      {
+        "ad_id": "ad_59",
+        "campaign_id": "campaign_13",
+        "ad_copy": "Schedule a test post\nOpen on the calendar\nScheduling checklist",
+        "cta": "Schedule a test post",
+        "media_path": "",
+        "ad_source": "campaign",
+        "brand": "Fanout"
+      },
+      {
+        "ad_id": "ad_62",
+        "campaign_id": "campaign_13",
+        "ad_copy": "Schedule your launch announcement once. Then check that it has gone live on both of your assigned channels.",
+        "cta": "Schedule a test post",
+        "media_path": "",
+        "ad_source": "campaign",
+        "brand": "Fanout"
+      },
+      {
+        "ad_id": "ad_58",
+        "campaign_id": "campaign_13",
+        "ad_copy": "Schedule a test post\nOpen on the calendar",
+        "cta": "Schedule a test post",
+        "media_path": "",
+        "ad_source": "campaign",
+        "brand": "Fanout"
+      },
+      {
+        "ad_id": "ad_61",
+        "campaign_id": "campaign_13",
+        "ad_copy": "Schedule a test post\nOpen on the scheduled post preview\nScheduling checklist",
+        "cta": "Schedule a test post",
+        "media_path": "",
+        "ad_source": "campaign",
+        "brand": "Fanout"
+      },
+      {
+        "ad_id": "ad_60",
+        "campaign_id": "campaign_13",
+        "ad_copy": "Schedule a test post\nOpen on the scheduled post preview",
+        "cta": "Schedule a test post",
+        "media_path": "",
+        "ad_source": "campaign",
+        "brand": "Fanout"
+      },
+      {
+        "ad_id": "ad_163",
+        "campaign_id": "campaign_13",
+        "ad_copy": "Open the preview and check both publishing destinations.\nSchedule a test post\nOpen on the calendar",
+        "cta": "Learn More",
+        "media_path": "",
+        "ad_source": "campaign",
+        "brand": "Fanout"
+      },
+      {
+        "ad_id": "ad_162",
+        "campaign_id": "campaign_13",
+        "ad_copy": "Open the preview and check both publishing destinations.\nSchedule a test post\nOpen on the calendar",
+        "cta": "Schedule a test post",
+        "media_path": "",
+        "ad_source": "campaign",
+        "brand": "Fanout"
+      }
+    ],
+    "creative_analysis": {},
+    "peer_scopes": [],
+    "request": {
+      "case_id": "case_599",
+      "campaign_id": "campaign_13",
+      "question": "Which existing ad can we fund under the placement review, and what exactly should we keep visible? Should the instruction point to the preview and both publishing statuses? Placement approval requires the shipped creative to use calendar-first text proof with no checklist. A workspace counts once its first announcement is confirmed live on both assigned channels.",
+      "as_of": "2026-04-09",
+      "decision_deadline": "2026-04-12",
+      "budget_usd": "135",
+      "objective": "cost_per_outcome",
+      "success_event": "first_confirmed_two_channel_cross_post",
+      "outcome_value_usd": "",
+      "incentive_cost_usd": "",
+      "secondary_metric": "two_channel_publication_failure_rate",
+      "secondary_operator": "<=",
+      "secondary_limit_pct": "12"
+    },
+    "candidate_summary": [
+      {
+        "ad_variant_id": "ad_58",
+        "scope_id": "scope_1358",
+        "region": "US Eastern",
+        "audience": "Teams checking the preview before publishing to both channels",
+        "eligible": true,
+        "scope_cap_usd": 135.0,
+        "ad_cap_usd": 135.0,
+        "delivery_ids": [
+          "delivery_2342"
+        ],
+        "spend_usd": 581.98,
+        "qualifying_outcomes": 105,
+        "primary_metric": "cost_per_outcome",
+        "primary_value": 5.5427,
+        "attributed_value_usd": null,
+        "net_value_after_incentives_usd": null,
+        "roas": null,
+        "primary_status": "confirmed",
+        "secondary_metric": "two_channel_publication_failure_rate",
+        "secondary_numerator": 42,
+        "secondary_denominator": 434,
+        "secondary_value_pct": 9.6774,
+        "secondary_status": "confirmed",
+        "secondary_operator": "<=",
+        "secondary_limit_pct": 12.0,
+        "meets_secondary_limit": true,
+        "fundable": true,
+        "exclusion_reasons": [],
+        "source_ids": [
+          "outcome-report_4918",
+          "secondary-report_2356",
+          "delivery_2342"
+        ],
+        "creative": {
+          "copy": "Schedule a test post\nOpen on the calendar",
+          "cta": "Schedule a test post",
+          "media_path": ""
+        },
+        "rank_in_scope": 1,
+        "recommended_for_scope": true,
+        "recommended_allocation_usd": 135.0
+      },
+      {
+        "ad_variant_id": "ad_61",
+        "scope_id": "scope_1358",
+        "region": "US Eastern",
+        "audience": "Teams checking the preview before publishing to both channels",
+        "eligible": true,
+        "scope_cap_usd": 135.0,
+        "ad_cap_usd": 135.0,
+        "delivery_ids": [
+          "delivery_2343"
+        ],
+        "spend_usd": 581.98,
+        "qualifying_outcomes": 105,
+        "primary_metric": "cost_per_outcome",
+        "primary_value": 5.5427,
+        "attributed_value_usd": null,
+        "net_value_after_incentives_usd": null,
+        "roas": null,
+        "primary_status": "confirmed",
+        "secondary_metric": "two_channel_publication_failure_rate",
+        "secondary_numerator": 35,
+        "secondary_denominator": 427,
+        "secondary_value_pct": 8.1967,
+        "secondary_status": "confirmed",
+        "secondary_operator": "<=",
+        "secondary_limit_pct": 12.0,
+        "meets_secondary_limit": true,
+        "fundable": true,
+        "exclusion_reasons": [],
+        "source_ids": [
+          "outcome-report_4920",
+          "secondary-report_2357",
+          "delivery_2343"
+        ],
+        "creative": {
+          "copy": "Schedule a test post\nOpen on the scheduled post preview\nScheduling checklist",
+          "cta": "Schedule a test post",
+          "media_path": ""
+        },
+        "rank_in_scope": 2,
+        "recommended_for_scope": false
+      },
+      {
+        "ad_variant_id": "ad_59",
+        "scope_id": "scope_1359",
+        "region": "US Pacific",
+        "audience": "Teams checking the preview before publishing to both channels",
+        "eligible": false,
+        "scope_cap_usd": null,
+        "ad_cap_usd": 0.0,
+        "delivery_ids": [
+          "delivery_2344"
+        ],
+        "spend_usd": 614.25,
+        "qualifying_outcomes": 147,
+        "primary_metric": "cost_per_outcome",
+        "primary_value": 4.1786,
+        "attributed_value_usd": null,
+        "net_value_after_incentives_usd": null,
+        "roas": null,
+        "primary_status": "confirmed",
+        "secondary_metric": "two_channel_publication_failure_rate",
+        "secondary_numerator": 77,
+        "secondary_denominator": 756,
+        "secondary_value_pct": 10.1852,
+        "secondary_status": "confirmed",
+        "secondary_operator": "<=",
+        "secondary_limit_pct": 12.0,
+        "meets_secondary_limit": true,
+        "fundable": false,
+        "exclusion_reasons": [
+          "scope_ineligible",
+          "no_spend_capacity"
+        ],
+        "source_ids": [
+          "outcome-report_4922",
+          "secondary-report_2358",
+          "delivery_2344"
+        ],
+        "creative": {
+          "copy": "Schedule a test post\nOpen on the calendar\nScheduling checklist",
+          "cta": "Schedule a test post",
+          "media_path": ""
+        }
+      }
+    ]
+  },
+  "plan": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_58",
+        "scope_id": "scope_1358",
+        "allocation_usd": 135.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [],
+    "rationale": "Evidence-based allocation with conservative constraint checks."
+  },
+  "verification_issues": [],
+  "elapsed_seconds": 4.976
+}

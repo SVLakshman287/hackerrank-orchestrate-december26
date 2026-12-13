@@ -1,0 +1,1836 @@
+{
+  "case_id": "case_02",
+  "request": {
+    "case_id": "case_02",
+    "campaign_id": "campaign_01",
+    "question": "An IKEA reviewer copied the 30 Chicago kit requests into the approval sheet. Find the delivery those requests came from and check whether that audience can be booked. Put together the New York and Chicago allocation with the $171 on hand and show why the city name alone gives the wrong answer. Count each eligible wall-anchoring kit request once, after fulfillment confirms it.",
+    "as_of": "2026-01-17",
+    "decision_deadline": "2026-01-20",
+    "budget_usd": "171.0",
+    "objective": "cost_per_outcome",
+    "success_event": "confirmed_eligible_kit_request",
+    "outcome_value_usd": "",
+    "incentive_cost_usd": "",
+    "secondary_metric": "kit_request_rejection_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": "8"
+  },
+  "model": "gemini-2.5-flash",
+  "evidence": {
+    "brief": "",
+    "scopes_and_limits": {
+      "scopes": [
+        {
+          "scope_id": "scope_35",
+          "case_id": "case_02",
+          "country": "US",
+          "region": "Chicago",
+          "audience": "eligible dresser owners",
+          "platform": "Facebook",
+          "channel": "facebook_feed",
+          "device": "mobile",
+          "os": "Android",
+          "language": "en-US",
+          "age_band": "18–24",
+          "eligible": 0,
+          "max_spend_usd": null
+        },
+        {
+          "scope_id": "scope_40",
+          "case_id": "case_02",
+          "country": "US",
+          "region": "Chicago",
+          "audience": "eligible dresser owners",
+          "platform": "Facebook",
+          "channel": "facebook_feed",
+          "device": "mobile",
+          "os": "Android",
+          "language": "en-US",
+          "age_band": "18+",
+          "eligible": 1,
+          "max_spend_usd": 77.0
+        },
+        {
+          "scope_id": "scope_54",
+          "case_id": "case_02",
+          "country": "US",
+          "region": "New York City",
+          "audience": "eligible dresser owners",
+          "platform": "Facebook",
+          "channel": "facebook_feed",
+          "device": "mobile",
+          "os": "iOS",
+          "language": "en-US",
+          "age_band": "18+",
+          "eligible": 1,
+          "max_spend_usd": 77.0
+        },
+        {
+          "scope_id": "scope_64",
+          "case_id": "case_02",
+          "country": "SE",
+          "region": "Stockholm",
+          "audience": "apartment residents researching furniture installation",
+          "platform": "Facebook",
+          "channel": "facebook_feed",
+          "device": "mobile",
+          "os": "iOS",
+          "language": "sv-SE",
+          "age_band": "25–44",
+          "eligible": 0,
+          "max_spend_usd": null
+        }
+      ],
+      "ad_limits": []
+    },
+    "deliveries": [
+      {
+        "delivery_id": "delivery_05",
+        "scope_id": "scope_54",
+        "delivery_date": "2026-01-06",
+        "impressions": 6611,
+        "clicks": 108,
+        "interactions": 114,
+        "video_starts": null,
+        "spend_usd": 68.0,
+        "ad_id": "ad_02"
+      },
+      {
+        "delivery_id": "delivery_06",
+        "scope_id": "scope_54",
+        "delivery_date": "2026-01-06",
+        "impressions": 5020,
+        "clicks": 129,
+        "interactions": 160,
+        "video_starts": null,
+        "spend_usd": 52.0,
+        "ad_id": "ad_05"
+      },
+      {
+        "delivery_id": "delivery_07",
+        "scope_id": "scope_54",
+        "delivery_date": "2026-01-06",
+        "impressions": 5987,
+        "clicks": 95,
+        "interactions": 109,
+        "video_starts": null,
+        "spend_usd": 82.0,
+        "ad_id": "ad_04"
+      },
+      {
+        "delivery_id": "delivery_08",
+        "scope_id": "scope_54",
+        "delivery_date": "2026-01-04",
+        "impressions": 8339,
+        "clicks": 131,
+        "interactions": 137,
+        "video_starts": null,
+        "spend_usd": 65.0,
+        "ad_id": "ad_03"
+      },
+      {
+        "delivery_id": "delivery_09",
+        "scope_id": "scope_54",
+        "delivery_date": "2026-01-06",
+        "impressions": 8754,
+        "clicks": 118,
+        "interactions": 125,
+        "video_starts": null,
+        "spend_usd": 79.0,
+        "ad_id": "ad_01"
+      },
+      {
+        "delivery_id": "delivery_10",
+        "scope_id": "scope_64",
+        "delivery_date": "2026-01-06",
+        "impressions": 3945,
+        "clicks": 179,
+        "interactions": 194,
+        "video_starts": null,
+        "spend_usd": 70.0,
+        "ad_id": "ad_01"
+      },
+      {
+        "delivery_id": "delivery_11",
+        "scope_id": "scope_64",
+        "delivery_date": "2026-01-06",
+        "impressions": 7064,
+        "clicks": 171,
+        "interactions": 179,
+        "video_starts": null,
+        "spend_usd": 57.0,
+        "ad_id": "ad_05"
+      },
+      {
+        "delivery_id": "delivery_12",
+        "scope_id": "scope_64",
+        "delivery_date": "2026-01-04",
+        "impressions": 7701,
+        "clicks": 149,
+        "interactions": 173,
+        "video_starts": null,
+        "spend_usd": 53.0,
+        "ad_id": "ad_02"
+      },
+      {
+        "delivery_id": "delivery_13",
+        "scope_id": "scope_64",
+        "delivery_date": "2026-01-04",
+        "impressions": 5073,
+        "clicks": 146,
+        "interactions": 158,
+        "video_starts": null,
+        "spend_usd": 60.0,
+        "ad_id": "ad_04"
+      },
+      {
+        "delivery_id": "delivery_14",
+        "scope_id": "scope_64",
+        "delivery_date": "2026-01-06",
+        "impressions": 9095,
+        "clicks": 141,
+        "interactions": 167,
+        "video_starts": null,
+        "spend_usd": 50.0,
+        "ad_id": "ad_03"
+      },
+      {
+        "delivery_id": "delivery_15",
+        "scope_id": "scope_40",
+        "delivery_date": "2026-01-06",
+        "impressions": 8619,
+        "clicks": 143,
+        "interactions": 155,
+        "video_starts": null,
+        "spend_usd": 72.0,
+        "ad_id": "ad_05"
+      },
+      {
+        "delivery_id": "delivery_16",
+        "scope_id": "scope_40",
+        "delivery_date": "2026-01-06",
+        "impressions": 8601,
+        "clicks": 98,
+        "interactions": 112,
+        "video_starts": null,
+        "spend_usd": 75.0,
+        "ad_id": "ad_04"
+      },
+      {
+        "delivery_id": "delivery_17",
+        "scope_id": "scope_40",
+        "delivery_date": "2026-01-05",
+        "impressions": 4254,
+        "clicks": 133,
+        "interactions": 146,
+        "video_starts": null,
+        "spend_usd": 82.0,
+        "ad_id": "ad_02"
+      },
+      {
+        "delivery_id": "delivery_18",
+        "scope_id": "scope_40",
+        "delivery_date": "2026-01-04",
+        "impressions": 7340,
+        "clicks": 100,
+        "interactions": 114,
+        "video_starts": null,
+        "spend_usd": 62.0,
+        "ad_id": "ad_01"
+      },
+      {
+        "delivery_id": "delivery_19",
+        "scope_id": "scope_40",
+        "delivery_date": "2026-01-04",
+        "impressions": 9217,
+        "clicks": 137,
+        "interactions": 161,
+        "video_starts": null,
+        "spend_usd": 58.0,
+        "ad_id": "ad_03"
+      },
+      {
+        "delivery_id": "delivery_20",
+        "scope_id": "scope_35",
+        "delivery_date": "2026-01-05",
+        "impressions": 3964,
+        "clicks": 106,
+        "interactions": 120,
+        "video_starts": null,
+        "spend_usd": 63.0,
+        "ad_id": "ad_03"
+      },
+      {
+        "delivery_id": "delivery_21",
+        "scope_id": "scope_35",
+        "delivery_date": "2026-01-06",
+        "impressions": 5361,
+        "clicks": 133,
+        "interactions": 156,
+        "video_starts": null,
+        "spend_usd": 75.0,
+        "ad_id": "ad_02"
+      },
+      {
+        "delivery_id": "delivery_22",
+        "scope_id": "scope_35",
+        "delivery_date": "2026-01-05",
+        "impressions": 6247,
+        "clicks": 133,
+        "interactions": 145,
+        "video_starts": null,
+        "spend_usd": 68.0,
+        "ad_id": "ad_05"
+      },
+      {
+        "delivery_id": "delivery_23",
+        "scope_id": "scope_35",
+        "delivery_date": "2026-01-05",
+        "impressions": 3827,
+        "clicks": 107,
+        "interactions": 113,
+        "video_starts": null,
+        "spend_usd": 68.0,
+        "ad_id": "ad_01"
+      },
+      {
+        "delivery_id": "delivery_24",
+        "scope_id": "scope_35",
+        "delivery_date": "2026-01-05",
+        "impressions": 3041,
+        "clicks": 157,
+        "interactions": 175,
+        "video_starts": null,
+        "spend_usd": 59.0,
+        "ad_id": "ad_04"
+      }
+    ],
+    "outcomes": [
+      {
+        "report_id": "outcome-report_09",
+        "delivery_id": "delivery_05",
+        "event": "kit_request_started",
+        "stage": "funnel",
+        "count": 39,
+        "reported_on": "2026-01-09",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_10",
+        "delivery_id": "delivery_05",
+        "event": "confirmed_eligible_kit_request",
+        "stage": "outcome",
+        "count": 21,
+        "reported_on": "2026-01-09",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_11",
+        "delivery_id": "delivery_06",
+        "event": "kit_request_started",
+        "stage": "funnel",
+        "count": 49,
+        "reported_on": "2026-01-09",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_12",
+        "delivery_id": "delivery_06",
+        "event": "confirmed_eligible_kit_request",
+        "stage": "outcome",
+        "count": 19,
+        "reported_on": "2026-01-09",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_13",
+        "delivery_id": "delivery_07",
+        "event": "kit_request_started",
+        "stage": "funnel",
+        "count": 51,
+        "reported_on": "2026-01-09",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_14",
+        "delivery_id": "delivery_07",
+        "event": "confirmed_eligible_kit_request",
+        "stage": "outcome",
+        "count": 16,
+        "reported_on": "2026-01-09",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_15",
+        "delivery_id": "delivery_08",
+        "event": "kit_request_started",
+        "stage": "funnel",
+        "count": 47,
+        "reported_on": "2026-01-07",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_16",
+        "delivery_id": "delivery_08",
+        "event": "confirmed_eligible_kit_request",
+        "stage": "outcome",
+        "count": 13,
+        "reported_on": "2026-01-07",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_17",
+        "delivery_id": "delivery_09",
+        "event": "kit_request_started",
+        "stage": "funnel",
+        "count": 40,
+        "reported_on": "2026-01-09",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_18",
+        "delivery_id": "delivery_09",
+        "event": "confirmed_eligible_kit_request",
+        "stage": "outcome",
+        "count": 8,
+        "reported_on": "2026-01-09",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_19",
+        "delivery_id": "delivery_10",
+        "event": "kit_request_started",
+        "stage": "funnel",
+        "count": 36,
+        "reported_on": "2026-01-09",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_20",
+        "delivery_id": "delivery_10",
+        "event": "confirmed_eligible_kit_request",
+        "stage": "outcome",
+        "count": 30,
+        "reported_on": "2026-01-09",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_21",
+        "delivery_id": "delivery_11",
+        "event": "kit_request_started",
+        "stage": "funnel",
+        "count": 37,
+        "reported_on": "2026-01-09",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_22",
+        "delivery_id": "delivery_11",
+        "event": "confirmed_eligible_kit_request",
+        "stage": "outcome",
+        "count": 27,
+        "reported_on": "2026-01-09",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_23",
+        "delivery_id": "delivery_12",
+        "event": "kit_request_started",
+        "stage": "funnel",
+        "count": 33,
+        "reported_on": "2026-01-07",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_24",
+        "delivery_id": "delivery_12",
+        "event": "confirmed_eligible_kit_request",
+        "stage": "outcome",
+        "count": 26,
+        "reported_on": "2026-01-07",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_25",
+        "delivery_id": "delivery_13",
+        "event": "kit_request_started",
+        "stage": "funnel",
+        "count": 53,
+        "reported_on": "2026-01-07",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_26",
+        "delivery_id": "delivery_13",
+        "event": "confirmed_eligible_kit_request",
+        "stage": "outcome",
+        "count": 23,
+        "reported_on": "2026-01-07",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_27",
+        "delivery_id": "delivery_14",
+        "event": "kit_request_started",
+        "stage": "funnel",
+        "count": 46,
+        "reported_on": "2026-01-09",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_28",
+        "delivery_id": "delivery_14",
+        "event": "confirmed_eligible_kit_request",
+        "stage": "outcome",
+        "count": 19,
+        "reported_on": "2026-01-09",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_29",
+        "delivery_id": "delivery_15",
+        "event": "kit_request_started",
+        "stage": "funnel",
+        "count": 41,
+        "reported_on": "2026-01-09",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_30",
+        "delivery_id": "delivery_15",
+        "event": "confirmed_eligible_kit_request",
+        "stage": "outcome",
+        "count": 20,
+        "reported_on": "2026-01-09",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_31",
+        "delivery_id": "delivery_16",
+        "event": "kit_request_started",
+        "stage": "funnel",
+        "count": 39,
+        "reported_on": "2026-01-09",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_32",
+        "delivery_id": "delivery_16",
+        "event": "confirmed_eligible_kit_request",
+        "stage": "outcome",
+        "count": 19,
+        "reported_on": "2026-01-09",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_33",
+        "delivery_id": "delivery_17",
+        "event": "kit_request_started",
+        "stage": "funnel",
+        "count": 45,
+        "reported_on": "2026-01-08",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_34",
+        "delivery_id": "delivery_17",
+        "event": "confirmed_eligible_kit_request",
+        "stage": "outcome",
+        "count": 16,
+        "reported_on": "2026-01-08",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_35",
+        "delivery_id": "delivery_18",
+        "event": "kit_request_started",
+        "stage": "funnel",
+        "count": 30,
+        "reported_on": "2026-01-07",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_36",
+        "delivery_id": "delivery_18",
+        "event": "confirmed_eligible_kit_request",
+        "stage": "outcome",
+        "count": 13,
+        "reported_on": "2026-01-07",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_37",
+        "delivery_id": "delivery_19",
+        "event": "kit_request_started",
+        "stage": "funnel",
+        "count": 35,
+        "reported_on": "2026-01-07",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_38",
+        "delivery_id": "delivery_19",
+        "event": "confirmed_eligible_kit_request",
+        "stage": "outcome",
+        "count": 10,
+        "reported_on": "2026-01-07",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_39",
+        "delivery_id": "delivery_20",
+        "event": "kit_request_started",
+        "stage": "funnel",
+        "count": 36,
+        "reported_on": "2026-01-08",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_40",
+        "delivery_id": "delivery_20",
+        "event": "confirmed_eligible_kit_request",
+        "stage": "outcome",
+        "count": 30,
+        "reported_on": "2026-01-08",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_41",
+        "delivery_id": "delivery_21",
+        "event": "kit_request_started",
+        "stage": "funnel",
+        "count": 33,
+        "reported_on": "2026-01-09",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_42",
+        "delivery_id": "delivery_21",
+        "event": "confirmed_eligible_kit_request",
+        "stage": "outcome",
+        "count": 27,
+        "reported_on": "2026-01-09",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_43",
+        "delivery_id": "delivery_22",
+        "event": "kit_request_started",
+        "stage": "funnel",
+        "count": 30,
+        "reported_on": "2026-01-08",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_44",
+        "delivery_id": "delivery_22",
+        "event": "confirmed_eligible_kit_request",
+        "stage": "outcome",
+        "count": 24,
+        "reported_on": "2026-01-08",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_45",
+        "delivery_id": "delivery_23",
+        "event": "kit_request_started",
+        "stage": "funnel",
+        "count": 51,
+        "reported_on": "2026-01-08",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_46",
+        "delivery_id": "delivery_23",
+        "event": "confirmed_eligible_kit_request",
+        "stage": "outcome",
+        "count": 21,
+        "reported_on": "2026-01-08",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_47",
+        "delivery_id": "delivery_24",
+        "event": "kit_request_started",
+        "stage": "funnel",
+        "count": 36,
+        "reported_on": "2026-01-08",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_48",
+        "delivery_id": "delivery_24",
+        "event": "confirmed_eligible_kit_request",
+        "stage": "outcome",
+        "count": 19,
+        "reported_on": "2026-01-08",
+        "settles_on": null,
+        "measurement_definition": null
+      }
+    ],
+    "secondary_reports": [
+      {
+        "report_id": "secondary-report_06",
+        "delivery_id": "delivery_05",
+        "metric": "kit_request_rejection_rate",
+        "numerator": 5,
+        "denominator": 26,
+        "window_days": 3,
+        "reported_on": "2026-01-14",
+        "settles_on": null
+      },
+      {
+        "report_id": "secondary-report_07",
+        "delivery_id": "delivery_06",
+        "metric": "kit_request_rejection_rate",
+        "numerator": 1,
+        "denominator": 20,
+        "window_days": 3,
+        "reported_on": "2026-01-14",
+        "settles_on": null
+      },
+      {
+        "report_id": "secondary-report_08",
+        "delivery_id": "delivery_07",
+        "metric": "kit_request_rejection_rate",
+        "numerator": null,
+        "denominator": 17,
+        "window_days": 3,
+        "reported_on": "2026-01-17",
+        "settles_on": "2026-01-18"
+      },
+      {
+        "report_id": "secondary-report_10",
+        "delivery_id": "delivery_08",
+        "metric": "kit_request_rejection_rate",
+        "numerator": 1,
+        "denominator": 14,
+        "window_days": 3,
+        "reported_on": "2026-01-12",
+        "settles_on": null
+      },
+      {
+        "report_id": "secondary-report_11",
+        "delivery_id": "delivery_09",
+        "metric": "kit_request_rejection_rate",
+        "numerator": 1,
+        "denominator": 9,
+        "window_days": 3,
+        "reported_on": "2026-01-14",
+        "settles_on": null
+      },
+      {
+        "report_id": "secondary-report_12",
+        "delivery_id": "delivery_10",
+        "metric": "kit_request_rejection_rate",
+        "numerator": 7,
+        "denominator": 37,
+        "window_days": 3,
+        "reported_on": "2026-01-14",
+        "settles_on": null
+      },
+      {
+        "report_id": "secondary-report_13",
+        "delivery_id": "delivery_11",
+        "metric": "kit_request_rejection_rate",
+        "numerator": 1,
+        "denominator": 28,
+        "window_days": 3,
+        "reported_on": "2026-01-14",
+        "settles_on": null
+      },
+      {
+        "report_id": "secondary-report_14",
+        "delivery_id": "delivery_12",
+        "metric": "kit_request_rejection_rate",
+        "numerator": 1,
+        "denominator": 27,
+        "window_days": 3,
+        "reported_on": "2026-01-12",
+        "settles_on": null
+      },
+      {
+        "report_id": "secondary-report_15",
+        "delivery_id": "delivery_13",
+        "metric": "kit_request_rejection_rate",
+        "numerator": 1,
+        "denominator": 24,
+        "window_days": 3,
+        "reported_on": "2026-01-12",
+        "settles_on": null
+      },
+      {
+        "report_id": "secondary-report_16",
+        "delivery_id": "delivery_14",
+        "metric": "kit_request_rejection_rate",
+        "numerator": 1,
+        "denominator": 20,
+        "window_days": 3,
+        "reported_on": "2026-01-14",
+        "settles_on": null
+      },
+      {
+        "report_id": "secondary-report_17",
+        "delivery_id": "delivery_15",
+        "metric": "kit_request_rejection_rate",
+        "numerator": 5,
+        "denominator": 25,
+        "window_days": 3,
+        "reported_on": "2026-01-14",
+        "settles_on": null
+      },
+      {
+        "report_id": "secondary-report_18",
+        "delivery_id": "delivery_16",
+        "metric": "kit_request_rejection_rate",
+        "numerator": 1,
+        "denominator": 20,
+        "window_days": 3,
+        "reported_on": "2026-01-14",
+        "settles_on": null
+      },
+      {
+        "report_id": "secondary-report_19",
+        "delivery_id": "delivery_17",
+        "metric": "kit_request_rejection_rate",
+        "numerator": null,
+        "denominator": 17,
+        "window_days": 3,
+        "reported_on": "2026-01-17",
+        "settles_on": "2026-01-18"
+      },
+      {
+        "report_id": "secondary-report_21",
+        "delivery_id": "delivery_18",
+        "metric": "kit_request_rejection_rate",
+        "numerator": 1,
+        "denominator": 14,
+        "window_days": 3,
+        "reported_on": "2026-01-12",
+        "settles_on": null
+      },
+      {
+        "report_id": "secondary-report_22",
+        "delivery_id": "delivery_19",
+        "metric": "kit_request_rejection_rate",
+        "numerator": 1,
+        "denominator": 11,
+        "window_days": 3,
+        "reported_on": "2026-01-12",
+        "settles_on": null
+      },
+      {
+        "report_id": "secondary-report_23",
+        "delivery_id": "delivery_20",
+        "metric": "kit_request_rejection_rate",
+        "numerator": 7,
+        "denominator": 37,
+        "window_days": 3,
+        "reported_on": "2026-01-13",
+        "settles_on": null
+      },
+      {
+        "report_id": "secondary-report_24",
+        "delivery_id": "delivery_21",
+        "metric": "kit_request_rejection_rate",
+        "numerator": 1,
+        "denominator": 28,
+        "window_days": 3,
+        "reported_on": "2026-01-14",
+        "settles_on": null
+      },
+      {
+        "report_id": "secondary-report_25",
+        "delivery_id": "delivery_22",
+        "metric": "kit_request_rejection_rate",
+        "numerator": 1,
+        "denominator": 25,
+        "window_days": 3,
+        "reported_on": "2026-01-13",
+        "settles_on": null
+      },
+      {
+        "report_id": "secondary-report_26",
+        "delivery_id": "delivery_23",
+        "metric": "kit_request_rejection_rate",
+        "numerator": 1,
+        "denominator": 22,
+        "window_days": 3,
+        "reported_on": "2026-01-13",
+        "settles_on": null
+      },
+      {
+        "report_id": "secondary-report_27",
+        "delivery_id": "delivery_24",
+        "metric": "kit_request_rejection_rate",
+        "numerator": 1,
+        "denominator": 20,
+        "window_days": 3,
+        "reported_on": "2026-01-13",
+        "settles_on": null
+      }
+    ],
+    "ab_tests": [],
+    "video_segments": [],
+    "ads": [
+      {
+        "ad_id": "ad_02",
+        "campaign_id": "campaign_01",
+        "ad_copy": "Get your free kit Safer homes start here",
+        "cta": "Learn More",
+        "media_path": "media/ikea/free-kit-family-context-1336231831609815.jpg",
+        "ad_source": "campaign",
+        "brand": "IKEA"
+      },
+      {
+        "ad_id": "ad_04",
+        "campaign_id": "campaign_01",
+        "ad_copy": "Looking after little ones also means keeping them safe. Anchoring helps. Safer homes start here",
+        "cta": "Learn More",
+        "media_path": "media/ikea/wall-anchoring-dresser-1642332730796213.jpg",
+        "ad_source": "campaign",
+        "brand": "IKEA"
+      },
+      {
+        "ad_id": "ad_01",
+        "campaign_id": "campaign_01",
+        "ad_copy": "Own an eligible IKEA dresser and need a replacement wall anchor? Check your model and request the free anchoring kit.",
+        "cta": "Learn More",
+        "media_path": "media/ikea/free-kit-family-context-1336231831609815.jpg",
+        "ad_source": "campaign",
+        "brand": "IKEA"
+      },
+      {
+        "ad_id": "ad_05",
+        "campaign_id": "campaign_01",
+        "ad_copy": "Anchoring furniture keeps homes safer Make your home safer Safer homes start here",
+        "cta": "Learn More",
+        "media_path": "media/ikea/wall-anchoring-general-959169843241535-preview-1881889356124209.jpg",
+        "ad_source": "campaign",
+        "brand": "IKEA"
+      },
+      {
+        "ad_id": "ad_03",
+        "campaign_id": "campaign_01",
+        "ad_copy": "Looking after little ones also means keeping them safe. Anchoring helps. Safer homes start here",
+        "cta": "Learn More",
+        "media_path": "media/ikea/wall-anchoring-family-safety-1471885648118788-preview-1642332730796213.jpg",
+        "ad_source": "campaign",
+        "brand": "IKEA"
+      },
+      {
+        "ad_id": "ad_143",
+        "campaign_id": "campaign_01",
+        "ad_copy": "Check your dresser model before requesting the free anchoring kit.\nOwn an eligible IKEA dresser and need a replacement wall anchor? Check your model and request the free anchoring kit.",
+        "cta": "Learn More",
+        "media_path": "media/ikea/free-kit-family-context-1336231831609815.jpg",
+        "ad_source": "campaign",
+        "brand": "IKEA"
+      },
+      {
+        "ad_id": "ad_144",
+        "campaign_id": "campaign_01",
+        "ad_copy": "Check your dresser model before requesting the free anchoring kit.\nOwn an eligible IKEA dresser and need a replacement wall anchor? Check your model and request the free anchoring kit.",
+        "cta": "See Details",
+        "media_path": "media/ikea/free-kit-family-context-1336231831609815.jpg",
+        "ad_source": "campaign",
+        "brand": "IKEA"
+      },
+      {
+        "ad_id": "ad_213",
+        "campaign_id": "campaign_01",
+        "ad_copy": "Check your dresser model before you request IKEA’s free wall-anchoring kit.",
+        "cta": "Learn More",
+        "media_path": "media/ikea/free-kit-family-context-1336231831609815.jpg",
+        "ad_source": "campaign",
+        "brand": "IKEA"
+      },
+      {
+        "ad_id": "ad_212",
+        "campaign_id": "campaign_01",
+        "ad_copy": "Check your dresser model before you request IKEA’s free wall-anchoring kit.",
+        "cta": "Learn More",
+        "media_path": "media/ikea/wall-anchoring-general-959169843241535-preview-1881889356124209.jpg",
+        "ad_source": "campaign",
+        "brand": "IKEA"
+      }
+    ],
+    "creative_analysis": {
+      "media/ikea/free-kit-family-context-1336231831609815.jpg": {},
+      "media/ikea/wall-anchoring-dresser-1642332730796213.jpg": {},
+      "media/ikea/wall-anchoring-general-959169843241535-preview-1881889356124209.jpg": {},
+      "media/ikea/wall-anchoring-family-safety-1471885648118788-preview-1642332730796213.jpg": {}
+    },
+    "peer_scopes": [],
+    "request": {
+      "case_id": "case_02",
+      "campaign_id": "campaign_01",
+      "question": "An IKEA reviewer copied the 30 Chicago kit requests into the approval sheet. Find the delivery those requests came from and check whether that audience can be booked. Put together the New York and Chicago allocation with the $171 on hand and show why the city name alone gives the wrong answer. Count each eligible wall-anchoring kit request once, after fulfillment confirms it.",
+      "as_of": "2026-01-17",
+      "decision_deadline": "2026-01-20",
+      "budget_usd": "171.0",
+      "objective": "cost_per_outcome",
+      "success_event": "confirmed_eligible_kit_request",
+      "outcome_value_usd": "",
+      "incentive_cost_usd": "",
+      "secondary_metric": "kit_request_rejection_rate",
+      "secondary_operator": "<=",
+      "secondary_limit_pct": "8"
+    },
+    "candidate_summary": [
+      {
+        "ad_variant_id": "ad_05",
+        "scope_id": "scope_54",
+        "region": "New York City",
+        "audience": "eligible dresser owners",
+        "eligible": true,
+        "scope_cap_usd": 77.0,
+        "ad_cap_usd": 77.0,
+        "delivery_ids": [
+          "delivery_06"
+        ],
+        "spend_usd": 52.0,
+        "qualifying_outcomes": 19,
+        "primary_metric": "cost_per_outcome",
+        "primary_value": 2.7368,
+        "primary_status": "confirmed",
+        "secondary_metric": "kit_request_rejection_rate",
+        "secondary_numerator": 1,
+        "secondary_denominator": 20,
+        "secondary_value_pct": 5.0,
+        "secondary_status": "confirmed",
+        "secondary_operator": "<=",
+        "secondary_limit_pct": 8.0,
+        "meets_secondary_limit": true,
+        "fundable": true,
+        "exclusion_reasons": [],
+        "source_ids": [
+          "outcome-report_12",
+          "secondary-report_07",
+          "delivery_06"
+        ],
+        "creative": {
+          "copy": "Anchoring furniture keeps homes safer Make your home safer Safer homes start here",
+          "cta": "Learn More",
+          "media_path": "media/ikea/wall-anchoring-general-959169843241535-preview-1881889356124209.jpg"
+        },
+        "rank_in_scope": 1,
+        "recommended_for_scope": true,
+        "recommended_allocation_usd": 77.0
+      },
+      {
+        "ad_variant_id": "ad_04",
+        "scope_id": "scope_40",
+        "region": "Chicago",
+        "audience": "eligible dresser owners",
+        "eligible": true,
+        "scope_cap_usd": 77.0,
+        "ad_cap_usd": 77.0,
+        "delivery_ids": [
+          "delivery_16"
+        ],
+        "spend_usd": 75.0,
+        "qualifying_outcomes": 19,
+        "primary_metric": "cost_per_outcome",
+        "primary_value": 3.9474,
+        "primary_status": "confirmed",
+        "secondary_metric": "kit_request_rejection_rate",
+        "secondary_numerator": 1,
+        "secondary_denominator": 20,
+        "secondary_value_pct": 5.0,
+        "secondary_status": "confirmed",
+        "secondary_operator": "<=",
+        "secondary_limit_pct": 8.0,
+        "meets_secondary_limit": true,
+        "fundable": true,
+        "exclusion_reasons": [],
+        "source_ids": [
+          "outcome-report_32",
+          "secondary-report_18",
+          "delivery_16"
+        ],
+        "creative": {
+          "copy": "Looking after little ones also means keeping them safe. Anchoring helps. Safer homes start here",
+          "cta": "Learn More",
+          "media_path": "media/ikea/wall-anchoring-dresser-1642332730796213.jpg"
+        },
+        "rank_in_scope": 1,
+        "recommended_for_scope": true,
+        "recommended_allocation_usd": 77.0
+      },
+      {
+        "ad_variant_id": "ad_01",
+        "scope_id": "scope_40",
+        "region": "Chicago",
+        "audience": "eligible dresser owners",
+        "eligible": true,
+        "scope_cap_usd": 77.0,
+        "ad_cap_usd": 77.0,
+        "delivery_ids": [
+          "delivery_18"
+        ],
+        "spend_usd": 62.0,
+        "qualifying_outcomes": 13,
+        "primary_metric": "cost_per_outcome",
+        "primary_value": 4.7692,
+        "primary_status": "confirmed",
+        "secondary_metric": "kit_request_rejection_rate",
+        "secondary_numerator": 1,
+        "secondary_denominator": 14,
+        "secondary_value_pct": 7.1429,
+        "secondary_status": "confirmed",
+        "secondary_operator": "<=",
+        "secondary_limit_pct": 8.0,
+        "meets_secondary_limit": true,
+        "fundable": true,
+        "exclusion_reasons": [],
+        "source_ids": [
+          "outcome-report_36",
+          "secondary-report_21",
+          "delivery_18"
+        ],
+        "creative": {
+          "copy": "Own an eligible IKEA dresser and need a replacement wall anchor? Check your model and request the free anchoring kit.",
+          "cta": "Learn More",
+          "media_path": "media/ikea/free-kit-family-context-1336231831609815.jpg"
+        },
+        "rank_in_scope": 2,
+        "recommended_for_scope": false
+      },
+      {
+        "ad_variant_id": "ad_03",
+        "scope_id": "scope_54",
+        "region": "New York City",
+        "audience": "eligible dresser owners",
+        "eligible": true,
+        "scope_cap_usd": 77.0,
+        "ad_cap_usd": 77.0,
+        "delivery_ids": [
+          "delivery_08"
+        ],
+        "spend_usd": 65.0,
+        "qualifying_outcomes": 13,
+        "primary_metric": "cost_per_outcome",
+        "primary_value": 5.0,
+        "primary_status": "confirmed",
+        "secondary_metric": "kit_request_rejection_rate",
+        "secondary_numerator": 1,
+        "secondary_denominator": 14,
+        "secondary_value_pct": 7.1429,
+        "secondary_status": "confirmed",
+        "secondary_operator": "<=",
+        "secondary_limit_pct": 8.0,
+        "meets_secondary_limit": true,
+        "fundable": true,
+        "exclusion_reasons": [],
+        "source_ids": [
+          "outcome-report_16",
+          "secondary-report_10",
+          "delivery_08"
+        ],
+        "creative": {
+          "copy": "Looking after little ones also means keeping them safe. Anchoring helps. Safer homes start here",
+          "cta": "Learn More",
+          "media_path": "media/ikea/wall-anchoring-family-safety-1471885648118788-preview-1642332730796213.jpg"
+        },
+        "rank_in_scope": 2,
+        "recommended_for_scope": false
+      },
+      {
+        "ad_variant_id": "ad_02",
+        "scope_id": "scope_64",
+        "region": "Stockholm",
+        "audience": "apartment residents researching furniture installation",
+        "eligible": false,
+        "scope_cap_usd": null,
+        "ad_cap_usd": 0.0,
+        "delivery_ids": [
+          "delivery_12"
+        ],
+        "spend_usd": 53.0,
+        "qualifying_outcomes": 26,
+        "primary_metric": "cost_per_outcome",
+        "primary_value": 2.0385,
+        "primary_status": "confirmed",
+        "secondary_metric": "kit_request_rejection_rate",
+        "secondary_numerator": 1,
+        "secondary_denominator": 27,
+        "secondary_value_pct": 3.7037,
+        "secondary_status": "confirmed",
+        "secondary_operator": "<=",
+        "secondary_limit_pct": 8.0,
+        "meets_secondary_limit": true,
+        "fundable": false,
+        "exclusion_reasons": [
+          "scope_ineligible",
+          "no_spend_capacity"
+        ],
+        "source_ids": [
+          "outcome-report_24",
+          "secondary-report_14",
+          "delivery_12"
+        ],
+        "creative": {
+          "copy": "Get your free kit Safer homes start here",
+          "cta": "Learn More",
+          "media_path": "media/ikea/free-kit-family-context-1336231831609815.jpg"
+        }
+      },
+      {
+        "ad_variant_id": "ad_03",
+        "scope_id": "scope_35",
+        "region": "Chicago",
+        "audience": "eligible dresser owners",
+        "eligible": false,
+        "scope_cap_usd": null,
+        "ad_cap_usd": 0.0,
+        "delivery_ids": [
+          "delivery_20"
+        ],
+        "spend_usd": 63.0,
+        "qualifying_outcomes": 30,
+        "primary_metric": "cost_per_outcome",
+        "primary_value": 2.1,
+        "primary_status": "confirmed",
+        "secondary_metric": "kit_request_rejection_rate",
+        "secondary_numerator": 7,
+        "secondary_denominator": 37,
+        "secondary_value_pct": 18.9189,
+        "secondary_status": "confirmed",
+        "secondary_operator": "<=",
+        "secondary_limit_pct": 8.0,
+        "meets_secondary_limit": false,
+        "fundable": false,
+        "exclusion_reasons": [
+          "scope_ineligible",
+          "secondary_limit_violated",
+          "no_spend_capacity"
+        ],
+        "source_ids": [
+          "outcome-report_40",
+          "secondary-report_23",
+          "delivery_20"
+        ],
+        "creative": {
+          "copy": "Looking after little ones also means keeping them safe. Anchoring helps. Safer homes start here",
+          "cta": "Learn More",
+          "media_path": "media/ikea/wall-anchoring-family-safety-1471885648118788-preview-1642332730796213.jpg"
+        }
+      },
+      {
+        "ad_variant_id": "ad_05",
+        "scope_id": "scope_64",
+        "region": "Stockholm",
+        "audience": "apartment residents researching furniture installation",
+        "eligible": false,
+        "scope_cap_usd": null,
+        "ad_cap_usd": 0.0,
+        "delivery_ids": [
+          "delivery_11"
+        ],
+        "spend_usd": 57.0,
+        "qualifying_outcomes": 27,
+        "primary_metric": "cost_per_outcome",
+        "primary_value": 2.1111,
+        "primary_status": "confirmed",
+        "secondary_metric": "kit_request_rejection_rate",
+        "secondary_numerator": 1,
+        "secondary_denominator": 28,
+        "secondary_value_pct": 3.5714,
+        "secondary_status": "confirmed",
+        "secondary_operator": "<=",
+        "secondary_limit_pct": 8.0,
+        "meets_secondary_limit": true,
+        "fundable": false,
+        "exclusion_reasons": [
+          "scope_ineligible",
+          "no_spend_capacity"
+        ],
+        "source_ids": [
+          "outcome-report_22",
+          "secondary-report_13",
+          "delivery_11"
+        ],
+        "creative": {
+          "copy": "Anchoring furniture keeps homes safer Make your home safer Safer homes start here",
+          "cta": "Learn More",
+          "media_path": "media/ikea/wall-anchoring-general-959169843241535-preview-1881889356124209.jpg"
+        }
+      },
+      {
+        "ad_variant_id": "ad_01",
+        "scope_id": "scope_64",
+        "region": "Stockholm",
+        "audience": "apartment residents researching furniture installation",
+        "eligible": false,
+        "scope_cap_usd": null,
+        "ad_cap_usd": 0.0,
+        "delivery_ids": [
+          "delivery_10"
+        ],
+        "spend_usd": 70.0,
+        "qualifying_outcomes": 30,
+        "primary_metric": "cost_per_outcome",
+        "primary_value": 2.3333,
+        "primary_status": "confirmed",
+        "secondary_metric": "kit_request_rejection_rate",
+        "secondary_numerator": 7,
+        "secondary_denominator": 37,
+        "secondary_value_pct": 18.9189,
+        "secondary_status": "confirmed",
+        "secondary_operator": "<=",
+        "secondary_limit_pct": 8.0,
+        "meets_secondary_limit": false,
+        "fundable": false,
+        "exclusion_reasons": [
+          "scope_ineligible",
+          "secondary_limit_violated",
+          "no_spend_capacity"
+        ],
+        "source_ids": [
+          "outcome-report_20",
+          "secondary-report_12",
+          "delivery_10"
+        ],
+        "creative": {
+          "copy": "Own an eligible IKEA dresser and need a replacement wall anchor? Check your model and request the free anchoring kit.",
+          "cta": "Learn More",
+          "media_path": "media/ikea/free-kit-family-context-1336231831609815.jpg"
+        }
+      },
+      {
+        "ad_variant_id": "ad_04",
+        "scope_id": "scope_64",
+        "region": "Stockholm",
+        "audience": "apartment residents researching furniture installation",
+        "eligible": false,
+        "scope_cap_usd": null,
+        "ad_cap_usd": 0.0,
+        "delivery_ids": [
+          "delivery_13"
+        ],
+        "spend_usd": 60.0,
+        "qualifying_outcomes": 23,
+        "primary_metric": "cost_per_outcome",
+        "primary_value": 2.6087,
+        "primary_status": "confirmed",
+        "secondary_metric": "kit_request_rejection_rate",
+        "secondary_numerator": 1,
+        "secondary_denominator": 24,
+        "secondary_value_pct": 4.1667,
+        "secondary_status": "confirmed",
+        "secondary_operator": "<=",
+        "secondary_limit_pct": 8.0,
+        "meets_secondary_limit": true,
+        "fundable": false,
+        "exclusion_reasons": [
+          "scope_ineligible",
+          "no_spend_capacity"
+        ],
+        "source_ids": [
+          "outcome-report_26",
+          "secondary-report_15",
+          "delivery_13"
+        ],
+        "creative": {
+          "copy": "Looking after little ones also means keeping them safe. Anchoring helps. Safer homes start here",
+          "cta": "Learn More",
+          "media_path": "media/ikea/wall-anchoring-dresser-1642332730796213.jpg"
+        }
+      },
+      {
+        "ad_variant_id": "ad_03",
+        "scope_id": "scope_64",
+        "region": "Stockholm",
+        "audience": "apartment residents researching furniture installation",
+        "eligible": false,
+        "scope_cap_usd": null,
+        "ad_cap_usd": 0.0,
+        "delivery_ids": [
+          "delivery_14"
+        ],
+        "spend_usd": 50.0,
+        "qualifying_outcomes": 19,
+        "primary_metric": "cost_per_outcome",
+        "primary_value": 2.6316,
+        "primary_status": "confirmed",
+        "secondary_metric": "kit_request_rejection_rate",
+        "secondary_numerator": 1,
+        "secondary_denominator": 20,
+        "secondary_value_pct": 5.0,
+        "secondary_status": "confirmed",
+        "secondary_operator": "<=",
+        "secondary_limit_pct": 8.0,
+        "meets_secondary_limit": true,
+        "fundable": false,
+        "exclusion_reasons": [
+          "scope_ineligible",
+          "no_spend_capacity"
+        ],
+        "source_ids": [
+          "outcome-report_28",
+          "secondary-report_16",
+          "delivery_14"
+        ],
+        "creative": {
+          "copy": "Looking after little ones also means keeping them safe. Anchoring helps. Safer homes start here",
+          "cta": "Learn More",
+          "media_path": "media/ikea/wall-anchoring-family-safety-1471885648118788-preview-1642332730796213.jpg"
+        }
+      },
+      {
+        "ad_variant_id": "ad_02",
+        "scope_id": "scope_35",
+        "region": "Chicago",
+        "audience": "eligible dresser owners",
+        "eligible": false,
+        "scope_cap_usd": null,
+        "ad_cap_usd": 0.0,
+        "delivery_ids": [
+          "delivery_21"
+        ],
+        "spend_usd": 75.0,
+        "qualifying_outcomes": 27,
+        "primary_metric": "cost_per_outcome",
+        "primary_value": 2.7778,
+        "primary_status": "confirmed",
+        "secondary_metric": "kit_request_rejection_rate",
+        "secondary_numerator": 1,
+        "secondary_denominator": 28,
+        "secondary_value_pct": 3.5714,
+        "secondary_status": "confirmed",
+        "secondary_operator": "<=",
+        "secondary_limit_pct": 8.0,
+        "meets_secondary_limit": true,
+        "fundable": false,
+        "exclusion_reasons": [
+          "scope_ineligible",
+          "no_spend_capacity"
+        ],
+        "source_ids": [
+          "outcome-report_42",
+          "secondary-report_24",
+          "delivery_21"
+        ],
+        "creative": {
+          "copy": "Get your free kit Safer homes start here",
+          "cta": "Learn More",
+          "media_path": "media/ikea/free-kit-family-context-1336231831609815.jpg"
+        }
+      },
+      {
+        "ad_variant_id": "ad_05",
+        "scope_id": "scope_35",
+        "region": "Chicago",
+        "audience": "eligible dresser owners",
+        "eligible": false,
+        "scope_cap_usd": null,
+        "ad_cap_usd": 0.0,
+        "delivery_ids": [
+          "delivery_22"
+        ],
+        "spend_usd": 68.0,
+        "qualifying_outcomes": 24,
+        "primary_metric": "cost_per_outcome",
+        "primary_value": 2.8333,
+        "primary_status": "confirmed",
+        "secondary_metric": "kit_request_rejection_rate",
+        "secondary_numerator": 1,
+        "secondary_denominator": 25,
+        "secondary_value_pct": 4.0,
+        "secondary_status": "confirmed",
+        "secondary_operator": "<=",
+        "secondary_limit_pct": 8.0,
+        "meets_secondary_limit": true,
+        "fundable": false,
+        "exclusion_reasons": [
+          "scope_ineligible",
+          "no_spend_capacity"
+        ],
+        "source_ids": [
+          "outcome-report_44",
+          "secondary-report_25",
+          "delivery_22"
+        ],
+        "creative": {
+          "copy": "Anchoring furniture keeps homes safer Make your home safer Safer homes start here",
+          "cta": "Learn More",
+          "media_path": "media/ikea/wall-anchoring-general-959169843241535-preview-1881889356124209.jpg"
+        }
+      },
+      {
+        "ad_variant_id": "ad_04",
+        "scope_id": "scope_35",
+        "region": "Chicago",
+        "audience": "eligible dresser owners",
+        "eligible": false,
+        "scope_cap_usd": null,
+        "ad_cap_usd": 0.0,
+        "delivery_ids": [
+          "delivery_24"
+        ],
+        "spend_usd": 59.0,
+        "qualifying_outcomes": 19,
+        "primary_metric": "cost_per_outcome",
+        "primary_value": 3.1053,
+        "primary_status": "confirmed",
+        "secondary_metric": "kit_request_rejection_rate",
+        "secondary_numerator": 1,
+        "secondary_denominator": 20,
+        "secondary_value_pct": 5.0,
+        "secondary_status": "confirmed",
+        "secondary_operator": "<=",
+        "secondary_limit_pct": 8.0,
+        "meets_secondary_limit": true,
+        "fundable": false,
+        "exclusion_reasons": [
+          "scope_ineligible",
+          "no_spend_capacity"
+        ],
+        "source_ids": [
+          "outcome-report_48",
+          "secondary-report_27",
+          "delivery_24"
+        ],
+        "creative": {
+          "copy": "Looking after little ones also means keeping them safe. Anchoring helps. Safer homes start here",
+          "cta": "Learn More",
+          "media_path": "media/ikea/wall-anchoring-dresser-1642332730796213.jpg"
+        }
+      },
+      {
+        "ad_variant_id": "ad_01",
+        "scope_id": "scope_35",
+        "region": "Chicago",
+        "audience": "eligible dresser owners",
+        "eligible": false,
+        "scope_cap_usd": null,
+        "ad_cap_usd": 0.0,
+        "delivery_ids": [
+          "delivery_23"
+        ],
+        "spend_usd": 68.0,
+        "qualifying_outcomes": 21,
+        "primary_metric": "cost_per_outcome",
+        "primary_value": 3.2381,
+        "primary_status": "confirmed",
+        "secondary_metric": "kit_request_rejection_rate",
+        "secondary_numerator": 1,
+        "secondary_denominator": 22,
+        "secondary_value_pct": 4.5455,
+        "secondary_status": "confirmed",
+        "secondary_operator": "<=",
+        "secondary_limit_pct": 8.0,
+        "meets_secondary_limit": true,
+        "fundable": false,
+        "exclusion_reasons": [
+          "scope_ineligible",
+          "no_spend_capacity"
+        ],
+        "source_ids": [
+          "outcome-report_46",
+          "secondary-report_26",
+          "delivery_23"
+        ],
+        "creative": {
+          "copy": "Own an eligible IKEA dresser and need a replacement wall anchor? Check your model and request the free anchoring kit.",
+          "cta": "Learn More",
+          "media_path": "media/ikea/free-kit-family-context-1336231831609815.jpg"
+        }
+      },
+      {
+        "ad_variant_id": "ad_02",
+        "scope_id": "scope_54",
+        "region": "New York City",
+        "audience": "eligible dresser owners",
+        "eligible": true,
+        "scope_cap_usd": 77.0,
+        "ad_cap_usd": 77.0,
+        "delivery_ids": [
+          "delivery_05"
+        ],
+        "spend_usd": 68.0,
+        "qualifying_outcomes": 21,
+        "primary_metric": "cost_per_outcome",
+        "primary_value": 3.2381,
+        "primary_status": "confirmed",
+        "secondary_metric": "kit_request_rejection_rate",
+        "secondary_numerator": 5,
+        "secondary_denominator": 26,
+        "secondary_value_pct": 19.2308,
+        "secondary_status": "confirmed",
+        "secondary_operator": "<=",
+        "secondary_limit_pct": 8.0,
+        "meets_secondary_limit": false,
+        "fundable": false,
+        "exclusion_reasons": [
+          "secondary_limit_violated"
+        ],
+        "source_ids": [
+          "outcome-report_10",
+          "secondary-report_06",
+          "delivery_05"
+        ],
+        "creative": {
+          "copy": "Get your free kit Safer homes start here",
+          "cta": "Learn More",
+          "media_path": "media/ikea/free-kit-family-context-1336231831609815.jpg"
+        }
+      },
+      {
+        "ad_variant_id": "ad_05",
+        "scope_id": "scope_40",
+        "region": "Chicago",
+        "audience": "eligible dresser owners",
+        "eligible": true,
+        "scope_cap_usd": 77.0,
+        "ad_cap_usd": 77.0,
+        "delivery_ids": [
+          "delivery_15"
+        ],
+        "spend_usd": 72.0,
+        "qualifying_outcomes": 20,
+        "primary_metric": "cost_per_outcome",
+        "primary_value": 3.6,
+        "primary_status": "confirmed",
+        "secondary_metric": "kit_request_rejection_rate",
+        "secondary_numerator": 5,
+        "secondary_denominator": 25,
+        "secondary_value_pct": 20.0,
+        "secondary_status": "confirmed",
+        "secondary_operator": "<=",
+        "secondary_limit_pct": 8.0,
+        "meets_secondary_limit": false,
+        "fundable": false,
+        "exclusion_reasons": [
+          "secondary_limit_violated"
+        ],
+        "source_ids": [
+          "outcome-report_30",
+          "secondary-report_17",
+          "delivery_15"
+        ],
+        "creative": {
+          "copy": "Anchoring furniture keeps homes safer Make your home safer Safer homes start here",
+          "cta": "Learn More",
+          "media_path": "media/ikea/wall-anchoring-general-959169843241535-preview-1881889356124209.jpg"
+        }
+      },
+      {
+        "ad_variant_id": "ad_02",
+        "scope_id": "scope_40",
+        "region": "Chicago",
+        "audience": "eligible dresser owners",
+        "eligible": true,
+        "scope_cap_usd": 77.0,
+        "ad_cap_usd": 77.0,
+        "delivery_ids": [
+          "delivery_17"
+        ],
+        "spend_usd": 82.0,
+        "qualifying_outcomes": 16,
+        "primary_metric": "cost_per_outcome",
+        "primary_value": 5.125,
+        "primary_status": "confirmed",
+        "secondary_metric": "kit_request_rejection_rate",
+        "secondary_numerator": null,
+        "secondary_denominator": null,
+        "secondary_value_pct": null,
+        "secondary_status": "pending",
+        "secondary_operator": "<=",
+        "secondary_limit_pct": 8.0,
+        "meets_secondary_limit": null,
+        "fundable": false,
+        "exclusion_reasons": [
+          "secondary_not_settled_or_incomplete"
+        ],
+        "source_ids": [
+          "outcome-report_34",
+          "delivery_17"
+        ],
+        "creative": {
+          "copy": "Get your free kit Safer homes start here",
+          "cta": "Learn More",
+          "media_path": "media/ikea/free-kit-family-context-1336231831609815.jpg"
+        }
+      },
+      {
+        "ad_variant_id": "ad_04",
+        "scope_id": "scope_54",
+        "region": "New York City",
+        "audience": "eligible dresser owners",
+        "eligible": true,
+        "scope_cap_usd": 77.0,
+        "ad_cap_usd": 77.0,
+        "delivery_ids": [
+          "delivery_07"
+        ],
+        "spend_usd": 82.0,
+        "qualifying_outcomes": 16,
+        "primary_metric": "cost_per_outcome",
+        "primary_value": 5.125,
+        "primary_status": "confirmed",
+        "secondary_metric": "kit_request_rejection_rate",
+        "secondary_numerator": null,
+        "secondary_denominator": null,
+        "secondary_value_pct": null,
+        "secondary_status": "pending",
+        "secondary_operator": "<=",
+        "secondary_limit_pct": 8.0,
+        "meets_secondary_limit": null,
+        "fundable": false,
+        "exclusion_reasons": [
+          "secondary_not_settled_or_incomplete"
+        ],
+        "source_ids": [
+          "outcome-report_14",
+          "delivery_07"
+        ],
+        "creative": {
+          "copy": "Looking after little ones also means keeping them safe. Anchoring helps. Safer homes start here",
+          "cta": "Learn More",
+          "media_path": "media/ikea/wall-anchoring-dresser-1642332730796213.jpg"
+        }
+      },
+      {
+        "ad_variant_id": "ad_03",
+        "scope_id": "scope_40",
+        "region": "Chicago",
+        "audience": "eligible dresser owners",
+        "eligible": true,
+        "scope_cap_usd": 77.0,
+        "ad_cap_usd": 77.0,
+        "delivery_ids": [
+          "delivery_19"
+        ],
+        "spend_usd": 58.0,
+        "qualifying_outcomes": 10,
+        "primary_metric": "cost_per_outcome",
+        "primary_value": 5.8,
+        "primary_status": "confirmed",
+        "secondary_metric": "kit_request_rejection_rate",
+        "secondary_numerator": 1,
+        "secondary_denominator": 11,
+        "secondary_value_pct": 9.0909,
+        "secondary_status": "confirmed",
+        "secondary_operator": "<=",
+        "secondary_limit_pct": 8.0,
+        "meets_secondary_limit": false,
+        "fundable": false,
+        "exclusion_reasons": [
+          "secondary_limit_violated"
+        ],
+        "source_ids": [
+          "outcome-report_38",
+          "secondary-report_22",
+          "delivery_19"
+        ],
+        "creative": {
+          "copy": "Looking after little ones also means keeping them safe. Anchoring helps. Safer homes start here",
+          "cta": "Learn More",
+          "media_path": "media/ikea/wall-anchoring-family-safety-1471885648118788-preview-1642332730796213.jpg"
+        }
+      },
+      {
+        "ad_variant_id": "ad_01",
+        "scope_id": "scope_54",
+        "region": "New York City",
+        "audience": "eligible dresser owners",
+        "eligible": true,
+        "scope_cap_usd": 77.0,
+        "ad_cap_usd": 77.0,
+        "delivery_ids": [
+          "delivery_09"
+        ],
+        "spend_usd": 79.0,
+        "qualifying_outcomes": 8,
+        "primary_metric": "cost_per_outcome",
+        "primary_value": 9.875,
+        "primary_status": "confirmed",
+        "secondary_metric": "kit_request_rejection_rate",
+        "secondary_numerator": 1,
+        "secondary_denominator": 9,
+        "secondary_value_pct": 11.1111,
+        "secondary_status": "confirmed",
+        "secondary_operator": "<=",
+        "secondary_limit_pct": 8.0,
+        "meets_secondary_limit": false,
+        "fundable": false,
+        "exclusion_reasons": [
+          "secondary_limit_violated"
+        ],
+        "source_ids": [
+          "outcome-report_18",
+          "secondary-report_11",
+          "delivery_09"
+        ],
+        "creative": {
+          "copy": "Own an eligible IKEA dresser and need a replacement wall anchor? Check your model and request the free anchoring kit.",
+          "cta": "Learn More",
+          "media_path": "media/ikea/free-kit-family-context-1336231831609815.jpg"
+        }
+      }
+    ]
+  },
+  "plan": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_05",
+        "scope_id": "scope_54",
+        "allocation_usd": 77.0
+      },
+      {
+        "ad_variant_id": "ad_04",
+        "scope_id": "scope_40",
+        "allocation_usd": 77.0
+      }
+    ],
+    "unallocated_budget_usd": 17.0,
+    "decision_metrics": [],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [],
+    "rationale": "Evidence-based allocation with conservative constraint checks."
+  },
+  "verification_issues": [],
+  "elapsed_seconds": 14.434
+}

@@ -1,0 +1,554 @@
+{
+  "case_id": "case_265",
+  "request": {
+    "case_id": "case_265",
+    "campaign_id": "campaign_07",
+    "question": "The latest performance deck credits one creative for retained eligible case orders. Which version should we fund, where, and how much? Account note: Use the available room in each approved market where the delivery-level results support it. Count eligible Stack Leatherette orders that were paid for, fulfilled, and kept after the return window.",
+    "as_of": "2026-05-14",
+    "decision_deadline": "2026-05-16",
+    "budget_usd": "150",
+    "objective": "cost_per_outcome",
+    "success_event": "retained_eligible_stack_case_order",
+    "outcome_value_usd": "",
+    "incentive_cost_usd": "",
+    "secondary_metric": "eligible_case_return_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": "10"
+  },
+  "model": "gemini-2.5-flash",
+  "evidence": {
+    "brief": "",
+    "scopes_and_limits": {
+      "scopes": [
+        {
+          "scope_id": "scope_808",
+          "case_id": "case_265",
+          "country": "IN",
+          "region": "Mumbai",
+          "audience": "iPhone owners who opened the Stack case fit guide",
+          "platform": "Instagram",
+          "channel": "instagram_feed",
+          "device": "mobile",
+          "os": "iOS",
+          "language": "en-IN",
+          "age_band": "25-44",
+          "eligible": 1,
+          "max_spend_usd": 75.0
+        },
+        {
+          "scope_id": "scope_809",
+          "case_id": "case_265",
+          "country": "IN",
+          "region": "Delhi NCR",
+          "audience": "iPhone owners who opened the Stack case fit guide",
+          "platform": "Instagram",
+          "channel": "instagram_feed",
+          "device": "mobile",
+          "os": "iOS",
+          "language": "en-IN",
+          "age_band": "25-44",
+          "eligible": 1,
+          "max_spend_usd": 35.0
+        }
+      ],
+      "ad_limits": [
+        {
+          "limit_id": "ad-limit_238",
+          "scope_id": "scope_808",
+          "ad_id": "ad_34",
+          "max_spend_usd": 75.0,
+          "remaining_capacity": null,
+          "effective_on": "2026-05-13",
+          "reported_on": "2026-05-13",
+          "reason": "Placement approval for this variant and segment."
+        },
+        {
+          "limit_id": "ad-limit_239",
+          "scope_id": "scope_808",
+          "ad_id": "ad_33",
+          "max_spend_usd": 75.0,
+          "remaining_capacity": null,
+          "effective_on": "2026-05-13",
+          "reported_on": "2026-05-13",
+          "reason": "Placement approval for this variant and segment."
+        }
+      ]
+    },
+    "deliveries": [
+      {
+        "delivery_id": "delivery_1557",
+        "scope_id": "scope_808",
+        "delivery_date": "2025-11-20",
+        "impressions": 81510,
+        "clicks": 2178,
+        "interactions": 2740,
+        "video_starts": null,
+        "spend_usd": 554.58,
+        "ad_id": "ad_34"
+      },
+      {
+        "delivery_id": "delivery_1558",
+        "scope_id": "scope_808",
+        "delivery_date": "2025-11-20",
+        "impressions": 159884,
+        "clicks": 5857,
+        "interactions": 7795,
+        "video_starts": null,
+        "spend_usd": 554.58,
+        "ad_id": "ad_33"
+      },
+      {
+        "delivery_id": "delivery_1559",
+        "scope_id": "scope_809",
+        "delivery_date": "2025-11-20",
+        "impressions": 116825,
+        "clicks": 6197,
+        "interactions": 7210,
+        "video_starts": null,
+        "spend_usd": 589.23,
+        "ad_id": "ad_34"
+      }
+    ],
+    "outcomes": [
+      {
+        "report_id": "outcome-report_3275",
+        "delivery_id": "delivery_1557",
+        "event": "case_order_placed",
+        "stage": "funnel",
+        "count": 423,
+        "reported_on": "2025-11-23",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_3276",
+        "delivery_id": "delivery_1557",
+        "event": "retained_eligible_stack_case_order",
+        "stage": "outcome",
+        "count": 126,
+        "reported_on": "2025-11-27",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_3277",
+        "delivery_id": "delivery_1558",
+        "event": "case_order_placed",
+        "stage": "funnel",
+        "count": 1431,
+        "reported_on": "2025-11-22",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_3278",
+        "delivery_id": "delivery_1558",
+        "event": "retained_eligible_stack_case_order",
+        "stage": "outcome",
+        "count": 180,
+        "reported_on": "2025-11-27",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_3279",
+        "delivery_id": "delivery_1559",
+        "event": "case_order_placed",
+        "stage": "funnel",
+        "count": 2088,
+        "reported_on": "2025-11-21",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_3280",
+        "delivery_id": "delivery_1559",
+        "event": "retained_eligible_stack_case_order",
+        "stage": "outcome",
+        "count": 99,
+        "reported_on": "2025-11-27",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_3281",
+        "delivery_id": "delivery_1557",
+        "event": "planning_deck_credited_outcomes",
+        "stage": "funnel",
+        "count": 180,
+        "reported_on": "2025-11-29",
+        "settles_on": null,
+        "measurement_definition": "Planning deck labels this result as ad_34 across two delivery records. This is a planning attribution. Confirm the served creative and qualifying count in the delivery and outcome reports."
+      }
+    ],
+    "secondary_reports": [
+      {
+        "report_id": "secondary-report_1626",
+        "delivery_id": "delivery_1557",
+        "metric": "eligible_case_return_rate",
+        "numerator": 36,
+        "denominator": 423,
+        "window_days": 7,
+        "reported_on": "2025-11-30",
+        "settles_on": null
+      },
+      {
+        "report_id": "secondary-report_1627",
+        "delivery_id": "delivery_1558",
+        "metric": "eligible_case_return_rate",
+        "numerator": 108,
+        "denominator": 1431,
+        "window_days": 7,
+        "reported_on": "2025-11-29",
+        "settles_on": null
+      },
+      {
+        "report_id": "secondary-report_1628",
+        "delivery_id": "delivery_1559",
+        "metric": "eligible_case_return_rate",
+        "numerator": 162,
+        "denominator": 2088,
+        "window_days": 7,
+        "reported_on": "2025-11-30",
+        "settles_on": null
+      }
+    ],
+    "ab_tests": [],
+    "video_segments": [],
+    "ads": [
+      {
+        "ad_id": "ad_36",
+        "campaign_id": "campaign_07",
+        "ad_copy": null,
+        "cta": null,
+        "media_path": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-01.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-02.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-03.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-04.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-05.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-06.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-07.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-08.jpg",
+        "ad_source": "campaign",
+        "brand": "DailyObjects"
+      },
+      {
+        "ad_id": "ad_32",
+        "campaign_id": "campaign_07",
+        "ad_copy": "Use Camera Control often? See how it fits into the Stack Leatherette case, then check compatibility with your iPhone.",
+        "cta": "Shop now",
+        "media_path": "media/dailyobjects/stack-leatherette-camera-control-1737526587462512.mp4",
+        "ad_source": "campaign",
+        "brand": "DailyObjects"
+      },
+      {
+        "ad_id": "ad_35",
+        "campaign_id": "campaign_07",
+        "ad_copy": "Meet Stack Leatherette Phone Case. Rich textures, deeper hues, and more ways to make it yours.",
+        "cta": "Shop now",
+        "media_path": "media/dailyobjects/stack-leatherette-camera-control-1737526587462512.mp4",
+        "ad_source": "campaign",
+        "brand": "DailyObjects"
+      },
+      {
+        "ad_id": "ad_34",
+        "campaign_id": "campaign_07",
+        "ad_copy": "Find the Stack Leatherette case for your phone model and pick the colour that suits you.",
+        "cta": null,
+        "media_path": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-03.jpg",
+        "ad_source": "campaign",
+        "brand": "DailyObjects"
+      },
+      {
+        "ad_id": "ad_33",
+        "campaign_id": "campaign_07",
+        "ad_copy": "Find the Stack Leatherette case for your phone model and pick the colour that suits you.",
+        "cta": null,
+        "media_path": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-01.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-02.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-03.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-04.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-05.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-06.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-07.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-08.jpg",
+        "ad_source": "campaign",
+        "brand": "DailyObjects"
+      },
+      {
+        "ad_id": "ad_153",
+        "campaign_id": "campaign_07",
+        "ad_copy": "Check your iPhone model before choosing a Stack Leatherette color.\nFind the Stack Leatherette case for your phone model and pick the colour that suits you.",
+        "cta": null,
+        "media_path": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-01.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-02.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-03.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-04.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-05.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-06.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-07.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-08.jpg",
+        "ad_source": "campaign",
+        "brand": "DailyObjects"
+      }
+    ],
+    "creative_analysis": {
+      "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-01.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-02.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-03.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-04.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-05.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-06.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-07.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-08.jpg": {},
+      "media/dailyobjects/stack-leatherette-camera-control-1737526587462512.mp4": {
+        "status": "analyzed",
+        "model": "gemini-2.5-flash",
+        "analysis": {
+          "scenes": [
+            {
+              "timestamp": "00:00",
+              "visuals": "A red phone case materializes from dust particles against a plain white background."
+            },
+            {
+              "timestamp": "00:05",
+              "visuals": "Close-up of camera cutouts on the red leatherette phone case."
+            },
+            {
+              "timestamp": "00:07",
+              "visuals": "Detail shot of 'D˘' logo and brand name embossing on a dark blue case."
+            },
+            {
+              "timestamp": "00:09",
+              "visuals": "Side profile of the red case showing button covers and slim profile."
+            },
+            {
+              "timestamp": "00:11",
+              "visuals": "Side-by-side comparison of tan and dark blue cases."
+            },
+            {
+              "timestamp": "00:13",
+              "visuals": "Four cases in black, dark blue, tan, and red stacked vertically."
+            },
+            {
+              "timestamp": "00:16",
+              "visuals": "Vertical side view showing 'Daily Objects' debossed on four color variants."
+            },
+            {
+              "timestamp": "00:20",
+              "visuals": "Multiple cases stacked with iPhones inserted, showing camera alignment."
+            },
+            {
+              "timestamp": "00:25",
+              "visuals": "MagSafe card wallet snapping onto the back of a case."
+            },
+            {
+              "timestamp": "00:29",
+              "visuals": "Metal kickstand opening and locking into position on the back of a case."
+            },
+            {
+              "timestamp": "00:33",
+              "visuals": "Magnetic pop-socket/grip with 'Daily Objects' text attached to a case."
+            },
+            {
+              "timestamp": "00:36",
+              "visuals": "Lanyard strap attachment connected to the bottom corner of a case."
+            },
+            {
+              "timestamp": "00:38",
+              "visuals": "Artistic arrangements of phone cases in starburst and circular patterns."
+            },
+            {
+              "timestamp": "00:46",
+              "visuals": "On-screen text 'Stack Leatherette' followed by brand logo."
+            }
+          ],
+          "objects": [
+            "Phone cases in red, dark blue, tan, and black leatherette",
+            "iPhones",
+            "MagSafe wallet",
+            "Metal kickstand attachment",
+            "Magnetic grip/stand",
+            "Lanyard strap"
+          ],
+          "opening_moment": "A red phone case forming out of floating dust particles against a clean white background.",
+          "on_screen_text": [
+            "Daily Objects",
+            "Stack Leatherette"
+          ],
+          "offer": "None",
+          "cta": "None",
+          "audience_cues": [
+            "Upbeat, rhythmic electronic background music matching product transitions"
+          ],
+          "testable_edit": "Test starting the video directly with the stacked phone cases shot (00:13) instead of the dust particle build, or test adding a direct text overlay for purchase at the end."
+        }
+      },
+      "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-03.jpg": {
+        "status": "analyzed",
+        "model": "gemini-2.5-flash",
+        "analysis": {
+          "scenes_and_objects": [
+            "A woman wearing a black blazer over a dark grey top, sitting and holding a smartphone with a burgundy protective case.",
+            "The burgundy phone case features circular design accents on the back near the bottom and a matching camera module surround.",
+            "The woman is wearing a wristwatch with a brown leather strap and a ring on her finger."
+          ],
+          "opening_or_timestamp_moments": [
+            "0:00 - Static shot of a woman holding a burgundy phone case."
+          ],
+          "on_screen_text_copy": [],
+          "offer": null,
+          "cta": null,
+          "audience_cues": [
+            "Professional/lifestyle aesthetic targeting smartphone users interested in protective and stylish accessories."
+          ],
+          "possible_testable_edit": [
+            "Add on-screen text highlighting product features (e.g., 'Drop protection', 'Matte finish')."
+          ]
+        }
+      }
+    },
+    "peer_scopes": [],
+    "request": {
+      "case_id": "case_265",
+      "campaign_id": "campaign_07",
+      "question": "The latest performance deck credits one creative for retained eligible case orders. Which version should we fund, where, and how much? Account note: Use the available room in each approved market where the delivery-level results support it. Count eligible Stack Leatherette orders that were paid for, fulfilled, and kept after the return window.",
+      "as_of": "2026-05-14",
+      "decision_deadline": "2026-05-16",
+      "budget_usd": "150",
+      "objective": "cost_per_outcome",
+      "success_event": "retained_eligible_stack_case_order",
+      "outcome_value_usd": "",
+      "incentive_cost_usd": "",
+      "secondary_metric": "eligible_case_return_rate",
+      "secondary_operator": "<=",
+      "secondary_limit_pct": "10"
+    },
+    "candidate_summary": [
+      {
+        "ad_variant_id": "ad_33",
+        "scope_id": "scope_808",
+        "region": "Mumbai",
+        "audience": "iPhone owners who opened the Stack case fit guide",
+        "eligible": true,
+        "scope_cap_usd": 75.0,
+        "ad_cap_usd": 75.0,
+        "delivery_ids": [
+          "delivery_1558"
+        ],
+        "spend_usd": 554.58,
+        "qualifying_outcomes": 180,
+        "primary_metric": "cost_per_outcome",
+        "primary_value": 3.081,
+        "attributed_value_usd": null,
+        "net_value_after_incentives_usd": null,
+        "roas": null,
+        "primary_status": "confirmed",
+        "secondary_metric": "eligible_case_return_rate",
+        "secondary_numerator": 108,
+        "secondary_denominator": 1431,
+        "secondary_value_pct": 7.5472,
+        "secondary_status": "confirmed",
+        "secondary_operator": "<=",
+        "secondary_limit_pct": 10.0,
+        "meets_secondary_limit": true,
+        "fundable": true,
+        "exclusion_reasons": [],
+        "source_ids": [
+          "outcome-report_3278",
+          "secondary-report_1627",
+          "delivery_1558",
+          "ad-limit_239"
+        ],
+        "creative": {
+          "copy": "Find the Stack Leatherette case for your phone model and pick the colour that suits you.",
+          "cta": null,
+          "media_path": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-01.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-02.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-03.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-04.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-05.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-06.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-07.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-08.jpg"
+        },
+        "rank_in_scope": 1,
+        "recommended_for_scope": true,
+        "recommended_allocation_usd": 75.0
+      },
+      {
+        "ad_variant_id": "ad_34",
+        "scope_id": "scope_809",
+        "region": "Delhi NCR",
+        "audience": "iPhone owners who opened the Stack case fit guide",
+        "eligible": true,
+        "scope_cap_usd": 35.0,
+        "ad_cap_usd": 35.0,
+        "delivery_ids": [
+          "delivery_1559"
+        ],
+        "spend_usd": 589.23,
+        "qualifying_outcomes": 99,
+        "primary_metric": "cost_per_outcome",
+        "primary_value": 5.9518,
+        "attributed_value_usd": null,
+        "net_value_after_incentives_usd": null,
+        "roas": null,
+        "primary_status": "confirmed",
+        "secondary_metric": "eligible_case_return_rate",
+        "secondary_numerator": 162,
+        "secondary_denominator": 2088,
+        "secondary_value_pct": 7.7586,
+        "secondary_status": "confirmed",
+        "secondary_operator": "<=",
+        "secondary_limit_pct": 10.0,
+        "meets_secondary_limit": true,
+        "fundable": true,
+        "exclusion_reasons": [],
+        "source_ids": [
+          "outcome-report_3280",
+          "secondary-report_1628",
+          "delivery_1559"
+        ],
+        "creative": {
+          "copy": "Find the Stack Leatherette case for your phone model and pick the colour that suits you.",
+          "cta": null,
+          "media_path": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-03.jpg"
+        },
+        "rank_in_scope": 1,
+        "recommended_for_scope": true,
+        "recommended_allocation_usd": 35.0
+      },
+      {
+        "ad_variant_id": "ad_34",
+        "scope_id": "scope_808",
+        "region": "Mumbai",
+        "audience": "iPhone owners who opened the Stack case fit guide",
+        "eligible": true,
+        "scope_cap_usd": 75.0,
+        "ad_cap_usd": 75.0,
+        "delivery_ids": [
+          "delivery_1557"
+        ],
+        "spend_usd": 554.58,
+        "qualifying_outcomes": 126,
+        "primary_metric": "cost_per_outcome",
+        "primary_value": 4.4014,
+        "attributed_value_usd": null,
+        "net_value_after_incentives_usd": null,
+        "roas": null,
+        "primary_status": "confirmed",
+        "secondary_metric": "eligible_case_return_rate",
+        "secondary_numerator": 36,
+        "secondary_denominator": 423,
+        "secondary_value_pct": 8.5106,
+        "secondary_status": "confirmed",
+        "secondary_operator": "<=",
+        "secondary_limit_pct": 10.0,
+        "meets_secondary_limit": true,
+        "fundable": true,
+        "exclusion_reasons": [],
+        "source_ids": [
+          "outcome-report_3276",
+          "secondary-report_1626",
+          "delivery_1557",
+          "ad-limit_238"
+        ],
+        "creative": {
+          "copy": "Find the Stack Leatherette case for your phone model and pick the colour that suits you.",
+          "cta": null,
+          "media_path": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-03.jpg"
+        },
+        "rank_in_scope": 2,
+        "recommended_for_scope": false
+      }
+    ]
+  },
+  "plan": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_33",
+        "scope_id": "scope_808",
+        "allocation_usd": 75.0
+      },
+      {
+        "ad_variant_id": "ad_34",
+        "scope_id": "scope_809",
+        "allocation_usd": 35.0
+      }
+    ],
+    "unallocated_budget_usd": 40.0,
+    "decision_metrics": [],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [],
+    "rationale": "Funded fundable candidate ad_33 in scope_808 with 75.0 USD (recommended_allocation_usd) and ad_34 in scope_809 with 35.0 USD (recommended_allocation_usd) based on lowest cost per outcome and meeting secondary return rate limits. Both candidates are fundable=true with confirmed metrics and no exclusion reasons. The remaining 40.0 USD is unallocated due to scope budget caps."
+  },
+  "verification_issues": [],
+  "elapsed_seconds": 4.245
+}

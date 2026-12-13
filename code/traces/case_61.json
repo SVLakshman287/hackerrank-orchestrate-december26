@@ -1,0 +1,459 @@
+{
+  "case_id": "case_61",
+  "request": {
+    "case_id": "case_61",
+    "campaign_id": "campaign_14",
+    "question": "Which existing ad can we fund under the placement review, and what exactly should we keep visible? Would explaining the first session more plainly improve verified opens? Placement approval requires the shipped creative to use football-season first-app-session explainer. Count one eligible first app open following a new install attributed to the ad.",
+    "as_of": "2026-09-17",
+    "decision_deadline": "2026-09-19",
+    "budget_usd": "140",
+    "objective": "cost_per_outcome",
+    "success_event": "eligible_attributed_first_app_open",
+    "outcome_value_usd": "",
+    "incentive_cost_usd": "",
+    "secondary_metric": "install_eligibility_rejection_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": "5"
+  },
+  "model": "gemini-2.5-flash",
+  "evidence": {
+    "brief": "",
+    "scopes_and_limits": {
+      "scopes": [
+        {
+          "scope_id": "scope_1087",
+          "case_id": "case_61",
+          "country": "US",
+          "region": "designated area A",
+          "audience": "Eligible first-time app users following football",
+          "platform": "Facebook",
+          "channel": "facebook_feed",
+          "device": "mobile",
+          "os": "iOS",
+          "language": "en-US",
+          "age_band": "18+",
+          "eligible": 1,
+          "max_spend_usd": 140.0
+        },
+        {
+          "scope_id": "scope_1088",
+          "case_id": "case_61",
+          "country": "US",
+          "region": "designated area B",
+          "audience": "Eligible first-time app users following football",
+          "platform": "Facebook",
+          "channel": "facebook_feed",
+          "device": "mobile",
+          "os": "Android",
+          "language": "en-US",
+          "age_band": "18+",
+          "eligible": 0,
+          "max_spend_usd": null
+        }
+      ],
+      "ad_limits": []
+    },
+    "deliveries": [
+      {
+        "delivery_id": "delivery_1968",
+        "scope_id": "scope_1087",
+        "delivery_date": "2026-08-01",
+        "impressions": 42890,
+        "clicks": 1299,
+        "interactions": 1870,
+        "video_starts": null,
+        "spend_usd": 635.16,
+        "ad_id": "ad_63"
+      },
+      {
+        "delivery_id": "delivery_1969",
+        "scope_id": "scope_1087",
+        "delivery_date": "2026-08-01",
+        "impressions": 37632,
+        "clicks": 1017,
+        "interactions": 1372,
+        "video_starts": null,
+        "spend_usd": 635.16,
+        "ad_id": "ad_64"
+      },
+      {
+        "delivery_id": "delivery_1970",
+        "scope_id": "scope_1088",
+        "delivery_date": "2026-07-18",
+        "impressions": 52042,
+        "clicks": 2361,
+        "interactions": 2882,
+        "video_starts": null,
+        "spend_usd": 773.58,
+        "ad_id": "ad_164"
+      }
+    ],
+    "outcomes": [
+      {
+        "report_id": "outcome-report_4135",
+        "delivery_id": "delivery_1968",
+        "event": "eligible_app_install",
+        "stage": "funnel",
+        "count": 360,
+        "reported_on": "2026-08-03",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_4136",
+        "delivery_id": "delivery_1968",
+        "event": "eligible_attributed_first_app_open",
+        "stage": "outcome",
+        "count": 78,
+        "reported_on": "2026-08-04",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_4137",
+        "delivery_id": "delivery_1969",
+        "event": "eligible_app_install",
+        "stage": "funnel",
+        "count": 264,
+        "reported_on": "2026-08-03",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_4138",
+        "delivery_id": "delivery_1969",
+        "event": "eligible_attributed_first_app_open",
+        "stage": "outcome",
+        "count": 78,
+        "reported_on": "2026-08-04",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_4139",
+        "delivery_id": "delivery_1970",
+        "event": "eligible_app_install",
+        "stage": "funnel",
+        "count": 804,
+        "reported_on": "2026-07-20",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_4140",
+        "delivery_id": "delivery_1970",
+        "event": "eligible_attributed_first_app_open",
+        "stage": "outcome",
+        "count": 114,
+        "reported_on": "2026-07-21",
+        "settles_on": null,
+        "measurement_definition": null
+      }
+    ],
+    "secondary_reports": [
+      {
+        "report_id": "secondary-report_2035",
+        "delivery_id": "delivery_1968",
+        "metric": "install_eligibility_rejection_rate",
+        "numerator": 6,
+        "denominator": 360,
+        "window_days": 3,
+        "reported_on": "2026-08-05",
+        "settles_on": null
+      },
+      {
+        "report_id": "secondary-report_2036",
+        "delivery_id": "delivery_1969",
+        "metric": "install_eligibility_rejection_rate",
+        "numerator": 6,
+        "denominator": 264,
+        "window_days": 3,
+        "reported_on": "2026-08-08",
+        "settles_on": null
+      },
+      {
+        "report_id": "secondary-report_2037",
+        "delivery_id": "delivery_1970",
+        "metric": "install_eligibility_rejection_rate",
+        "numerator": 18,
+        "denominator": 804,
+        "window_days": 3,
+        "reported_on": "2026-07-21",
+        "settles_on": null
+      }
+    ],
+    "ab_tests": [],
+    "video_segments": [],
+    "ads": [
+      {
+        "ad_id": "ad_66",
+        "campaign_id": "campaign_14",
+        "ad_copy": "Introducing the new way to play - Battle Royale!🏈 Snake Drafts. BIG Same-Day Prizes!",
+        "cta": "Install Now",
+        "media_path": "media/draftkings/battle-royale-app-1697032385453118.jpg",
+        "ad_source": "campaign",
+        "brand": "DraftKings"
+      },
+      {
+        "ad_id": "ad_65",
+        "campaign_id": "campaign_14",
+        "ad_copy": "Get in on the action and take your shot to win BIG all season long!🏈 Play DraftKings DFS today!",
+        "cta": "Install Now",
+        "media_path": "media/draftkings/football-season-app-1321092556798997.jpg",
+        "ad_source": "campaign",
+        "brand": "DraftKings"
+      },
+      {
+        "ad_id": "ad_64",
+        "campaign_id": "campaign_14",
+        "ad_copy": "New to the DraftKings fantasy app? Eligible adults can download it and see what the first session looks like.",
+        "cta": "Install Now",
+        "media_path": "media/draftkings/football-season-app-1321092556798997.jpg",
+        "ad_source": "campaign",
+        "brand": "DraftKings"
+      },
+      {
+        "ad_id": "ad_63",
+        "campaign_id": "campaign_14",
+        "ad_copy": "Want to see how Battle Royale works? Eligible adults can open the DraftKings fantasy app and explore the format.",
+        "cta": "Install Now",
+        "media_path": "media/draftkings/battle-royale-app-1697032385453118.jpg",
+        "ad_source": "campaign",
+        "brand": "DraftKings"
+      },
+      {
+        "ad_id": "ad_165",
+        "campaign_id": "campaign_14",
+        "ad_copy": "Eligible adults can open the fantasy app to see the Battle Royale format.\nWant to see how Battle Royale works? Eligible adults can open the DraftKings fantasy app and explore the format.",
+        "cta": "Learn More",
+        "media_path": "media/draftkings/battle-royale-app-1697032385453118.jpg",
+        "ad_source": "campaign",
+        "brand": "DraftKings"
+      },
+      {
+        "ad_id": "ad_164",
+        "campaign_id": "campaign_14",
+        "ad_copy": "Eligible adults can open the fantasy app to see the Battle Royale format.\nWant to see how Battle Royale works? Eligible adults can open the DraftKings fantasy app and explore the format.",
+        "cta": "Install Now",
+        "media_path": "media/draftkings/battle-royale-app-1697032385453118.jpg",
+        "ad_source": "campaign",
+        "brand": "DraftKings"
+      }
+    ],
+    "creative_analysis": {
+      "media/draftkings/battle-royale-app-1697032385453118.jpg": {
+        "status": "analyzed",
+        "model": "gemini-2.5-flash",
+        "analysis": {
+          "scenes_objects": [
+            "Dark, textured background resembling armor scales or dragon scales.",
+            "Orange banner across the top with black text.",
+            "Large stylized logo in white and orange with an orange crown icon."
+          ],
+          "timestamp_moments": {
+            "0:00": "Static title card displaying 'INTRODUCING BATTLE ROYALE' on a dark textured background."
+          },
+          "on_screen_text": [
+            "INTRODUCING",
+            "BATTLE ROYALE",
+            "GAMBLING PROBLEM? CALL 1-800-GAMBLER or 877-8-HOPENY/text HOPENY (467369) (NY)..."
+          ],
+          "offer": "Introduction of 'Battle Royale' feature by DraftKings.",
+          "cta": "None explicitly stated as text or spoken.",
+          "audience_cues": [
+            "DraftKings branding logo",
+            "NFL official partner logo"
+          ],
+          "testable_edit": "Add a clear Call-To-Action button such as 'Play Now' or 'Join Here' at the bottom of the screen to drive immediate user action."
+        }
+      },
+      "media/draftkings/football-season-app-1321092556798997.jpg": {
+        "status": "analyzed",
+        "model": "gemini-2.5-flash",
+        "analysis": {
+          "scenes_and_objects": [
+            "A dark background featuring a football field graphic.",
+            "A DraftKings and NFL logo watermark at the top left.",
+            "A smartphone screen mockup on the right displaying a winning fantasy lineup and stats.",
+            "A circular white badge saying 'WINNING LINEUP!' overlapping the phone and background."
+          ],
+          "opening_or_timestamps": "0:00 - Static display of winning lineup and promotional copy.",
+          "on_screen_text": [
+            "DRAFT KINGS Official Daily Fantasy Partner of the NFL",
+            "THIS PLAYER WON $50,000 WITH ONE $3 LINEUP",
+            "Could your lineup be next? Play for BIG weekly prizes.",
+            "Winning lineup for NFL Play-Action contest",
+            "GAMBLING PROBLEM? CALL 1-800-GAMBLER..."
+          ],
+          "offer": "Play for BIG weekly prizes with a $3 entry lineup.",
+          "cta": "Play for BIG weekly prizes",
+          "audience_cues": "Fantasy football players and sports bettors.",
+          "testable_edit": "Test highlighting different winning amounts (e.g., $10,000 vs $50,000) or entry fees ($1 vs $3)."
+        }
+      }
+    },
+    "peer_scopes": [],
+    "request": {
+      "case_id": "case_61",
+      "campaign_id": "campaign_14",
+      "question": "Which existing ad can we fund under the placement review, and what exactly should we keep visible? Would explaining the first session more plainly improve verified opens? Placement approval requires the shipped creative to use football-season first-app-session explainer. Count one eligible first app open following a new install attributed to the ad.",
+      "as_of": "2026-09-17",
+      "decision_deadline": "2026-09-19",
+      "budget_usd": "140",
+      "objective": "cost_per_outcome",
+      "success_event": "eligible_attributed_first_app_open",
+      "outcome_value_usd": "",
+      "incentive_cost_usd": "",
+      "secondary_metric": "install_eligibility_rejection_rate",
+      "secondary_operator": "<=",
+      "secondary_limit_pct": "5"
+    },
+    "candidate_summary": [
+      {
+        "ad_variant_id": "ad_63",
+        "scope_id": "scope_1087",
+        "region": "designated area A",
+        "audience": "Eligible first-time app users following football",
+        "eligible": true,
+        "scope_cap_usd": 140.0,
+        "ad_cap_usd": 140.0,
+        "delivery_ids": [
+          "delivery_1968"
+        ],
+        "spend_usd": 635.16,
+        "qualifying_outcomes": 78,
+        "primary_metric": "cost_per_outcome",
+        "primary_value": 8.1431,
+        "attributed_value_usd": null,
+        "net_value_after_incentives_usd": null,
+        "roas": null,
+        "primary_status": "confirmed",
+        "secondary_metric": "install_eligibility_rejection_rate",
+        "secondary_numerator": 6,
+        "secondary_denominator": 360,
+        "secondary_value_pct": 1.6667,
+        "secondary_status": "confirmed",
+        "secondary_operator": "<=",
+        "secondary_limit_pct": 5.0,
+        "meets_secondary_limit": true,
+        "fundable": true,
+        "exclusion_reasons": [],
+        "source_ids": [
+          "outcome-report_4136",
+          "secondary-report_2035",
+          "delivery_1968"
+        ],
+        "creative": {
+          "copy": "Want to see how Battle Royale works? Eligible adults can open the DraftKings fantasy app and explore the format.",
+          "cta": "Install Now",
+          "media_path": "media/draftkings/battle-royale-app-1697032385453118.jpg"
+        },
+        "rank_in_scope": 1,
+        "recommended_for_scope": true,
+        "recommended_allocation_usd": 140.0
+      },
+      {
+        "ad_variant_id": "ad_64",
+        "scope_id": "scope_1087",
+        "region": "designated area A",
+        "audience": "Eligible first-time app users following football",
+        "eligible": true,
+        "scope_cap_usd": 140.0,
+        "ad_cap_usd": 140.0,
+        "delivery_ids": [
+          "delivery_1969"
+        ],
+        "spend_usd": 635.16,
+        "qualifying_outcomes": 78,
+        "primary_metric": "cost_per_outcome",
+        "primary_value": 8.1431,
+        "attributed_value_usd": null,
+        "net_value_after_incentives_usd": null,
+        "roas": null,
+        "primary_status": "confirmed",
+        "secondary_metric": "install_eligibility_rejection_rate",
+        "secondary_numerator": 6,
+        "secondary_denominator": 264,
+        "secondary_value_pct": 2.2727,
+        "secondary_status": "confirmed",
+        "secondary_operator": "<=",
+        "secondary_limit_pct": 5.0,
+        "meets_secondary_limit": true,
+        "fundable": true,
+        "exclusion_reasons": [],
+        "source_ids": [
+          "outcome-report_4138",
+          "secondary-report_2036",
+          "delivery_1969"
+        ],
+        "creative": {
+          "copy": "New to the DraftKings fantasy app? Eligible adults can download it and see what the first session looks like.",
+          "cta": "Install Now",
+          "media_path": "media/draftkings/football-season-app-1321092556798997.jpg"
+        },
+        "rank_in_scope": 2,
+        "recommended_for_scope": false
+      },
+      {
+        "ad_variant_id": "ad_164",
+        "scope_id": "scope_1088",
+        "region": "designated area B",
+        "audience": "Eligible first-time app users following football",
+        "eligible": false,
+        "scope_cap_usd": null,
+        "ad_cap_usd": 0.0,
+        "delivery_ids": [
+          "delivery_1970"
+        ],
+        "spend_usd": 773.58,
+        "qualifying_outcomes": 114,
+        "primary_metric": "cost_per_outcome",
+        "primary_value": 6.7858,
+        "attributed_value_usd": null,
+        "net_value_after_incentives_usd": null,
+        "roas": null,
+        "primary_status": "confirmed",
+        "secondary_metric": "install_eligibility_rejection_rate",
+        "secondary_numerator": 18,
+        "secondary_denominator": 804,
+        "secondary_value_pct": 2.2388,
+        "secondary_status": "confirmed",
+        "secondary_operator": "<=",
+        "secondary_limit_pct": 5.0,
+        "meets_secondary_limit": true,
+        "fundable": false,
+        "exclusion_reasons": [
+          "scope_ineligible",
+          "no_spend_capacity"
+        ],
+        "source_ids": [
+          "outcome-report_4140",
+          "secondary-report_2037",
+          "delivery_1970"
+        ],
+        "creative": {
+          "copy": "Eligible adults can open the fantasy app to see the Battle Royale format.\nWant to see how Battle Royale works? Eligible adults can open the DraftKings fantasy app and explore the format.",
+          "cta": "Install Now",
+          "media_path": "media/draftkings/battle-royale-app-1697032385453118.jpg"
+        }
+      }
+    ]
+  },
+  "plan": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_63",
+        "scope_id": "scope_1087",
+        "allocation_usd": 140.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [],
+    "rationale": "Ad ad_63 is fundable, ranked first in scope_1087, meets the secondary limit of install_eligibility_rejection_rate (1.6667% <= 5.0%), and has confirmed primary metrics (cost_per_outcome of 8.1431, citing outcome-report_4136, secondary-report_2035, delivery_1968). Ad ad_64 is fundable but recommended_for_scope is false. Ad ad_164 is not fundable due to scope_ineligible and no_spend_capacity (citing outcome-report_4140, secondary-report_2037, delivery_1970). The maximum recommended allocation of 140.0 USD for ad_63 utilizes the entire budget of 140 USD."
+  },
+  "verification_issues": [],
+  "elapsed_seconds": 8.931
+}

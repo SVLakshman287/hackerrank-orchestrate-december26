@@ -1,0 +1,473 @@
+{
+  "case_id": "case_562",
+  "request": {
+    "case_id": "case_562",
+    "campaign_id": "campaign_12",
+    "question": "Which creative earns the next $130 when the client is optimizing for attended qualified demos and caps the qualified demo no-show rate at 20%? Count one attended Token Spend Management demo per qualifying company.",
+    "as_of": "2026-01-17",
+    "decision_deadline": "2026-01-21",
+    "budget_usd": "130",
+    "objective": "cost_per_outcome",
+    "success_event": "attended_qualified_token_spend_demo",
+    "outcome_value_usd": "",
+    "incentive_cost_usd": "",
+    "secondary_metric": "qualified_demo_no_show_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": "20"
+  },
+  "model": "gemini-2.5-flash",
+  "evidence": {
+    "brief": "",
+    "scopes_and_limits": {
+      "scopes": [
+        {
+          "scope_id": "scope_623",
+          "case_id": "case_562",
+          "country": "US",
+          "region": "Northeast",
+          "audience": "Finance leads trying to trace AI charges to teams",
+          "platform": "LinkedIn",
+          "channel": "linkedin_feed",
+          "device": "desktop",
+          "os": "web",
+          "language": "en-US",
+          "age_band": "45-54",
+          "eligible": 1,
+          "max_spend_usd": 130.0
+        },
+        {
+          "scope_id": "scope_624",
+          "case_id": "case_562",
+          "country": "US",
+          "region": "West Coast",
+          "audience": "Finance leads trying to trace AI charges to teams",
+          "platform": "LinkedIn",
+          "channel": "linkedin_feed",
+          "device": "desktop",
+          "os": "web",
+          "language": "en-US",
+          "age_band": "45-54",
+          "eligible": 0,
+          "max_spend_usd": null
+        }
+      ],
+      "ad_limits": []
+    },
+    "deliveries": [
+      {
+        "delivery_id": "delivery_1264",
+        "scope_id": "scope_623",
+        "delivery_date": "2025-12-16",
+        "impressions": 33655,
+        "clicks": 1215,
+        "interactions": 1511,
+        "video_starts": null,
+        "spend_usd": 324.76,
+        "ad_id": "ad_54"
+      },
+      {
+        "delivery_id": "delivery_1265",
+        "scope_id": "scope_623",
+        "delivery_date": "2025-12-16",
+        "impressions": 21137,
+        "clicks": 519,
+        "interactions": 663,
+        "video_starts": null,
+        "spend_usd": 324.76,
+        "ad_id": "ad_55"
+      },
+      {
+        "delivery_id": "delivery_1266",
+        "scope_id": "scope_624",
+        "delivery_date": "2025-12-04",
+        "impressions": 18113,
+        "clicks": 471,
+        "interactions": 562,
+        "video_starts": null,
+        "spend_usd": 405.96,
+        "ad_id": "ad_54"
+      }
+    ],
+    "outcomes": [
+      {
+        "report_id": "outcome-report_2653",
+        "delivery_id": "delivery_1264",
+        "event": "demo_booked",
+        "stage": "funnel",
+        "count": 393,
+        "reported_on": "2025-12-17",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_2654",
+        "delivery_id": "delivery_1264",
+        "event": "attended_qualified_token_spend_demo",
+        "stage": "outcome",
+        "count": 76,
+        "reported_on": "2025-12-21",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_2655",
+        "delivery_id": "delivery_1265",
+        "event": "demo_booked",
+        "stage": "funnel",
+        "count": 143,
+        "reported_on": "2025-12-18",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_2656",
+        "delivery_id": "delivery_1265",
+        "event": "attended_qualified_token_spend_demo",
+        "stage": "outcome",
+        "count": 56,
+        "reported_on": "2025-12-21",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_2657",
+        "delivery_id": "delivery_1266",
+        "event": "demo_booked",
+        "stage": "funnel",
+        "count": 145,
+        "reported_on": "2025-12-05",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_2658",
+        "delivery_id": "delivery_1266",
+        "event": "attended_qualified_token_spend_demo",
+        "stage": "outcome",
+        "count": 100,
+        "reported_on": "2025-12-09",
+        "settles_on": null,
+        "measurement_definition": null
+      }
+    ],
+    "secondary_reports": [
+      {
+        "report_id": "secondary-report_1333",
+        "delivery_id": "delivery_1264",
+        "metric": "qualified_demo_no_show_rate",
+        "numerator": 78,
+        "denominator": 390,
+        "window_days": 3,
+        "reported_on": "2025-12-19",
+        "settles_on": null
+      },
+      {
+        "report_id": "secondary-report_1334",
+        "delivery_id": "delivery_1265",
+        "metric": "qualified_demo_no_show_rate",
+        "numerator": 18,
+        "denominator": 100,
+        "window_days": 3,
+        "reported_on": "2025-12-21",
+        "settles_on": null
+      },
+      {
+        "report_id": "secondary-report_1335",
+        "delivery_id": "delivery_1266",
+        "metric": "qualified_demo_no_show_rate",
+        "numerator": 19,
+        "denominator": 100,
+        "window_days": 3,
+        "reported_on": "2025-12-11",
+        "settles_on": null
+      }
+    ],
+    "ab_tests": [],
+    "video_segments": [],
+    "ads": [
+      {
+        "ad_id": "ad_57",
+        "campaign_id": "campaign_12",
+        "ad_copy": "Give Finance a clearer view of connected AI spend across supported providers with Ramp Token Spend Management. Explore it in a demo.",
+        "cta": "Learn More",
+        "media_path": "media/ramp/ai-spend-visibility-29895819873336825.jpg",
+        "ad_source": "campaign",
+        "brand": "Ramp"
+      },
+      {
+        "ad_id": "ad_54",
+        "campaign_id": "campaign_12",
+        "ad_copy": "Need to know which teams own your AI spend? See how Ramp Token Spend Management helps finance trace costs to the people and projects behind them.",
+        "cta": "Learn More",
+        "media_path": "media/ramp/ai-cost-ownership-2699190287187759.jpg",
+        "ad_source": "campaign",
+        "brand": "Ramp"
+      },
+      {
+        "ad_id": "ad_56",
+        "campaign_id": "campaign_12",
+        "ad_copy": "Bring clearer ownership to connected AI spend. Ramp Token Spend Management helps teams investigate cost by team, project or key where available.",
+        "cta": "Learn More",
+        "media_path": "media/ramp/ai-cost-ownership-2699190287187759.jpg",
+        "ad_source": "campaign",
+        "brand": "Ramp"
+      },
+      {
+        "ad_id": "ad_55",
+        "campaign_id": "campaign_12",
+        "ad_copy": "Give Finance a clearer view of connected AI spend across supported providers with Ramp Token Spend Management. Explore it in a demo.",
+        "cta": "Request a demo",
+        "media_path": "media/ramp/ai-spend-visibility-29895819873336825.jpg",
+        "ad_source": "campaign",
+        "brand": "Ramp"
+      },
+      {
+        "ad_id": "ad_161",
+        "campaign_id": "campaign_12",
+        "ad_copy": "See which team owns a charge before your next AI-spend review.\nNeed to know which teams own your AI spend? See how Ramp Token Spend Management helps finance trace costs to the people and projects behind them.",
+        "cta": "See Details",
+        "media_path": "media/ramp/ai-cost-ownership-2699190287187759.jpg",
+        "ad_source": "campaign",
+        "brand": "Ramp"
+      },
+      {
+        "ad_id": "ad_160",
+        "campaign_id": "campaign_12",
+        "ad_copy": "See which team owns a charge before your next AI-spend review.\nNeed to know which teams own your AI spend? See how Ramp Token Spend Management helps finance trace costs to the people and projects behind them.",
+        "cta": "Learn More",
+        "media_path": "media/ramp/ai-cost-ownership-2699190287187759.jpg",
+        "ad_source": "campaign",
+        "brand": "Ramp"
+      }
+    ],
+    "creative_analysis": {
+      "media/ramp/ai-spend-visibility-29895819873336825.jpg": {
+        "status": "analyzed",
+        "model": "gemini-2.5-flash",
+        "analysis": {
+          "scenes_objects": [
+            "Gradient green background with a blurred, abstract surface texture",
+            "Ramp logo positioned in the top-left corner",
+            "A main white UI card displaying 'Insights AI token spend' with tabs (Overview, Briefing, API keys, People) and metric boxes (Total spend $106K, Price per million tokens $9.51)",
+            "An overlapping white popup card showing 'Cursor' and '$1,090' with a blue progress bar",
+            "A secondary floating card displaying '2.46B Output tokens'"
+          ],
+          "opening_or_timestamp_moments": {
+            "0:00": "Static view of the Ramp dashboard interface overlaying a green gradient background with the main headline visible."
+          },
+          "on_screen_text_copy": [
+            "ramp",
+            "AI spend changed. Know why.",
+            "Trace changes by provider and model.",
+            "Insights",
+            "AI token spend",
+            "Overview",
+            "Briefing",
+            "API keys",
+            "People",
+            "Total spend $106K ->",
+            "Price per million tokens $9.51 ->",
+            "Cursor",
+            "$1,090",
+            "2.46B Output tokens"
+          ],
+          "offer": "None",
+          "cta": "None",
+          "audience_ cues": [
+            "Targets business professionals and finance teams managing AI software subscriptions and token-based usage."
+          ],
+          "possible_testable_edit": [
+            "Test adding an explicit CTA button such as 'Get Started' or 'Explore Insights' at the bottom of the image."
+          ]
+        }
+      },
+      "media/ramp/ai-cost-ownership-2699190287187759.jpg": {
+        "status": "analyzed",
+        "model": "gemini-2.5-flash",
+        "analysis": {
+          "scenes_objects": [
+            "Green gradient background",
+            "UI mockup cards displaying AI spend data, token usage, and specific AI models like Claude Opus 4.6"
+          ],
+          "opening_or_timestamp_moments": "0:00 - Static display of Ramp branding and AI spend analytics UI",
+          "on_screen_text_copy": [
+            "ramp",
+            "AI costs. Clearer ownership.",
+            "See spend by team, project or key where available.",
+            "$884K spent this week",
+            "Claude Opus 4.6 $598,400",
+            "Opus 4.6 Highest spend",
+            "984M Total tokens consumed"
+          ],
+          "offer": "None",
+          "cta": "None explicitly stated",
+          "audience_cues": "Targeted at finance teams, engineering managers, or executives tracking AI infrastructure and tool expenditure",
+          "possible_testable_edit": "Add a clear button CTA such as 'See how it works' or 'Book a demo'"
+        }
+      }
+    },
+    "peer_scopes": [],
+    "request": {
+      "case_id": "case_562",
+      "campaign_id": "campaign_12",
+      "question": "Which creative earns the next $130 when the client is optimizing for attended qualified demos and caps the qualified demo no-show rate at 20%? Count one attended Token Spend Management demo per qualifying company.",
+      "as_of": "2026-01-17",
+      "decision_deadline": "2026-01-21",
+      "budget_usd": "130",
+      "objective": "cost_per_outcome",
+      "success_event": "attended_qualified_token_spend_demo",
+      "outcome_value_usd": "",
+      "incentive_cost_usd": "",
+      "secondary_metric": "qualified_demo_no_show_rate",
+      "secondary_operator": "<=",
+      "secondary_limit_pct": "20"
+    },
+    "candidate_summary": [
+      {
+        "ad_variant_id": "ad_54",
+        "scope_id": "scope_623",
+        "region": "Northeast",
+        "audience": "Finance leads trying to trace AI charges to teams",
+        "eligible": true,
+        "scope_cap_usd": 130.0,
+        "ad_cap_usd": 130.0,
+        "delivery_ids": [
+          "delivery_1264"
+        ],
+        "spend_usd": 324.76,
+        "qualifying_outcomes": 76,
+        "primary_metric": "cost_per_outcome",
+        "primary_value": 4.2732,
+        "attributed_value_usd": null,
+        "net_value_after_incentives_usd": null,
+        "roas": null,
+        "primary_status": "confirmed",
+        "secondary_metric": "qualified_demo_no_show_rate",
+        "secondary_numerator": 78,
+        "secondary_denominator": 390,
+        "secondary_value_pct": 20.0,
+        "secondary_status": "confirmed",
+        "secondary_operator": "<=",
+        "secondary_limit_pct": 20.0,
+        "meets_secondary_limit": true,
+        "fundable": true,
+        "exclusion_reasons": [],
+        "source_ids": [
+          "outcome-report_2654",
+          "secondary-report_1333",
+          "delivery_1264"
+        ],
+        "creative": {
+          "copy": "Need to know which teams own your AI spend? See how Ramp Token Spend Management helps finance trace costs to the people and projects behind them.",
+          "cta": "Learn More",
+          "media_path": "media/ramp/ai-cost-ownership-2699190287187759.jpg"
+        },
+        "rank_in_scope": 1,
+        "recommended_for_scope": true,
+        "recommended_allocation_usd": 130.0
+      },
+      {
+        "ad_variant_id": "ad_55",
+        "scope_id": "scope_623",
+        "region": "Northeast",
+        "audience": "Finance leads trying to trace AI charges to teams",
+        "eligible": true,
+        "scope_cap_usd": 130.0,
+        "ad_cap_usd": 130.0,
+        "delivery_ids": [
+          "delivery_1265"
+        ],
+        "spend_usd": 324.76,
+        "qualifying_outcomes": 56,
+        "primary_metric": "cost_per_outcome",
+        "primary_value": 5.7993,
+        "attributed_value_usd": null,
+        "net_value_after_incentives_usd": null,
+        "roas": null,
+        "primary_status": "confirmed",
+        "secondary_metric": "qualified_demo_no_show_rate",
+        "secondary_numerator": 18,
+        "secondary_denominator": 100,
+        "secondary_value_pct": 18.0,
+        "secondary_status": "confirmed",
+        "secondary_operator": "<=",
+        "secondary_limit_pct": 20.0,
+        "meets_secondary_limit": true,
+        "fundable": true,
+        "exclusion_reasons": [],
+        "source_ids": [
+          "outcome-report_2656",
+          "secondary-report_1334",
+          "delivery_1265"
+        ],
+        "creative": {
+          "copy": "Give Finance a clearer view of connected AI spend across supported providers with Ramp Token Spend Management. Explore it in a demo.",
+          "cta": "Request a demo",
+          "media_path": "media/ramp/ai-spend-visibility-29895819873336825.jpg"
+        },
+        "rank_in_scope": 2,
+        "recommended_for_scope": false
+      },
+      {
+        "ad_variant_id": "ad_54",
+        "scope_id": "scope_624",
+        "region": "West Coast",
+        "audience": "Finance leads trying to trace AI charges to teams",
+        "eligible": false,
+        "scope_cap_usd": null,
+        "ad_cap_usd": 0.0,
+        "delivery_ids": [
+          "delivery_1266"
+        ],
+        "spend_usd": 405.96,
+        "qualifying_outcomes": 100,
+        "primary_metric": "cost_per_outcome",
+        "primary_value": 4.0596,
+        "attributed_value_usd": null,
+        "net_value_after_incentives_usd": null,
+        "roas": null,
+        "primary_status": "confirmed",
+        "secondary_metric": "qualified_demo_no_show_rate",
+        "secondary_numerator": 19,
+        "secondary_denominator": 100,
+        "secondary_value_pct": 19.0,
+        "secondary_status": "confirmed",
+        "secondary_operator": "<=",
+        "secondary_limit_pct": 20.0,
+        "meets_secondary_limit": true,
+        "fundable": false,
+        "exclusion_reasons": [
+          "scope_ineligible",
+          "no_spend_capacity"
+        ],
+        "source_ids": [
+          "outcome-report_2658",
+          "secondary-report_1335",
+          "delivery_1266"
+        ],
+        "creative": {
+          "copy": "Need to know which teams own your AI spend? See how Ramp Token Spend Management helps finance trace costs to the people and projects behind them.",
+          "cta": "Learn More",
+          "media_path": "media/ramp/ai-cost-ownership-2699190287187759.jpg"
+        }
+      }
+    ]
+  },
+  "plan": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_54",
+        "scope_id": "scope_623",
+        "allocation_usd": 130.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [],
+    "rationale": "Evidence-based allocation with conservative constraint checks."
+  },
+  "verification_issues": [],
+  "elapsed_seconds": 4.067
+}

@@ -1,0 +1,862 @@
+{
+  "case_id": "case_06",
+  "request": {
+    "case_id": "case_06",
+    "campaign_id": "campaign_05",
+    "question": "Postman's account lead wants one cost-per-download figure for the ad you would renew across the United States and Canada. Build it from the two approved deliveries and explain how that figure differs from the form-submission story. Then split the $160 using each market's own failed-delivery check and cap. Credit one download per eligible person when delivery of the guide advertised to them is confirmed.",
+    "as_of": "2026-02-04",
+    "decision_deadline": "2026-02-07",
+    "budget_usd": "160.0",
+    "objective": "cost_per_outcome",
+    "success_event": "unique_confirmed_intended_guide_download",
+    "outcome_value_usd": "",
+    "incentive_cost_usd": "",
+    "secondary_metric": "guide_delivery_failure_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": "7"
+  },
+  "model": "gemini-3.5-flash-lite",
+  "evidence": {
+    "brief": "",
+    "scopes_and_limits": {
+      "scopes": [
+        {
+          "scope_id": "scope_02",
+          "case_id": "case_06",
+          "country": "US",
+          "region": "United States",
+          "audience": "platform engineering leads",
+          "platform": "Facebook",
+          "channel": "facebook_feed",
+          "device": "mobile",
+          "os": "iOS",
+          "language": "en-US",
+          "age_band": "18+",
+          "eligible": 1,
+          "max_spend_usd": 74.0
+        },
+        {
+          "scope_id": "scope_10",
+          "case_id": "case_06",
+          "country": "SG",
+          "region": "Singapore",
+          "audience": "API platform leads at fintech companies",
+          "platform": "Facebook",
+          "channel": "facebook_feed",
+          "device": "desktop",
+          "os": "web",
+          "language": "en-SG",
+          "age_band": "25–54",
+          "eligible": 0,
+          "max_spend_usd": null
+        },
+        {
+          "scope_id": "scope_91",
+          "case_id": "case_06",
+          "country": "DE",
+          "region": "Berlin",
+          "audience": "platform engineering teams at software and insurance companies",
+          "platform": "Facebook",
+          "channel": "facebook_feed",
+          "device": "desktop",
+          "os": "web",
+          "language": "en",
+          "age_band": "25–54",
+          "eligible": 0,
+          "max_spend_usd": null
+        },
+        {
+          "scope_id": "scope_104",
+          "case_id": "case_06",
+          "country": "CA",
+          "region": "Canada",
+          "audience": "platform engineering leads",
+          "platform": "Facebook",
+          "channel": "facebook_feed",
+          "device": "mobile",
+          "os": "Android",
+          "language": "en-CA",
+          "age_band": "18+",
+          "eligible": 1,
+          "max_spend_usd": 95.0
+        }
+      ],
+      "ad_limits": []
+    },
+    "deliveries": [
+      {
+        "delivery_id": "delivery_85",
+        "scope_id": "scope_02",
+        "delivery_date": "2026-01-24",
+        "impressions": 6360,
+        "clicks": 140,
+        "interactions": 149,
+        "video_starts": null,
+        "spend_usd": 56.0,
+        "ad_id": "ad_24"
+      },
+      {
+        "delivery_id": "delivery_86",
+        "scope_id": "scope_02",
+        "delivery_date": "2026-01-22",
+        "impressions": 4540,
+        "clicks": 58,
+        "interactions": 71,
+        "video_starts": null,
+        "spend_usd": 51.0,
+        "ad_id": "ad_27"
+      },
+      {
+        "delivery_id": "delivery_87",
+        "scope_id": "scope_02",
+        "delivery_date": "2026-01-24",
+        "impressions": 8488,
+        "clicks": 75,
+        "interactions": 86,
+        "video_starts": null,
+        "spend_usd": 63.0,
+        "ad_id": "ad_25"
+      },
+      {
+        "delivery_id": "delivery_88",
+        "scope_id": "scope_02",
+        "delivery_date": "2026-01-24",
+        "impressions": 7050,
+        "clicks": 108,
+        "interactions": 127,
+        "video_starts": null,
+        "spend_usd": 76.0,
+        "ad_id": "ad_26"
+      },
+      {
+        "delivery_id": "delivery_89",
+        "scope_id": "scope_10",
+        "delivery_date": "2026-01-22",
+        "impressions": 5929,
+        "clicks": 180,
+        "interactions": 190,
+        "video_starts": null,
+        "spend_usd": 73.0,
+        "ad_id": "ad_26"
+      },
+      {
+        "delivery_id": "delivery_90",
+        "scope_id": "scope_10",
+        "delivery_date": "2026-01-22",
+        "impressions": 5398,
+        "clicks": 154,
+        "interactions": 173,
+        "video_starts": null,
+        "spend_usd": 72.0,
+        "ad_id": "ad_24"
+      },
+      {
+        "delivery_id": "delivery_91",
+        "scope_id": "scope_10",
+        "delivery_date": "2026-01-22",
+        "impressions": 7778,
+        "clicks": 166,
+        "interactions": 182,
+        "video_starts": null,
+        "spend_usd": 64.0,
+        "ad_id": "ad_27"
+      },
+      {
+        "delivery_id": "delivery_92",
+        "scope_id": "scope_10",
+        "delivery_date": "2026-01-24",
+        "impressions": 4599,
+        "clicks": 175,
+        "interactions": 193,
+        "video_starts": null,
+        "spend_usd": 59.0,
+        "ad_id": "ad_25"
+      },
+      {
+        "delivery_id": "delivery_93",
+        "scope_id": "scope_104",
+        "delivery_date": "2026-01-23",
+        "impressions": 8416,
+        "clicks": 140,
+        "interactions": 151,
+        "video_starts": null,
+        "spend_usd": 52.0,
+        "ad_id": "ad_26"
+      },
+      {
+        "delivery_id": "delivery_94",
+        "scope_id": "scope_104",
+        "delivery_date": "2026-01-24",
+        "impressions": 9025,
+        "clicks": 136,
+        "interactions": 143,
+        "video_starts": null,
+        "spend_usd": 54.0,
+        "ad_id": "ad_27"
+      },
+      {
+        "delivery_id": "delivery_95",
+        "scope_id": "scope_104",
+        "delivery_date": "2026-01-22",
+        "impressions": 3227,
+        "clicks": 120,
+        "interactions": 143,
+        "video_starts": null,
+        "spend_usd": 71.0,
+        "ad_id": "ad_24"
+      },
+      {
+        "delivery_id": "delivery_96",
+        "scope_id": "scope_104",
+        "delivery_date": "2026-01-22",
+        "impressions": 3265,
+        "clicks": 58,
+        "interactions": 83,
+        "video_starts": null,
+        "spend_usd": 69.0,
+        "ad_id": "ad_25"
+      },
+      {
+        "delivery_id": "delivery_97",
+        "scope_id": "scope_91",
+        "delivery_date": "2026-01-24",
+        "impressions": 6276,
+        "clicks": 166,
+        "interactions": 195,
+        "video_starts": null,
+        "spend_usd": 55.0,
+        "ad_id": "ad_24"
+      },
+      {
+        "delivery_id": "delivery_98",
+        "scope_id": "scope_91",
+        "delivery_date": "2026-01-24",
+        "impressions": 5705,
+        "clicks": 169,
+        "interactions": 195,
+        "video_starts": null,
+        "spend_usd": 80.0,
+        "ad_id": "ad_25"
+      },
+      {
+        "delivery_id": "delivery_99",
+        "scope_id": "scope_91",
+        "delivery_date": "2026-01-24",
+        "impressions": 4312,
+        "clicks": 124,
+        "interactions": 154,
+        "video_starts": null,
+        "spend_usd": 74.0,
+        "ad_id": "ad_27"
+      },
+      {
+        "delivery_id": "delivery_100",
+        "scope_id": "scope_91",
+        "delivery_date": "2026-01-23",
+        "impressions": 8332,
+        "clicks": 123,
+        "interactions": 153,
+        "video_starts": null,
+        "spend_usd": 54.0,
+        "ad_id": "ad_26"
+      }
+    ],
+    "outcomes": [
+      {
+        "report_id": "outcome-report_169",
+        "delivery_id": "delivery_85",
+        "event": "guide_form_submitted",
+        "stage": "funnel",
+        "count": 38,
+        "reported_on": "2026-01-27",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_170",
+        "delivery_id": "delivery_85",
+        "event": "unique_confirmed_intended_guide_download",
+        "stage": "outcome",
+        "count": 20,
+        "reported_on": "2026-01-27",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_171",
+        "delivery_id": "delivery_86",
+        "event": "guide_form_submitted",
+        "stage": "funnel",
+        "count": 30,
+        "reported_on": "2026-01-25",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_172",
+        "delivery_id": "delivery_86",
+        "event": "unique_confirmed_intended_guide_download",
+        "stage": "outcome",
+        "count": 18,
+        "reported_on": "2026-01-25",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_173",
+        "delivery_id": "delivery_87",
+        "event": "guide_form_submitted",
+        "stage": "funnel",
+        "count": 51,
+        "reported_on": "2026-01-27",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_174",
+        "delivery_id": "delivery_87",
+        "event": "unique_confirmed_intended_guide_download",
+        "stage": "outcome",
+        "count": 14,
+        "reported_on": "2026-01-27",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_175",
+        "delivery_id": "delivery_88",
+        "event": "guide_form_submitted",
+        "stage": "funnel",
+        "count": 44,
+        "reported_on": "2026-01-27",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_176",
+        "delivery_id": "delivery_88",
+        "event": "unique_confirmed_intended_guide_download",
+        "stage": "outcome",
+        "count": 13,
+        "reported_on": "2026-01-27",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_177",
+        "delivery_id": "delivery_89",
+        "event": "guide_form_submitted",
+        "stage": "funnel",
+        "count": 37,
+        "reported_on": "2026-01-25",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_178",
+        "delivery_id": "delivery_89",
+        "event": "unique_confirmed_intended_guide_download",
+        "stage": "outcome",
+        "count": 31,
+        "reported_on": "2026-01-25",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_179",
+        "delivery_id": "delivery_90",
+        "event": "guide_form_submitted",
+        "stage": "funnel",
+        "count": 51,
+        "reported_on": "2026-01-25",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_180",
+        "delivery_id": "delivery_90",
+        "event": "unique_confirmed_intended_guide_download",
+        "stage": "outcome",
+        "count": 29,
+        "reported_on": "2026-01-25",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_181",
+        "delivery_id": "delivery_91",
+        "event": "guide_form_submitted",
+        "stage": "funnel",
+        "count": 31,
+        "reported_on": "2026-01-25",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_182",
+        "delivery_id": "delivery_91",
+        "event": "unique_confirmed_intended_guide_download",
+        "stage": "outcome",
+        "count": 25,
+        "reported_on": "2026-01-25",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_183",
+        "delivery_id": "delivery_92",
+        "event": "guide_form_submitted",
+        "stage": "funnel",
+        "count": 44,
+        "reported_on": "2026-01-27",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_184",
+        "delivery_id": "delivery_92",
+        "event": "unique_confirmed_intended_guide_download",
+        "stage": "outcome",
+        "count": 21,
+        "reported_on": "2026-01-27",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_185",
+        "delivery_id": "delivery_93",
+        "event": "guide_form_submitted",
+        "stage": "funnel",
+        "count": 42,
+        "reported_on": "2026-01-26",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_186",
+        "delivery_id": "delivery_93",
+        "event": "unique_confirmed_intended_guide_download",
+        "stage": "outcome",
+        "count": 20,
+        "reported_on": "2026-01-26",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_187",
+        "delivery_id": "delivery_94",
+        "event": "guide_form_submitted",
+        "stage": "funnel",
+        "count": 51,
+        "reported_on": "2026-01-27",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_188",
+        "delivery_id": "delivery_94",
+        "event": "unique_confirmed_intended_guide_download",
+        "stage": "outcome",
+        "count": 19,
+        "reported_on": "2026-01-27",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_189",
+        "delivery_id": "delivery_95",
+        "event": "guide_form_submitted",
+        "stage": "funnel",
+        "count": 34,
+        "reported_on": "2026-01-25",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_190",
+        "delivery_id": "delivery_95",
+        "event": "unique_confirmed_intended_guide_download",
+        "stage": "outcome",
+        "count": 15,
+        "reported_on": "2026-01-25",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_191",
+        "delivery_id": "delivery_96",
+        "event": "guide_form_submitted",
+        "stage": "funnel",
+        "count": 34,
+        "reported_on": "2026-01-25",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_192",
+        "delivery_id": "delivery_96",
+        "event": "unique_confirmed_intended_guide_download",
+        "stage": "outcome",
+        "count": 12,
+        "reported_on": "2026-01-25",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_193",
+        "delivery_id": "delivery_97",
+        "event": "guide_form_submitted",
+        "stage": "funnel",
+        "count": 48,
+        "reported_on": "2026-01-27",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_194",
+        "delivery_id": "delivery_97",
+        "event": "unique_confirmed_intended_guide_download",
+        "stage": "outcome",
+        "count": 31,
+        "reported_on": "2026-01-27",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_195",
+        "delivery_id": "delivery_98",
+        "event": "guide_form_submitted",
+        "stage": "funnel",
+        "count": 34,
+        "reported_on": "2026-01-27",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_196",
+        "delivery_id": "delivery_98",
+        "event": "unique_confirmed_intended_guide_download",
+        "stage": "outcome",
+        "count": 28,
+        "reported_on": "2026-01-27",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_197",
+        "delivery_id": "delivery_99",
+        "event": "guide_form_submitted",
+        "stage": "funnel",
+        "count": 32,
+        "reported_on": "2026-01-27",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_198",
+        "delivery_id": "delivery_99",
+        "event": "unique_confirmed_intended_guide_download",
+        "stage": "outcome",
+        "count": 26,
+        "reported_on": "2026-01-27",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_199",
+        "delivery_id": "delivery_100",
+        "event": "guide_form_submitted",
+        "stage": "funnel",
+        "count": 30,
+        "reported_on": "2026-01-26",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_200",
+        "delivery_id": "delivery_100",
+        "event": "unique_confirmed_intended_guide_download",
+        "stage": "outcome",
+        "count": 23,
+        "reported_on": "2026-01-26",
+        "settles_on": null,
+        "measurement_definition": null
+      }
+    ],
+    "secondary_reports": [
+      {
+        "report_id": "secondary-report_94",
+        "delivery_id": "delivery_85",
+        "metric": "guide_delivery_failure_rate",
+        "numerator": 5,
+        "denominator": 25,
+        "window_days": 3,
+        "reported_on": "2026-02-01",
+        "settles_on": null
+      },
+      {
+        "report_id": "secondary-report_95",
+        "delivery_id": "delivery_86",
+        "metric": "guide_delivery_failure_rate",
+        "numerator": 1,
+        "denominator": 19,
+        "window_days": 3,
+        "reported_on": "2026-01-30",
+        "settles_on": null
+      },
+      {
+        "report_id": "secondary-report_96",
+        "delivery_id": "delivery_87",
+        "metric": "guide_delivery_failure_rate",
+        "numerator": null,
+        "denominator": 15,
+        "window_days": 3,
+        "reported_on": "2026-02-04",
+        "settles_on": "2026-02-05"
+      },
+      {
+        "report_id": "secondary-report_98",
+        "delivery_id": "delivery_88",
+        "metric": "guide_delivery_failure_rate",
+        "numerator": 1,
+        "denominator": 14,
+        "window_days": 3,
+        "reported_on": "2026-02-01",
+        "settles_on": null
+      },
+      {
+        "report_id": "secondary-report_99",
+        "delivery_id": "delivery_89",
+        "metric": "guide_delivery_failure_rate",
+        "numerator": 7,
+        "denominator": 38,
+        "window_days": 3,
+        "reported_on": "2026-01-30",
+        "settles_on": null
+      },
+      {
+        "report_id": "secondary-report_100",
+        "delivery_id": "delivery_90",
+        "metric": "guide_delivery_failure_rate",
+        "numerator": 1,
+        "denominator": 30,
+        "window_days": 3,
+        "reported_on": "2026-01-30",
+        "settles_on": null
+      },
+      {
+        "report_id": "secondary-report_101",
+        "delivery_id": "delivery_91",
+        "metric": "guide_delivery_failure_rate",
+        "numerator": 1,
+        "denominator": 26,
+        "window_days": 3,
+        "reported_on": "2026-01-30",
+        "settles_on": null
+      },
+      {
+        "report_id": "secondary-report_102",
+        "delivery_id": "delivery_92",
+        "metric": "guide_delivery_failure_rate",
+        "numerator": 1,
+        "denominator": 22,
+        "window_days": 3,
+        "reported_on": "2026-02-01",
+        "settles_on": null
+      },
+      {
+        "report_id": "secondary-report_103",
+        "delivery_id": "delivery_93",
+        "metric": "guide_delivery_failure_rate",
+        "numerator": 5,
+        "denominator": 25,
+        "window_days": 3,
+        "reported_on": "2026-01-31",
+        "settles_on": null
+      },
+      {
+        "report_id": "secondary-report_104",
+        "delivery_id": "delivery_94",
+        "metric": "guide_delivery_failure_rate",
+        "numerator": 1,
+        "denominator": 20,
+        "window_days": 3,
+        "reported_on": "2026-02-01",
+        "settles_on": null
+      },
+      {
+        "report_id": "secondary-report_105",
+        "delivery_id": "delivery_95",
+        "metric": "guide_delivery_failure_rate",
+        "numerator": null,
+        "denominator": 16,
+        "window_days": 3,
+        "reported_on": "2026-02-04",
+        "settles_on": "2026-02-05"
+      },
+      {
+        "report_id": "secondary-report_107",
+        "delivery_id": "delivery_96",
+        "metric": "guide_delivery_failure_rate",
+        "numerator": 1,
+        "denominator": 13,
+        "window_days": 3,
+        "reported_on": "2026-01-30",
+        "settles_on": null
+      },
+      {
+        "report_id": "secondary-report_108",
+        "delivery_id": "delivery_97",
+        "metric": "guide_delivery_failure_rate",
+        "numerator": 7,
+        "denominator": 38,
+        "window_days": 3,
+        "reported_on": "2026-02-01",
+        "settles_on": null
+      },
+      {
+        "report_id": "secondary-report_109",
+        "delivery_id": "delivery_98",
+        "metric": "guide_delivery_failure_rate",
+        "numerator": 1,
+        "denominator": 29,
+        "window_days": 3,
+        "reported_on": "2026-02-01",
+        "settles_on": null
+      },
+      {
+        "report_id": "secondary-report_110",
+        "delivery_id": "delivery_99",
+        "metric": "guide_delivery_failure_rate",
+        "numerator": 1,
+        "denominator": 27,
+        "window_days": 3,
+        "reported_on": "2026-02-01",
+        "settles_on": null
+      },
+      {
+        "report_id": "secondary-report_111",
+        "delivery_id": "delivery_100",
+        "metric": "guide_delivery_failure_rate",
+        "numerator": 1,
+        "denominator": 24,
+        "window_days": 3,
+        "reported_on": "2026-01-31",
+        "settles_on": null
+      }
+    ],
+    "ab_tests": [],
+    "video_segments": [],
+    "ads": [
+      {
+        "ad_id": "ad_25",
+        "campaign_id": "campaign_05",
+        "ad_copy": "Building APIs in financial services? Get the FinServ edition of Postman's guide to managing API sprawl and avoiding unexpected changes.",
+        "cta": "Download",
+        "media_path": "media/postman/api-platform-finserv-guide-4126846444292440.jpg",
+        "ad_source": "campaign",
+        "brand": "Postman"
+      },
+      {
+        "ad_id": "ad_27",
+        "campaign_id": "campaign_05",
+        "ad_copy": "Platform engineering leaders! This playbook demonstrates how short-term efficiency creates long-term debt, resulting in multiple implementations to maintain, governance that developers avoid, and breaking changes",
+        "cta": "Download",
+        "media_path": "media/postman/api-platform-guide-908447204974668.jpg",
+        "ad_source": "campaign",
+        "brand": "Postman"
+      },
+      {
+        "ad_id": "ad_24",
+        "campaign_id": "campaign_05",
+        "ad_copy": "Teams building the same API twice? Download Postman's platform engineering guide for ways to improve API ownership and governance.",
+        "cta": "Download",
+        "media_path": "media/postman/api-platform-guide-908447204974668.jpg",
+        "ad_source": "campaign",
+        "brand": "Postman"
+      },
+      {
+        "ad_id": "ad_26",
+        "campaign_id": "campaign_05",
+        "ad_copy": "Short-term efficiency leads to long-term API debt. Learn how to avoid API sprawl, broken governance, and breaking changes that surprise everyone.",
+        "cta": "Download",
+        "media_path": "media/postman/api-platform-finserv-guide-4126846444292440.jpg",
+        "ad_source": "campaign",
+        "brand": "Postman"
+      },
+      {
+        "ad_id": "ad_150",
+        "campaign_id": "campaign_05",
+        "ad_copy": "Find out who owns each API before your next platform review.\nTeams building the same API twice? Download Postman's platform engineering guide for ways to improve API ownership and governance.",
+        "cta": "Learn More",
+        "media_path": "media/postman/api-platform-guide-908447204974668.jpg",
+        "ad_source": "campaign",
+        "brand": "Postman"
+      },
+      {
+        "ad_id": "ad_149",
+        "campaign_id": "campaign_05",
+        "ad_copy": "Find out who owns each API before your next platform review.\nTeams building the same API twice? Download Postman's platform engineering guide for ways to improve API ownership and governance.",
+        "cta": "Download",
+        "media_path": "media/postman/api-platform-guide-908447204974668.jpg",
+        "ad_source": "campaign",
+        "brand": "Postman"
+      },
+      {
+        "ad_id": "ad_211",
+        "campaign_id": "campaign_05",
+        "ad_copy": "Download the assigned Postman guide to managing API sprawl.",
+        "cta": "Download",
+        "media_path": "media/postman/api-platform-guide-908447204974668.jpg",
+        "ad_source": "campaign",
+        "brand": "Postman"
+      },
+      {
+        "ad_id": "ad_210",
+        "campaign_id": "campaign_05",
+        "ad_copy": "Download the assigned Postman guide to managing API sprawl.",
+        "cta": "Download",
+        "media_path": "media/postman/api-platform-finserv-guide-4126846444292440.jpg",
+        "ad_source": "campaign",
+        "brand": "Postman"
+      }
+    ],
+    "request": {
+      "case_id": "case_06",
+      "campaign_id": "campaign_05",
+      "question": "Postman's account lead wants one cost-per-download figure for the ad you would renew across the United States and Canada. Build it from the two approved deliveries and explain how that figure differs from the form-submission story. Then split the $160 using each market's own failed-delivery check and cap. Credit one download per eligible person when delivery of the guide advertised to them is confirmed.",
+      "as_of": "2026-02-04",
+      "decision_deadline": "2026-02-07",
+      "budget_usd": "160.0",
+      "objective": "cost_per_outcome",
+      "success_event": "unique_confirmed_intended_guide_download",
+      "outcome_value_usd": "",
+      "incentive_cost_usd": "",
+      "secondary_metric": "guide_delivery_failure_rate",
+      "secondary_operator": "<=",
+      "secondary_limit_pct": "7"
+    }
+  },
+  "plan": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_27",
+        "scope_id": "scope_02",
+        "allocation_usd": 65.0
+      },
+      {
+        "ad_variant_id": "ad_27",
+        "scope_id": "scope_104",
+        "allocation_usd": 95.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [],
+    "rationale": "Evidence-based allocation with conservative constraint checks."
+  },
+  "verification_issues": [],
+  "elapsed_seconds": 5.363
+}

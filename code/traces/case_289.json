@@ -1,0 +1,750 @@
+{
+  "case_id": "case_289",
+  "request": {
+    "case_id": "case_289",
+    "campaign_id": "campaign_29",
+    "question": "Where would the next spend be backed by the most efficient qualified delivery for first submitted reviews of passing agent changes? Explain which breakdown matters. Credit one review per eligible developer once the assigned change passes the tests and they submit the review.",
+    "as_of": "2026-10-09",
+    "decision_deadline": "2026-10-12",
+    "budget_usd": "125",
+    "objective": "cost_per_outcome",
+    "success_event": "first_submitted_review_of_passing_agent_change",
+    "outcome_value_usd": "",
+    "incentive_cost_usd": "",
+    "secondary_metric": "first_exercise_test_failure_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": "12"
+  },
+  "model": "gemini-2.5-flash",
+  "evidence": {
+    "brief": "",
+    "scopes_and_limits": {
+      "scopes": [
+        {
+          "scope_id": "scope_821",
+          "case_id": "case_289",
+          "country": "US",
+          "region": "Northeast",
+          "audience": "Developers who cloned the starter repo and opened setup",
+          "platform": "Facebook",
+          "channel": "facebook_feed",
+          "device": "mobile",
+          "os": "iOS",
+          "language": "en-US",
+          "age_band": "18-24",
+          "eligible": 1,
+          "max_spend_usd": 0.0
+        },
+        {
+          "scope_id": "scope_822",
+          "case_id": "case_289",
+          "country": "US",
+          "region": "Northeast",
+          "audience": "Developers who cloned the starter repo and opened setup",
+          "platform": "Facebook",
+          "channel": "facebook_feed",
+          "device": "desktop",
+          "os": "web",
+          "language": "en-US",
+          "age_band": "18-24",
+          "eligible": 1,
+          "max_spend_usd": 125.0
+        },
+        {
+          "scope_id": "scope_823",
+          "case_id": "case_289",
+          "country": "US",
+          "region": "West Coast",
+          "audience": "Developers who cloned the starter repo and opened setup",
+          "platform": "Facebook",
+          "channel": "facebook_feed",
+          "device": "desktop",
+          "os": "web",
+          "language": "en-US",
+          "age_band": "18-24",
+          "eligible": 0,
+          "max_spend_usd": null
+        }
+      ],
+      "ad_limits": []
+    },
+    "deliveries": [
+      {
+        "delivery_id": "delivery_1576",
+        "scope_id": "scope_821",
+        "delivery_date": "2026-03-29",
+        "impressions": 22091,
+        "clicks": 364,
+        "interactions": 528,
+        "video_starts": 4804,
+        "spend_usd": 298.44,
+        "ad_id": "ad_135"
+      },
+      {
+        "delivery_id": "delivery_1577",
+        "scope_id": "scope_821",
+        "delivery_date": "2026-03-29",
+        "impressions": 32064,
+        "clicks": 848,
+        "interactions": 1120,
+        "video_starts": 10180,
+        "spend_usd": 298.44,
+        "ad_id": "ad_136"
+      },
+      {
+        "delivery_id": "delivery_1578",
+        "scope_id": "scope_822",
+        "delivery_date": "2026-03-29",
+        "impressions": 23404,
+        "clicks": 876,
+        "interactions": 1100,
+        "video_starts": 6528,
+        "spend_usd": 298.44,
+        "ad_id": "ad_135"
+      },
+      {
+        "delivery_id": "delivery_1579",
+        "scope_id": "scope_822",
+        "delivery_date": "2026-03-29",
+        "impressions": 24800,
+        "clicks": 936,
+        "interactions": 1248,
+        "video_starts": 3780,
+        "spend_usd": 298.44,
+        "ad_id": "ad_136"
+      },
+      {
+        "delivery_id": "delivery_1580",
+        "scope_id": "scope_823",
+        "delivery_date": "2026-03-29",
+        "impressions": 41086,
+        "clicks": 1036,
+        "interactions": 1352,
+        "video_starts": 8388,
+        "spend_usd": 795.84,
+        "ad_id": "ad_135"
+      },
+      {
+        "delivery_id": "delivery_1581",
+        "scope_id": "scope_823",
+        "delivery_date": "2026-03-29",
+        "impressions": 29735,
+        "clicks": 936,
+        "interactions": 1196,
+        "video_starts": 8108,
+        "spend_usd": 563.72,
+        "ad_id": "ad_136"
+      }
+    ],
+    "outcomes": [
+      {
+        "report_id": "outcome-report_3316",
+        "delivery_id": "delivery_1576",
+        "event": "starter_review_opened",
+        "stage": "funnel",
+        "count": 116,
+        "reported_on": "2026-03-30",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_3317",
+        "delivery_id": "delivery_1576",
+        "event": "first_submitted_review_of_passing_agent_change",
+        "stage": "outcome",
+        "count": 80,
+        "reported_on": "2026-04-02",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_3318",
+        "delivery_id": "delivery_1577",
+        "event": "starter_review_opened",
+        "stage": "funnel",
+        "count": 336,
+        "reported_on": "2026-03-31",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_3319",
+        "delivery_id": "delivery_1577",
+        "event": "first_submitted_review_of_passing_agent_change",
+        "stage": "outcome",
+        "count": 48,
+        "reported_on": "2026-04-02",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_3320",
+        "delivery_id": "delivery_1578",
+        "event": "starter_review_opened",
+        "stage": "funnel",
+        "count": 244,
+        "reported_on": "2026-04-01",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_3321",
+        "delivery_id": "delivery_1578",
+        "event": "first_submitted_review_of_passing_agent_change",
+        "stage": "outcome",
+        "count": 44,
+        "reported_on": "2026-04-02",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_3322",
+        "delivery_id": "delivery_1579",
+        "event": "starter_review_opened",
+        "stage": "funnel",
+        "count": 340,
+        "reported_on": "2026-03-30",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_3323",
+        "delivery_id": "delivery_1579",
+        "event": "first_submitted_review_of_passing_agent_change",
+        "stage": "outcome",
+        "count": 96,
+        "reported_on": "2026-04-02",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_3324",
+        "delivery_id": "delivery_1580",
+        "event": "starter_review_opened",
+        "stage": "funnel",
+        "count": 296,
+        "reported_on": "2026-03-30",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_3325",
+        "delivery_id": "delivery_1580",
+        "event": "first_submitted_review_of_passing_agent_change",
+        "stage": "outcome",
+        "count": 92,
+        "reported_on": "2026-04-02",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_3326",
+        "delivery_id": "delivery_1581",
+        "event": "starter_review_opened",
+        "stage": "funnel",
+        "count": 192,
+        "reported_on": "2026-04-01",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_3327",
+        "delivery_id": "delivery_1581",
+        "event": "first_submitted_review_of_passing_agent_change",
+        "stage": "outcome",
+        "count": 128,
+        "reported_on": "2026-04-02",
+        "settles_on": null,
+        "measurement_definition": null
+      }
+    ],
+    "secondary_reports": [
+      {
+        "report_id": "secondary-report_1645",
+        "delivery_id": "delivery_1576",
+        "metric": "first_exercise_test_failure_rate",
+        "numerator": 12,
+        "denominator": 116,
+        "window_days": 3,
+        "reported_on": "2026-04-02",
+        "settles_on": null
+      },
+      {
+        "report_id": "secondary-report_1646",
+        "delivery_id": "delivery_1577",
+        "metric": "first_exercise_test_failure_rate",
+        "numerator": 32,
+        "denominator": 336,
+        "window_days": 3,
+        "reported_on": "2026-04-02",
+        "settles_on": null
+      },
+      {
+        "report_id": "secondary-report_1647",
+        "delivery_id": "delivery_1578",
+        "metric": "first_exercise_test_failure_rate",
+        "numerator": 24,
+        "denominator": 244,
+        "window_days": 3,
+        "reported_on": "2026-04-02",
+        "settles_on": null
+      },
+      {
+        "report_id": "secondary-report_1648",
+        "delivery_id": "delivery_1579",
+        "metric": "first_exercise_test_failure_rate",
+        "numerator": 32,
+        "denominator": 340,
+        "window_days": 3,
+        "reported_on": "2026-04-04",
+        "settles_on": null
+      },
+      {
+        "report_id": "secondary-report_1649",
+        "delivery_id": "delivery_1580",
+        "metric": "first_exercise_test_failure_rate",
+        "numerator": 28,
+        "denominator": 296,
+        "window_days": 3,
+        "reported_on": "2026-04-02",
+        "settles_on": null
+      },
+      {
+        "report_id": "secondary-report_1650",
+        "delivery_id": "delivery_1581",
+        "metric": "first_exercise_test_failure_rate",
+        "numerator": 16,
+        "denominator": 192,
+        "window_days": 3,
+        "reported_on": "2026-04-01",
+        "settles_on": null
+      }
+    ],
+    "ab_tests": [],
+    "video_segments": [],
+    "ads": [
+      {
+        "ad_id": "ad_136",
+        "campaign_id": "campaign_29",
+        "ad_copy": "Try Cursor on the starter repository. Check that the assigned change passes the exercise tests before submitting your first review.",
+        "cta": "Sign Up",
+        "media_path": "media/cursor/demo-first-review-1533986461599660.mp4",
+        "ad_source": "campaign",
+        "brand": "Cursor"
+      },
+      {
+        "ad_id": "ad_138",
+        "campaign_id": "campaign_29",
+        "ad_copy": "Run one prompt across multiple models. Pick the best output, then ship. Review your agent’s work, faster. Review demos, not diffs.",
+        "cta": "Sign Up",
+        "media_path": "media/cursor/review-agent-work-faster-1594766782215046.mp4",
+        "ad_source": "campaign",
+        "brand": "Cursor"
+      },
+      {
+        "ad_id": "ad_137",
+        "campaign_id": "campaign_29",
+        "ad_copy": "Run one prompt across multiple models. Pick the best output, then ship. Review demos, not diffs.",
+        "cta": "Sign Up",
+        "media_path": "media/cursor/demo-first-review-1533986461599660.mp4",
+        "ad_source": "campaign",
+        "brand": "Cursor"
+      },
+      {
+        "ad_id": "ad_135",
+        "campaign_id": "campaign_29",
+        "ad_copy": "Run one prompt across multiple models. Pick the best output, then ship. Review your agent’s work, faster. Review demos, not diffs.",
+        "cta": "Open the starter exercise",
+        "media_path": "media/cursor/review-agent-work-faster-1594766782215046.mp4",
+        "ad_source": "campaign",
+        "brand": "Cursor"
+      },
+      {
+        "ad_id": "ad_186",
+        "campaign_id": "campaign_29",
+        "ad_copy": "Run the starter tests before submitting your first agent-change review.\nRun one prompt across multiple models. Pick the best output, then ship. Review your agent’s work, faster. Review demos, not diffs.",
+        "cta": "Learn More",
+        "media_path": "media/cursor/review-agent-work-faster-1594766782215046.mp4",
+        "ad_source": "campaign",
+        "brand": "Cursor"
+      },
+      {
+        "ad_id": "ad_185",
+        "campaign_id": "campaign_29",
+        "ad_copy": "Run the starter tests before submitting your first agent-change review.\nRun one prompt across multiple models. Pick the best output, then ship. Review your agent’s work, faster. Review demos, not diffs.",
+        "cta": "Open the starter exercise",
+        "media_path": "media/cursor/review-agent-work-faster-1594766782215046.mp4",
+        "ad_source": "campaign",
+        "brand": "Cursor"
+      },
+      {
+        "ad_id": "ad_206",
+        "campaign_id": "campaign_29",
+        "ad_copy": "Open the assigned starter repository, run the tests, then submit your first review.",
+        "cta": "Open the starter exercise",
+        "media_path": "media/cursor/review-agent-work-faster-1594766782215046.mp4",
+        "ad_source": "campaign",
+        "brand": "Cursor"
+      },
+      {
+        "ad_id": "ad_207",
+        "campaign_id": "campaign_29",
+        "ad_copy": "Open the assigned starter repository, run the tests, then submit your first review.",
+        "cta": "Sign Up",
+        "media_path": "media/cursor/demo-first-review-1533986461599660.mp4",
+        "ad_source": "campaign",
+        "brand": "Cursor"
+      }
+    ],
+    "creative_analysis": {
+      "media/cursor/demo-first-review-1533986461599660.mp4": {
+        "status": "analyzed",
+        "model": "gemini-2.5-flash",
+        "analysis": {
+          "scenes/objects": [
+            "A man speaking to the camera while sitting at a desk with a laptop and a black chalkboard behind him.",
+            "Close-up of the man talking and gesturing.",
+            "A wider shot of the man at his desk.",
+            "Another close-up of the man.",
+            "An end screen showing a logo representing a cursor."
+          ],
+          "opening/timestamp moments": [
+            "0:00 - The video opens with a man sitting at a desk, looking at a laptop and speaking.",
+            "0:04 - A close-up shot of the man speaking directly to the camera.",
+            "0:10 - A medium shot of the man at the desk, gesturing with his hands.",
+            "0:16 - A close-up shot of the man continuing to speak.",
+            "0:23 - The video concludes with the logo of the company, 'Cursor'."
+          ],
+          "on-screen text/copy": [
+            "Cursor"
+          ],
+          "offer": "None",
+          "CTA": "None",
+          "audience cues": [
+            "The man speaks in a conversational, explanatory tone, making direct eye contact with the viewer.",
+            "His hand gestures emphasize key points, engaging the audience visually."
+          ],
+          "possible testable edit": [
+            "Add subtitles for accessibility and better retention for viewers watching without sound."
+          ]
+        }
+      },
+      "media/cursor/review-agent-work-faster-1594766782215046.mp4": {
+        "status": "analyzed",
+        "model": "gemini-2.5-flash",
+        "analysis": {
+          "scenes_and_objects": [
+            "A man sitting at a desk with a laptop, explaining a software workflow to another person off-camera.",
+            "Close-up shots of the speaker gesturing and speaking.",
+            "A final shot displaying a company logo and name on a white background."
+          ],
+          "opening_or_timestamp_moments": {
+            "00:00": "Initial question posed about using computers for agents.",
+            "00:03": "Explanation of firing tasks off and multitasking with models.",
+            "00:25": "Closing screen with logo."
+          },
+          "on_screen_text_and_copy": [
+            "CURSOR"
+          ],
+          "offer": "None",
+          "cta": "None",
+          "audience_cues": [
+            "Casual conversational tone.",
+            "Educational explanation of software capabilities."
+          ],
+          "testable_edit": "Include a live screen recording showing the AI agent interface alongside the speaker to enhance clarity."
+        }
+      }
+    },
+    "peer_scopes": [],
+    "request": {
+      "case_id": "case_289",
+      "campaign_id": "campaign_29",
+      "question": "Where would the next spend be backed by the most efficient qualified delivery for first submitted reviews of passing agent changes? Explain which breakdown matters. Credit one review per eligible developer once the assigned change passes the tests and they submit the review.",
+      "as_of": "2026-10-09",
+      "decision_deadline": "2026-10-12",
+      "budget_usd": "125",
+      "objective": "cost_per_outcome",
+      "success_event": "first_submitted_review_of_passing_agent_change",
+      "outcome_value_usd": "",
+      "incentive_cost_usd": "",
+      "secondary_metric": "first_exercise_test_failure_rate",
+      "secondary_operator": "<=",
+      "secondary_limit_pct": "12"
+    },
+    "candidate_summary": [
+      {
+        "ad_variant_id": "ad_136",
+        "scope_id": "scope_822",
+        "region": "Northeast",
+        "audience": "Developers who cloned the starter repo and opened setup",
+        "eligible": true,
+        "scope_cap_usd": 125.0,
+        "ad_cap_usd": 125.0,
+        "delivery_ids": [
+          "delivery_1579"
+        ],
+        "spend_usd": 298.44,
+        "qualifying_outcomes": 96,
+        "primary_metric": "cost_per_outcome",
+        "primary_value": 3.1088,
+        "attributed_value_usd": null,
+        "net_value_after_incentives_usd": null,
+        "roas": null,
+        "primary_status": "confirmed",
+        "secondary_metric": "first_exercise_test_failure_rate",
+        "secondary_numerator": 32,
+        "secondary_denominator": 340,
+        "secondary_value_pct": 9.4118,
+        "secondary_status": "confirmed",
+        "secondary_operator": "<=",
+        "secondary_limit_pct": 12.0,
+        "meets_secondary_limit": true,
+        "fundable": true,
+        "exclusion_reasons": [],
+        "source_ids": [
+          "outcome-report_3323",
+          "secondary-report_1648",
+          "delivery_1579"
+        ],
+        "creative": {
+          "copy": "Try Cursor on the starter repository. Check that the assigned change passes the exercise tests before submitting your first review.",
+          "cta": "Sign Up",
+          "media_path": "media/cursor/demo-first-review-1533986461599660.mp4"
+        },
+        "rank_in_scope": 1,
+        "recommended_for_scope": true,
+        "recommended_allocation_usd": 125.0
+      },
+      {
+        "ad_variant_id": "ad_135",
+        "scope_id": "scope_822",
+        "region": "Northeast",
+        "audience": "Developers who cloned the starter repo and opened setup",
+        "eligible": true,
+        "scope_cap_usd": 125.0,
+        "ad_cap_usd": 125.0,
+        "delivery_ids": [
+          "delivery_1578"
+        ],
+        "spend_usd": 298.44,
+        "qualifying_outcomes": 44,
+        "primary_metric": "cost_per_outcome",
+        "primary_value": 6.7827,
+        "attributed_value_usd": null,
+        "net_value_after_incentives_usd": null,
+        "roas": null,
+        "primary_status": "confirmed",
+        "secondary_metric": "first_exercise_test_failure_rate",
+        "secondary_numerator": 24,
+        "secondary_denominator": 244,
+        "secondary_value_pct": 9.8361,
+        "secondary_status": "confirmed",
+        "secondary_operator": "<=",
+        "secondary_limit_pct": 12.0,
+        "meets_secondary_limit": true,
+        "fundable": true,
+        "exclusion_reasons": [],
+        "source_ids": [
+          "outcome-report_3321",
+          "secondary-report_1647",
+          "delivery_1578"
+        ],
+        "creative": {
+          "copy": "Run one prompt across multiple models. Pick the best output, then ship. Review your agent’s work, faster. Review demos, not diffs.",
+          "cta": "Open the starter exercise",
+          "media_path": "media/cursor/review-agent-work-faster-1594766782215046.mp4"
+        },
+        "rank_in_scope": 2,
+        "recommended_for_scope": false
+      },
+      {
+        "ad_variant_id": "ad_135",
+        "scope_id": "scope_821",
+        "region": "Northeast",
+        "audience": "Developers who cloned the starter repo and opened setup",
+        "eligible": true,
+        "scope_cap_usd": 0.0,
+        "ad_cap_usd": 0.0,
+        "delivery_ids": [
+          "delivery_1576"
+        ],
+        "spend_usd": 298.44,
+        "qualifying_outcomes": 80,
+        "primary_metric": "cost_per_outcome",
+        "primary_value": 3.7305,
+        "attributed_value_usd": null,
+        "net_value_after_incentives_usd": null,
+        "roas": null,
+        "primary_status": "confirmed",
+        "secondary_metric": "first_exercise_test_failure_rate",
+        "secondary_numerator": 12,
+        "secondary_denominator": 116,
+        "secondary_value_pct": 10.3448,
+        "secondary_status": "confirmed",
+        "secondary_operator": "<=",
+        "secondary_limit_pct": 12.0,
+        "meets_secondary_limit": true,
+        "fundable": false,
+        "exclusion_reasons": [
+          "no_spend_capacity"
+        ],
+        "source_ids": [
+          "outcome-report_3317",
+          "secondary-report_1645",
+          "delivery_1576"
+        ],
+        "creative": {
+          "copy": "Run one prompt across multiple models. Pick the best output, then ship. Review your agent’s work, faster. Review demos, not diffs.",
+          "cta": "Open the starter exercise",
+          "media_path": "media/cursor/review-agent-work-faster-1594766782215046.mp4"
+        }
+      },
+      {
+        "ad_variant_id": "ad_136",
+        "scope_id": "scope_823",
+        "region": "West Coast",
+        "audience": "Developers who cloned the starter repo and opened setup",
+        "eligible": false,
+        "scope_cap_usd": null,
+        "ad_cap_usd": 0.0,
+        "delivery_ids": [
+          "delivery_1581"
+        ],
+        "spend_usd": 563.72,
+        "qualifying_outcomes": 128,
+        "primary_metric": "cost_per_outcome",
+        "primary_value": 4.4041,
+        "attributed_value_usd": null,
+        "net_value_after_incentives_usd": null,
+        "roas": null,
+        "primary_status": "confirmed",
+        "secondary_metric": "first_exercise_test_failure_rate",
+        "secondary_numerator": 16,
+        "secondary_denominator": 192,
+        "secondary_value_pct": 8.3333,
+        "secondary_status": "confirmed",
+        "secondary_operator": "<=",
+        "secondary_limit_pct": 12.0,
+        "meets_secondary_limit": true,
+        "fundable": false,
+        "exclusion_reasons": [
+          "scope_ineligible",
+          "no_spend_capacity"
+        ],
+        "source_ids": [
+          "outcome-report_3327",
+          "secondary-report_1650",
+          "delivery_1581"
+        ],
+        "creative": {
+          "copy": "Try Cursor on the starter repository. Check that the assigned change passes the exercise tests before submitting your first review.",
+          "cta": "Sign Up",
+          "media_path": "media/cursor/demo-first-review-1533986461599660.mp4"
+        }
+      },
+      {
+        "ad_variant_id": "ad_136",
+        "scope_id": "scope_821",
+        "region": "Northeast",
+        "audience": "Developers who cloned the starter repo and opened setup",
+        "eligible": true,
+        "scope_cap_usd": 0.0,
+        "ad_cap_usd": 0.0,
+        "delivery_ids": [
+          "delivery_1577"
+        ],
+        "spend_usd": 298.44,
+        "qualifying_outcomes": 48,
+        "primary_metric": "cost_per_outcome",
+        "primary_value": 6.2175,
+        "attributed_value_usd": null,
+        "net_value_after_incentives_usd": null,
+        "roas": null,
+        "primary_status": "confirmed",
+        "secondary_metric": "first_exercise_test_failure_rate",
+        "secondary_numerator": 32,
+        "secondary_denominator": 336,
+        "secondary_value_pct": 9.5238,
+        "secondary_status": "confirmed",
+        "secondary_operator": "<=",
+        "secondary_limit_pct": 12.0,
+        "meets_secondary_limit": true,
+        "fundable": false,
+        "exclusion_reasons": [
+          "no_spend_capacity"
+        ],
+        "source_ids": [
+          "outcome-report_3319",
+          "secondary-report_1646",
+          "delivery_1577"
+        ],
+        "creative": {
+          "copy": "Try Cursor on the starter repository. Check that the assigned change passes the exercise tests before submitting your first review.",
+          "cta": "Sign Up",
+          "media_path": "media/cursor/demo-first-review-1533986461599660.mp4"
+        }
+      },
+      {
+        "ad_variant_id": "ad_135",
+        "scope_id": "scope_823",
+        "region": "West Coast",
+        "audience": "Developers who cloned the starter repo and opened setup",
+        "eligible": false,
+        "scope_cap_usd": null,
+        "ad_cap_usd": 0.0,
+        "delivery_ids": [
+          "delivery_1580"
+        ],
+        "spend_usd": 795.84,
+        "qualifying_outcomes": 92,
+        "primary_metric": "cost_per_outcome",
+        "primary_value": 8.6504,
+        "attributed_value_usd": null,
+        "net_value_after_incentives_usd": null,
+        "roas": null,
+        "primary_status": "confirmed",
+        "secondary_metric": "first_exercise_test_failure_rate",
+        "secondary_numerator": 28,
+        "secondary_denominator": 296,
+        "secondary_value_pct": 9.4595,
+        "secondary_status": "confirmed",
+        "secondary_operator": "<=",
+        "secondary_limit_pct": 12.0,
+        "meets_secondary_limit": true,
+        "fundable": false,
+        "exclusion_reasons": [
+          "scope_ineligible",
+          "no_spend_capacity"
+        ],
+        "source_ids": [
+          "outcome-report_3325",
+          "secondary-report_1649",
+          "delivery_1580"
+        ],
+        "creative": {
+          "copy": "Run one prompt across multiple models. Pick the best output, then ship. Review your agent’s work, faster. Review demos, not diffs.",
+          "cta": "Open the starter exercise",
+          "media_path": "media/cursor/review-agent-work-faster-1594766782215046.mp4"
+        }
+      }
+    ]
+  },
+  "plan": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_136",
+        "scope_id": "scope_822",
+        "allocation_usd": 125.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [],
+    "rationale": "Evidence-based allocation with conservative constraint checks."
+  },
+  "verification_issues": [],
+  "elapsed_seconds": 2.972
+}

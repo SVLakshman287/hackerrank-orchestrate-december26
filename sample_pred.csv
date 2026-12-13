@@ -1,0 +1,6 @@
+case_id,allocations_json,unallocated_budget_usd,decision_metrics_json,creative_recommendations_json,comparisons_json,evidence_refs_json,rationale
+case_01,"[{""ad_variant_id"":""ad_13"",""scope"":{""scope_id"":""scope_29""},""allocation_usd"":110.0},{""ad_variant_id"":""ad_12"",""scope"":{""scope_id"":""scope_110""},""allocation_usd"":55.0}]",15.0,[],[],[],[],Evidence-based allocation with conservative constraint checks.
+case_02,"[{""ad_variant_id"":""ad_05"",""scope"":{""scope_id"":""scope_54""},""allocation_usd"":77.0},{""ad_variant_id"":""ad_04"",""scope"":{""scope_id"":""scope_40""},""allocation_usd"":77.0}]",17.0,[],[],[],[],Evidence-based allocation with conservative constraint checks.
+case_03,"[{""ad_variant_id"":""ad_06"",""scope"":{""scope_id"":""scope_76""},""allocation_usd"":73.0}]",112.0,[],[],[],[],Evidence-based allocation with conservative constraint checks.
+case_04,"[{""ad_variant_id"":""ad_16"",""scope"":{""scope_id"":""scope_69""},""allocation_usd"":81.0}]",84.0,[],[],[],[],Evidence-based allocation with conservative constraint checks.
+case_05,"[{""ad_variant_id"":""ad_21"",""scope"":{""scope_id"":""scope_117""},""allocation_usd"":87.0},{""ad_variant_id"":""ad_23"",""scope"":{""scope_id"":""scope_88""},""allocation_usd"":74.0}]",21.0,[],[],[],[],Evidence-based allocation with conservative constraint checks.

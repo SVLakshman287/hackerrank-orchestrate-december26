@@ -1,0 +1,515 @@
+{
+  "case_id": "case_626",
+  "request": {
+    "case_id": "case_626",
+    "campaign_id": "campaign_18",
+    "question": "The Atlanta grocery team now needs a booking that justifies its spend after the first-order credit. Which full placement yields the highest positive contribution from qualifying baskets without breaching substitution limits? Credit the first paid and fulfilled grocery order once per eligible customer. The reservations are full-budget alternatives. Use at most one and leave the budget unallocated if neither offers positive net value. For each, project whole qualifying outcomes by multiplying its reservation price by historical outcomes per historical ad dollar and rounding down. Use the signed contribution per qualifying order before incentives, subtract the per-order incentive in this request, then subtract the reservation price from total contribution. Use the settled historical secondary rate to check eligibility.",
+    "as_of": "2026-07-03",
+    "decision_deadline": "2026-07-07",
+    "budget_usd": "160",
+    "objective": "net_value",
+    "success_event": "fulfilled_eligible_first_grocery_order",
+    "outcome_value_usd": "",
+    "incentive_cost_usd": "1.25",
+    "secondary_metric": "substitution_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": "10"
+  },
+  "model": "gemini-2.5-flash",
+  "evidence": {
+    "brief": "",
+    "scopes_and_limits": {
+      "scopes": [
+        {
+          "scope_id": "scope_649",
+          "case_id": "case_626",
+          "country": "US",
+          "region": "Atlanta",
+          "audience": "First-time shoppers pricing their weekly grocery basket",
+          "platform": "Facebook",
+          "channel": "facebook_feed",
+          "device": "mobile",
+          "os": "iOS",
+          "language": "en-US",
+          "age_band": "55+",
+          "eligible": 1,
+          "max_spend_usd": 160.0
+        },
+        {
+          "scope_id": "scope_650",
+          "case_id": "case_626",
+          "country": "MX",
+          "region": "Monterrey",
+          "audience": "First-time shoppers pricing their weekly grocery basket",
+          "platform": "Facebook",
+          "channel": "facebook_feed",
+          "device": "tablet",
+          "os": "Android",
+          "language": "en-US",
+          "age_band": "55+",
+          "eligible": 0,
+          "max_spend_usd": null
+        }
+      ],
+      "ad_limits": [
+        {
+          "limit_id": "ad-limit_758",
+          "scope_id": "scope_649",
+          "ad_id": "ad_81",
+          "max_spend_usd": 160.0,
+          "remaining_capacity": null,
+          "effective_on": "2026-07-02",
+          "reported_on": "2026-07-02",
+          "reason": "Signed account finance terms for this full $160 booking. Contribution is $11.60 per qualifying order, after merchandise and fulfillment costs and before the per-order incentive. Use these terms for this reservation only."
+        },
+        {
+          "limit_id": "ad-limit_760",
+          "scope_id": "scope_649",
+          "ad_id": "ad_82",
+          "max_spend_usd": 160.0,
+          "remaining_capacity": null,
+          "effective_on": "2026-07-02",
+          "reported_on": "2026-07-02",
+          "reason": "Signed account finance terms for this full $160 booking. Contribution is $6.75 per qualifying order, after merchandise and fulfillment costs and before the per-order incentive. Use these terms for this reservation only."
+        }
+      ]
+    },
+    "deliveries": [
+      {
+        "delivery_id": "delivery_1304",
+        "scope_id": "scope_649",
+        "delivery_date": "2025-11-21",
+        "impressions": 44667,
+        "clicks": 1287,
+        "interactions": 1762,
+        "video_starts": 9528,
+        "spend_usd": 589.6,
+        "ad_id": "ad_81"
+      },
+      {
+        "delivery_id": "delivery_1305",
+        "scope_id": "scope_649",
+        "delivery_date": "2025-11-21",
+        "impressions": 44998,
+        "clicks": 1576,
+        "interactions": 2249,
+        "video_starts": 11752,
+        "spend_usd": 589.6,
+        "ad_id": "ad_82"
+      },
+      {
+        "delivery_id": "delivery_1306",
+        "scope_id": "scope_650",
+        "delivery_date": "2025-11-21",
+        "impressions": 51911,
+        "clicks": 2313,
+        "interactions": 2801,
+        "video_starts": 13216,
+        "spend_usd": 589.6,
+        "ad_id": "ad_81"
+      }
+    ],
+    "outcomes": [
+      {
+        "report_id": "outcome-report_2744",
+        "delivery_id": "delivery_1304",
+        "event": "first_grocery_cart_started",
+        "stage": "funnel",
+        "count": 800,
+        "reported_on": "2025-11-24",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_2745",
+        "delivery_id": "delivery_1304",
+        "event": "fulfilled_eligible_first_grocery_order",
+        "stage": "outcome",
+        "count": 176,
+        "reported_on": "2025-11-25",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_2746",
+        "delivery_id": "delivery_1305",
+        "event": "first_grocery_cart_started",
+        "stage": "funnel",
+        "count": 664,
+        "reported_on": "2025-11-22",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_2747",
+        "delivery_id": "delivery_1305",
+        "event": "fulfilled_eligible_first_grocery_order",
+        "stage": "outcome",
+        "count": 128,
+        "reported_on": "2025-11-25",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_2748",
+        "delivery_id": "delivery_1304",
+        "event": "fulfilled_eligible_first_grocery_order",
+        "stage": "outcome",
+        "count": 96,
+        "reported_on": "2025-12-01",
+        "settles_on": null,
+        "measurement_definition": "Signed review replacing the cumulative snapshot. Exclusions include repeat grocery customer, unserviceable ZIP, or unfulfilled first order."
+      },
+      {
+        "report_id": "outcome-report_2749",
+        "delivery_id": "delivery_1306",
+        "event": "first_grocery_cart_started",
+        "stage": "funnel",
+        "count": 768,
+        "reported_on": "2025-11-23",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_2750",
+        "delivery_id": "delivery_1306",
+        "event": "fulfilled_eligible_first_grocery_order",
+        "stage": "outcome",
+        "count": 216,
+        "reported_on": "2025-11-25",
+        "settles_on": null,
+        "measurement_definition": null
+      }
+    ],
+    "secondary_reports": [
+      {
+        "report_id": "secondary-report_1373",
+        "delivery_id": "delivery_1304",
+        "metric": "substitution_rate",
+        "numerator": 64,
+        "denominator": 800,
+        "window_days": 3,
+        "reported_on": "2025-11-25",
+        "settles_on": null
+      },
+      {
+        "report_id": "secondary-report_1374",
+        "delivery_id": "delivery_1305",
+        "metric": "substitution_rate",
+        "numerator": 48,
+        "denominator": 664,
+        "window_days": 3,
+        "reported_on": "2025-11-25",
+        "settles_on": null
+      },
+      {
+        "report_id": "secondary-report_1375",
+        "delivery_id": "delivery_1306",
+        "metric": "substitution_rate",
+        "numerator": 56,
+        "denominator": 768,
+        "window_days": 3,
+        "reported_on": "2025-11-27",
+        "settles_on": null
+      }
+    ],
+    "ab_tests": [],
+    "video_segments": [],
+    "ads": [
+      {
+        "ad_id": "ad_81",
+        "campaign_id": "campaign_18",
+        "ad_copy": "Planning dinners for the week? Build your first Amazon Grocery basket and check delivery for your ZIP code.",
+        "cta": "Shop Now",
+        "media_path": "media/amazon/grocery-feeding-a-household-1075967455322605.mp4",
+        "ad_source": "campaign",
+        "brand": "Amazon"
+      },
+      {
+        "ad_id": "ad_82",
+        "campaign_id": "campaign_18",
+        "ad_copy": "Restock the pantry with your first Amazon Grocery order. See which grocery staples are available for delivery where you live.",
+        "cta": "Shop Now",
+        "media_path": "media/amazon/grocery-fiber-staples-1651592216504856.mp4",
+        "ad_source": "campaign",
+        "brand": "Amazon"
+      },
+      {
+        "ad_id": "ad_84",
+        "campaign_id": "campaign_18",
+        "ad_copy": "Fibermaxxing leading to walletmaxxing? Spend less on your latest health trends on Amazon Grocery. 🥬🍎🥕 Spend Less. Amazon Grocery. Shop 1000+ items under $5",
+        "cta": "Shop Now",
+        "media_path": "media/amazon/grocery-fiber-staples-1651592216504856.mp4",
+        "ad_source": "campaign",
+        "brand": "Amazon"
+      },
+      {
+        "ad_id": "ad_83",
+        "campaign_id": "campaign_18",
+        "ad_copy": "Spend less on the many, many, many mouths you feed on Amazon Grocery. 🥪🥪🥪 Spend Less. Amazon Grocery. Shop 1000+ items under $5",
+        "cta": "Shop Now",
+        "media_path": "media/amazon/grocery-feeding-a-household-1075967455322605.mp4",
+        "ad_source": "campaign",
+        "brand": "Amazon"
+      },
+      {
+        "ad_id": "ad_170",
+        "campaign_id": "campaign_18",
+        "ad_copy": "Check grocery delivery for your ZIP code before building a basket.\nPlanning dinners for the week? Build your first Amazon Grocery basket and check delivery for your ZIP code.",
+        "cta": "Shop Now",
+        "media_path": "media/amazon/grocery-feeding-a-household-1075967455322605.mp4",
+        "ad_source": "campaign",
+        "brand": "Amazon"
+      },
+      {
+        "ad_id": "ad_221",
+        "campaign_id": "campaign_18",
+        "ad_copy": "Check delivery for your ZIP code before building your first Amazon Grocery basket.",
+        "cta": "Shop Now",
+        "media_path": "media/amazon/grocery-feeding-a-household-1075967455322605.mp4",
+        "ad_source": "campaign",
+        "brand": "Amazon"
+      },
+      {
+        "ad_id": "ad_220",
+        "campaign_id": "campaign_18",
+        "ad_copy": "Check delivery for your ZIP code before building your first Amazon Grocery basket.",
+        "cta": "Shop Now",
+        "media_path": "media/amazon/grocery-fiber-staples-1651592216504856.mp4",
+        "ad_source": "campaign",
+        "brand": "Amazon"
+      }
+    ],
+    "creative_analysis": {
+      "media/amazon/grocery-feeding-a-household-1075967455322605.mp4": {
+        "status": "analyzed",
+        "model": "gemini-2.5-flash",
+        "analysis": {
+          "scenes_and_objects": [
+            "A woman steps out of a house with Amazon grocery bags waiting at her door.",
+            "A close-up of a smartphone displaying the Amazon grocery interface.",
+            "The woman is in a kitchen with children who are eating various foods.",
+            "A shot of a brown paper bag with Amazon grocery branding, filled with groceries."
+          ],
+          "opening_or_timestamp_moments": {
+            "00:00": "The video starts with a woman opening her front door and walking toward the camera.",
+            "00:03": "A shot of a mobile phone displaying the Amazon grocery app.",
+            "00:05": "Transition to the kitchen scene with children eating.",
+            "00:11": "Ending shot showing the Amazon grocery bag with text overlay."
+          },
+          "on_screen_text_and_copy": [
+            "Low prices, every day.",
+            "Spend less. Smile more."
+          ],
+          "offer": "Affordable grocery shopping with Amazon.",
+          "cta": "Spend less on your groceries with Amazon.",
+          "audience_cues": [
+            "Humorous tone addressing the cost of feeding kids.",
+            "Relatable family setting."
+          ],
+          "possible_testable_edit": "Test different opening hooks, such as starting directly with the grocery app UI instead of the doorstep scene."
+        }
+      },
+      "media/amazon/grocery-fiber-staples-1651592216504856.mp4": {
+        "status": "analyzed",
+        "model": "gemini-2.5-flash",
+        "analysis": {
+          "scenes/objects": [
+            "00:00 - A woman walking out of a house with grocery bags in front of her",
+            "00:02 - A hand holding a smartphone showing the Amazon grocery app",
+            "00:04 - A woman leaning on a table drinking coffee and talking",
+            "00:06 - A man in a kitchen holding a glass of green juice",
+            "00:10 - An Amazon grocery paper bag filled with fresh groceries"
+          ],
+          "opening or timestamp moments": [
+            "00:00 - Introduction with the woman and Amazon grocery bags",
+            "00:02 - Smartphone display of Amazon Grocery app",
+            "00:04 - Woman talking about spending less on loved ones",
+            "00:06 - Man drinking green juice in the kitchen",
+            "00:10 - Final shot of Amazon grocery bag with text overlay"
+          ],
+          "on-screen text/copy": [
+            "Amazon",
+            "Low prices, every day.",
+            "Amazon Grocery",
+            "Spend less. Smile more."
+          ],
+          "offer": "Low prices on groceries every day with Amazon",
+          "CTA": "Spend less on your groceries with Amazon",
+          "audience cues": [
+            "Humorous tone regarding relationships and health trends",
+            "Relatable family situations"
+          ],
+          "possible testable edit": [
+            "Test starting the video directly with the smartphone app interface instead of the woman walking out of the house to see if it increases engagement."
+          ]
+        }
+      }
+    },
+    "peer_scopes": [],
+    "request": {
+      "case_id": "case_626",
+      "campaign_id": "campaign_18",
+      "question": "The Atlanta grocery team now needs a booking that justifies its spend after the first-order credit. Which full placement yields the highest positive contribution from qualifying baskets without breaching substitution limits? Credit the first paid and fulfilled grocery order once per eligible customer. The reservations are full-budget alternatives. Use at most one and leave the budget unallocated if neither offers positive net value. For each, project whole qualifying outcomes by multiplying its reservation price by historical outcomes per historical ad dollar and rounding down. Use the signed contribution per qualifying order before incentives, subtract the per-order incentive in this request, then subtract the reservation price from total contribution. Use the settled historical secondary rate to check eligibility.",
+      "as_of": "2026-07-03",
+      "decision_deadline": "2026-07-07",
+      "budget_usd": "160",
+      "objective": "net_value",
+      "success_event": "fulfilled_eligible_first_grocery_order",
+      "outcome_value_usd": "",
+      "incentive_cost_usd": "1.25",
+      "secondary_metric": "substitution_rate",
+      "secondary_operator": "<=",
+      "secondary_limit_pct": "10"
+    },
+    "candidate_summary": [
+      {
+        "ad_variant_id": "ad_82",
+        "scope_id": "scope_649",
+        "region": "Atlanta",
+        "audience": "First-time shoppers pricing their weekly grocery basket",
+        "eligible": true,
+        "scope_cap_usd": 160.0,
+        "ad_cap_usd": 160.0,
+        "delivery_ids": [
+          "delivery_1305"
+        ],
+        "spend_usd": 589.6,
+        "qualifying_outcomes": 128,
+        "primary_metric": "net_value",
+        "primary_value": 128,
+        "attributed_value_usd": null,
+        "net_value_after_incentives_usd": null,
+        "roas": null,
+        "primary_status": "confirmed",
+        "secondary_metric": "substitution_rate",
+        "secondary_numerator": 48,
+        "secondary_denominator": 664,
+        "secondary_value_pct": 7.2289,
+        "secondary_status": "confirmed",
+        "secondary_operator": "<=",
+        "secondary_limit_pct": 10.0,
+        "meets_secondary_limit": true,
+        "fundable": true,
+        "exclusion_reasons": [],
+        "source_ids": [
+          "outcome-report_2747",
+          "secondary-report_1374",
+          "delivery_1305",
+          "ad-limit_760"
+        ],
+        "creative": {
+          "copy": "Restock the pantry with your first Amazon Grocery order. See which grocery staples are available for delivery where you live.",
+          "cta": "Shop Now",
+          "media_path": "media/amazon/grocery-fiber-staples-1651592216504856.mp4"
+        },
+        "rank_in_scope": 1,
+        "recommended_for_scope": true,
+        "recommended_allocation_usd": 160.0
+      },
+      {
+        "ad_variant_id": "ad_81",
+        "scope_id": "scope_649",
+        "region": "Atlanta",
+        "audience": "First-time shoppers pricing their weekly grocery basket",
+        "eligible": true,
+        "scope_cap_usd": 160.0,
+        "ad_cap_usd": 160.0,
+        "delivery_ids": [
+          "delivery_1304"
+        ],
+        "spend_usd": 589.6,
+        "qualifying_outcomes": 96,
+        "primary_metric": "net_value",
+        "primary_value": 96,
+        "attributed_value_usd": null,
+        "net_value_after_incentives_usd": null,
+        "roas": null,
+        "primary_status": "confirmed",
+        "secondary_metric": "substitution_rate",
+        "secondary_numerator": 64,
+        "secondary_denominator": 800,
+        "secondary_value_pct": 8.0,
+        "secondary_status": "confirmed",
+        "secondary_operator": "<=",
+        "secondary_limit_pct": 10.0,
+        "meets_secondary_limit": true,
+        "fundable": true,
+        "exclusion_reasons": [],
+        "source_ids": [
+          "outcome-report_2748",
+          "secondary-report_1373",
+          "delivery_1304",
+          "ad-limit_758"
+        ],
+        "creative": {
+          "copy": "Planning dinners for the week? Build your first Amazon Grocery basket and check delivery for your ZIP code.",
+          "cta": "Shop Now",
+          "media_path": "media/amazon/grocery-feeding-a-household-1075967455322605.mp4"
+        },
+        "rank_in_scope": 2,
+        "recommended_for_scope": false
+      },
+      {
+        "ad_variant_id": "ad_81",
+        "scope_id": "scope_650",
+        "region": "Monterrey",
+        "audience": "First-time shoppers pricing their weekly grocery basket",
+        "eligible": false,
+        "scope_cap_usd": null,
+        "ad_cap_usd": 0.0,
+        "delivery_ids": [
+          "delivery_1306"
+        ],
+        "spend_usd": 589.6,
+        "qualifying_outcomes": 216,
+        "primary_metric": "net_value",
+        "primary_value": 216,
+        "attributed_value_usd": null,
+        "net_value_after_incentives_usd": null,
+        "roas": null,
+        "primary_status": "confirmed",
+        "secondary_metric": "substitution_rate",
+        "secondary_numerator": 56,
+        "secondary_denominator": 768,
+        "secondary_value_pct": 7.2917,
+        "secondary_status": "confirmed",
+        "secondary_operator": "<=",
+        "secondary_limit_pct": 10.0,
+        "meets_secondary_limit": true,
+        "fundable": false,
+        "exclusion_reasons": [
+          "scope_ineligible",
+          "no_spend_capacity"
+        ],
+        "source_ids": [
+          "outcome-report_2750",
+          "secondary-report_1375",
+          "delivery_1306"
+        ],
+        "creative": {
+          "copy": "Planning dinners for the week? Build your first Amazon Grocery basket and check delivery for your ZIP code.",
+          "cta": "Shop Now",
+          "media_path": "media/amazon/grocery-feeding-a-household-1075967455322605.mp4"
+        }
+      }
+    ]
+  },
+  "plan": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_82",
+        "scope_id": "scope_649",
+        "allocation_usd": 160.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [],
+    "rationale": "Evidence-based allocation with conservative constraint checks."
+  },
+  "verification_issues": [],
+  "elapsed_seconds": 4.707
+}

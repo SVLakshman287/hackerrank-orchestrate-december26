@@ -1,0 +1,801 @@
+{
+  "case_id": "case_107",
+  "request": {
+    "case_id": "case_107",
+    "campaign_id": "campaign_09",
+    "question": "Samsung has a strong Fold8 challenger result. Decide which version earns the next California booking and which part of the gain can be carried forward. Use the experiment delivery and household eligibility audit to specify any rerun. Count the first paid and fulfilled switcher order still kept after the return window, once per eligible household.",
+    "as_of": "2026-03-27",
+    "decision_deadline": "2026-03-30",
+    "budget_usd": "160",
+    "objective": "cost_per_outcome",
+    "success_event": "retained_eligible_fold8_switcher_order",
+    "outcome_value_usd": "",
+    "incentive_cost_usd": "",
+    "secondary_metric": "eligible_fold8_return_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": "10"
+  },
+  "model": "gemini-2.5-flash",
+  "evidence": {
+    "brief": "",
+    "scopes_and_limits": {
+      "scopes": [
+        {
+          "scope_id": "scope_160",
+          "case_id": "case_107",
+          "country": "US",
+          "region": "California",
+          "audience": "People switching to Fold8 who want to keep their chats",
+          "platform": "Facebook",
+          "channel": "facebook_feed",
+          "device": "mobile",
+          "os": "iOS",
+          "language": "en-US",
+          "age_band": "25-34",
+          "eligible": 1,
+          "max_spend_usd": 160.0
+        },
+        {
+          "scope_id": "scope_161",
+          "case_id": "case_107",
+          "country": "US",
+          "region": "Texas",
+          "audience": "People switching to Fold8 who want to keep their chats",
+          "platform": "Facebook",
+          "channel": "facebook_feed",
+          "device": "mobile",
+          "os": "Android",
+          "language": "en-US",
+          "age_band": "25-34",
+          "eligible": 0,
+          "max_spend_usd": null
+        }
+      ],
+      "ad_limits": []
+    },
+    "deliveries": [
+      {
+        "delivery_id": "delivery_573",
+        "scope_id": "scope_160",
+        "delivery_date": "2026-03-13",
+        "impressions": 42497,
+        "clicks": 1642,
+        "interactions": 2211,
+        "video_starts": 3464,
+        "spend_usd": 582.48,
+        "ad_id": "ad_41"
+      },
+      {
+        "delivery_id": "delivery_574",
+        "scope_id": "scope_160",
+        "delivery_date": "2026-03-13",
+        "impressions": 25500,
+        "clicks": 1383,
+        "interactions": 1814,
+        "video_starts": 3136,
+        "spend_usd": 349.44,
+        "ad_id": "ad_156"
+      },
+      {
+        "delivery_id": "delivery_575",
+        "scope_id": "scope_160",
+        "delivery_date": "2026-03-13",
+        "impressions": 16997,
+        "clicks": 840,
+        "interactions": 1178,
+        "video_starts": 2568,
+        "spend_usd": 233.04,
+        "ad_id": "ad_156"
+      },
+      {
+        "delivery_id": "delivery_576",
+        "scope_id": "scope_161",
+        "delivery_date": "2026-03-13",
+        "impressions": 35565,
+        "clicks": 1867,
+        "interactions": 2291,
+        "video_starts": 5538,
+        "spend_usd": 312.72,
+        "ad_id": "ad_42"
+      },
+      {
+        "delivery_id": "delivery_728",
+        "scope_id": "scope_265",
+        "delivery_date": "2026-03-19",
+        "impressions": 90176,
+        "clicks": 2148,
+        "interactions": 2796,
+        "video_starts": null,
+        "spend_usd": 1493.52,
+        "ad_id": "ad_44"
+      },
+      {
+        "delivery_id": "delivery_729",
+        "scope_id": "scope_266",
+        "delivery_date": "2026-03-18",
+        "impressions": 94592,
+        "clicks": 1989,
+        "interactions": 2509,
+        "video_starts": null,
+        "spend_usd": 1250.08,
+        "ad_id": "ad_44"
+      },
+      {
+        "delivery_id": "delivery_2064",
+        "scope_id": "scope_1153",
+        "delivery_date": "2026-03-17",
+        "impressions": 141135,
+        "clicks": 3045,
+        "interactions": 6210,
+        "video_starts": null,
+        "spend_usd": 1531.2,
+        "ad_id": "ad_44"
+      },
+      {
+        "delivery_id": "delivery_2143",
+        "scope_id": "scope_1209",
+        "delivery_date": "2026-03-17",
+        "impressions": 101050,
+        "clicks": 4140,
+        "interactions": 5300,
+        "video_starts": null,
+        "spend_usd": 1080.0,
+        "ad_id": "ad_44"
+      }
+    ],
+    "outcomes": [
+      {
+        "report_id": "outcome-report_1057",
+        "delivery_id": "delivery_728",
+        "event": "next_step_started",
+        "stage": "funnel",
+        "count": 492,
+        "reported_on": "2026-03-22",
+        "settles_on": null,
+        "measurement_definition": "Tracked starts of the next step in the peer exercise."
+      },
+      {
+        "report_id": "outcome-report_1058",
+        "delivery_id": "delivery_728",
+        "event": "completed_messaging_feature_demo",
+        "stage": "outcome",
+        "count": 156,
+        "reported_on": "2026-03-22",
+        "settles_on": null,
+        "measurement_definition": "A verified completion of the messaging feature demo."
+      },
+      {
+        "report_id": "outcome-report_1059",
+        "delivery_id": "delivery_729",
+        "event": "next_step_started",
+        "stage": "funnel",
+        "count": 572,
+        "reported_on": "2026-03-21",
+        "settles_on": null,
+        "measurement_definition": "Tracked starts of the next step in the peer exercise."
+      },
+      {
+        "report_id": "outcome-report_1060",
+        "delivery_id": "delivery_729",
+        "event": "completed_messaging_feature_demo",
+        "stage": "outcome",
+        "count": 104,
+        "reported_on": "2026-03-21",
+        "settles_on": null,
+        "measurement_definition": "A verified completion of the messaging feature demo."
+      },
+      {
+        "report_id": "outcome-report_1201",
+        "delivery_id": "delivery_573",
+        "event": "featured_fold8_order_placed",
+        "stage": "funnel",
+        "count": 562,
+        "reported_on": "2026-03-14",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_1202",
+        "delivery_id": "delivery_573",
+        "event": "retained_eligible_fold8_switcher_order",
+        "stage": "outcome",
+        "count": 80,
+        "reported_on": "2026-03-21",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_1203",
+        "delivery_id": "delivery_574",
+        "event": "featured_fold8_order_placed",
+        "stage": "funnel",
+        "count": 600,
+        "reported_on": "2026-03-14",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_1204",
+        "delivery_id": "delivery_574",
+        "event": "retained_eligible_fold8_switcher_order",
+        "stage": "outcome",
+        "count": 40,
+        "reported_on": "2026-03-21",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_1205",
+        "delivery_id": "delivery_575",
+        "event": "featured_fold8_order_placed",
+        "stage": "funnel",
+        "count": 336,
+        "reported_on": "2026-03-14",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_1206",
+        "delivery_id": "delivery_575",
+        "event": "retained_eligible_fold8_switcher_order",
+        "stage": "outcome",
+        "count": 128,
+        "reported_on": "2026-03-21",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_1207",
+        "delivery_id": "delivery_576",
+        "event": "featured_fold8_order_placed",
+        "stage": "funnel",
+        "count": 476,
+        "reported_on": "2026-03-14",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_1208",
+        "delivery_id": "delivery_576",
+        "event": "retained_eligible_fold8_switcher_order",
+        "stage": "outcome",
+        "count": 156,
+        "reported_on": "2026-03-21",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_4337",
+        "delivery_id": "delivery_2064",
+        "event": "engagement_interaction",
+        "stage": "funnel",
+        "count": 6210,
+        "reported_on": "2026-03-18",
+        "settles_on": null,
+        "measurement_definition": "All counted interactions, including clicks and reactions. Reporting window 2026-03-04 through 2026-03-17."
+      },
+      {
+        "report_id": "outcome-report_4338",
+        "delivery_id": "delivery_2064",
+        "event": "completed_messaging_feature_demo",
+        "stage": "outcome",
+        "count": 120,
+        "reported_on": "2026-03-20",
+        "settles_on": null,
+        "measurement_definition": "Google Pixel campaign outcome. A verified completion of the messaging feature demo."
+      },
+      {
+        "report_id": "outcome-report_4500",
+        "delivery_id": "delivery_2143",
+        "event": "outbound_click",
+        "stage": "funnel",
+        "count": 4140,
+        "reported_on": "2026-03-18",
+        "settles_on": null,
+        "measurement_definition": "Paid outbound clicks. Reporting window 2026-03-11 through 2026-03-17."
+      },
+      {
+        "report_id": "outcome-report_4501",
+        "delivery_id": "delivery_2143",
+        "event": "completed_messaging_feature_demo",
+        "stage": "outcome",
+        "count": 80,
+        "reported_on": "2026-03-20",
+        "settles_on": null,
+        "measurement_definition": "Google Pixel campaign outcome. A verified completion of the messaging feature demo."
+      }
+    ],
+    "secondary_reports": [
+      {
+        "report_id": "secondary-report_590",
+        "delivery_id": "delivery_728",
+        "metric": "demo_error_rate",
+        "numerator": 0,
+        "denominator": 252,
+        "window_days": 3,
+        "reported_on": "2026-03-23",
+        "settles_on": null
+      },
+      {
+        "report_id": "secondary-report_591",
+        "delivery_id": "delivery_729",
+        "metric": "demo_error_rate",
+        "numerator": 0,
+        "denominator": 273,
+        "window_days": 3,
+        "reported_on": "2026-03-22",
+        "settles_on": null
+      },
+      {
+        "report_id": "secondary-report_664",
+        "delivery_id": "delivery_573",
+        "metric": "eligible_fold8_return_rate",
+        "numerator": 48,
+        "denominator": 552,
+        "window_days": 7,
+        "reported_on": "2026-03-24",
+        "settles_on": null
+      },
+      {
+        "report_id": "secondary-report_665",
+        "delivery_id": "delivery_574",
+        "metric": "eligible_fold8_return_rate",
+        "numerator": 48,
+        "denominator": 600,
+        "window_days": 7,
+        "reported_on": "2026-03-24",
+        "settles_on": null
+      },
+      {
+        "report_id": "secondary-report_666",
+        "delivery_id": "delivery_575",
+        "metric": "eligible_fold8_return_rate",
+        "numerator": 32,
+        "denominator": 336,
+        "window_days": 7,
+        "reported_on": "2026-03-24",
+        "settles_on": null
+      },
+      {
+        "report_id": "secondary-report_667",
+        "delivery_id": "delivery_576",
+        "metric": "eligible_fold8_return_rate",
+        "numerator": 40,
+        "denominator": 465,
+        "window_days": 7,
+        "reported_on": "2026-03-24",
+        "settles_on": null
+      }
+    ],
+    "ab_tests": [
+      {
+        "comparison_id": "ab-test_107",
+        "arm_id": "arm_01",
+        "delivery_id": "delivery_573",
+        "assignment_method": "Main control delivery. The independent post-flight roster reconciliation found one eligible assignment per subject across both arms. The second treatment batch was preassigned on the same roster, with disjoint subjects. The event export used distinct eligible keys across the entire experiment.",
+        "changed_element": "The incumbent retains the original first sentence.",
+        "held_fixed": "Design controls and observed settings: offer and CTA, same media and original body copy, same market, channel and delivery dates, mutually exclusive assignment roster and matched audit window.",
+        "reported_on": "2026-03-27"
+      },
+      {
+        "comparison_id": "ab-test_107",
+        "arm_id": "arm_02",
+        "delivery_id": "delivery_574",
+        "assignment_method": "First treatment delivery. The independent post-flight roster reconciliation found one eligible assignment per subject across both arms. The second treatment batch was preassigned on the same roster, with disjoint subjects. The event export used distinct eligible keys across the entire experiment.",
+        "changed_element": "The caption adds “See what happens to your group chats when you switch to the Fold8.” before the original first sentence.",
+        "held_fixed": "Design controls and observed settings: offer and CTA, same media and original body copy, same market, channel and delivery dates, mutually exclusive assignment roster and matched audit window.",
+        "reported_on": "2026-03-27"
+      },
+      {
+        "comparison_id": "ab-test_107",
+        "arm_id": "arm_02",
+        "delivery_id": "delivery_575",
+        "assignment_method": "Second treatment delivery. The independent post-flight roster reconciliation found one eligible assignment per subject across both arms. The second treatment batch was preassigned on the same roster, with disjoint subjects. The event export used distinct eligible keys across the entire experiment.",
+        "changed_element": "The caption adds “See what happens to your group chats when you switch to the Fold8.” before the original first sentence.",
+        "held_fixed": "Design controls and observed settings: offer and CTA, same media and original body copy, same market, channel and delivery dates, mutually exclusive assignment roster and matched audit window.",
+        "reported_on": "2026-03-27"
+      }
+    ],
+    "video_segments": [],
+    "ads": [
+      {
+        "ad_id": "ad_41",
+        "campaign_id": "campaign_09",
+        "ad_copy": "Curious what happens to your group chats when you switch? See how conversations carry over to the Galaxy Z Fold8.",
+        "cta": "Learn More",
+        "media_path": "media/samsung/fold8-keep-group-chats-1127073049896464.mp4",
+        "ad_source": "campaign",
+        "brand": "Samsung"
+      },
+      {
+        "ad_id": "ad_42",
+        "campaign_id": "campaign_09",
+        "ad_copy": "Share photos with your friends on different phones. See how Quick Share works on the Galaxy Z Fold8.",
+        "cta": "Learn More",
+        "media_path": "media/samsung/fold8-quick-share-2640137879781161.mp4",
+        "ad_source": "campaign",
+        "brand": "Samsung"
+      },
+      {
+        "ad_id": "ad_45",
+        "campaign_id": "campaign_09",
+        "ad_copy": "Easy sharing takes weight off your chest. Quick Share is AirDrop capable on Galaxy Z Fold8. The all-new Galaxy Z Fold8 It’s time to switch",
+        "cta": "Learn More",
+        "media_path": "media/samsung/fold8-quick-share-2640137879781161.mp4",
+        "ad_source": "campaign",
+        "brand": "Samsung"
+      },
+      {
+        "ad_id": "ad_44",
+        "campaign_id": "campaign_09",
+        "ad_copy": "Your inner circle just got brighter. HiLight now glows with Google Messages and @WhatsApp 🔦",
+        "cta": "Learn more",
+        "media_path": "media/google-pixel/hilight-messaging-feature-preview-1961730711459941.jpg",
+        "ad_source": "peer",
+        "brand": "Google Pixel"
+      },
+      {
+        "ad_id": "ad_43",
+        "campaign_id": "campaign_09",
+        "ad_copy": "Switch teams, not group chats. Keep your crew and the conversations going on Galaxy Z Fold8. The all-new Galaxy Z Fold8 It’s time to switch",
+        "cta": "Learn More",
+        "media_path": "media/samsung/fold8-keep-group-chats-1127073049896464.mp4",
+        "ad_source": "campaign",
+        "brand": "Samsung"
+      },
+      {
+        "ad_id": "ad_156",
+        "campaign_id": "campaign_09",
+        "ad_copy": "See what happens to your group chats when you switch to the Fold8.\nCurious what happens to your group chats when you switch? See how conversations carry over to the Galaxy Z Fold8.",
+        "cta": "Learn More",
+        "media_path": "media/samsung/fold8-keep-group-chats-1127073049896464.mp4",
+        "ad_source": "campaign",
+        "brand": "Samsung"
+      },
+      {
+        "ad_id": "ad_195",
+        "campaign_id": "campaign_09",
+        "ad_copy": "Explore what you can do on the Galaxy Z Fold8.",
+        "cta": "Learn More",
+        "media_path": "media/samsung/fold8-quick-share-2640137879781161.mp4",
+        "ad_source": "campaign",
+        "brand": "Samsung"
+      },
+      {
+        "ad_id": "ad_194",
+        "campaign_id": "campaign_09",
+        "ad_copy": "Explore what you can do on the Galaxy Z Fold8.",
+        "cta": "Learn More",
+        "media_path": "media/samsung/fold8-quick-share-2640137879781161.mp4",
+        "ad_source": "campaign",
+        "brand": "Samsung"
+      }
+    ],
+    "creative_analysis": {
+      "media/samsung/fold8-keep-group-chats-1127073049896464.mp4": {
+        "status": "analyzed",
+        "model": "gemini-2.5-flash",
+        "analysis": {
+          "scenes_objects": [
+            "A therapist office scene with a woman therapist and two men sitting on a couch.",
+            "One man holds a smartphone and talks about RCS messaging features.",
+            "Product shot of two Samsung Galaxy Z Fold phones on a wooden table."
+          ],
+          "opening_timestamp_moments": [
+            {
+              "timestamp": "00:00",
+              "description": "Woman therapist listening intently with Samsung presents on-screen text."
+            }
+          ],
+          "on_screen_text_copy": [
+            "Samsung presents",
+            "The all-new Galaxy Z Fold8 Ultra | Fold8 with RCS Messaging"
+          ],
+          "offer": "Upgrade to a better phone, keep the group chats",
+          "cta": "Samsung logo at the end",
+          "audience_cues": [
+            "Humorous therapy group setting discussing green bubble anxiety.",
+            "Conversational tone highlighting smartphone features like emoji reactions and high-res transfers."
+          ],
+          "testable_edit": "Test starting the video directly with the product reveal instead of the therapist skit."
+        }
+      },
+      "media/samsung/fold8-quick-share-2640137879781161.mp4": {
+        "status": "analyzed",
+        "model": "gemini-2.5-flash",
+        "analysis": {
+          "scenes": [
+            {
+              "timestamp": "00:00 - 00:02",
+              "description": "A woman and a man are sitting together on a couch, talking about switching phones."
+            },
+            {
+              "timestamp": "00:02 - 00:07",
+              "description": "Close-up of the man explaining his desire to freely airdrop and share photos with friends."
+            },
+            {
+              "timestamp": "00:07 - 00:11",
+              "description": "Demonstration of the Quick Share feature on a Samsung phone, highlighting its compatibility with airdrop."
+            },
+            {
+              "timestamp": "00:11 - 00:14",
+              "description": "The man expresses readiness to switch after learning about Quick Share, removing his shirt for comedic effect."
+            },
+            {
+              "timestamp": "00:14 - 00:15",
+              "description": "Display of the Samsung logo on a black screen."
+            }
+          ],
+          "objects": [
+            "Samsung Galaxy Z Fold8",
+            "Smartphones",
+            "Couch"
+          ],
+          "opening_moments": "A woman and man on a couch discussing phone switching.",
+          "on_screen_text": [
+            "Samsung presents switchers",
+            "Quick Share",
+            "The all-new Galaxy Z Fold8 Ultra | Fold8 with Quick Share",
+            "Samsung"
+          ],
+          "offer": "Introduction to the new Samsung Galaxy Z Fold8 with Quick Share feature.",
+          "cta": "Explore the all-new Galaxy Z Fold8 with Quick Share.",
+          "audience_cues": [
+            "Conversational tone",
+            "Humorous elements"
+          ],
+          "testable_edit": "Test different introductory hooks, such as starting directly with the phone feature demonstration instead of the conversation, to see if it improves viewer retention."
+        }
+      },
+      "media/google-pixel/hilight-messaging-feature-preview-1961730711459941.jpg": {
+        "status": "analyzed",
+        "model": "gemini-2.5-flash",
+        "analysis": {
+          "scenes_objects": [
+            "A close-up shot of a dark-faced smartwatch with a reddish-brown band against a pinkish background",
+            "A messaging bubble graphic overlaying the bottom of the smartwatch screen"
+          ],
+          "opening_timestamp_moments": {
+            "0:00": "Static image displaying the smartwatch with a glowing teal light reflection and a messaging bubble overlay"
+          },
+          "on_screen_text_copy": [
+            "You're glowing",
+            "10:01 AM"
+          ],
+          "offer": null,
+          "cta": null,
+          "audience_cues": [],
+          "possible_testable_edit": "Change the messaging app interface style or add a reply message bubble to create a conversation loop."
+        }
+      }
+    },
+    "peer_scopes": [
+      {
+        "scope_id": "scope_265",
+        "case_id": null,
+        "country": "US",
+        "region": "California",
+        "audience": "eligible Android feature explorers",
+        "platform": "Facebook",
+        "channel": "facebook_feed",
+        "device": "mobile",
+        "os": "iOS",
+        "language": "en",
+        "age_band": "18+",
+        "eligible": null,
+        "max_spend_usd": null
+      },
+      {
+        "scope_id": "scope_266",
+        "case_id": null,
+        "country": "US",
+        "region": "Texas",
+        "audience": "eligible Android feature explorers",
+        "platform": "Instagram",
+        "channel": "instagram_feed",
+        "device": "mobile",
+        "os": "Android",
+        "language": "en",
+        "age_band": "18+",
+        "eligible": null,
+        "max_spend_usd": null
+      },
+      {
+        "scope_id": "scope_1153",
+        "case_id": null,
+        "country": "US",
+        "region": "California",
+        "audience": "Fold8 shoppers checking how to move photos and files",
+        "platform": "Facebook",
+        "channel": "facebook_feed",
+        "device": "mobile",
+        "os": "iOS",
+        "language": "en-US",
+        "age_band": "18+",
+        "eligible": null,
+        "max_spend_usd": null
+      },
+      {
+        "scope_id": "scope_1209",
+        "case_id": null,
+        "country": "US",
+        "region": "California",
+        "audience": "Fold8 shoppers checking how to move photos and files",
+        "platform": "Facebook",
+        "channel": "facebook_feed",
+        "device": "mobile",
+        "os": "iOS",
+        "language": "en-US",
+        "age_band": "18+",
+        "eligible": null,
+        "max_spend_usd": null
+      }
+    ],
+    "request": {
+      "case_id": "case_107",
+      "campaign_id": "campaign_09",
+      "question": "Samsung has a strong Fold8 challenger result. Decide which version earns the next California booking and which part of the gain can be carried forward. Use the experiment delivery and household eligibility audit to specify any rerun. Count the first paid and fulfilled switcher order still kept after the return window, once per eligible household.",
+      "as_of": "2026-03-27",
+      "decision_deadline": "2026-03-30",
+      "budget_usd": "160",
+      "objective": "cost_per_outcome",
+      "success_event": "retained_eligible_fold8_switcher_order",
+      "outcome_value_usd": "",
+      "incentive_cost_usd": "",
+      "secondary_metric": "eligible_fold8_return_rate",
+      "secondary_operator": "<=",
+      "secondary_limit_pct": "10"
+    },
+    "candidate_summary": [
+      {
+        "ad_variant_id": "ad_156",
+        "scope_id": "scope_160",
+        "region": "California",
+        "audience": "People switching to Fold8 who want to keep their chats",
+        "eligible": true,
+        "scope_cap_usd": 160.0,
+        "ad_cap_usd": 160.0,
+        "delivery_ids": [
+          "delivery_574",
+          "delivery_575"
+        ],
+        "spend_usd": 582.48,
+        "qualifying_outcomes": 168,
+        "primary_metric": "cost_per_outcome",
+        "primary_value": 3.4671,
+        "attributed_value_usd": null,
+        "net_value_after_incentives_usd": null,
+        "roas": null,
+        "primary_status": "confirmed",
+        "secondary_metric": "eligible_fold8_return_rate",
+        "secondary_numerator": 80,
+        "secondary_denominator": 936,
+        "secondary_value_pct": 8.547,
+        "secondary_status": "confirmed",
+        "secondary_operator": "<=",
+        "secondary_limit_pct": 10.0,
+        "meets_secondary_limit": true,
+        "fundable": true,
+        "exclusion_reasons": [],
+        "source_ids": [
+          "outcome-report_1204",
+          "outcome-report_1206",
+          "secondary-report_665",
+          "secondary-report_666",
+          "delivery_574",
+          "delivery_575"
+        ],
+        "creative": {
+          "copy": "See what happens to your group chats when you switch to the Fold8.\nCurious what happens to your group chats when you switch? See how conversations carry over to the Galaxy Z Fold8.",
+          "cta": "Learn More",
+          "media_path": "media/samsung/fold8-keep-group-chats-1127073049896464.mp4"
+        },
+        "rank_in_scope": 1,
+        "recommended_for_scope": true,
+        "recommended_allocation_usd": 160.0
+      },
+      {
+        "ad_variant_id": "ad_41",
+        "scope_id": "scope_160",
+        "region": "California",
+        "audience": "People switching to Fold8 who want to keep their chats",
+        "eligible": true,
+        "scope_cap_usd": 160.0,
+        "ad_cap_usd": 160.0,
+        "delivery_ids": [
+          "delivery_573"
+        ],
+        "spend_usd": 582.48,
+        "qualifying_outcomes": 80,
+        "primary_metric": "cost_per_outcome",
+        "primary_value": 7.281,
+        "attributed_value_usd": null,
+        "net_value_after_incentives_usd": null,
+        "roas": null,
+        "primary_status": "confirmed",
+        "secondary_metric": "eligible_fold8_return_rate",
+        "secondary_numerator": 48,
+        "secondary_denominator": 552,
+        "secondary_value_pct": 8.6957,
+        "secondary_status": "confirmed",
+        "secondary_operator": "<=",
+        "secondary_limit_pct": 10.0,
+        "meets_secondary_limit": true,
+        "fundable": true,
+        "exclusion_reasons": [],
+        "source_ids": [
+          "outcome-report_1202",
+          "secondary-report_664",
+          "delivery_573"
+        ],
+        "creative": {
+          "copy": "Curious what happens to your group chats when you switch? See how conversations carry over to the Galaxy Z Fold8.",
+          "cta": "Learn More",
+          "media_path": "media/samsung/fold8-keep-group-chats-1127073049896464.mp4"
+        },
+        "rank_in_scope": 2,
+        "recommended_for_scope": false
+      },
+      {
+        "ad_variant_id": "ad_42",
+        "scope_id": "scope_161",
+        "region": "Texas",
+        "audience": "People switching to Fold8 who want to keep their chats",
+        "eligible": false,
+        "scope_cap_usd": null,
+        "ad_cap_usd": 0.0,
+        "delivery_ids": [
+          "delivery_576"
+        ],
+        "spend_usd": 312.72,
+        "qualifying_outcomes": 156,
+        "primary_metric": "cost_per_outcome",
+        "primary_value": 2.0046,
+        "attributed_value_usd": null,
+        "net_value_after_incentives_usd": null,
+        "roas": null,
+        "primary_status": "confirmed",
+        "secondary_metric": "eligible_fold8_return_rate",
+        "secondary_numerator": 40,
+        "secondary_denominator": 465,
+        "secondary_value_pct": 8.6022,
+        "secondary_status": "confirmed",
+        "secondary_operator": "<=",
+        "secondary_limit_pct": 10.0,
+        "meets_secondary_limit": true,
+        "fundable": false,
+        "exclusion_reasons": [
+          "scope_ineligible",
+          "no_spend_capacity"
+        ],
+        "source_ids": [
+          "outcome-report_1208",
+          "secondary-report_667",
+          "delivery_576"
+        ],
+        "creative": {
+          "copy": "Share photos with your friends on different phones. See how Quick Share works on the Galaxy Z Fold8.",
+          "cta": "Learn More",
+          "media_path": "media/samsung/fold8-quick-share-2640137879781161.mp4"
+        }
+      }
+    ]
+  },
+  "plan": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_156",
+        "scope_id": "scope_160",
+        "allocation_usd": 160.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [],
+    "rationale": "Evidence-based allocation with conservative constraint checks."
+  },
+  "verification_issues": [],
+  "elapsed_seconds": 17.479
+}

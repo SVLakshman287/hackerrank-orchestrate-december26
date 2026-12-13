@@ -1,0 +1,548 @@
+{
+  "case_id": "case_325",
+  "request": {
+    "case_id": "case_325",
+    "campaign_id": "campaign_10",
+    "question": "A past campaign report looks stronger. Does it give us a usable benchmark for this client, and where should we spend for unique confirmed AI factory guide downloads? Use delivery_2180 as the reference extract for this review. Credit the first confirmed delivery of the assigned AI factory guide after an eligible ad click.",
+    "as_of": "2026-08-23",
+    "decision_deadline": "2026-08-26",
+    "budget_usd": "120",
+    "objective": "cost_per_outcome",
+    "success_event": "unique_confirmed_ai_factory_guide_download",
+    "outcome_value_usd": "",
+    "incentive_cost_usd": "",
+    "secondary_metric": "failed_guide_delivery_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": "8"
+  },
+  "model": "gemini-2.5-flash",
+  "evidence": {
+    "brief": "",
+    "scopes_and_limits": {
+      "scopes": [
+        {
+          "scope_id": "scope_1237",
+          "case_id": "case_325",
+          "country": "US",
+          "region": "Northeast",
+          "audience": "Data center architects sizing DGX capacity",
+          "platform": "Facebook",
+          "channel": "facebook_feed",
+          "device": "mobile",
+          "os": "iOS",
+          "language": "en-US",
+          "age_band": "18+",
+          "eligible": 0,
+          "max_spend_usd": null
+        },
+        {
+          "scope_id": "scope_1238",
+          "case_id": "case_325",
+          "country": "US",
+          "region": "Northeast",
+          "audience": "Data center architects sizing DGX capacity",
+          "platform": "Facebook",
+          "channel": "facebook_feed",
+          "device": "mobile",
+          "os": "iOS",
+          "language": "en-US",
+          "age_band": "18+",
+          "eligible": 1,
+          "max_spend_usd": 120.0
+        },
+        {
+          "scope_id": "scope_1239",
+          "case_id": "case_325",
+          "country": "US",
+          "region": "West Coast",
+          "audience": "Data center architects sizing DGX capacity",
+          "platform": "Facebook",
+          "channel": "facebook_feed",
+          "device": "mobile",
+          "os": "Android",
+          "language": "en-US",
+          "age_band": "18+",
+          "eligible": 0,
+          "max_spend_usd": null
+        }
+      ],
+      "ad_limits": []
+    },
+    "deliveries": [
+      {
+        "delivery_id": "delivery_2177",
+        "scope_id": "scope_1238",
+        "delivery_date": "2026-08-12",
+        "impressions": 19458,
+        "clicks": 333,
+        "interactions": 489,
+        "video_starts": null,
+        "spend_usd": 291.36,
+        "ad_id": "ad_46"
+      },
+      {
+        "delivery_id": "delivery_2178",
+        "scope_id": "scope_1238",
+        "delivery_date": "2026-08-12",
+        "impressions": 24054,
+        "clicks": 521,
+        "interactions": 652,
+        "video_starts": null,
+        "spend_usd": 291.36,
+        "ad_id": "ad_47"
+      },
+      {
+        "delivery_id": "delivery_2179",
+        "scope_id": "scope_1239",
+        "delivery_date": "2026-07-15",
+        "impressions": 16233,
+        "clicks": 381,
+        "interactions": 512,
+        "video_starts": null,
+        "spend_usd": 343.17,
+        "ad_id": "ad_47"
+      },
+      {
+        "delivery_id": "delivery_2180",
+        "scope_id": "scope_1237",
+        "delivery_date": "2026-07-22",
+        "impressions": 20625,
+        "clicks": 474,
+        "interactions": 954,
+        "video_starts": null,
+        "spend_usd": 275.16,
+        "ad_id": "ad_46"
+      }
+    ],
+    "outcomes": [
+      {
+        "report_id": "outcome-report_4572",
+        "delivery_id": "delivery_2177",
+        "event": "guide_form_submitted",
+        "stage": "funnel",
+        "count": 98,
+        "reported_on": "2026-08-14",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_4573",
+        "delivery_id": "delivery_2177",
+        "event": "unique_confirmed_ai_factory_guide_download",
+        "stage": "outcome",
+        "count": 60,
+        "reported_on": "2026-08-15",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_4574",
+        "delivery_id": "delivery_2178",
+        "event": "guide_form_submitted",
+        "stage": "funnel",
+        "count": 147,
+        "reported_on": "2026-08-14",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_4575",
+        "delivery_id": "delivery_2178",
+        "event": "unique_confirmed_ai_factory_guide_download",
+        "stage": "outcome",
+        "count": 48,
+        "reported_on": "2026-08-15",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_4576",
+        "delivery_id": "delivery_2179",
+        "event": "guide_form_submitted",
+        "stage": "funnel",
+        "count": 127,
+        "reported_on": "2026-07-16",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_4577",
+        "delivery_id": "delivery_2179",
+        "event": "unique_confirmed_ai_factory_guide_download",
+        "stage": "outcome",
+        "count": 90,
+        "reported_on": "2026-07-18",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_4578",
+        "delivery_id": "delivery_2177",
+        "event": "outbound_click",
+        "stage": "funnel",
+        "count": 333,
+        "reported_on": "2026-08-13",
+        "settles_on": null,
+        "measurement_definition": "Paid outbound clicks. Reporting window 2026-08-06 through 2026-08-12."
+      },
+      {
+        "report_id": "outcome-report_4579",
+        "delivery_id": "delivery_2180",
+        "event": "landing_engaged_session",
+        "stage": "funnel",
+        "count": 84,
+        "reported_on": "2026-07-23",
+        "settles_on": null,
+        "measurement_definition": "Engaged sessions. The final day is a partial export. Reporting window 2026-07-16 through 2026-07-22."
+      },
+      {
+        "report_id": "outcome-report_4580",
+        "delivery_id": "delivery_2180",
+        "event": "landing_page_session",
+        "stage": "funnel",
+        "count": 2193,
+        "reported_on": "2026-07-23",
+        "settles_on": null,
+        "measurement_definition": "Session denominator for this dashboard. The final day is incomplete."
+      }
+    ],
+    "secondary_reports": [
+      {
+        "report_id": "secondary-report_2215",
+        "delivery_id": "delivery_2177",
+        "metric": "failed_guide_delivery_rate",
+        "numerator": 4,
+        "denominator": 98,
+        "window_days": 3,
+        "reported_on": "2026-08-16",
+        "settles_on": null
+      },
+      {
+        "report_id": "secondary-report_2216",
+        "delivery_id": "delivery_2178",
+        "metric": "failed_guide_delivery_rate",
+        "numerator": 9,
+        "denominator": 147,
+        "window_days": 3,
+        "reported_on": "2026-08-17",
+        "settles_on": null
+      },
+      {
+        "report_id": "secondary-report_2217",
+        "delivery_id": "delivery_2179",
+        "metric": "failed_guide_delivery_rate",
+        "numerator": 7,
+        "denominator": 127,
+        "window_days": 3,
+        "reported_on": "2026-07-20",
+        "settles_on": null
+      }
+    ],
+    "ab_tests": [],
+    "video_segments": [],
+    "ads": [
+      {
+        "ad_id": "ad_49",
+        "campaign_id": "campaign_10",
+        "ad_copy": "Build your AI factory on NVIDIA DGX SuperPOD™, powered by GPU-driven NVIDIA DGX™ systems and Intel® Xeon® CPUs.",
+        "cta": "Learn more",
+        "media_path": "media/nvidia/ai-factory-build-1713723466935127.jpg",
+        "ad_source": "campaign",
+        "brand": "NVIDIA"
+      },
+      {
+        "ad_id": "ad_47",
+        "campaign_id": "campaign_10",
+        "ad_copy": "Sizing your next AI deployment? Download the NVIDIA DGX guide to explore cost and capacity considerations for your infrastructure team.",
+        "cta": "Download",
+        "media_path": "media/nvidia/ai-factory-roi-1124811817134233.jpg",
+        "ad_source": "campaign",
+        "brand": "NVIDIA"
+      },
+      {
+        "ad_id": "ad_48",
+        "campaign_id": "campaign_10",
+        "ad_copy": "GPU-driven NVIDIA DGX™ systems with Intel® Xeon® CPUs deliver predictable costs and unmatched AI performance at scale.",
+        "cta": "Download",
+        "media_path": "media/nvidia/ai-factory-roi-1124811817134233.jpg",
+        "ad_source": "campaign",
+        "brand": "NVIDIA"
+      },
+      {
+        "ad_id": "ad_46",
+        "campaign_id": "campaign_10",
+        "ad_copy": "Planning an AI factory? Read the NVIDIA DGX guide for an overview of the systems and infrastructure choices you’ll need to make.",
+        "cta": "Learn more",
+        "media_path": "media/nvidia/ai-factory-build-1713723466935127.jpg",
+        "ad_source": "campaign",
+        "brand": "NVIDIA"
+      },
+      {
+        "ad_id": "ad_158",
+        "campaign_id": "campaign_10",
+        "ad_copy": "Start here if you are planning AI factory infrastructure.\nPlanning an AI factory? Read the NVIDIA DGX guide for an overview of the systems and infrastructure choices you’ll need to make.",
+        "cta": "See Details",
+        "media_path": "media/nvidia/ai-factory-build-1713723466935127.jpg",
+        "ad_source": "campaign",
+        "brand": "NVIDIA"
+      },
+      {
+        "ad_id": "ad_157",
+        "campaign_id": "campaign_10",
+        "ad_copy": "Start here if you are planning AI factory infrastructure.\nPlanning an AI factory? Read the NVIDIA DGX guide for an overview of the systems and infrastructure choices you’ll need to make.",
+        "cta": "Learn more",
+        "media_path": "media/nvidia/ai-factory-build-1713723466935127.jpg",
+        "ad_source": "campaign",
+        "brand": "NVIDIA"
+      }
+    ],
+    "creative_analysis": {
+      "media/nvidia/ai-factory-build-1713723466935127.jpg": {
+        "status": "analyzed",
+        "model": "gemini-2.5-flash",
+        "analysis": {
+          "scenes_objects": [
+            "A woman with long reddish-brown braided hair and a black top is standing in a server room.",
+            "She is touching a large beige and silver NVIDIA-branded server rack unit.",
+            "Surrounding her are other server racks with stacked black drive bays."
+          ],
+          "opening_or_timestamp_moments": null,
+          "on_screen_text_copy": null,
+          "offer": null,
+          "cta": null,
+          "audience_cues": null,
+          "testable_edit": "Add a dynamic text overlay highlighting specific NVIDIA server features or performance statistics next to the rack."
+        }
+      },
+      "media/nvidia/ai-factory-roi-1124811817134233.jpg": {
+        "status": "analyzed",
+        "model": "gemini-2.5-flash",
+        "analysis": {
+          "scenes_objects": [
+            "A server room or data center corridor.",
+            "Rows of server racks lining both sides of a narrow aisle.",
+            "The floor is made of raised white perforated grates.",
+            "Ceiling features long fluorescent light fixtures.",
+            "Tan acoustic or modular panels attached to the front of some server racks."
+          ],
+          "opening_timestamp_moments": [],
+          "on_screen_text_copy": [],
+          "offer": null,
+          "cta": null,
+          "audience_cues": [],
+          "testable_edit": [
+            "Add animated text or callouts highlighting key server features.",
+            "Incorporate a dynamic camera movement moving down the aisle to create depth."
+          ]
+        }
+      }
+    },
+    "peer_scopes": [],
+    "request": {
+      "case_id": "case_325",
+      "campaign_id": "campaign_10",
+      "question": "A past campaign report looks stronger. Does it give us a usable benchmark for this client, and where should we spend for unique confirmed AI factory guide downloads? Use delivery_2180 as the reference extract for this review. Credit the first confirmed delivery of the assigned AI factory guide after an eligible ad click.",
+      "as_of": "2026-08-23",
+      "decision_deadline": "2026-08-26",
+      "budget_usd": "120",
+      "objective": "cost_per_outcome",
+      "success_event": "unique_confirmed_ai_factory_guide_download",
+      "outcome_value_usd": "",
+      "incentive_cost_usd": "",
+      "secondary_metric": "failed_guide_delivery_rate",
+      "secondary_operator": "<=",
+      "secondary_limit_pct": "8"
+    },
+    "candidate_summary": [
+      {
+        "ad_variant_id": "ad_46",
+        "scope_id": "scope_1238",
+        "region": "Northeast",
+        "audience": "Data center architects sizing DGX capacity",
+        "eligible": true,
+        "scope_cap_usd": 120.0,
+        "ad_cap_usd": 120.0,
+        "delivery_ids": [
+          "delivery_2177"
+        ],
+        "spend_usd": 291.36,
+        "qualifying_outcomes": 60,
+        "primary_metric": "cost_per_outcome",
+        "primary_value": 4.856,
+        "attributed_value_usd": null,
+        "net_value_after_incentives_usd": null,
+        "roas": null,
+        "primary_status": "confirmed",
+        "secondary_metric": "failed_guide_delivery_rate",
+        "secondary_numerator": 4,
+        "secondary_denominator": 98,
+        "secondary_value_pct": 4.0816,
+        "secondary_status": "confirmed",
+        "secondary_operator": "<=",
+        "secondary_limit_pct": 8.0,
+        "meets_secondary_limit": true,
+        "fundable": true,
+        "exclusion_reasons": [],
+        "source_ids": [
+          "outcome-report_4573",
+          "secondary-report_2215",
+          "delivery_2177"
+        ],
+        "creative": {
+          "copy": "Planning an AI factory? Read the NVIDIA DGX guide for an overview of the systems and infrastructure choices you’ll need to make.",
+          "cta": "Learn more",
+          "media_path": "media/nvidia/ai-factory-build-1713723466935127.jpg"
+        },
+        "rank_in_scope": 1,
+        "recommended_for_scope": true,
+        "recommended_allocation_usd": 120.0
+      },
+      {
+        "ad_variant_id": "ad_47",
+        "scope_id": "scope_1238",
+        "region": "Northeast",
+        "audience": "Data center architects sizing DGX capacity",
+        "eligible": true,
+        "scope_cap_usd": 120.0,
+        "ad_cap_usd": 120.0,
+        "delivery_ids": [
+          "delivery_2178"
+        ],
+        "spend_usd": 291.36,
+        "qualifying_outcomes": 48,
+        "primary_metric": "cost_per_outcome",
+        "primary_value": 6.07,
+        "attributed_value_usd": null,
+        "net_value_after_incentives_usd": null,
+        "roas": null,
+        "primary_status": "confirmed",
+        "secondary_metric": "failed_guide_delivery_rate",
+        "secondary_numerator": 9,
+        "secondary_denominator": 147,
+        "secondary_value_pct": 6.1224,
+        "secondary_status": "confirmed",
+        "secondary_operator": "<=",
+        "secondary_limit_pct": 8.0,
+        "meets_secondary_limit": true,
+        "fundable": true,
+        "exclusion_reasons": [],
+        "source_ids": [
+          "outcome-report_4575",
+          "secondary-report_2216",
+          "delivery_2178"
+        ],
+        "creative": {
+          "copy": "Sizing your next AI deployment? Download the NVIDIA DGX guide to explore cost and capacity considerations for your infrastructure team.",
+          "cta": "Download",
+          "media_path": "media/nvidia/ai-factory-roi-1124811817134233.jpg"
+        },
+        "rank_in_scope": 2,
+        "recommended_for_scope": false
+      },
+      {
+        "ad_variant_id": "ad_46",
+        "scope_id": "scope_1237",
+        "region": "Northeast",
+        "audience": "Data center architects sizing DGX capacity",
+        "eligible": false,
+        "scope_cap_usd": null,
+        "ad_cap_usd": 0.0,
+        "delivery_ids": [
+          "delivery_2180"
+        ],
+        "spend_usd": 275.16,
+        "qualifying_outcomes": null,
+        "primary_metric": "cost_per_outcome",
+        "primary_value": null,
+        "attributed_value_usd": null,
+        "net_value_after_incentives_usd": null,
+        "roas": null,
+        "primary_status": "unavailable",
+        "secondary_metric": "failed_guide_delivery_rate",
+        "secondary_numerator": null,
+        "secondary_denominator": null,
+        "secondary_value_pct": null,
+        "secondary_status": "unavailable",
+        "secondary_operator": "<=",
+        "secondary_limit_pct": 8.0,
+        "meets_secondary_limit": null,
+        "fundable": false,
+        "exclusion_reasons": [
+          "scope_ineligible",
+          "primary_outcome_incomplete",
+          "secondary_not_settled_or_incomplete",
+          "no_spend_capacity",
+          "no_confirmed_outcomes"
+        ],
+        "source_ids": [
+          "delivery_2180"
+        ],
+        "creative": {
+          "copy": "Planning an AI factory? Read the NVIDIA DGX guide for an overview of the systems and infrastructure choices you’ll need to make.",
+          "cta": "Learn more",
+          "media_path": "media/nvidia/ai-factory-build-1713723466935127.jpg"
+        }
+      },
+      {
+        "ad_variant_id": "ad_47",
+        "scope_id": "scope_1239",
+        "region": "West Coast",
+        "audience": "Data center architects sizing DGX capacity",
+        "eligible": false,
+        "scope_cap_usd": null,
+        "ad_cap_usd": 0.0,
+        "delivery_ids": [
+          "delivery_2179"
+        ],
+        "spend_usd": 343.17,
+        "qualifying_outcomes": 90,
+        "primary_metric": "cost_per_outcome",
+        "primary_value": 3.813,
+        "attributed_value_usd": null,
+        "net_value_after_incentives_usd": null,
+        "roas": null,
+        "primary_status": "confirmed",
+        "secondary_metric": "failed_guide_delivery_rate",
+        "secondary_numerator": 7,
+        "secondary_denominator": 127,
+        "secondary_value_pct": 5.5118,
+        "secondary_status": "confirmed",
+        "secondary_operator": "<=",
+        "secondary_limit_pct": 8.0,
+        "meets_secondary_limit": true,
+        "fundable": false,
+        "exclusion_reasons": [
+          "scope_ineligible",
+          "no_spend_capacity"
+        ],
+        "source_ids": [
+          "outcome-report_4577",
+          "secondary-report_2217",
+          "delivery_2179"
+        ],
+        "creative": {
+          "copy": "Sizing your next AI deployment? Download the NVIDIA DGX guide to explore cost and capacity considerations for your infrastructure team.",
+          "cta": "Download",
+          "media_path": "media/nvidia/ai-factory-roi-1124811817134233.jpg"
+        }
+      }
+    ]
+  },
+  "plan": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_46",
+        "scope_id": "scope_1238",
+        "allocation_usd": 120.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [],
+    "rationale": "Evidence-based allocation with conservative constraint checks."
+  },
+  "verification_issues": [],
+  "elapsed_seconds": 5.103
+}

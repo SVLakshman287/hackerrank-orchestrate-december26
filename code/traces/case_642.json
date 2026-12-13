@@ -1,0 +1,1047 @@
+{
+  "case_id": "case_642",
+  "request": {
+    "case_id": "case_642",
+    "campaign_id": "campaign_23",
+    "question": "Stripe must commit today’s budget for the US Eastern Payment Link rollout. Both English and Spanish arms used the same video. Find the latest routing audit for the Spanish delivery. It covers a fixed 100-checkout cohort: 98 have been adjudicated and two are unresolved. The reconciler confirmed that each unresolved checkout can add at most one misroute and that the denominator stays 100. The audit handoff records 0 misroutes among the 98 adjudicated checkouts. Require the Spanish variant’s worst-case rate to be at or below the 2% limit before spending today. For today’s authorization, assume no new reports after the request cutoff. Report the best- and worst-case rates, the most additional misroutes the option can tolerate, and what evidence would change your decision. Credit the merchant’s first completed checkout on the assigned Payment Link in test mode.",
+    "as_of": "2026-10-24",
+    "decision_deadline": "2026-10-27",
+    "budget_usd": "140",
+    "objective": "cost_per_outcome",
+    "success_event": "first_completed_assigned_test_mode_checkout",
+    "outcome_value_usd": "",
+    "incentive_cost_usd": "",
+    "secondary_metric": "live_mode_misrouting_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": "2"
+  },
+  "model": "gemini-2.5-flash",
+  "evidence": {
+    "brief": "",
+    "scopes_and_limits": {
+      "scopes": [
+        {
+          "scope_id": "scope_1462",
+          "case_id": "case_642",
+          "country": "US",
+          "region": "US Eastern",
+          "audience": "eligible small merchants in the test exercise. Preferred language: Spanish",
+          "platform": "Facebook",
+          "channel": "facebook_feed",
+          "device": "desktop",
+          "os": "web",
+          "language": "es-US",
+          "age_band": "18+",
+          "eligible": 1,
+          "max_spend_usd": 140.0
+        },
+        {
+          "scope_id": "scope_1463",
+          "case_id": "case_642",
+          "country": "US",
+          "region": "US Pacific",
+          "audience": "eligible small merchants in the test exercise",
+          "platform": "Facebook",
+          "channel": "facebook_feed",
+          "device": "desktop",
+          "os": "web",
+          "language": "en-US",
+          "age_band": "18+",
+          "eligible": 0,
+          "max_spend_usd": null
+        }
+      ],
+      "ad_limits": []
+    },
+    "deliveries": [
+      {
+        "delivery_id": "delivery_2482",
+        "scope_id": "scope_1462",
+        "delivery_date": "2026-10-13",
+        "impressions": 6061,
+        "clicks": 263,
+        "interactions": 304,
+        "video_starts": 660,
+        "spend_usd": 112.7,
+        "ad_id": "ad_107"
+      },
+      {
+        "delivery_id": "delivery_2483",
+        "scope_id": "scope_1462",
+        "delivery_date": "2026-10-13",
+        "impressions": 6061,
+        "clicks": 320,
+        "interactions": 357,
+        "video_starts": 709,
+        "spend_usd": 112.7,
+        "ad_id": "ad_191"
+      },
+      {
+        "delivery_id": "delivery_2484",
+        "scope_id": "scope_1463",
+        "delivery_date": "2026-10-13",
+        "impressions": 5558,
+        "clicks": 381,
+        "interactions": 422,
+        "video_starts": 686,
+        "spend_usd": 95.79,
+        "ad_id": "ad_108"
+      },
+      {
+        "delivery_id": "delivery_742",
+        "scope_id": "scope_279",
+        "delivery_date": "2026-10-15",
+        "impressions": 50719,
+        "clicks": 1089,
+        "interactions": 1530,
+        "video_starts": null,
+        "spend_usd": 684.27,
+        "ad_id": "ad_109"
+      },
+      {
+        "delivery_id": "delivery_743",
+        "scope_id": "scope_280",
+        "delivery_date": "2026-10-13",
+        "impressions": 28040,
+        "clicks": 774,
+        "interactions": 1116,
+        "video_starts": null,
+        "spend_usd": 427.56,
+        "ad_id": "ad_109"
+      },
+      {
+        "delivery_id": "delivery_744",
+        "scope_id": "scope_281",
+        "delivery_date": "2026-10-14",
+        "impressions": 58846,
+        "clicks": 1224,
+        "interactions": 1602,
+        "video_starts": null,
+        "spend_usd": 766.08,
+        "ad_id": "ad_110"
+      },
+      {
+        "delivery_id": "delivery_745",
+        "scope_id": "scope_282",
+        "delivery_date": "2026-10-12",
+        "impressions": 70212,
+        "clicks": 1200,
+        "interactions": 1788,
+        "video_starts": null,
+        "spend_usd": 703.68,
+        "ad_id": "ad_110"
+      },
+      {
+        "delivery_id": "delivery_2057",
+        "scope_id": "scope_1148",
+        "delivery_date": "2026-10-14",
+        "impressions": 63960,
+        "clicks": 2140,
+        "interactions": 2680,
+        "video_starts": null,
+        "spend_usd": 675.5,
+        "ad_id": "ad_110"
+      },
+      {
+        "delivery_id": "delivery_2159",
+        "scope_id": "scope_1222",
+        "delivery_date": "2026-10-14",
+        "impressions": 76604,
+        "clicks": 1683,
+        "interactions": 2354,
+        "video_starts": null,
+        "spend_usd": 831.6,
+        "ad_id": "ad_110"
+      }
+    ],
+    "outcomes": [
+      {
+        "report_id": "outcome-report_1085",
+        "delivery_id": "delivery_742",
+        "event": "next_step_started",
+        "stage": "funnel",
+        "count": 495,
+        "reported_on": "2026-10-18",
+        "settles_on": null,
+        "measurement_definition": "Tracked starts of the next step in the peer exercise."
+      },
+      {
+        "report_id": "outcome-report_1086",
+        "delivery_id": "delivery_742",
+        "event": "verified_first_invoice_paid",
+        "stage": "outcome",
+        "count": 90,
+        "reported_on": "2026-10-18",
+        "settles_on": null,
+        "measurement_definition": "A merchant's first invoice payment was verified."
+      },
+      {
+        "report_id": "outcome-report_1087",
+        "delivery_id": "delivery_743",
+        "event": "next_step_started",
+        "stage": "funnel",
+        "count": 378,
+        "reported_on": "2026-10-16",
+        "settles_on": null,
+        "measurement_definition": "Tracked starts of the next step in the peer exercise."
+      },
+      {
+        "report_id": "outcome-report_1088",
+        "delivery_id": "delivery_743",
+        "event": "verified_first_invoice_paid",
+        "stage": "outcome",
+        "count": 90,
+        "reported_on": "2026-10-16",
+        "settles_on": null,
+        "measurement_definition": "A merchant's first invoice payment was verified."
+      },
+      {
+        "report_id": "outcome-report_1089",
+        "delivery_id": "delivery_744",
+        "event": "next_step_started",
+        "stage": "funnel",
+        "count": 486,
+        "reported_on": "2026-10-17",
+        "settles_on": null,
+        "measurement_definition": "Tracked starts of the next step in the peer exercise."
+      },
+      {
+        "report_id": "outcome-report_1090",
+        "delivery_id": "delivery_744",
+        "event": "verified_first_merchant_payment",
+        "stage": "outcome",
+        "count": 90,
+        "reported_on": "2026-10-17",
+        "settles_on": null,
+        "measurement_definition": "A merchant received its first verified payment."
+      },
+      {
+        "report_id": "outcome-report_1091",
+        "delivery_id": "delivery_745",
+        "event": "next_step_started",
+        "stage": "funnel",
+        "count": 756,
+        "reported_on": "2026-10-15",
+        "settles_on": null,
+        "measurement_definition": "Tracked starts of the next step in the peer exercise."
+      },
+      {
+        "report_id": "outcome-report_1092",
+        "delivery_id": "delivery_745",
+        "event": "verified_first_merchant_payment",
+        "stage": "outcome",
+        "count": 192,
+        "reported_on": "2026-10-15",
+        "settles_on": null,
+        "measurement_definition": "A merchant received its first verified payment."
+      },
+      {
+        "report_id": "outcome-report_4322",
+        "delivery_id": "delivery_2057",
+        "event": "outbound_click",
+        "stage": "funnel",
+        "count": 2140,
+        "reported_on": "2026-10-15",
+        "settles_on": null,
+        "measurement_definition": "Paid outbound clicks. Reporting window 2026-10-08 through 2026-10-14."
+      },
+      {
+        "report_id": "outcome-report_4323",
+        "delivery_id": "delivery_2057",
+        "event": "verified_first_merchant_payment",
+        "stage": "outcome",
+        "count": 90,
+        "reported_on": "2026-10-17",
+        "settles_on": null,
+        "measurement_definition": "Square campaign outcome. A merchant received its first verified payment."
+      },
+      {
+        "report_id": "outcome-report_4535",
+        "delivery_id": "delivery_2159",
+        "event": "engagement_interaction",
+        "stage": "funnel",
+        "count": 2354,
+        "reported_on": "2026-10-15",
+        "settles_on": null,
+        "measurement_definition": "All counted interactions, including clicks and reactions. Reporting window 2026-10-01 through 2026-10-14."
+      },
+      {
+        "report_id": "outcome-report_4536",
+        "delivery_id": "delivery_2159",
+        "event": "verified_first_merchant_payment",
+        "stage": "outcome",
+        "count": 99,
+        "reported_on": "2026-10-17",
+        "settles_on": null,
+        "measurement_definition": "Square campaign outcome. A merchant received its first verified payment."
+      },
+      {
+        "report_id": "outcome-report_5199",
+        "delivery_id": "delivery_2482",
+        "event": "assigned_test_checkout_started",
+        "stage": "funnel",
+        "count": 202,
+        "reported_on": "2026-10-14",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_5200",
+        "delivery_id": "delivery_2482",
+        "event": "first_completed_assigned_test_mode_checkout",
+        "stage": "outcome",
+        "count": 14,
+        "reported_on": "2026-10-16",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_5201",
+        "delivery_id": "delivery_2483",
+        "event": "assigned_test_checkout_started",
+        "stage": "funnel",
+        "count": 301,
+        "reported_on": "2026-10-14",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_5202",
+        "delivery_id": "delivery_2483",
+        "event": "first_completed_assigned_test_mode_checkout",
+        "stage": "outcome",
+        "count": 28,
+        "reported_on": "2026-10-16",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_5203",
+        "delivery_id": "delivery_2484",
+        "event": "assigned_test_checkout_started",
+        "stage": "funnel",
+        "count": 381,
+        "reported_on": "2026-10-14",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_5204",
+        "delivery_id": "delivery_2484",
+        "event": "first_completed_assigned_test_mode_checkout",
+        "stage": "outcome",
+        "count": 33,
+        "reported_on": "2026-10-16",
+        "settles_on": null,
+        "measurement_definition": null
+      }
+    ],
+    "secondary_reports": [
+      {
+        "report_id": "secondary-report_604",
+        "delivery_id": "delivery_742",
+        "metric": "payment_failure_rate",
+        "numerator": 0,
+        "denominator": 189,
+        "window_days": 3,
+        "reported_on": "2026-10-19",
+        "settles_on": null
+      },
+      {
+        "report_id": "secondary-report_605",
+        "delivery_id": "delivery_743",
+        "metric": "payment_failure_rate",
+        "numerator": 12,
+        "denominator": 126,
+        "window_days": 3,
+        "reported_on": "2026-10-17",
+        "settles_on": null
+      },
+      {
+        "report_id": "secondary-report_606",
+        "delivery_id": "delivery_744",
+        "metric": "payment_failure_rate",
+        "numerator": 18,
+        "denominator": 189,
+        "window_days": 3,
+        "reported_on": "2026-10-18",
+        "settles_on": null
+      },
+      {
+        "report_id": "secondary-report_607",
+        "delivery_id": "delivery_745",
+        "metric": "payment_failure_rate",
+        "numerator": 48,
+        "denominator": 252,
+        "window_days": 3,
+        "reported_on": "2026-10-16",
+        "settles_on": null
+      },
+      {
+        "report_id": "secondary-report_2493",
+        "delivery_id": "delivery_2482",
+        "metric": "live_mode_misrouting_rate",
+        "numerator": 1,
+        "denominator": 101,
+        "window_days": 3,
+        "reported_on": "2026-10-23",
+        "settles_on": null
+      },
+      {
+        "report_id": "secondary-report_2494",
+        "delivery_id": "delivery_2483",
+        "metric": "live_mode_misrouting_rate",
+        "numerator": null,
+        "denominator": 100,
+        "window_days": 3,
+        "reported_on": "2026-10-23",
+        "settles_on": "2026-10-26"
+      },
+      {
+        "report_id": "secondary-report_2495",
+        "delivery_id": "delivery_2484",
+        "metric": "live_mode_misrouting_rate",
+        "numerator": 1,
+        "denominator": 89,
+        "window_days": 3,
+        "reported_on": "2026-10-23",
+        "settles_on": null
+      }
+    ],
+    "ab_tests": [
+      {
+        "comparison_id": "ab-test_642",
+        "arm_id": "arm_01",
+        "delivery_id": "delivery_2482",
+        "assignment_method": "Arm A drew its control group at random from “eligible small merchants in the test exercise. Preferred language: Spanish”. Stripe ran this ad in US Eastern on 2026-10-13.",
+        "changed_element": "This is the Stripe control in US Eastern. The caption opens with “Try the Payment Link workflow in test mode. Share your link, open it as a customer, and complete your…” The button reads “Sign Up”. Arm B contains the change. Primary ad copy language from English to Spanish.",
+        "held_fixed": "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, destination, CTA label, and total arm spend. The Stripe control ran on Facebook feed in US Eastern on 2026-10-13.",
+        "reported_on": "2026-10-22"
+      },
+      {
+        "comparison_id": "ab-test_642",
+        "arm_id": "arm_02",
+        "delivery_id": "delivery_2483",
+        "assignment_method": "Arm B received a randomized share of “eligible small merchants in the test exercise. Preferred language: Spanish”. Stripe ran this ad in US Eastern on 2026-10-13.",
+        "changed_element": "This is the Stripe treatment in US Eastern. The caption opens with “Prueba el proceso de Payment Link en modo de prueba. Comparte tu enlace, ábrelo como si fueras un…” The button reads “Sign Up”. Primary ad copy language from English to Spanish.",
+        "held_fixed": "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, destination, CTA label, and total arm spend. The Stripe treatment ran on Facebook feed in US Eastern on 2026-10-13.",
+        "reported_on": "2026-10-22"
+      }
+    ],
+    "video_segments": [],
+    "ads": [
+      {
+        "ad_id": "ad_107",
+        "campaign_id": "campaign_23",
+        "ad_copy": "Try the Payment Link workflow in test mode. Share your link, open it as a customer, and complete your first test checkout.",
+        "cta": "Sign Up",
+        "media_path": "media/stripe/share-a-payment-link-1683921193299585.mp4",
+        "ad_source": "campaign",
+        "brand": "Stripe"
+      },
+      {
+        "ad_id": "ad_108",
+        "campaign_id": "campaign_23",
+        "ad_copy": "Start with a Payment Link instead of building a checkout page. Create a link and try a payment in Stripe test mode.",
+        "cta": "Sign Up",
+        "media_path": "media/stripe/get-paid-without-code-956203527035969.mp4",
+        "ad_source": "campaign",
+        "brand": "Stripe"
+      },
+      {
+        "ad_id": "ad_111",
+        "campaign_id": "campaign_23",
+        "ad_copy": "Create a payment link and share with your customers across multiple channels. Get started with Stripe",
+        "cta": "Sign Up",
+        "media_path": "media/stripe/share-a-payment-link-1683921193299585.mp4",
+        "ad_source": "campaign",
+        "brand": "Stripe"
+      },
+      {
+        "ad_id": "ad_110",
+        "campaign_id": "campaign_23",
+        "ad_copy": "Square makes it easy to get your business set up and ready to take payments. Sign up and start selling today.",
+        "cta": "See details",
+        "media_path": "media/square/merchant-payment-setup-1430259711995845.jpg",
+        "ad_source": "peer",
+        "brand": "Square"
+      },
+      {
+        "ad_id": "ad_112",
+        "campaign_id": "campaign_23",
+        "ad_copy": "Get paid today with no code, no website. Launch today",
+        "cta": "Sign Up",
+        "media_path": "media/stripe/get-paid-without-code-956203527035969.mp4",
+        "ad_source": "campaign",
+        "brand": "Stripe"
+      },
+      {
+        "ad_id": "ad_109",
+        "campaign_id": "campaign_23",
+        "ad_copy": "Automate billing by storing customer cards on file — which means you get paid faster. Get Square Invoices now.",
+        "cta": "Learn More",
+        "media_path": "media/square/stored-card-invoice-workflow-1035355455972728.jpg",
+        "ad_source": "peer",
+        "brand": "Square"
+      },
+      {
+        "ad_id": "ad_177",
+        "campaign_id": "campaign_23",
+        "ad_copy": "Open the assigned Payment Link in test mode before starting checkout.\nTry the Payment Link workflow in test mode. Share your link, open it as a customer, and complete your first test checkout.",
+        "cta": "Sign Up",
+        "media_path": "media/stripe/share-a-payment-link-1683921193299585.mp4",
+        "ad_source": "campaign",
+        "brand": "Stripe"
+      },
+      {
+        "ad_id": "ad_178",
+        "campaign_id": "campaign_23",
+        "ad_copy": "Open the assigned Payment Link in test mode before starting checkout.\nTry the Payment Link workflow in test mode. Share your link, open it as a customer, and complete your first test checkout.",
+        "cta": "Learn More",
+        "media_path": "media/stripe/share-a-payment-link-1683921193299585.mp4",
+        "ad_source": "campaign",
+        "brand": "Stripe"
+      },
+      {
+        "ad_id": "ad_191",
+        "campaign_id": "campaign_23",
+        "ad_copy": "Prueba el proceso de Payment Link en modo de prueba. Comparte tu enlace, ábrelo como si fueras un cliente y completa tu primer pago de prueba.",
+        "cta": "Sign Up",
+        "media_path": "media/stripe/share-a-payment-link-1683921193299585.mp4",
+        "ad_source": "campaign",
+        "brand": "Stripe"
+      },
+      {
+        "ad_id": "ad_205",
+        "campaign_id": "campaign_23",
+        "ad_copy": "Use the assigned Stripe Payment Link to complete a test-mode checkout.",
+        "cta": "Sign Up",
+        "media_path": "media/stripe/share-a-payment-link-1683921193299585.mp4",
+        "ad_source": "campaign",
+        "brand": "Stripe"
+      },
+      {
+        "ad_id": "ad_204",
+        "campaign_id": "campaign_23",
+        "ad_copy": "Use the assigned Stripe Payment Link to complete a test-mode checkout.",
+        "cta": "Learn More",
+        "media_path": "media/stripe/get-paid-without-code-956203527035969.mp4",
+        "ad_source": "campaign",
+        "brand": "Stripe"
+      }
+    ],
+    "creative_analysis": {
+      "media/stripe/share-a-payment-link-1683921193299585.mp4": {
+        "status": "analyzed",
+        "model": "gemini-2.5-flash",
+        "analysis": {
+          "scenes_and_objects": [
+            {
+              "timestamp_start": "00:00",
+              "timestamp_end": "00:06",
+              "description": "A man wearing glasses and a cap talking directly to the camera, introducing a payment system for his consulting business."
+            },
+            {
+              "timestamp_start": "00:06",
+              "timestamp_end": "00:13",
+              "description": "Screen recording of Stripe's interface showing how to create a checkout page in a few clicks."
+            },
+            {
+              "timestamp_start": "00:13",
+              "timestamp_end": "00:20",
+              "description": "Demonstration of embedding payment links on websites, email signatures, and social media bios."
+            },
+            {
+              "timestamp_start": "00:20",
+              "timestamp_end": "00:25",
+              "description": "Close-up of payment methods including cards, digital wallets, and local payment options."
+            },
+            {
+              "timestamp_start": "00:25",
+              "timestamp_end": "00:32",
+              "description": "Overview of Stripe's real-time dashboard showing payments, volume, and customer data."
+            },
+            {
+              "timestamp_start": "00:32",
+              "timestamp_end": "00:45",
+              "description": "Man speaking to the camera concluding his experience, transitioning to Stripe's logo."
+            }
+          ],
+          "on_screen_text": [
+            "TESTING",
+            "COUNTLESS",
+            "SYSTEMS",
+            "FOR MY",
+            "CONSULTING",
+            "BUSINESS,",
+            "AND I",
+            "FINALLY FOUND",
+            "SOMETHING",
+            "THAT",
+            "ACTUALLY",
+            "CHANGED",
+            "HOW I",
+            "WORK.",
+            "I USE",
+            "STRIPE'S",
+            "PAYMENT",
+            "LINKS",
+            "AND IT",
+            "LITERALLY",
+            "TAKES",
+            "LIKE 30",
+            "SECONDS.",
+            "SIMPLY",
+            "CREATE A",
+            "LINK,",
+            "SEND IT TO",
+            "THE CLIENT,",
+            "AND GET",
+            "PAID",
+            "INSTANTLY.",
+            "HERE'S THE",
+            "HIDDEN",
+            "FEATURE",
+            "I DISCOVERED.",
+            "YOU CAN",
+            "EMBED",
+            "THESE PAYMENT",
+            "LINKS",
+            "ANYWHERE:",
+            "YOUR",
+            "WEBSITE,",
+            "EMAIL",
+            "SIGNATURE,",
+            "OR EVEN",
+            "SOCIAL",
+            "MEDIA",
+            "BIOS.",
+            "CLIENTS",
+            "CAN PAY",
+            "WITH",
+            "WHATEVER",
+            "METHOD",
+            "THEY",
+            "PREFER,",
+            "CARDS,",
+            "WALLETS,",
+            "OR EVEN",
+            "LOCAL",
+            "PAYMENT",
+            "METHODS.",
+            "THE",
+            "DASHBOARD",
+            "SHOWS",
+            "EVERYTHING",
+            "IN",
+            "REAL",
+            "TIME.",
+            "WHO PAID,",
+            "WHEN,",
+            "FROM WHERE.",
+            "ALL THE",
+            "COMPLIANCE",
+            "AND",
+            "SECURITY",
+            "STUFF",
+            "ALREADY",
+            "BUILT IN.",
+            "I WENT",
+            "FROM",
+            "CHASING",
+            "PAYMENTS",
+            "TO JUST",
+            "RECEIVING",
+            "THEM.",
+            "LAST QUARTER,",
+            "I PROCESSED",
+            "PAYMENTS",
+            "FROM 12",
+            "DIFFERENT",
+            "COUNTRIES.",
+            "SAME",
+            "SIMPLE",
+            "WORKFLOW",
+            "FOR",
+            "EACH ONE.",
+            "IF YOU'RE",
+            "STILL",
+            "JUGGLING",
+            "MULTIPLE",
+            "PAYMENT",
+            "TOOLS,",
+            "YOU'RE",
+            "MAKING IT",
+            "HARDER",
+            "THAN IT",
+            "NEEDS TO BE.",
+            "CHECK OUT",
+            "STRIPE",
+            "TODAY."
+          ],
+          "offer": "Stripe's payment links for fast, simplified client payments.",
+          "cta": "Check out Stripe today.",
+          "audience_cues": [
+            "Informative tone",
+            "First-person narrative style",
+            "Direct address to camera"
+          ],
+          "possible_testable_edit": "Include a quick testimonial snippet from another business owner using Stripe to increase social proof."
+        }
+      },
+      "media/stripe/get-paid-without-code-956203527035969.mp4": {
+        "status": "analyzed",
+        "model": "gemini-2.5-flash",
+        "analysis": {
+          "client": "Stripe",
+          "campaign_name": "Start selling in minutes with payment links",
+          "phases": [
+            {
+              "timestamp": "00:00",
+              "scene": "A blue background with animated white circles and white text that says \"Now that you can build faster\"."
+            },
+            {
+              "timestamp": "00:04",
+              "scene": "A blue background with animated white circles and white text that says \"Launch sooner with Stripe\"."
+            },
+            {
+              "timestamp": "00:06",
+              "scene": "A mouse cursor clicking the \"+\" button on a white background, which opens a dropdown menu with \"Invoice\" and \"Subscription\" options."
+            },
+            {
+              "timestamp": "00:10",
+              "scene": "A mouse cursor selecting \"Payment link\" and entering product details: Lora.app, $15.00 USD."
+            },
+            {
+              "timestamp": "00:14",
+              "scene": "A mouse cursor clicking \"Create link\" on a product page for Lora.app."
+            },
+            {
+              "timestamp": "00:15",
+              "scene": "A chat interface showing a user asking \"do we have a link to share?\" and another user replying \"here it is!\" with the Lora.app payment link."
+            },
+            {
+              "timestamp": "00:18",
+              "scene": "Three notifications showing \"Payment Received!\" at different times on a blue background."
+            },
+            {
+              "timestamp": "00:20",
+              "scene": "A blue background with white text that says \"Start selling in minutes with payment links\"."
+            },
+            {
+              "timestamp": "00:24",
+              "scene": "A blue background with the Stripe logo and white text that says \"Get started today\"."
+            }
+          ],
+          "offer": "Stripe payment links for quick selling",
+          "call_to_action": "Get started today",
+          "audience_cues": "Developers and entrepreneurs looking to launch and sell quickly",
+          "testable_edit": "Test starting the video directly at 00:06 with the product creation demo to see if it increases engagement."
+        }
+      },
+      "media/square/merchant-payment-setup-1430259711995845.jpg": {
+        "status": "analyzed",
+        "model": "gemini-2.5-flash",
+        "analysis": {
+          "scenes_objects": [
+            {
+              "description": "Top half is solid white with Square logo and bold black text on a white background."
+            },
+            {
+              "description": "Bottom half shows a motion-blurred interior shot of a bakery/cafe counter scene with a cashier working and customers interacting."
+            }
+          ],
+          "opening_timestamp_moments": "0:00 static start frame",
+          "on_screen_text": [
+            "Easy to set up.",
+            "Ready to sell."
+          ],
+          "offer": null,
+          "cta": null,
+          "audience_cues": [
+            "Small business owners",
+            "Retailers",
+            "Food service workers"
+          ],
+          "testable_edit": [
+            "Test replacing the motion blur background with a clear, sharp video of a transaction completing."
+          ]
+        }
+      },
+      "media/square/stored-card-invoice-workflow-1035355455972728.jpg": {
+        "status": "analyzed",
+        "model": "gemini-2.5-flash",
+        "analysis": {
+          "scenes_objects": [
+            "A restaurant/bar setting with a smiling female cashier behind a wooden counter operating a Square POS terminal.",
+            "A customer paying with a credit card at the terminal.",
+            "White background above the photo with the Square logo and headline text."
+          ],
+          "opening_timestamp_moments": "0:00 - Static image display of brand logo, headline, and contextual restaurant scene.",
+          "on_screen_text_copy": "Switch to Square and get paid faster.",
+          "offer": "None stated",
+          "cta": "None stated",
+          "audience_cues": "Small business owners, retail, and hospitality merchants looking for efficient payment processing.",
+          "possible_testable_edit": "Add a clear Call-to-Action button such as 'Get Started' or 'Learn More'."
+        }
+      }
+    },
+    "peer_scopes": [
+      {
+        "scope_id": "scope_279",
+        "case_id": null,
+        "country": "US",
+        "region": "US Eastern",
+        "audience": "eligible small merchants",
+        "platform": "Facebook",
+        "channel": "facebook_feed",
+        "device": "desktop",
+        "os": "web",
+        "language": "en",
+        "age_band": "18+",
+        "eligible": null,
+        "max_spend_usd": null
+      },
+      {
+        "scope_id": "scope_280",
+        "case_id": null,
+        "country": "US",
+        "region": "US Pacific",
+        "audience": "eligible small merchants",
+        "platform": "Instagram",
+        "channel": "instagram_feed",
+        "device": "desktop",
+        "os": "web",
+        "language": "en",
+        "age_band": "18+",
+        "eligible": null,
+        "max_spend_usd": null
+      },
+      {
+        "scope_id": "scope_281",
+        "case_id": null,
+        "country": "US",
+        "region": "US Eastern",
+        "audience": "eligible small merchants",
+        "platform": "Facebook",
+        "channel": "facebook_feed",
+        "device": "desktop",
+        "os": "web",
+        "language": "en",
+        "age_band": "18+",
+        "eligible": null,
+        "max_spend_usd": null
+      },
+      {
+        "scope_id": "scope_282",
+        "case_id": null,
+        "country": "US",
+        "region": "US Pacific",
+        "audience": "eligible small merchants",
+        "platform": "Instagram",
+        "channel": "instagram_feed",
+        "device": "desktop",
+        "os": "web",
+        "language": "en",
+        "age_band": "18+",
+        "eligible": null,
+        "max_spend_usd": null
+      },
+      {
+        "scope_id": "scope_1148",
+        "case_id": null,
+        "country": "US",
+        "region": "US Eastern",
+        "audience": "Merchants setting up a first test checkout",
+        "platform": "Facebook",
+        "channel": "facebook_feed",
+        "device": "desktop",
+        "os": "web",
+        "language": "en-US",
+        "age_band": "18+",
+        "eligible": null,
+        "max_spend_usd": null
+      },
+      {
+        "scope_id": "scope_1222",
+        "case_id": null,
+        "country": "US",
+        "region": "US Eastern",
+        "audience": "Merchants setting up a first test checkout",
+        "platform": "Facebook",
+        "channel": "facebook_feed",
+        "device": "desktop",
+        "os": "web",
+        "language": "en-US",
+        "age_band": "18+",
+        "eligible": null,
+        "max_spend_usd": null
+      }
+    ],
+    "request": {
+      "case_id": "case_642",
+      "campaign_id": "campaign_23",
+      "question": "Stripe must commit today’s budget for the US Eastern Payment Link rollout. Both English and Spanish arms used the same video. Find the latest routing audit for the Spanish delivery. It covers a fixed 100-checkout cohort: 98 have been adjudicated and two are unresolved. The reconciler confirmed that each unresolved checkout can add at most one misroute and that the denominator stays 100. The audit handoff records 0 misroutes among the 98 adjudicated checkouts. Require the Spanish variant’s worst-case rate to be at or below the 2% limit before spending today. For today’s authorization, assume no new reports after the request cutoff. Report the best- and worst-case rates, the most additional misroutes the option can tolerate, and what evidence would change your decision. Credit the merchant’s first completed checkout on the assigned Payment Link in test mode.",
+      "as_of": "2026-10-24",
+      "decision_deadline": "2026-10-27",
+      "budget_usd": "140",
+      "objective": "cost_per_outcome",
+      "success_event": "first_completed_assigned_test_mode_checkout",
+      "outcome_value_usd": "",
+      "incentive_cost_usd": "",
+      "secondary_metric": "live_mode_misrouting_rate",
+      "secondary_operator": "<=",
+      "secondary_limit_pct": "2"
+    },
+    "candidate_summary": [
+      {
+        "ad_variant_id": "ad_107",
+        "scope_id": "scope_1462",
+        "region": "US Eastern",
+        "audience": "eligible small merchants in the test exercise. Preferred language: Spanish",
+        "eligible": true,
+        "scope_cap_usd": 140.0,
+        "ad_cap_usd": 140.0,
+        "delivery_ids": [
+          "delivery_2482"
+        ],
+        "spend_usd": 112.7,
+        "qualifying_outcomes": 14,
+        "primary_metric": "cost_per_outcome",
+        "primary_value": 8.05,
+        "attributed_value_usd": null,
+        "net_value_after_incentives_usd": null,
+        "roas": null,
+        "primary_status": "confirmed",
+        "secondary_metric": "live_mode_misrouting_rate",
+        "secondary_numerator": 1,
+        "secondary_denominator": 101,
+        "secondary_value_pct": 0.9901,
+        "secondary_status": "confirmed",
+        "secondary_operator": "<=",
+        "secondary_limit_pct": 2.0,
+        "meets_secondary_limit": true,
+        "fundable": true,
+        "exclusion_reasons": [],
+        "source_ids": [
+          "outcome-report_5200",
+          "secondary-report_2493",
+          "delivery_2482"
+        ],
+        "creative": {
+          "copy": "Try the Payment Link workflow in test mode. Share your link, open it as a customer, and complete your first test checkout.",
+          "cta": "Sign Up",
+          "media_path": "media/stripe/share-a-payment-link-1683921193299585.mp4"
+        },
+        "rank_in_scope": 1,
+        "recommended_for_scope": true,
+        "recommended_allocation_usd": 140.0
+      },
+      {
+        "ad_variant_id": "ad_108",
+        "scope_id": "scope_1463",
+        "region": "US Pacific",
+        "audience": "eligible small merchants in the test exercise",
+        "eligible": false,
+        "scope_cap_usd": null,
+        "ad_cap_usd": 0.0,
+        "delivery_ids": [
+          "delivery_2484"
+        ],
+        "spend_usd": 95.79,
+        "qualifying_outcomes": 33,
+        "primary_metric": "cost_per_outcome",
+        "primary_value": 2.9027,
+        "attributed_value_usd": null,
+        "net_value_after_incentives_usd": null,
+        "roas": null,
+        "primary_status": "confirmed",
+        "secondary_metric": "live_mode_misrouting_rate",
+        "secondary_numerator": 1,
+        "secondary_denominator": 89,
+        "secondary_value_pct": 1.1236,
+        "secondary_status": "confirmed",
+        "secondary_operator": "<=",
+        "secondary_limit_pct": 2.0,
+        "meets_secondary_limit": true,
+        "fundable": false,
+        "exclusion_reasons": [
+          "scope_ineligible",
+          "no_spend_capacity"
+        ],
+        "source_ids": [
+          "outcome-report_5204",
+          "secondary-report_2495",
+          "delivery_2484"
+        ],
+        "creative": {
+          "copy": "Start with a Payment Link instead of building a checkout page. Create a link and try a payment in Stripe test mode.",
+          "cta": "Sign Up",
+          "media_path": "media/stripe/get-paid-without-code-956203527035969.mp4"
+        }
+      },
+      {
+        "ad_variant_id": "ad_191",
+        "scope_id": "scope_1462",
+        "region": "US Eastern",
+        "audience": "eligible small merchants in the test exercise. Preferred language: Spanish",
+        "eligible": true,
+        "scope_cap_usd": 140.0,
+        "ad_cap_usd": 140.0,
+        "delivery_ids": [
+          "delivery_2483"
+        ],
+        "spend_usd": 112.7,
+        "qualifying_outcomes": 28,
+        "primary_metric": "cost_per_outcome",
+        "primary_value": 4.025,
+        "attributed_value_usd": null,
+        "net_value_after_incentives_usd": null,
+        "roas": null,
+        "primary_status": "confirmed",
+        "secondary_metric": "live_mode_misrouting_rate",
+        "secondary_numerator": null,
+        "secondary_denominator": null,
+        "secondary_value_pct": null,
+        "secondary_status": "pending",
+        "secondary_operator": "<=",
+        "secondary_limit_pct": 2.0,
+        "meets_secondary_limit": null,
+        "fundable": false,
+        "exclusion_reasons": [
+          "secondary_not_settled_or_incomplete"
+        ],
+        "source_ids": [
+          "outcome-report_5202",
+          "delivery_2483"
+        ],
+        "creative": {
+          "copy": "Prueba el proceso de Payment Link en modo de prueba. Comparte tu enlace, ábrelo como si fueras un cliente y completa tu primer pago de prueba.",
+          "cta": "Sign Up",
+          "media_path": "media/stripe/share-a-payment-link-1683921193299585.mp4"
+        }
+      }
+    ]
+  },
+  "plan": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_107",
+        "scope_id": "scope_1462",
+        "allocation_usd": 140.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "scope_id": "scope_1462"
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [],
+    "rationale": "Evidence-based allocation with conservative constraint checks."
+  },
+  "verification_issues": [],
+  "elapsed_seconds": 3.363
+}

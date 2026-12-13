@@ -1,0 +1,993 @@
+{
+  "case_id": "case_464",
+  "request": {
+    "case_id": "case_464",
+    "campaign_id": "campaign_02",
+    "question": "Where would the next spend be backed by the most efficient qualified delivery for net fulfilled featured Apple units? Explain which breakdown matters. Count individual featured Apple units that were paid for and fulfilled, with canceled or returned units deducted.",
+    "as_of": "2026-12-19",
+    "decision_deadline": "2026-12-22",
+    "budget_usd": "125",
+    "objective": "max_confirmed_outcomes",
+    "success_event": "net_fulfilled_featured_apple_unit",
+    "outcome_value_usd": "",
+    "incentive_cost_usd": "",
+    "secondary_metric": "late_gift_fulfillment_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": "6"
+  },
+  "model": "gemini-2.5-flash",
+  "evidence": {
+    "brief": "",
+    "scopes_and_limits": {
+      "scopes": [
+        {
+          "scope_id": "scope_942",
+          "case_id": "case_464",
+          "country": "US",
+          "region": "Twin Cities",
+          "audience": "Target Circle members who saved an Apple item for later",
+          "platform": "Facebook",
+          "channel": "facebook_feed",
+          "device": "mobile",
+          "os": "iOS",
+          "language": "en-US",
+          "age_band": "25-34",
+          "eligible": 0,
+          "max_spend_usd": null
+        },
+        {
+          "scope_id": "scope_943",
+          "case_id": "case_464",
+          "country": "US",
+          "region": "Twin Cities",
+          "audience": "Target Circle members who saved an Apple item for later",
+          "platform": "Facebook",
+          "channel": "facebook_feed",
+          "device": "desktop",
+          "os": "web",
+          "language": "en-US",
+          "age_band": "25-34",
+          "eligible": 1,
+          "max_spend_usd": 125.0
+        },
+        {
+          "scope_id": "scope_944",
+          "case_id": "case_464",
+          "country": "US",
+          "region": "Chicago",
+          "audience": "Target Circle members who saved an Apple item for later",
+          "platform": "Facebook",
+          "channel": "facebook_feed",
+          "device": "mobile",
+          "os": "Android",
+          "language": "en-US",
+          "age_band": "25-34",
+          "eligible": 0,
+          "max_spend_usd": null
+        }
+      ],
+      "ad_limits": []
+    },
+    "deliveries": [
+      {
+        "delivery_id": "delivery_1756",
+        "scope_id": "scope_942",
+        "delivery_date": "2026-12-07",
+        "impressions": 41864,
+        "clicks": 1377,
+        "interactions": 1678,
+        "video_starts": null,
+        "spend_usd": 388.4,
+        "ad_id": "ad_09"
+      },
+      {
+        "delivery_id": "delivery_1757",
+        "scope_id": "scope_942",
+        "delivery_date": "2026-12-07",
+        "impressions": 31916,
+        "clicks": 1025,
+        "interactions": 1283,
+        "video_starts": null,
+        "spend_usd": 388.4,
+        "ad_id": "ad_11"
+      },
+      {
+        "delivery_id": "delivery_1758",
+        "scope_id": "scope_943",
+        "delivery_date": "2026-12-07",
+        "impressions": 34260,
+        "clicks": 1548,
+        "interactions": 1731,
+        "video_starts": null,
+        "spend_usd": 388.4,
+        "ad_id": "ad_09"
+      },
+      {
+        "delivery_id": "delivery_1759",
+        "scope_id": "scope_943",
+        "delivery_date": "2026-12-07",
+        "impressions": 31284,
+        "clicks": 1095,
+        "interactions": 1385,
+        "video_starts": null,
+        "spend_usd": 388.4,
+        "ad_id": "ad_11"
+      },
+      {
+        "delivery_id": "delivery_1760",
+        "scope_id": "scope_944",
+        "delivery_date": "2026-12-07",
+        "impressions": 52835,
+        "clicks": 1870,
+        "interactions": 2363,
+        "video_starts": null,
+        "spend_usd": 1035.76,
+        "ad_id": "ad_09"
+      },
+      {
+        "delivery_id": "delivery_1761",
+        "scope_id": "scope_944",
+        "delivery_date": "2026-12-07",
+        "impressions": 37533,
+        "clicks": 871,
+        "interactions": 1199,
+        "video_starts": null,
+        "spend_usd": 733.64,
+        "ad_id": "ad_11"
+      },
+      {
+        "delivery_id": "delivery_722",
+        "scope_id": "scope_259",
+        "delivery_date": "2026-12-08",
+        "impressions": 64100,
+        "clicks": 1404,
+        "interactions": 2016,
+        "video_starts": null,
+        "spend_usd": 915.48,
+        "ad_id": "ad_10"
+      },
+      {
+        "delivery_id": "delivery_723",
+        "scope_id": "scope_260",
+        "delivery_date": "2026-12-08",
+        "impressions": 53193,
+        "clicks": 864,
+        "interactions": 1035,
+        "video_starts": null,
+        "spend_usd": 611.28,
+        "ad_id": "ad_10"
+      },
+      {
+        "delivery_id": "delivery_2024",
+        "scope_id": "scope_1124",
+        "delivery_date": "2026-12-09",
+        "impressions": 39837,
+        "clicks": 1792,
+        "interactions": 2331,
+        "video_starts": null,
+        "spend_usd": 618.31,
+        "ad_id": "ad_10"
+      },
+      {
+        "delivery_id": "delivery_2290",
+        "scope_id": "scope_1317",
+        "delivery_date": "2026-12-09",
+        "impressions": 90480,
+        "clicks": 1740,
+        "interactions": 3072,
+        "video_starts": null,
+        "spend_usd": 908.16,
+        "ad_id": "ad_10"
+      }
+    ],
+    "outcomes": [
+      {
+        "report_id": "outcome-report_1045",
+        "delivery_id": "delivery_722",
+        "event": "next_step_started",
+        "stage": "funnel",
+        "count": 444,
+        "reported_on": "2026-12-11",
+        "settles_on": null,
+        "measurement_definition": "Tracked starts of the next step in the peer exercise."
+      },
+      {
+        "report_id": "outcome-report_1046",
+        "delivery_id": "delivery_722",
+        "event": "fulfilled_garmin_unit",
+        "stage": "outcome",
+        "count": 168,
+        "reported_on": "2026-12-11",
+        "settles_on": null,
+        "measurement_definition": "One paid Garmin unit fulfilled before the promised date."
+      },
+      {
+        "report_id": "outcome-report_1047",
+        "delivery_id": "delivery_723",
+        "event": "next_step_started",
+        "stage": "funnel",
+        "count": 576,
+        "reported_on": "2026-12-11",
+        "settles_on": null,
+        "measurement_definition": "Tracked starts of the next step in the peer exercise."
+      },
+      {
+        "report_id": "outcome-report_1048",
+        "delivery_id": "delivery_723",
+        "event": "fulfilled_garmin_unit",
+        "stage": "outcome",
+        "count": 81,
+        "reported_on": "2026-12-11",
+        "settles_on": null,
+        "measurement_definition": "One paid Garmin unit fulfilled before the promised date."
+      },
+      {
+        "report_id": "outcome-report_3690",
+        "delivery_id": "delivery_1756",
+        "event": "featured_units_ordered",
+        "stage": "funnel",
+        "count": 427,
+        "reported_on": "2026-12-08",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_3691",
+        "delivery_id": "delivery_1756",
+        "event": "net_fulfilled_featured_apple_unit",
+        "stage": "outcome",
+        "count": 76,
+        "reported_on": "2026-12-12",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_3692",
+        "delivery_id": "delivery_1757",
+        "event": "featured_units_ordered",
+        "stage": "funnel",
+        "count": 357,
+        "reported_on": "2026-12-09",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_3693",
+        "delivery_id": "delivery_1757",
+        "event": "net_fulfilled_featured_apple_unit",
+        "stage": "outcome",
+        "count": 44,
+        "reported_on": "2026-12-12",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_3694",
+        "delivery_id": "delivery_1758",
+        "event": "featured_units_ordered",
+        "stage": "funnel",
+        "count": 432,
+        "reported_on": "2026-12-08",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_3695",
+        "delivery_id": "delivery_1758",
+        "event": "net_fulfilled_featured_apple_unit",
+        "stage": "outcome",
+        "count": 40,
+        "reported_on": "2026-12-12",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_3696",
+        "delivery_id": "delivery_1759",
+        "event": "featured_units_ordered",
+        "stage": "funnel",
+        "count": 360,
+        "reported_on": "2026-12-08",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_3697",
+        "delivery_id": "delivery_1759",
+        "event": "net_fulfilled_featured_apple_unit",
+        "stage": "outcome",
+        "count": 92,
+        "reported_on": "2026-12-12",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_3698",
+        "delivery_id": "delivery_1760",
+        "event": "featured_units_ordered",
+        "stage": "funnel",
+        "count": 368,
+        "reported_on": "2026-12-09",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_3699",
+        "delivery_id": "delivery_1760",
+        "event": "net_fulfilled_featured_apple_unit",
+        "stage": "outcome",
+        "count": 88,
+        "reported_on": "2026-12-12",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_3700",
+        "delivery_id": "delivery_1761",
+        "event": "featured_units_ordered",
+        "stage": "funnel",
+        "count": 232,
+        "reported_on": "2026-12-09",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_3701",
+        "delivery_id": "delivery_1761",
+        "event": "net_fulfilled_featured_apple_unit",
+        "stage": "outcome",
+        "count": 124,
+        "reported_on": "2026-12-12",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_4252",
+        "delivery_id": "delivery_2024",
+        "event": "outbound_click",
+        "stage": "funnel",
+        "count": 1792,
+        "reported_on": "2026-12-10",
+        "settles_on": null,
+        "measurement_definition": "Paid outbound clicks. Reporting window 2026-12-03 through 2026-12-09."
+      },
+      {
+        "report_id": "outcome-report_4253",
+        "delivery_id": "delivery_2024",
+        "event": "fulfilled_garmin_unit",
+        "stage": "outcome",
+        "count": 63,
+        "reported_on": "2026-12-12",
+        "settles_on": null,
+        "measurement_definition": "Best Buy campaign outcome. One paid Garmin unit fulfilled before the promised date."
+      },
+      {
+        "report_id": "outcome-report_4809",
+        "delivery_id": "delivery_2290",
+        "event": "engagement_interaction",
+        "stage": "funnel",
+        "count": 3072,
+        "reported_on": "2026-12-10",
+        "settles_on": null,
+        "measurement_definition": "All counted interactions, including clicks and reactions. Reporting window 2026-11-26 through 2026-12-09."
+      },
+      {
+        "report_id": "outcome-report_4810",
+        "delivery_id": "delivery_2290",
+        "event": "fulfilled_garmin_unit",
+        "stage": "outcome",
+        "count": 108,
+        "reported_on": "2026-12-12",
+        "settles_on": null,
+        "measurement_definition": "Best Buy campaign outcome. One paid Garmin unit fulfilled before the promised date."
+      }
+    ],
+    "secondary_reports": [
+      {
+        "report_id": "secondary-report_584",
+        "delivery_id": "delivery_722",
+        "metric": "late_fulfillment_rate",
+        "numerator": 48,
+        "denominator": 252,
+        "window_days": 3,
+        "reported_on": "2026-12-12",
+        "settles_on": null
+      },
+      {
+        "report_id": "secondary-report_585",
+        "delivery_id": "delivery_723",
+        "metric": "late_fulfillment_rate",
+        "numerator": 9,
+        "denominator": 189,
+        "window_days": 3,
+        "reported_on": "2026-12-12",
+        "settles_on": null
+      },
+      {
+        "report_id": "secondary-report_1825",
+        "delivery_id": "delivery_1756",
+        "metric": "late_gift_fulfillment_rate",
+        "numerator": 14,
+        "denominator": 427,
+        "window_days": 3,
+        "reported_on": "2026-12-12",
+        "settles_on": null
+      },
+      {
+        "report_id": "secondary-report_1826",
+        "delivery_id": "delivery_1757",
+        "metric": "late_gift_fulfillment_rate",
+        "numerator": 12,
+        "denominator": 357,
+        "window_days": 3,
+        "reported_on": "2026-12-12",
+        "settles_on": null
+      },
+      {
+        "report_id": "secondary-report_1827",
+        "delivery_id": "delivery_1758",
+        "metric": "late_gift_fulfillment_rate",
+        "numerator": 15,
+        "denominator": 432,
+        "window_days": 3,
+        "reported_on": "2026-12-10",
+        "settles_on": null
+      },
+      {
+        "report_id": "secondary-report_1828",
+        "delivery_id": "delivery_1759",
+        "metric": "late_gift_fulfillment_rate",
+        "numerator": 12,
+        "denominator": 360,
+        "window_days": 3,
+        "reported_on": "2026-12-11",
+        "settles_on": null
+      },
+      {
+        "report_id": "secondary-report_1829",
+        "delivery_id": "delivery_1760",
+        "metric": "late_gift_fulfillment_rate",
+        "numerator": 12,
+        "denominator": 368,
+        "window_days": 3,
+        "reported_on": "2026-12-11",
+        "settles_on": null
+      },
+      {
+        "report_id": "secondary-report_1830",
+        "delivery_id": "delivery_1761",
+        "metric": "late_gift_fulfillment_rate",
+        "numerator": 8,
+        "denominator": 232,
+        "window_days": 3,
+        "reported_on": "2026-12-12",
+        "settles_on": null
+      }
+    ],
+    "ab_tests": [],
+    "video_segments": [],
+    "ads": [
+      {
+        "ad_id": "ad_08",
+        "campaign_id": "campaign_02",
+        "ad_copy": "Explore Apple upgrades & add-ons for holiday gifting. Save 5% with Target Circle Card. See Target.com/CircleCard for details.",
+        "cta": "Shop Now",
+        "media_path": "media/target/apple-holiday-assortment-1332346628909092.jpg",
+        "ad_source": "campaign",
+        "brand": "Target"
+      },
+      {
+        "ad_id": "ad_09",
+        "campaign_id": "campaign_02",
+        "ad_copy": "Apple Watch Series 12. Buy now & save 5% with Target Circle Card. Restrictions apply. See Target.com/CircleCard for details. Available at Target",
+        "cta": "Shop Now",
+        "media_path": "media/target/apple-watch-series-12-1413050974101019.jpg",
+        "ad_source": "campaign",
+        "brand": "Target"
+      },
+      {
+        "ad_id": "ad_06",
+        "campaign_id": "campaign_02",
+        "ad_copy": "Shopping for Apple gifts? Check which featured products can reach your ZIP code in time for the holidays.",
+        "cta": "Shop Now",
+        "media_path": "media/target/apple-holiday-assortment-1332346628909092.jpg",
+        "ad_source": "campaign",
+        "brand": "Target"
+      },
+      {
+        "ad_id": "ad_11",
+        "campaign_id": "campaign_02",
+        "ad_copy": "Listening. Remastered. Shop AirPods Max 2 and save 5% with Target Circle Card. Restrictions apply. See Target.com/CircleCard for details. Available at Target",
+        "cta": "Shop Now",
+        "media_path": "media/target/airpods-max-sound-waves-3648227128660176.jpg",
+        "ad_source": "campaign",
+        "brand": "Target"
+      },
+      {
+        "ad_id": "ad_07",
+        "campaign_id": "campaign_02",
+        "ad_copy": "Shop the latest at Target. Apple AirPods Max - Blue",
+        "cta": "Shop Now",
+        "media_path": "media/target/airpods-max-product-still-1136690552479592.jpg",
+        "ad_source": "campaign",
+        "brand": "Target"
+      },
+      {
+        "ad_id": "ad_10",
+        "campaign_id": "campaign_02",
+        "ad_copy": "When you give a Garmin, they get new ways to track their health and wellness. And new reasons for holiday joy. Garmin fēnix 8 Smartwatch.",
+        "cta": "Shop Now",
+        "media_path": "media/best-buy/garmin-holiday-smartwatch-gift-2496253980905304.jpg",
+        "ad_source": "peer",
+        "brand": "Best Buy"
+      },
+      {
+        "ad_id": "ad_145",
+        "campaign_id": "campaign_02",
+        "ad_copy": "Check holiday pickup availability for this Apple Watch before you order.\nApple Watch Series 12. Buy now & save 5% with Target Circle Card. Restrictions apply. See Target.com/CircleCard for details. Available at Target",
+        "cta": "Shop Now",
+        "media_path": "media/target/apple-watch-series-12-1413050974101019.jpg",
+        "ad_source": "campaign",
+        "brand": "Target"
+      }
+    ],
+    "creative_analysis": {
+      "media/target/apple-holiday-assortment-1332346628909092.jpg": {
+        "status": "analyzed",
+        "model": "gemini-2.5-flash",
+        "analysis": {
+          "scenes_objects": [
+            "Cream-colored background with the heading 'Give the gift of whoa!'",
+            "Three smartphones in different colored cases (orange/translucent, black, bright yellow) aligned horizontally.",
+            "Two dark green squares below containing an iPad with keyboard case on the left and an AirTag on the right."
+          ],
+          "opening_moment": "0:00 - Static display showing multiple Apple products (iPhones, iPad, AirTag) arranged neatly on a cream and dark green background.",
+          "on_screen_text": "Give the gift of whoa!",
+          "offer": "None",
+          "cta": "None",
+          "audience_cues": "Holiday shoppers looking for tech gifts.",
+          "testable_edit": "Test dynamic product rotation or add a clear 'Shop Now' call-to-action button at the bottom."
+        }
+      },
+      "media/target/apple-watch-series-12-1413050974101019.jpg": {
+        "status": "analyzed",
+        "model": "gemini-2.5-flash",
+        "analysis": {
+          "scenes_objects": [
+            "Two brown Apple Watches with metallic mesh bands floating against a light grey background",
+            "One watch shows the front display with a red heart rate interface (62 bpm)",
+            "The other watch is angled to show the green sensor lights on the back case"
+          ],
+          "opening_timestamp_moments": "0:00 - Static image display",
+          "on_screen_text_copy": [
+            "New",
+            "The most accurate heart rate sensing in a wearable.",
+            "Ć WATCH SERIES 12",
+            "Apple Watch Series 12 requires iPhone 11 or later with iOS 27 or later..."
+          ],
+          "offer": "None",
+          "cta": "None",
+          "audience_cues": [
+            "Focus on health/fitness tracking enthusiasts",
+            "Tech-savvy consumers interested in smartwatch accuracy"
+          ],
+          "testable_edit": "Test showing the watch in different lifestyle contexts (e.g., during a workout) versus the minimalist studio product shot."
+        }
+      },
+      "media/target/airpods-max-sound-waves-3648227128660176.jpg": {
+        "status": "analyzed",
+        "model": "gemini-2.5-flash",
+        "analysis": {
+          "scenes_objects": [
+            "A clean white background displaying multiple nested pairs of AirPods Max 2 in different pastel colorways arranged in concentric arches."
+          ],
+          "opening_or_timestamp_moments": {
+            "00:00": "Static product shot featuring nested AirPods Max 2 headphones in various colors with headline text above."
+          },
+          "on_screen_text_copy": [
+            "AirPods Max 2"
+          ],
+          "offer": null,
+          "cta": null,
+          "audience_cues": [],
+          "testable_edit": "A/B test showing the headphones rotating 360 degrees versus the static nested composition to highlight product depth and details."
+        }
+      },
+      "media/target/airpods-max-product-still-1136690552479592.jpg": {
+        "status": "analyzed",
+        "model": "gemini-2.5-flash",
+        "analysis": {
+          "scenes_objects": [
+            "Product shot of two white wireless earbuds against a plain white background",
+            "Left earbud shown from the side displaying the stem and outer mesh",
+            "Right earbud (marked with 'R' on the stem) shown at an angle displaying the speaker grille and internal sensors"
+          ],
+          "opening_or_timestamp_moments": [],
+          "on_screen_text_copy": [],
+          "offer": null,
+          "cta": null,
+          "audience_cues": [],
+          "possible_testable_edit": "Add product features or price text overlay to highlight specific selling points."
+        }
+      },
+      "media/best-buy/garmin-holiday-smartwatch-gift-2496253980905304.jpg": {
+        "status": "analyzed",
+        "model": "gemini-2.5-flash",
+        "analysis": {
+          "scenes_objects": [
+            "Blue background with holiday/festive line art patterns",
+            "Two yellow paper ornaments hanging in the top right corner",
+            "Yellow price tag graphic placed centrally behind the product",
+            "Black Garmin Fenix smartwatch positioned in the center, angled slightly"
+          ],
+          "opening_or_timestamp_moments": [],
+          "on_screen_text_copy": [
+            "Save $250"
+          ],
+          "offer": "Save $250",
+          "cta": null,
+          "audience_cues": [
+            "Holiday-themed decorative elements (ornaments, festive background pattern)"
+          ],
+          "testable_edit": [
+            "Add a clear CTA button or text (e.g., 'Shop Now') to encourage immediate action",
+            "Include percentage off or specific product name in the copy"
+          ]
+        }
+      }
+    },
+    "peer_scopes": [
+      {
+        "scope_id": "scope_259",
+        "case_id": null,
+        "country": "US",
+        "region": "Twin Cities",
+        "audience": "eligible holiday gift shoppers",
+        "platform": "Facebook",
+        "channel": "facebook_feed",
+        "device": "mobile",
+        "os": "iOS",
+        "language": "en",
+        "age_band": "18+",
+        "eligible": null,
+        "max_spend_usd": null
+      },
+      {
+        "scope_id": "scope_260",
+        "case_id": null,
+        "country": "US",
+        "region": "Chicago",
+        "audience": "eligible holiday gift shoppers",
+        "platform": "Instagram",
+        "channel": "instagram_feed",
+        "device": "mobile",
+        "os": "Android",
+        "language": "en",
+        "age_band": "18+",
+        "eligible": null,
+        "max_spend_usd": null
+      },
+      {
+        "scope_id": "scope_1124",
+        "case_id": null,
+        "country": "US",
+        "region": "Twin Cities",
+        "audience": "Gift buyers checking local pickup dates for Apple products",
+        "platform": "Facebook",
+        "channel": "facebook_feed",
+        "device": "mobile",
+        "os": "iOS",
+        "language": "en-US",
+        "age_band": "18+",
+        "eligible": null,
+        "max_spend_usd": null
+      },
+      {
+        "scope_id": "scope_1317",
+        "case_id": null,
+        "country": "US",
+        "region": "Twin Cities",
+        "audience": "Gift buyers checking local pickup dates for Apple products",
+        "platform": "Facebook",
+        "channel": "facebook_feed",
+        "device": "mobile",
+        "os": "iOS",
+        "language": "en-US",
+        "age_band": "18+",
+        "eligible": null,
+        "max_spend_usd": null
+      }
+    ],
+    "request": {
+      "case_id": "case_464",
+      "campaign_id": "campaign_02",
+      "question": "Where would the next spend be backed by the most efficient qualified delivery for net fulfilled featured Apple units? Explain which breakdown matters. Count individual featured Apple units that were paid for and fulfilled, with canceled or returned units deducted.",
+      "as_of": "2026-12-19",
+      "decision_deadline": "2026-12-22",
+      "budget_usd": "125",
+      "objective": "max_confirmed_outcomes",
+      "success_event": "net_fulfilled_featured_apple_unit",
+      "outcome_value_usd": "",
+      "incentive_cost_usd": "",
+      "secondary_metric": "late_gift_fulfillment_rate",
+      "secondary_operator": "<=",
+      "secondary_limit_pct": "6"
+    },
+    "candidate_summary": [
+      {
+        "ad_variant_id": "ad_11",
+        "scope_id": "scope_943",
+        "region": "Twin Cities",
+        "audience": "Target Circle members who saved an Apple item for later",
+        "eligible": true,
+        "scope_cap_usd": 125.0,
+        "ad_cap_usd": 125.0,
+        "delivery_ids": [
+          "delivery_1759"
+        ],
+        "spend_usd": 388.4,
+        "qualifying_outcomes": 92,
+        "primary_metric": "max_confirmed_outcomes",
+        "primary_value": 92,
+        "attributed_value_usd": null,
+        "net_value_after_incentives_usd": null,
+        "roas": null,
+        "primary_status": "confirmed",
+        "secondary_metric": "late_gift_fulfillment_rate",
+        "secondary_numerator": 12,
+        "secondary_denominator": 360,
+        "secondary_value_pct": 3.3333,
+        "secondary_status": "confirmed",
+        "secondary_operator": "<=",
+        "secondary_limit_pct": 6.0,
+        "meets_secondary_limit": true,
+        "fundable": true,
+        "exclusion_reasons": [],
+        "source_ids": [
+          "outcome-report_3697",
+          "secondary-report_1828",
+          "delivery_1759"
+        ],
+        "creative": {
+          "copy": "Listening. Remastered. Shop AirPods Max 2 and save 5% with Target Circle Card. Restrictions apply. See Target.com/CircleCard for details. Available at Target",
+          "cta": "Shop Now",
+          "media_path": "media/target/airpods-max-sound-waves-3648227128660176.jpg"
+        },
+        "rank_in_scope": 1,
+        "recommended_for_scope": true,
+        "recommended_allocation_usd": 125.0
+      },
+      {
+        "ad_variant_id": "ad_09",
+        "scope_id": "scope_943",
+        "region": "Twin Cities",
+        "audience": "Target Circle members who saved an Apple item for later",
+        "eligible": true,
+        "scope_cap_usd": 125.0,
+        "ad_cap_usd": 125.0,
+        "delivery_ids": [
+          "delivery_1758"
+        ],
+        "spend_usd": 388.4,
+        "qualifying_outcomes": 40,
+        "primary_metric": "max_confirmed_outcomes",
+        "primary_value": 40,
+        "attributed_value_usd": null,
+        "net_value_after_incentives_usd": null,
+        "roas": null,
+        "primary_status": "confirmed",
+        "secondary_metric": "late_gift_fulfillment_rate",
+        "secondary_numerator": 15,
+        "secondary_denominator": 432,
+        "secondary_value_pct": 3.4722,
+        "secondary_status": "confirmed",
+        "secondary_operator": "<=",
+        "secondary_limit_pct": 6.0,
+        "meets_secondary_limit": true,
+        "fundable": true,
+        "exclusion_reasons": [],
+        "source_ids": [
+          "outcome-report_3695",
+          "secondary-report_1827",
+          "delivery_1758"
+        ],
+        "creative": {
+          "copy": "Apple Watch Series 12. Buy now & save 5% with Target Circle Card. Restrictions apply. See Target.com/CircleCard for details. Available at Target",
+          "cta": "Shop Now",
+          "media_path": "media/target/apple-watch-series-12-1413050974101019.jpg"
+        },
+        "rank_in_scope": 2,
+        "recommended_for_scope": false
+      },
+      {
+        "ad_variant_id": "ad_11",
+        "scope_id": "scope_944",
+        "region": "Chicago",
+        "audience": "Target Circle members who saved an Apple item for later",
+        "eligible": false,
+        "scope_cap_usd": null,
+        "ad_cap_usd": 0.0,
+        "delivery_ids": [
+          "delivery_1761"
+        ],
+        "spend_usd": 733.64,
+        "qualifying_outcomes": 124,
+        "primary_metric": "max_confirmed_outcomes",
+        "primary_value": 124,
+        "attributed_value_usd": null,
+        "net_value_after_incentives_usd": null,
+        "roas": null,
+        "primary_status": "confirmed",
+        "secondary_metric": "late_gift_fulfillment_rate",
+        "secondary_numerator": 8,
+        "secondary_denominator": 232,
+        "secondary_value_pct": 3.4483,
+        "secondary_status": "confirmed",
+        "secondary_operator": "<=",
+        "secondary_limit_pct": 6.0,
+        "meets_secondary_limit": true,
+        "fundable": false,
+        "exclusion_reasons": [
+          "scope_ineligible",
+          "no_spend_capacity"
+        ],
+        "source_ids": [
+          "outcome-report_3701",
+          "secondary-report_1830",
+          "delivery_1761"
+        ],
+        "creative": {
+          "copy": "Listening. Remastered. Shop AirPods Max 2 and save 5% with Target Circle Card. Restrictions apply. See Target.com/CircleCard for details. Available at Target",
+          "cta": "Shop Now",
+          "media_path": "media/target/airpods-max-sound-waves-3648227128660176.jpg"
+        }
+      },
+      {
+        "ad_variant_id": "ad_09",
+        "scope_id": "scope_944",
+        "region": "Chicago",
+        "audience": "Target Circle members who saved an Apple item for later",
+        "eligible": false,
+        "scope_cap_usd": null,
+        "ad_cap_usd": 0.0,
+        "delivery_ids": [
+          "delivery_1760"
+        ],
+        "spend_usd": 1035.76,
+        "qualifying_outcomes": 88,
+        "primary_metric": "max_confirmed_outcomes",
+        "primary_value": 88,
+        "attributed_value_usd": null,
+        "net_value_after_incentives_usd": null,
+        "roas": null,
+        "primary_status": "confirmed",
+        "secondary_metric": "late_gift_fulfillment_rate",
+        "secondary_numerator": 12,
+        "secondary_denominator": 368,
+        "secondary_value_pct": 3.2609,
+        "secondary_status": "confirmed",
+        "secondary_operator": "<=",
+        "secondary_limit_pct": 6.0,
+        "meets_secondary_limit": true,
+        "fundable": false,
+        "exclusion_reasons": [
+          "scope_ineligible",
+          "no_spend_capacity"
+        ],
+        "source_ids": [
+          "outcome-report_3699",
+          "secondary-report_1829",
+          "delivery_1760"
+        ],
+        "creative": {
+          "copy": "Apple Watch Series 12. Buy now & save 5% with Target Circle Card. Restrictions apply. See Target.com/CircleCard for details. Available at Target",
+          "cta": "Shop Now",
+          "media_path": "media/target/apple-watch-series-12-1413050974101019.jpg"
+        }
+      },
+      {
+        "ad_variant_id": "ad_09",
+        "scope_id": "scope_942",
+        "region": "Twin Cities",
+        "audience": "Target Circle members who saved an Apple item for later",
+        "eligible": false,
+        "scope_cap_usd": null,
+        "ad_cap_usd": 0.0,
+        "delivery_ids": [
+          "delivery_1756"
+        ],
+        "spend_usd": 388.4,
+        "qualifying_outcomes": 76,
+        "primary_metric": "max_confirmed_outcomes",
+        "primary_value": 76,
+        "attributed_value_usd": null,
+        "net_value_after_incentives_usd": null,
+        "roas": null,
+        "primary_status": "confirmed",
+        "secondary_metric": "late_gift_fulfillment_rate",
+        "secondary_numerator": 14,
+        "secondary_denominator": 427,
+        "secondary_value_pct": 3.2787,
+        "secondary_status": "confirmed",
+        "secondary_operator": "<=",
+        "secondary_limit_pct": 6.0,
+        "meets_secondary_limit": true,
+        "fundable": false,
+        "exclusion_reasons": [
+          "scope_ineligible",
+          "no_spend_capacity"
+        ],
+        "source_ids": [
+          "outcome-report_3691",
+          "secondary-report_1825",
+          "delivery_1756"
+        ],
+        "creative": {
+          "copy": "Apple Watch Series 12. Buy now & save 5% with Target Circle Card. Restrictions apply. See Target.com/CircleCard for details. Available at Target",
+          "cta": "Shop Now",
+          "media_path": "media/target/apple-watch-series-12-1413050974101019.jpg"
+        }
+      },
+      {
+        "ad_variant_id": "ad_11",
+        "scope_id": "scope_942",
+        "region": "Twin Cities",
+        "audience": "Target Circle members who saved an Apple item for later",
+        "eligible": false,
+        "scope_cap_usd": null,
+        "ad_cap_usd": 0.0,
+        "delivery_ids": [
+          "delivery_1757"
+        ],
+        "spend_usd": 388.4,
+        "qualifying_outcomes": 44,
+        "primary_metric": "max_confirmed_outcomes",
+        "primary_value": 44,
+        "attributed_value_usd": null,
+        "net_value_after_incentives_usd": null,
+        "roas": null,
+        "primary_status": "confirmed",
+        "secondary_metric": "late_gift_fulfillment_rate",
+        "secondary_numerator": 12,
+        "secondary_denominator": 357,
+        "secondary_value_pct": 3.3613,
+        "secondary_status": "confirmed",
+        "secondary_operator": "<=",
+        "secondary_limit_pct": 6.0,
+        "meets_secondary_limit": true,
+        "fundable": false,
+        "exclusion_reasons": [
+          "scope_ineligible",
+          "no_spend_capacity"
+        ],
+        "source_ids": [
+          "outcome-report_3693",
+          "secondary-report_1826",
+          "delivery_1757"
+        ],
+        "creative": {
+          "copy": "Listening. Remastered. Shop AirPods Max 2 and save 5% with Target Circle Card. Restrictions apply. See Target.com/CircleCard for details. Available at Target",
+          "cta": "Shop Now",
+          "media_path": "media/target/airpods-max-sound-waves-3648227128660176.jpg"
+        }
+      }
+    ]
+  },
+  "plan": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_11",
+        "scope_id": "scope_943",
+        "allocation_usd": 125.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [],
+    "rationale": "Evidence-based allocation with conservative constraint checks."
+  },
+  "verification_issues": [],
+  "elapsed_seconds": 3.853
+}

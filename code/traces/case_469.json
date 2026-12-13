@@ -1,0 +1,560 @@
+{
+  "case_id": "case_469",
+  "request": {
+    "case_id": "case_469",
+    "campaign_id": "campaign_08",
+    "question": "A past campaign report looks stronger. Does it give us a usable benchmark for this client, and where should we spend for first completed eligible trade-in estimates? Use delivery_2278 as the reference extract for this review. Count the first completed trade-in estimate for a supported device and condition.",
+    "as_of": "2026-11-08",
+    "decision_deadline": "2026-11-12",
+    "budget_usd": "155",
+    "objective": "cost_per_outcome",
+    "success_event": "first_completed_eligible_trade_in_estimate",
+    "outcome_value_usd": "",
+    "incentive_cost_usd": "",
+    "secondary_metric": "invalid_estimate_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": "8"
+  },
+  "model": "gemini-2.5-flash",
+  "evidence": {
+    "brief": "",
+    "scopes_and_limits": {
+      "scopes": [
+        {
+          "scope_id": "scope_1308",
+          "case_id": "case_469",
+          "country": "US",
+          "region": "California",
+          "audience": "iPhone shoppers comparing trade-in values for an upgrade",
+          "platform": "Facebook",
+          "channel": "facebook_feed",
+          "device": "mobile",
+          "os": "iOS",
+          "language": "en-US",
+          "age_band": "18+",
+          "eligible": 0,
+          "max_spend_usd": null
+        },
+        {
+          "scope_id": "scope_1309",
+          "case_id": "case_469",
+          "country": "US",
+          "region": "California",
+          "audience": "iPhone shoppers comparing trade-in values for an upgrade",
+          "platform": "Facebook",
+          "channel": "facebook_feed",
+          "device": "mobile",
+          "os": "iOS",
+          "language": "en-US",
+          "age_band": "18+",
+          "eligible": 1,
+          "max_spend_usd": 155.0
+        },
+        {
+          "scope_id": "scope_1310",
+          "case_id": "case_469",
+          "country": "US",
+          "region": "New York",
+          "audience": "iPhone shoppers comparing trade-in values for an upgrade",
+          "platform": "Facebook",
+          "channel": "facebook_feed",
+          "device": "mobile",
+          "os": "Android",
+          "language": "en-US",
+          "age_band": "18+",
+          "eligible": 0,
+          "max_spend_usd": null
+        }
+      ],
+      "ad_limits": []
+    },
+    "deliveries": [
+      {
+        "delivery_id": "delivery_2275",
+        "scope_id": "scope_1309",
+        "delivery_date": "2026-10-28",
+        "impressions": 64950,
+        "clicks": 1570,
+        "interactions": 2120,
+        "video_starts": null,
+        "spend_usd": 796.6,
+        "ad_id": "ad_37"
+      },
+      {
+        "delivery_id": "delivery_2276",
+        "scope_id": "scope_1309",
+        "delivery_date": "2026-10-28",
+        "impressions": 65357,
+        "clicks": 1726,
+        "interactions": 2435,
+        "video_starts": null,
+        "spend_usd": 796.6,
+        "ad_id": "ad_38"
+      },
+      {
+        "delivery_id": "delivery_2277",
+        "scope_id": "scope_1310",
+        "delivery_date": "2026-09-30",
+        "impressions": 82619,
+        "clicks": 1903,
+        "interactions": 2624,
+        "video_starts": null,
+        "spend_usd": 938.2,
+        "ad_id": "ad_38"
+      },
+      {
+        "delivery_id": "delivery_2278",
+        "scope_id": "scope_1308",
+        "delivery_date": "2026-10-07",
+        "impressions": 76410,
+        "clicks": 3340,
+        "interactions": 4510,
+        "video_starts": null,
+        "spend_usd": 752.3,
+        "ad_id": "ad_37"
+      }
+    ],
+    "outcomes": [
+      {
+        "report_id": "outcome-report_4778",
+        "delivery_id": "delivery_2275",
+        "event": "trade_in_estimate_started",
+        "stage": "funnel",
+        "count": 370,
+        "reported_on": "2026-10-29",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_4779",
+        "delivery_id": "delivery_2275",
+        "event": "first_completed_eligible_trade_in_estimate",
+        "stage": "outcome",
+        "count": 150,
+        "reported_on": "2026-10-31",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_4780",
+        "delivery_id": "delivery_2276",
+        "event": "trade_in_estimate_started",
+        "stage": "funnel",
+        "count": 476,
+        "reported_on": "2026-10-29",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_4781",
+        "delivery_id": "delivery_2276",
+        "event": "first_completed_eligible_trade_in_estimate",
+        "stage": "outcome",
+        "count": 110,
+        "reported_on": "2026-10-31",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_4782",
+        "delivery_id": "delivery_2277",
+        "event": "trade_in_estimate_started",
+        "stage": "funnel",
+        "count": 429,
+        "reported_on": "2026-10-02",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_4783",
+        "delivery_id": "delivery_2277",
+        "event": "first_completed_eligible_trade_in_estimate",
+        "stage": "outcome",
+        "count": 250,
+        "reported_on": "2026-10-03",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_4784",
+        "delivery_id": "delivery_2275",
+        "event": "outbound_click",
+        "stage": "funnel",
+        "count": 1570,
+        "reported_on": "2026-10-29",
+        "settles_on": null,
+        "measurement_definition": "Paid outbound clicks. Reporting window 2026-10-22 through 2026-10-28."
+      },
+      {
+        "report_id": "outcome-report_4785",
+        "delivery_id": "delivery_2278",
+        "event": "outbound_click",
+        "stage": "funnel",
+        "count": 3340,
+        "reported_on": "2026-10-08",
+        "settles_on": null,
+        "measurement_definition": "Paid outbound clicks. Reporting window 2026-10-01 through 2026-10-07."
+      }
+    ],
+    "secondary_reports": [
+      {
+        "report_id": "secondary-report_2299",
+        "delivery_id": "delivery_2275",
+        "metric": "invalid_estimate_rate",
+        "numerator": 20,
+        "denominator": 370,
+        "window_days": 3,
+        "reported_on": "2026-11-01",
+        "settles_on": null
+      },
+      {
+        "report_id": "secondary-report_2300",
+        "delivery_id": "delivery_2276",
+        "metric": "invalid_estimate_rate",
+        "numerator": 28,
+        "denominator": 476,
+        "window_days": 3,
+        "reported_on": "2026-10-31",
+        "settles_on": null
+      },
+      {
+        "report_id": "secondary-report_2301",
+        "delivery_id": "delivery_2277",
+        "metric": "invalid_estimate_rate",
+        "numerator": 21,
+        "denominator": 429,
+        "window_days": 3,
+        "reported_on": "2026-10-07",
+        "settles_on": null
+      }
+    ],
+    "ab_tests": [],
+    "video_segments": [],
+    "ads": [
+      {
+        "ad_id": "ad_37",
+        "campaign_id": "campaign_08",
+        "ad_copy": "Save on a new iPhone 18 Pro by trading in your Android phone.",
+        "cta": "Check trade-in value",
+        "media_path": "media/apple/android-trade-in-1059952120380116.jpg",
+        "ad_source": "campaign",
+        "brand": "Apple"
+      },
+      {
+        "ad_id": "ad_40",
+        "campaign_id": "campaign_08",
+        "ad_copy": "Save on a new iPhone 18 Pro by trading in your current iPhone.",
+        "cta": "Shop Now",
+        "media_path": "media/apple/iphone-trade-in-1446205074020714.jpg",
+        "ad_source": "campaign",
+        "brand": "Apple"
+      },
+      {
+        "ad_id": "ad_38",
+        "campaign_id": "campaign_08",
+        "ad_copy": "Thinking about an upgrade? Check the trade-in estimate for your current iPhone based on its model and condition.",
+        "cta": "Shop Now",
+        "media_path": "media/apple/iphone-trade-in-1446205074020714.jpg",
+        "ad_source": "campaign",
+        "brand": "Apple"
+      },
+      {
+        "ad_id": "ad_39",
+        "campaign_id": "campaign_08",
+        "ad_copy": "Save on a new iPhone 18 Pro by trading in your Android phone.",
+        "cta": "Shop Now",
+        "media_path": "media/apple/android-trade-in-1059952120380116.jpg",
+        "ad_source": "campaign",
+        "brand": "Apple"
+      },
+      {
+        "ad_id": "ad_154",
+        "campaign_id": "campaign_08",
+        "ad_copy": "Check whether your Android model qualifies before starting an estimate.\nSave on a new iPhone 18 Pro by trading in your Android phone.",
+        "cta": "Check trade-in value",
+        "media_path": "media/apple/android-trade-in-1059952120380116.jpg",
+        "ad_source": "campaign",
+        "brand": "Apple"
+      },
+      {
+        "ad_id": "ad_155",
+        "campaign_id": "campaign_08",
+        "ad_copy": "Check whether your Android model qualifies before starting an estimate.\nSave on a new iPhone 18 Pro by trading in your Android phone.",
+        "cta": "Learn More",
+        "media_path": "media/apple/android-trade-in-1059952120380116.jpg",
+        "ad_source": "campaign",
+        "brand": "Apple"
+      },
+      {
+        "ad_id": "ad_214",
+        "campaign_id": "campaign_08",
+        "ad_copy": "Check your current phone model and condition for an eligible trade-in estimate.",
+        "cta": "Check trade-in value",
+        "media_path": "media/apple/android-trade-in-1059952120380116.jpg",
+        "ad_source": "campaign",
+        "brand": "Apple"
+      },
+      {
+        "ad_id": "ad_215",
+        "campaign_id": "campaign_08",
+        "ad_copy": "Check your current phone model and condition for an eligible trade-in estimate.",
+        "cta": "Check trade-in value",
+        "media_path": "media/apple/iphone-trade-in-1446205074020714.jpg",
+        "ad_source": "campaign",
+        "brand": "Apple"
+      }
+    ],
+    "creative_analysis": {
+      "media/apple/android-trade-in-1059952120380116.jpg": {
+        "status": "analyzed",
+        "model": "gemini-2.5-flash",
+        "analysis": {
+          "scenes_objects": [
+            "Two black smartphones shown side-by-side against a plain white background",
+            "Left phone displays the back with a triple-camera module and Apple logo",
+            "Right phone displays the front screen with a dynamic island and abstract wave wallpaper"
+          ],
+          "opening_timestamp_moments": "0:00 - Static product shot showing front and back of the device",
+          "on_screen_text_copy": null,
+          "offer": null,
+          "cta": null,
+          "audience_cues": null,
+          "testable_edit": "Change background color from white to a contrasting color or lifestyle setting."
+        }
+      },
+      "media/apple/iphone-trade-in-1446205074020714.jpg": {
+        "status": "analyzed",
+        "model": "gemini-2.5-flash",
+        "analysis": {
+          "scenes_objects": [
+            "White or silver smartphone showing front and back views simultaneously",
+            "Back view features a raised camera module housing three camera lenses and flash/sensors",
+            "Front view shows a bezel-less screen with a pill-shaped notch at the top and an abstract white background graphic"
+          ],
+          "opening_or_timestamps": "0:00",
+          "on_screen_text": null,
+          "offer": null,
+          "cta": null,
+          "audience_cues": null,
+          "testable_edit": "Add text overlay highlighting key features (e.g., camera specs or screen size) or show the device in alternative color options."
+        }
+      }
+    },
+    "peer_scopes": [],
+    "request": {
+      "case_id": "case_469",
+      "campaign_id": "campaign_08",
+      "question": "A past campaign report looks stronger. Does it give us a usable benchmark for this client, and where should we spend for first completed eligible trade-in estimates? Use delivery_2278 as the reference extract for this review. Count the first completed trade-in estimate for a supported device and condition.",
+      "as_of": "2026-11-08",
+      "decision_deadline": "2026-11-12",
+      "budget_usd": "155",
+      "objective": "cost_per_outcome",
+      "success_event": "first_completed_eligible_trade_in_estimate",
+      "outcome_value_usd": "",
+      "incentive_cost_usd": "",
+      "secondary_metric": "invalid_estimate_rate",
+      "secondary_operator": "<=",
+      "secondary_limit_pct": "8"
+    },
+    "candidate_summary": [
+      {
+        "ad_variant_id": "ad_37",
+        "scope_id": "scope_1309",
+        "region": "California",
+        "audience": "iPhone shoppers comparing trade-in values for an upgrade",
+        "eligible": true,
+        "scope_cap_usd": 155.0,
+        "ad_cap_usd": 155.0,
+        "delivery_ids": [
+          "delivery_2275"
+        ],
+        "spend_usd": 796.6,
+        "qualifying_outcomes": 150,
+        "primary_metric": "cost_per_outcome",
+        "primary_value": 5.3107,
+        "attributed_value_usd": null,
+        "net_value_after_incentives_usd": null,
+        "roas": null,
+        "primary_status": "confirmed",
+        "secondary_metric": "invalid_estimate_rate",
+        "secondary_numerator": 20,
+        "secondary_denominator": 370,
+        "secondary_value_pct": 5.4054,
+        "secondary_status": "confirmed",
+        "secondary_operator": "<=",
+        "secondary_limit_pct": 8.0,
+        "meets_secondary_limit": true,
+        "fundable": true,
+        "exclusion_reasons": [],
+        "source_ids": [
+          "outcome-report_4779",
+          "secondary-report_2299",
+          "delivery_2275"
+        ],
+        "creative": {
+          "copy": "Save on a new iPhone 18 Pro by trading in your Android phone.",
+          "cta": "Check trade-in value",
+          "media_path": "media/apple/android-trade-in-1059952120380116.jpg"
+        },
+        "rank_in_scope": 1,
+        "recommended_for_scope": true,
+        "recommended_allocation_usd": 155.0
+      },
+      {
+        "ad_variant_id": "ad_38",
+        "scope_id": "scope_1309",
+        "region": "California",
+        "audience": "iPhone shoppers comparing trade-in values for an upgrade",
+        "eligible": true,
+        "scope_cap_usd": 155.0,
+        "ad_cap_usd": 155.0,
+        "delivery_ids": [
+          "delivery_2276"
+        ],
+        "spend_usd": 796.6,
+        "qualifying_outcomes": 110,
+        "primary_metric": "cost_per_outcome",
+        "primary_value": 7.2418,
+        "attributed_value_usd": null,
+        "net_value_after_incentives_usd": null,
+        "roas": null,
+        "primary_status": "confirmed",
+        "secondary_metric": "invalid_estimate_rate",
+        "secondary_numerator": 28,
+        "secondary_denominator": 476,
+        "secondary_value_pct": 5.8824,
+        "secondary_status": "confirmed",
+        "secondary_operator": "<=",
+        "secondary_limit_pct": 8.0,
+        "meets_secondary_limit": true,
+        "fundable": true,
+        "exclusion_reasons": [],
+        "source_ids": [
+          "outcome-report_4781",
+          "secondary-report_2300",
+          "delivery_2276"
+        ],
+        "creative": {
+          "copy": "Thinking about an upgrade? Check the trade-in estimate for your current iPhone based on its model and condition.",
+          "cta": "Shop Now",
+          "media_path": "media/apple/iphone-trade-in-1446205074020714.jpg"
+        },
+        "rank_in_scope": 2,
+        "recommended_for_scope": false
+      },
+      {
+        "ad_variant_id": "ad_37",
+        "scope_id": "scope_1308",
+        "region": "California",
+        "audience": "iPhone shoppers comparing trade-in values for an upgrade",
+        "eligible": false,
+        "scope_cap_usd": null,
+        "ad_cap_usd": 0.0,
+        "delivery_ids": [
+          "delivery_2278"
+        ],
+        "spend_usd": 752.3,
+        "qualifying_outcomes": null,
+        "primary_metric": "cost_per_outcome",
+        "primary_value": null,
+        "attributed_value_usd": null,
+        "net_value_after_incentives_usd": null,
+        "roas": null,
+        "primary_status": "unavailable",
+        "secondary_metric": "invalid_estimate_rate",
+        "secondary_numerator": null,
+        "secondary_denominator": null,
+        "secondary_value_pct": null,
+        "secondary_status": "unavailable",
+        "secondary_operator": "<=",
+        "secondary_limit_pct": 8.0,
+        "meets_secondary_limit": null,
+        "fundable": false,
+        "exclusion_reasons": [
+          "scope_ineligible",
+          "primary_outcome_incomplete",
+          "secondary_not_settled_or_incomplete",
+          "no_spend_capacity",
+          "no_confirmed_outcomes"
+        ],
+        "source_ids": [
+          "delivery_2278"
+        ],
+        "creative": {
+          "copy": "Save on a new iPhone 18 Pro by trading in your Android phone.",
+          "cta": "Check trade-in value",
+          "media_path": "media/apple/android-trade-in-1059952120380116.jpg"
+        }
+      },
+      {
+        "ad_variant_id": "ad_38",
+        "scope_id": "scope_1310",
+        "region": "New York",
+        "audience": "iPhone shoppers comparing trade-in values for an upgrade",
+        "eligible": false,
+        "scope_cap_usd": null,
+        "ad_cap_usd": 0.0,
+        "delivery_ids": [
+          "delivery_2277"
+        ],
+        "spend_usd": 938.2,
+        "qualifying_outcomes": 250,
+        "primary_metric": "cost_per_outcome",
+        "primary_value": 3.7528,
+        "attributed_value_usd": null,
+        "net_value_after_incentives_usd": null,
+        "roas": null,
+        "primary_status": "confirmed",
+        "secondary_metric": "invalid_estimate_rate",
+        "secondary_numerator": 21,
+        "secondary_denominator": 429,
+        "secondary_value_pct": 4.8951,
+        "secondary_status": "confirmed",
+        "secondary_operator": "<=",
+        "secondary_limit_pct": 8.0,
+        "meets_secondary_limit": true,
+        "fundable": false,
+        "exclusion_reasons": [
+          "scope_ineligible",
+          "no_spend_capacity"
+        ],
+        "source_ids": [
+          "outcome-report_4783",
+          "secondary-report_2301",
+          "delivery_2277"
+        ],
+        "creative": {
+          "copy": "Thinking about an upgrade? Check the trade-in estimate for your current iPhone based on its model and condition.",
+          "cta": "Shop Now",
+          "media_path": "media/apple/iphone-trade-in-1446205074020714.jpg"
+        }
+      }
+    ]
+  },
+  "plan": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_37",
+        "scope_id": "scope_1309",
+        "allocation_usd": 155.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "scope_1309": {
+          "confirmed_spend_usd": 796.6,
+          "qualifying_outcomes": 150,
+          "cost_per_outcome": 5.3107,
+          "secondary_metric_value_pct": 5.4054
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [],
+    "rationale": "Evidence-based allocation with conservative constraint checks."
+  },
+  "verification_issues": [],
+  "elapsed_seconds": 6.517
+}

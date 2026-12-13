@@ -1,0 +1,541 @@
+{
+  "case_id": "case_425",
+  "request": {
+    "case_id": "case_425",
+    "campaign_id": "campaign_21",
+    "question": "A past campaign report looks stronger. Does it give us a usable benchmark for this client, and where should we spend for fulfilled first app orders? Use delivery_2248 as the reference extract for this review. Use the first paid app order after an ad-attributed new install, once the order is fulfilled.",
+    "as_of": "2026-10-18",
+    "decision_deadline": "2026-10-22",
+    "budget_usd": "130",
+    "objective": "cost_per_outcome",
+    "success_event": "fulfilled_first_app_order_from_new_install",
+    "outcome_value_usd": "",
+    "incentive_cost_usd": "",
+    "secondary_metric": "seven_day_uninstall_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": "10"
+  },
+  "model": "gemini-2.5-flash",
+  "evidence": {
+    "brief": "",
+    "scopes_and_limits": {
+      "scopes": [
+        {
+          "scope_id": "scope_1286",
+          "case_id": "case_425",
+          "country": "US",
+          "region": "Colorado",
+          "audience": "PUMA app users who have yet to place their first order",
+          "platform": "Facebook",
+          "channel": "facebook_feed",
+          "device": "mobile",
+          "os": "iOS",
+          "language": "en-US",
+          "age_band": "18+",
+          "eligible": 0,
+          "max_spend_usd": null
+        },
+        {
+          "scope_id": "scope_1287",
+          "case_id": "case_425",
+          "country": "US",
+          "region": "Colorado",
+          "audience": "PUMA app users who have yet to place their first order",
+          "platform": "Facebook",
+          "channel": "facebook_feed",
+          "device": "mobile",
+          "os": "iOS",
+          "language": "en-US",
+          "age_band": "18+",
+          "eligible": 1,
+          "max_spend_usd": 130.0
+        },
+        {
+          "scope_id": "scope_1288",
+          "case_id": "case_425",
+          "country": "US",
+          "region": "Texas",
+          "audience": "PUMA app users who have yet to place their first order",
+          "platform": "Facebook",
+          "channel": "facebook_feed",
+          "device": "mobile",
+          "os": "Android",
+          "language": "en-US",
+          "age_band": "18+",
+          "eligible": 0,
+          "max_spend_usd": null
+        }
+      ],
+      "ad_limits": []
+    },
+    "deliveries": [
+      {
+        "delivery_id": "delivery_2245",
+        "scope_id": "scope_1287",
+        "delivery_date": "2026-10-07",
+        "impressions": 83664,
+        "clicks": 1860,
+        "interactions": 2568,
+        "video_starts": null,
+        "spend_usd": 951.36,
+        "ad_id": "ad_97"
+      },
+      {
+        "delivery_id": "delivery_2246",
+        "scope_id": "scope_1287",
+        "delivery_date": "2026-10-07",
+        "impressions": 58466,
+        "clicks": 1259,
+        "interactions": 1625,
+        "video_starts": null,
+        "spend_usd": 951.36,
+        "ad_id": "ad_98"
+      },
+      {
+        "delivery_id": "delivery_2247",
+        "scope_id": "scope_1288",
+        "delivery_date": "2026-09-09",
+        "impressions": 110147,
+        "clicks": 2637,
+        "interactions": 3298,
+        "video_starts": null,
+        "spend_usd": 1120.32,
+        "ad_id": "ad_98"
+      },
+      {
+        "delivery_id": "delivery_2248",
+        "scope_id": "scope_1286",
+        "delivery_date": "2026-09-16",
+        "impressions": 107304,
+        "clicks": 2148,
+        "interactions": 3600,
+        "video_starts": null,
+        "spend_usd": 898.44,
+        "ad_id": "ad_97"
+      }
+    ],
+    "outcomes": [
+      {
+        "report_id": "outcome-report_4717",
+        "delivery_id": "delivery_2245",
+        "event": "attributed_new_app_install",
+        "stage": "funnel",
+        "count": 564,
+        "reported_on": "2026-10-08",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_4718",
+        "delivery_id": "delivery_2245",
+        "event": "fulfilled_first_app_order_from_new_install",
+        "stage": "outcome",
+        "count": 168,
+        "reported_on": "2026-10-11",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_4719",
+        "delivery_id": "delivery_2246",
+        "event": "attributed_new_app_install",
+        "stage": "funnel",
+        "count": 612,
+        "reported_on": "2026-10-08",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_4720",
+        "delivery_id": "delivery_2246",
+        "event": "fulfilled_first_app_order_from_new_install",
+        "stage": "outcome",
+        "count": 120,
+        "reported_on": "2026-10-11",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_4721",
+        "delivery_id": "delivery_2247",
+        "event": "attributed_new_app_install",
+        "stage": "funnel",
+        "count": 1160,
+        "reported_on": "2026-09-10",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_4722",
+        "delivery_id": "delivery_2247",
+        "event": "fulfilled_first_app_order_from_new_install",
+        "stage": "outcome",
+        "count": 288,
+        "reported_on": "2026-09-13",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_4723",
+        "delivery_id": "delivery_2245",
+        "event": "outbound_click",
+        "stage": "funnel",
+        "count": 1860,
+        "reported_on": "2026-10-08",
+        "settles_on": null,
+        "measurement_definition": "Paid outbound clicks. Reporting window 2026-10-01 through 2026-10-07."
+      },
+      {
+        "report_id": "outcome-report_4724",
+        "delivery_id": "delivery_2248",
+        "event": "landing_engaged_session",
+        "stage": "funnel",
+        "count": 216,
+        "reported_on": "2026-09-17",
+        "settles_on": null,
+        "measurement_definition": "Engaged sessions. The final day is a partial export. Reporting window 2026-09-10 through 2026-09-16."
+      },
+      {
+        "report_id": "outcome-report_4725",
+        "delivery_id": "delivery_2248",
+        "event": "landing_page_session",
+        "stage": "funnel",
+        "count": 8388,
+        "reported_on": "2026-09-17",
+        "settles_on": null,
+        "measurement_definition": "Session denominator for this dashboard. The final day is incomplete."
+      }
+    ],
+    "secondary_reports": [
+      {
+        "report_id": "secondary-report_2272",
+        "delivery_id": "delivery_2245",
+        "metric": "seven_day_uninstall_rate",
+        "numerator": 48,
+        "denominator": 564,
+        "window_days": 7,
+        "reported_on": "2026-10-14",
+        "settles_on": null
+      },
+      {
+        "report_id": "secondary-report_2273",
+        "delivery_id": "delivery_2246",
+        "metric": "seven_day_uninstall_rate",
+        "numerator": 48,
+        "denominator": 612,
+        "window_days": 7,
+        "reported_on": "2026-10-16",
+        "settles_on": null
+      },
+      {
+        "report_id": "secondary-report_2274",
+        "delivery_id": "delivery_2247",
+        "metric": "seven_day_uninstall_rate",
+        "numerator": 87,
+        "denominator": 1160,
+        "window_days": 7,
+        "reported_on": "2026-09-18",
+        "settles_on": null
+      }
+    ],
+    "ab_tests": [],
+    "video_segments": [],
+    "ads": [
+      {
+        "ad_id": "ad_99",
+        "campaign_id": "campaign_21",
+        "ad_copy": "Shop the PUMA App for exclusive drops, offers, and more. It's Better On The App",
+        "cta": "Install Now",
+        "media_path": "media/puma/app-exclusive-drops-1080446293931056.jpg",
+        "ad_source": "campaign",
+        "brand": "PUMA"
+      },
+      {
+        "ad_id": "ad_100",
+        "campaign_id": "campaign_21",
+        "ad_copy": "Early Access and much more are waiting for you on the PUMA App PUMA APP",
+        "cta": "Install Now",
+        "media_path": "media/puma/app-early-access-1829335934289583.jpg",
+        "ad_source": "campaign",
+        "brand": "PUMA"
+      },
+      {
+        "ad_id": "ad_98",
+        "campaign_id": "campaign_21",
+        "ad_copy": "Shopping PUMA on your phone? Open the app to browse what’s available and place your first app order.",
+        "cta": "Install Now",
+        "media_path": "media/puma/app-exclusive-drops-1080446293931056.jpg",
+        "ad_source": "campaign",
+        "brand": "PUMA"
+      },
+      {
+        "ad_id": "ad_97",
+        "campaign_id": "campaign_21",
+        "ad_copy": "Looking for early-access drops? Check what’s available in the PUMA app before placing your first order.",
+        "cta": "Install Now",
+        "media_path": "media/puma/app-early-access-1829335934289583.jpg",
+        "ad_source": "campaign",
+        "brand": "PUMA"
+      },
+      {
+        "ad_id": "ad_174",
+        "campaign_id": "campaign_21",
+        "ad_copy": "Check the PUMA app for products you can order during the drop.\nLooking for early-access drops? Check what’s available in the PUMA app before placing your first order.",
+        "cta": "Install Now",
+        "media_path": "media/puma/app-early-access-1829335934289583.jpg",
+        "ad_source": "campaign",
+        "brand": "PUMA"
+      }
+    ],
+    "creative_analysis": {
+      "media/puma/app-exclusive-drops-1080446293931056.jpg": {
+        "status": "analyzed",
+        "model": "gemini-2.5-flash",
+        "analysis": {
+          "scenes_objects": [
+            "A woman wearing a black and white Puma tracksuit leaning against a white block in a studio setting with purple and white lighting, holding a black smartphone."
+          ],
+          "opening_timestamp_moments": "0:00",
+          "on_screen_text_copy": "None visible in frame",
+          "offer": "None",
+          "cta": "None",
+          "audience_cues": "Direct eye contact with the camera holding a smartphone.",
+          "testable_edit": "Add dynamic text overlay highlighting a product feature or discount."
+        }
+      },
+      "media/puma/app-early-access-1829335934289583.jpg": {
+        "status": "analyzed",
+        "model": "gemini-2.5-flash",
+        "analysis": {
+          "scenes_objects": [
+            "Two models posing in a room with vintage-style decor, wearing Puma apparel and sneakers",
+            "Puma logo in the top-left corner",
+            "Wooden table with a boombox on the left",
+            "Rolling utility cart with a fan on the right",
+            "Posters on the back wall"
+          ],
+          "opening_timestamp_moments": "0:00 (Static image ad)",
+          "on_screen_text_copy": null,
+          "offer": null,
+          "cta": null,
+          "audience_cues": [
+            "Puma logo placement for brand recognition",
+            "Showcasing coordinated apparel and footwear outfits"
+          ],
+          "testable_edit": "Add a text overlay featuring a specific collection name or call-to-action."
+        }
+      }
+    },
+    "peer_scopes": [],
+    "request": {
+      "case_id": "case_425",
+      "campaign_id": "campaign_21",
+      "question": "A past campaign report looks stronger. Does it give us a usable benchmark for this client, and where should we spend for fulfilled first app orders? Use delivery_2248 as the reference extract for this review. Use the first paid app order after an ad-attributed new install, once the order is fulfilled.",
+      "as_of": "2026-10-18",
+      "decision_deadline": "2026-10-22",
+      "budget_usd": "130",
+      "objective": "cost_per_outcome",
+      "success_event": "fulfilled_first_app_order_from_new_install",
+      "outcome_value_usd": "",
+      "incentive_cost_usd": "",
+      "secondary_metric": "seven_day_uninstall_rate",
+      "secondary_operator": "<=",
+      "secondary_limit_pct": "10"
+    },
+    "candidate_summary": [
+      {
+        "ad_variant_id": "ad_97",
+        "scope_id": "scope_1287",
+        "region": "Colorado",
+        "audience": "PUMA app users who have yet to place their first order",
+        "eligible": true,
+        "scope_cap_usd": 130.0,
+        "ad_cap_usd": 130.0,
+        "delivery_ids": [
+          "delivery_2245"
+        ],
+        "spend_usd": 951.36,
+        "qualifying_outcomes": 168,
+        "primary_metric": "cost_per_outcome",
+        "primary_value": 5.6629,
+        "attributed_value_usd": null,
+        "net_value_after_incentives_usd": null,
+        "roas": null,
+        "primary_status": "confirmed",
+        "secondary_metric": "seven_day_uninstall_rate",
+        "secondary_numerator": 48,
+        "secondary_denominator": 564,
+        "secondary_value_pct": 8.5106,
+        "secondary_status": "confirmed",
+        "secondary_operator": "<=",
+        "secondary_limit_pct": 10.0,
+        "meets_secondary_limit": true,
+        "fundable": true,
+        "exclusion_reasons": [],
+        "source_ids": [
+          "outcome-report_4718",
+          "secondary-report_2272",
+          "delivery_2245"
+        ],
+        "creative": {
+          "copy": "Looking for early-access drops? Check what’s available in the PUMA app before placing your first order.",
+          "cta": "Install Now",
+          "media_path": "media/puma/app-early-access-1829335934289583.jpg"
+        },
+        "rank_in_scope": 1,
+        "recommended_for_scope": true,
+        "recommended_allocation_usd": 130.0
+      },
+      {
+        "ad_variant_id": "ad_98",
+        "scope_id": "scope_1287",
+        "region": "Colorado",
+        "audience": "PUMA app users who have yet to place their first order",
+        "eligible": true,
+        "scope_cap_usd": 130.0,
+        "ad_cap_usd": 130.0,
+        "delivery_ids": [
+          "delivery_2246"
+        ],
+        "spend_usd": 951.36,
+        "qualifying_outcomes": 120,
+        "primary_metric": "cost_per_outcome",
+        "primary_value": 7.928,
+        "attributed_value_usd": null,
+        "net_value_after_incentives_usd": null,
+        "roas": null,
+        "primary_status": "confirmed",
+        "secondary_metric": "seven_day_uninstall_rate",
+        "secondary_numerator": 48,
+        "secondary_denominator": 612,
+        "secondary_value_pct": 7.8431,
+        "secondary_status": "confirmed",
+        "secondary_operator": "<=",
+        "secondary_limit_pct": 10.0,
+        "meets_secondary_limit": true,
+        "fundable": true,
+        "exclusion_reasons": [],
+        "source_ids": [
+          "outcome-report_4720",
+          "secondary-report_2273",
+          "delivery_2246"
+        ],
+        "creative": {
+          "copy": "Shopping PUMA on your phone? Open the app to browse what’s available and place your first app order.",
+          "cta": "Install Now",
+          "media_path": "media/puma/app-exclusive-drops-1080446293931056.jpg"
+        },
+        "rank_in_scope": 2,
+        "recommended_for_scope": false
+      },
+      {
+        "ad_variant_id": "ad_97",
+        "scope_id": "scope_1286",
+        "region": "Colorado",
+        "audience": "PUMA app users who have yet to place their first order",
+        "eligible": false,
+        "scope_cap_usd": null,
+        "ad_cap_usd": 0.0,
+        "delivery_ids": [
+          "delivery_2248"
+        ],
+        "spend_usd": 898.44,
+        "qualifying_outcomes": null,
+        "primary_metric": "cost_per_outcome",
+        "primary_value": null,
+        "attributed_value_usd": null,
+        "net_value_after_incentives_usd": null,
+        "roas": null,
+        "primary_status": "unavailable",
+        "secondary_metric": "seven_day_uninstall_rate",
+        "secondary_numerator": null,
+        "secondary_denominator": null,
+        "secondary_value_pct": null,
+        "secondary_status": "unavailable",
+        "secondary_operator": "<=",
+        "secondary_limit_pct": 10.0,
+        "meets_secondary_limit": null,
+        "fundable": false,
+        "exclusion_reasons": [
+          "scope_ineligible",
+          "primary_outcome_incomplete",
+          "secondary_not_settled_or_incomplete",
+          "no_spend_capacity",
+          "no_confirmed_outcomes"
+        ],
+        "source_ids": [
+          "delivery_2248"
+        ],
+        "creative": {
+          "copy": "Looking for early-access drops? Check what’s available in the PUMA app before placing your first order.",
+          "cta": "Install Now",
+          "media_path": "media/puma/app-early-access-1829335934289583.jpg"
+        }
+      },
+      {
+        "ad_variant_id": "ad_98",
+        "scope_id": "scope_1288",
+        "region": "Texas",
+        "audience": "PUMA app users who have yet to place their first order",
+        "eligible": false,
+        "scope_cap_usd": null,
+        "ad_cap_usd": 0.0,
+        "delivery_ids": [
+          "delivery_2247"
+        ],
+        "spend_usd": 1120.32,
+        "qualifying_outcomes": 288,
+        "primary_metric": "cost_per_outcome",
+        "primary_value": 3.89,
+        "attributed_value_usd": null,
+        "net_value_after_incentives_usd": null,
+        "roas": null,
+        "primary_status": "confirmed",
+        "secondary_metric": "seven_day_uninstall_rate",
+        "secondary_numerator": 87,
+        "secondary_denominator": 1160,
+        "secondary_value_pct": 7.5,
+        "secondary_status": "confirmed",
+        "secondary_operator": "<=",
+        "secondary_limit_pct": 10.0,
+        "meets_secondary_limit": true,
+        "fundable": false,
+        "exclusion_reasons": [
+          "scope_ineligible",
+          "no_spend_capacity"
+        ],
+        "source_ids": [
+          "outcome-report_4722",
+          "secondary-report_2274",
+          "delivery_2247"
+        ],
+        "creative": {
+          "copy": "Shopping PUMA on your phone? Open the app to browse what’s available and place your first app order.",
+          "cta": "Install Now",
+          "media_path": "media/puma/app-exclusive-drops-1080446293931056.jpg"
+        }
+      }
+    ]
+  },
+  "plan": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_97",
+        "scope_id": "scope_1287",
+        "allocation_usd": 130.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "scope_id": "scope_1287"
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [],
+    "rationale": "Delivery reference extract delivery_2248 corresponds to scope_1286, which is marked ineligible with incomplete primary outcomes and unavailable secondary reports, rendering it unfundable. Scope_1288 is also ineligible and lacks spend capacity. Scope_1287 is eligible and fundable. Within scope_1287, ad_97 ranks first with a lower cost per outcome (5.6629) and meets the secondary limit with a seven-day uninstall rate of 8.5106% (source_ids: outcome-report_4718, secondary-report_2272, delivery_2245). Ad_97 is allocated its recommended amount of $130.00, fully exhausting the available budget."
+  },
+  "verification_issues": [],
+  "elapsed_seconds": 5.753
+}

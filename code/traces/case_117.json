@@ -1,0 +1,1022 @@
+{
+  "case_id": "case_117",
+  "request": {
+    "case_id": "case_117",
+    "campaign_id": "campaign_04",
+    "question": "Where would the next spend be backed by the most efficient qualified delivery for confirmed free-gift claims? Explain which breakdown matters. A gift claim counts once an eligible participant receives confirmation that their bar will be sent.",
+    "as_of": "2026-12-12",
+    "decision_deadline": "2026-12-14",
+    "budget_usd": "135",
+    "objective": "cost_per_outcome",
+    "success_event": "confirmed_eligible_gift_claim",
+    "outcome_value_usd": "",
+    "incentive_cost_usd": "",
+    "secondary_metric": "rejected_eligible_area_claim_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": "8"
+  },
+  "model": "gemini-2.5-flash",
+  "evidence": {
+    "brief": "",
+    "scopes_and_limits": {
+      "scopes": [
+        {
+          "scope_id": "scope_706",
+          "case_id": "case_117",
+          "country": "GB",
+          "region": "Greater London",
+          "audience": "Gift shoppers who opened the Secret Santa poster map",
+          "platform": "Facebook",
+          "channel": "facebook_feed",
+          "device": "mobile",
+          "os": "iOS",
+          "language": "en-GB",
+          "age_band": "18+",
+          "eligible": 1,
+          "max_spend_usd": 135.0
+        },
+        {
+          "scope_id": "scope_707",
+          "case_id": "case_117",
+          "country": "GB",
+          "region": "Greater London",
+          "audience": "Gift shoppers who opened the Secret Santa poster map",
+          "platform": "Facebook",
+          "channel": "facebook_feed",
+          "device": "desktop",
+          "os": "web",
+          "language": "en-GB",
+          "age_band": "18+",
+          "eligible": 1,
+          "max_spend_usd": 0.0
+        },
+        {
+          "scope_id": "scope_708",
+          "case_id": "case_117",
+          "country": "GB",
+          "region": "West Midlands",
+          "audience": "Gift shoppers who opened the Secret Santa poster map",
+          "platform": "Facebook",
+          "channel": "facebook_feed",
+          "device": "mobile",
+          "os": "Android",
+          "language": "en-GB",
+          "age_band": "18+",
+          "eligible": 0,
+          "max_spend_usd": null
+        }
+      ],
+      "ad_limits": []
+    },
+    "deliveries": [
+      {
+        "delivery_id": "delivery_1393",
+        "scope_id": "scope_706",
+        "delivery_date": "2026-11-22",
+        "impressions": 47788,
+        "clicks": 1258,
+        "interactions": 1777,
+        "video_starts": 15345,
+        "spend_usd": 627.75,
+        "ad_id": "ad_21"
+      },
+      {
+        "delivery_id": "delivery_1394",
+        "scope_id": "scope_706",
+        "delivery_date": "2026-11-22",
+        "impressions": 62065,
+        "clicks": 1104,
+        "interactions": 1610,
+        "video_starts": 14616,
+        "spend_usd": 627.75,
+        "ad_id": "ad_23"
+      },
+      {
+        "delivery_id": "delivery_1395",
+        "scope_id": "scope_707",
+        "delivery_date": "2026-11-22",
+        "impressions": 41669,
+        "clicks": 1424,
+        "interactions": 1813,
+        "video_starts": 10611,
+        "spend_usd": 627.75,
+        "ad_id": "ad_21"
+      },
+      {
+        "delivery_id": "delivery_1396",
+        "scope_id": "scope_707",
+        "delivery_date": "2026-11-22",
+        "impressions": 55303,
+        "clicks": 1539,
+        "interactions": 2079,
+        "video_starts": 15552,
+        "spend_usd": 627.75,
+        "ad_id": "ad_23"
+      },
+      {
+        "delivery_id": "delivery_1397",
+        "scope_id": "scope_708",
+        "delivery_date": "2026-11-22",
+        "impressions": 97562,
+        "clicks": 3147,
+        "interactions": 3773,
+        "video_starts": 18648,
+        "spend_usd": 1673.82,
+        "ad_id": "ad_21"
+      },
+      {
+        "delivery_id": "delivery_1398",
+        "scope_id": "scope_708",
+        "delivery_date": "2026-11-22",
+        "impressions": 84958,
+        "clicks": 2574,
+        "interactions": 3623,
+        "video_starts": 26757,
+        "spend_usd": 1185.57,
+        "ad_id": "ad_23"
+      },
+      {
+        "delivery_id": "delivery_726",
+        "scope_id": "scope_263",
+        "delivery_date": "2026-12-01",
+        "impressions": 46860,
+        "clicks": 776,
+        "interactions": 968,
+        "video_starts": null,
+        "spend_usd": 358.64,
+        "ad_id": "ad_20"
+      },
+      {
+        "delivery_id": "delivery_727",
+        "scope_id": "scope_264",
+        "delivery_date": "2026-12-03",
+        "impressions": 39846,
+        "clicks": 1071,
+        "interactions": 1359,
+        "video_starts": null,
+        "spend_usd": 516.15,
+        "ad_id": "ad_20"
+      },
+      {
+        "delivery_id": "delivery_2050",
+        "scope_id": "scope_1143",
+        "delivery_date": "2026-12-02",
+        "impressions": 58023,
+        "clicks": 1539,
+        "interactions": 2025,
+        "video_starts": null,
+        "spend_usd": 735.84,
+        "ad_id": "ad_20"
+      },
+      {
+        "delivery_id": "delivery_2096",
+        "scope_id": "scope_1176",
+        "delivery_date": "2026-12-02",
+        "impressions": 59260,
+        "clicks": 1420,
+        "interactions": 1710,
+        "video_starts": null,
+        "spend_usd": 895.7,
+        "ad_id": "ad_20"
+      }
+    ],
+    "outcomes": [
+      {
+        "report_id": "outcome-report_1053",
+        "delivery_id": "delivery_726",
+        "event": "next_step_started",
+        "stage": "funnel",
+        "count": 376,
+        "reported_on": "2026-12-04",
+        "settles_on": null,
+        "measurement_definition": "Tracked starts of the next step in the peer exercise."
+      },
+      {
+        "report_id": "outcome-report_1054",
+        "delivery_id": "delivery_726",
+        "event": "fulfilled_paid_chocolate_gift_order",
+        "stage": "outcome",
+        "count": 72,
+        "reported_on": "2026-12-04",
+        "settles_on": null,
+        "measurement_definition": "A paid chocolate gift order fulfilled within the advertised deadline."
+      },
+      {
+        "report_id": "outcome-report_1055",
+        "delivery_id": "delivery_727",
+        "event": "next_step_started",
+        "stage": "funnel",
+        "count": 441,
+        "reported_on": "2026-12-06",
+        "settles_on": null,
+        "measurement_definition": "Tracked starts of the next step in the peer exercise."
+      },
+      {
+        "report_id": "outcome-report_1056",
+        "delivery_id": "delivery_727",
+        "event": "fulfilled_paid_chocolate_gift_order",
+        "stage": "outcome",
+        "count": 153,
+        "reported_on": "2026-12-06",
+        "settles_on": null,
+        "measurement_definition": "A paid chocolate gift order fulfilled within the advertised deadline."
+      },
+      {
+        "report_id": "outcome-report_2933",
+        "delivery_id": "delivery_1393",
+        "event": "gift_claim_started",
+        "stage": "funnel",
+        "count": 488,
+        "reported_on": "2026-11-23",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_2934",
+        "delivery_id": "delivery_1393",
+        "event": "confirmed_eligible_gift_claim",
+        "stage": "outcome",
+        "count": 153,
+        "reported_on": "2026-11-25",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_2935",
+        "delivery_id": "delivery_1394",
+        "event": "gift_claim_started",
+        "stage": "funnel",
+        "count": 261,
+        "reported_on": "2026-11-25",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_2936",
+        "delivery_id": "delivery_1394",
+        "event": "confirmed_eligible_gift_claim",
+        "stage": "outcome",
+        "count": 81,
+        "reported_on": "2026-11-25",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_2937",
+        "delivery_id": "delivery_1395",
+        "event": "gift_claim_started",
+        "stage": "funnel",
+        "count": 534,
+        "reported_on": "2026-11-25",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_2938",
+        "delivery_id": "delivery_1395",
+        "event": "confirmed_eligible_gift_claim",
+        "stage": "outcome",
+        "count": 72,
+        "reported_on": "2026-11-25",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_2939",
+        "delivery_id": "delivery_1396",
+        "event": "gift_claim_started",
+        "stage": "funnel",
+        "count": 513,
+        "reported_on": "2026-11-23",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_2940",
+        "delivery_id": "delivery_1396",
+        "event": "confirmed_eligible_gift_claim",
+        "stage": "outcome",
+        "count": 189,
+        "reported_on": "2026-11-25",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_2941",
+        "delivery_id": "delivery_1397",
+        "event": "gift_claim_started",
+        "stage": "funnel",
+        "count": 576,
+        "reported_on": "2026-11-23",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_2942",
+        "delivery_id": "delivery_1397",
+        "event": "confirmed_eligible_gift_claim",
+        "stage": "outcome",
+        "count": 180,
+        "reported_on": "2026-11-25",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_2943",
+        "delivery_id": "delivery_1398",
+        "event": "gift_claim_started",
+        "stage": "funnel",
+        "count": 720,
+        "reported_on": "2026-11-24",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_2944",
+        "delivery_id": "delivery_1398",
+        "event": "confirmed_eligible_gift_claim",
+        "stage": "outcome",
+        "count": 261,
+        "reported_on": "2026-11-25",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_4307",
+        "delivery_id": "delivery_2050",
+        "event": "outbound_click",
+        "stage": "funnel",
+        "count": 1539,
+        "reported_on": "2026-12-03",
+        "settles_on": null,
+        "measurement_definition": "Paid outbound clicks. Reporting window 2026-11-26 through 2026-12-02."
+      },
+      {
+        "report_id": "outcome-report_4308",
+        "delivery_id": "delivery_2050",
+        "event": "fulfilled_paid_chocolate_gift_order",
+        "stage": "outcome",
+        "count": 72,
+        "reported_on": "2026-12-05",
+        "settles_on": null,
+        "measurement_definition": "Lindt campaign outcome. A paid chocolate gift order fulfilled within the advertised deadline."
+      },
+      {
+        "report_id": "outcome-report_4403",
+        "delivery_id": "delivery_2096",
+        "event": "engagement_interaction",
+        "stage": "funnel",
+        "count": 1710,
+        "reported_on": "2026-12-03",
+        "settles_on": null,
+        "measurement_definition": "All counted interactions, including clicks and reactions. Reporting window 2026-11-19 through 2026-12-02."
+      },
+      {
+        "report_id": "outcome-report_4404",
+        "delivery_id": "delivery_2096",
+        "event": "fulfilled_paid_chocolate_gift_order",
+        "stage": "outcome",
+        "count": 80,
+        "reported_on": "2026-12-05",
+        "settles_on": null,
+        "measurement_definition": "Lindt campaign outcome. A paid chocolate gift order fulfilled within the advertised deadline."
+      }
+    ],
+    "secondary_reports": [
+      {
+        "report_id": "secondary-report_588",
+        "delivery_id": "delivery_726",
+        "metric": "late_fulfillment_rate",
+        "numerator": 24,
+        "denominator": 168,
+        "window_days": 3,
+        "reported_on": "2026-12-05",
+        "settles_on": null
+      },
+      {
+        "report_id": "secondary-report_589",
+        "delivery_id": "delivery_727",
+        "metric": "late_fulfillment_rate",
+        "numerator": 9,
+        "denominator": 189,
+        "window_days": 3,
+        "reported_on": "2026-12-07",
+        "settles_on": null
+      },
+      {
+        "report_id": "secondary-report_1462",
+        "delivery_id": "delivery_1393",
+        "metric": "rejected_eligible_area_claim_rate",
+        "numerator": 24,
+        "denominator": 488,
+        "window_days": 3,
+        "reported_on": "2026-11-25",
+        "settles_on": null
+      },
+      {
+        "report_id": "secondary-report_1463",
+        "delivery_id": "delivery_1394",
+        "metric": "rejected_eligible_area_claim_rate",
+        "numerator": 9,
+        "denominator": 261,
+        "window_days": 3,
+        "reported_on": "2026-11-26",
+        "settles_on": null
+      },
+      {
+        "report_id": "secondary-report_1464",
+        "delivery_id": "delivery_1395",
+        "metric": "rejected_eligible_area_claim_rate",
+        "numerator": 30,
+        "denominator": 534,
+        "window_days": 3,
+        "reported_on": "2026-11-28",
+        "settles_on": null
+      },
+      {
+        "report_id": "secondary-report_1465",
+        "delivery_id": "delivery_1396",
+        "metric": "rejected_eligible_area_claim_rate",
+        "numerator": 18,
+        "denominator": 513,
+        "window_days": 3,
+        "reported_on": "2026-11-27",
+        "settles_on": null
+      },
+      {
+        "report_id": "secondary-report_1466",
+        "delivery_id": "delivery_1397",
+        "metric": "rejected_eligible_area_claim_rate",
+        "numerator": 27,
+        "denominator": 576,
+        "window_days": 3,
+        "reported_on": "2026-11-25",
+        "settles_on": null
+      },
+      {
+        "report_id": "secondary-report_1467",
+        "delivery_id": "delivery_1398",
+        "metric": "rejected_eligible_area_claim_rate",
+        "numerator": 36,
+        "denominator": 720,
+        "window_days": 3,
+        "reported_on": "2026-11-27",
+        "settles_on": null
+      }
+    ],
+    "ab_tests": [],
+    "video_segments": [],
+    "ads": [
+      {
+        "ad_id": "ad_23",
+        "campaign_id": "campaign_04",
+        "ad_copy": "What if you could send a free gift, in secret, to someone special? Look out for a poster near you…",
+        "cta": "Learn More",
+        "media_path": "media/cadbury/secret-santa-shushing-santa-10s-4489686971290814.mp4",
+        "ad_source": "campaign",
+        "brand": "Cadbury"
+      },
+      {
+        "ad_id": "ad_21",
+        "campaign_id": "campaign_04",
+        "ad_copy": "What if you could send a free gift, in secret, to someone special? Look out for a poster near you…",
+        "cta": "Learn More",
+        "media_path": "media/cadbury/secret-santa-jeff-6s-1654608049659933.mp4",
+        "ad_source": "campaign",
+        "brand": "Cadbury"
+      },
+      {
+        "ad_id": "ad_18",
+        "campaign_id": "campaign_04",
+        "ad_copy": "Spot a Cadbury Secret Santa poster, scan the code, and check if you can send a free chocolate gift. Gifts are available while stocks last.",
+        "cta": "Learn More",
+        "media_path": "media/cadbury/secret-santa-jeff-6s-1654608049659933.mp4",
+        "ad_source": "campaign",
+        "brand": "Cadbury"
+      },
+      {
+        "ad_id": "ad_19",
+        "campaign_id": "campaign_04",
+        "ad_copy": "Know someone who could use a little Christmas surprise? Send them a free Cadbury bar in secret through a participating poster, while gifts last.",
+        "cta": "Learn More",
+        "media_path": "media/cadbury/secret-santa-jeff-6s-1654608049659933.mp4",
+        "ad_source": "campaign",
+        "brand": "Cadbury"
+      },
+      {
+        "ad_id": "ad_20",
+        "campaign_id": "campaign_04",
+        "ad_copy": "🎁🍫 Find something they'll love this Christmas. Wrapped, ready and delivered straight to their door. Gifts they'll actually love Beautifully wrapped gifts",
+        "cta": "Shop Now",
+        "media_path": "media/lindt/christmas-gifts-delivered-1155160400293009.jpg",
+        "ad_source": "peer",
+        "brand": "Lindt"
+      },
+      {
+        "ad_id": "ad_22",
+        "campaign_id": "campaign_04",
+        "ad_copy": "What if you could send a free gift, in secret, to someone special? Look out for a poster near you…",
+        "cta": "Learn More",
+        "media_path": "media/cadbury/secret-santa-jeff-15s-1869056634436699.mp4",
+        "ad_source": "campaign",
+        "brand": "Cadbury"
+      },
+      {
+        "ad_id": "ad_148",
+        "campaign_id": "campaign_04",
+        "ad_copy": "Find a participating Secret Santa poster to start your gift claim.\nWhat if you could send a free gift, in secret, to someone special? Look out for a poster near you…",
+        "cta": "See Details",
+        "media_path": "media/cadbury/secret-santa-jeff-6s-1654608049659933.mp4",
+        "ad_source": "campaign",
+        "brand": "Cadbury"
+      },
+      {
+        "ad_id": "ad_147",
+        "campaign_id": "campaign_04",
+        "ad_copy": "Find a participating Secret Santa poster to start your gift claim.\nWhat if you could send a free gift, in secret, to someone special? Look out for a poster near you…",
+        "cta": "Learn More",
+        "media_path": "media/cadbury/secret-santa-jeff-6s-1654608049659933.mp4",
+        "ad_source": "campaign",
+        "brand": "Cadbury"
+      }
+    ],
+    "creative_analysis": {
+      "media/cadbury/secret-santa-shushing-santa-10s-4489686971290814.mp4": {
+        "status": "analyzed",
+        "model": "gemini-2.5-flash",
+        "analysis": {
+          "scenes_objects": [
+            "Purple background with white snow falling.",
+            "Santa Claus peeking out from the right side of the screen.",
+            "Santa Claus moving to the center and shushing with his finger."
+          ],
+          "opening_timestamp_moments": [
+            "00:00 - Purple background with falling snow.",
+            "00:01 - Santa Claus peeks from the right.",
+            "00:04 - Santa Claus moves to the center and shushes."
+          ],
+          "on_screen_text_copy": [
+            "Send a free gift secretly to someone special.",
+            "Cadbury Secret Santa",
+            "Search Cadbury Secret Santa",
+            "UK 18+. Ends 20/12/2020. Daily redemption cap applies. Scan QR code. Max 1 bar p mobile number. Visit www.cadbury.co.uk/terms-and-conditions for full T&Cs + privacy notice."
+          ],
+          "offer": [
+            "Send a free gift secretly to someone special."
+          ],
+          "cta": [
+            "Search Cadbury Secret Santa"
+          ],
+          "audience_cues": [],
+          "possible_testable_edit": [
+            "Test a different call-to-action like \"Click to send a gift\" instead of \"Search Cadbury Secret Santa\"."
+          ]
+        }
+      },
+      "media/cadbury/secret-santa-jeff-6s-1654608049659933.mp4": {
+        "status": "analyzed",
+        "model": "gemini-2.5-flash",
+        "analysis": {
+          "scenes_objects": [
+            "Cadbury Secret Santa Postal Service booth with purple background, fairy lights, and a postal worker.",
+            "The postal worker lifts a purple sign and places it in front of him.",
+            "The postal worker lowers a purple shutter/blind to close the booth."
+          ],
+          "opening_timestamp_moments": [
+            "00:00 - A purple shutter rolls up revealing a postal worker inside a Cadbury Secret Santa booth.",
+            "00:01 - The postal worker holds up a sign and speaks to the camera.",
+            "00:05 - The shutter rolls down, closing the booth and ending the video."
+          ],
+          "on_screen_text_copy": [
+            "Cadbury Secret Santa Postal Service",
+            "Send a free gift secretly",
+            "Cadbury Secret Santa",
+            "UK 18+. Ends 20/12/2026. Daily redemption cap applies. Scan QR code. Max 1 bar p/ mobile number. Visit www.cadbury.co.uk/terms and conditions for full T&Cs / privacy notice."
+          ],
+          "offer": "Send a free gift secretly",
+          "cta": "Scan QR code (mentioned in disclaimer text)",
+          "audience_cues": [
+            "The postal worker looks directly at the camera and speaks to the viewer."
+          ],
+          "possible_testable_edit": [
+            "Test different opening hooks by showing a gift being packaged instead of the shutter opening."
+          ]
+        }
+      },
+      "media/lindt/christmas-gifts-delivered-1155160400293009.jpg": {
+        "status": "analyzed",
+        "model": "gemini-2.5-flash",
+        "analysis": {
+          "scenes_objects": [
+            "Decorated Christmas tree indoors against a red wall and red curtain background",
+            "Wrapped Christmas gifts and boxes arranged at the base of the tree",
+            "Gold star on top of the Christmas tree",
+            "Gold lettering and branding integrated into the tree decor"
+          ],
+          "opening_or_timestamp_moments": [],
+          "on_screen_text_copy": [
+            "Lindt",
+            "Chocolate Gifts Delivered to your Door"
+          ],
+          "offer": "Chocolate Gifts Delivered to your Door",
+          "cta": null,
+          "audience_cues": [],
+          "possible_testable_edit": "Add a clear CTA button or text like 'Shop Now' at the bottom of the frame"
+        }
+      },
+      "media/cadbury/secret-santa-jeff-15s-1869056634436699.mp4": {
+        "status": "analyzed",
+        "model": "gemini-2.5-flash",
+        "analysis": {
+          "scenes_objects": [
+            {
+              "timestamp": "00:00",
+              "description": "A close-up shot of a purple booth labeled 'Cadbury Secret Santa Postal Service'."
+            },
+            {
+              "timestamp": "00:01",
+              "description": "A man wearing a grey vest appears in the booth, holding up a purple sign."
+            },
+            {
+              "timestamp": "00:06",
+              "description": "The man in the booth swaps the sign for a different one."
+            },
+            {
+              "timestamp": "00:11",
+              "description": "The man waves goodbye and the booth closes its window."
+            }
+          ],
+          "on_screen_text_copy": [
+            {
+              "timestamp": "00:00",
+              "text": "Cadbury Secret Santa Postal Service"
+            },
+            {
+              "timestamp": "00:02",
+              "text": "Send a free gift secretly"
+            },
+            {
+              "timestamp": "00:08",
+              "text": "Look out for posters where you live"
+            }
+          ],
+          "offer": "Send a free gift secretly",
+          "cta": "Look out for posters where you live",
+          "audience_cues": [],
+          "testable_edit": "Test starting the video with the man already in the booth holding the sign to immediately hook the viewer."
+        }
+      }
+    },
+    "peer_scopes": [
+      {
+        "scope_id": "scope_263",
+        "case_id": null,
+        "country": "GB",
+        "region": "Greater London",
+        "audience": "adult seasonal gift shoppers",
+        "platform": "Facebook",
+        "channel": "facebook_feed",
+        "device": "mobile",
+        "os": "iOS",
+        "language": "en",
+        "age_band": "18+",
+        "eligible": null,
+        "max_spend_usd": null
+      },
+      {
+        "scope_id": "scope_264",
+        "case_id": null,
+        "country": "GB",
+        "region": "West Midlands",
+        "audience": "adult seasonal gift shoppers",
+        "platform": "Instagram",
+        "channel": "instagram_feed",
+        "device": "mobile",
+        "os": "Android",
+        "language": "en",
+        "age_band": "18+",
+        "eligible": null,
+        "max_spend_usd": null
+      },
+      {
+        "scope_id": "scope_1143",
+        "case_id": null,
+        "country": "GB",
+        "region": "Greater London",
+        "audience": "Christmas gift shoppers checking how to claim a bar",
+        "platform": "Facebook",
+        "channel": "facebook_feed",
+        "device": "mobile",
+        "os": "iOS",
+        "language": "en-GB",
+        "age_band": "18+",
+        "eligible": null,
+        "max_spend_usd": null
+      },
+      {
+        "scope_id": "scope_1176",
+        "case_id": null,
+        "country": "GB",
+        "region": "Greater London",
+        "audience": "Christmas gift shoppers checking how to claim a bar",
+        "platform": "Facebook",
+        "channel": "facebook_feed",
+        "device": "mobile",
+        "os": "iOS",
+        "language": "en-GB",
+        "age_band": "18+",
+        "eligible": null,
+        "max_spend_usd": null
+      }
+    ],
+    "request": {
+      "case_id": "case_117",
+      "campaign_id": "campaign_04",
+      "question": "Where would the next spend be backed by the most efficient qualified delivery for confirmed free-gift claims? Explain which breakdown matters. A gift claim counts once an eligible participant receives confirmation that their bar will be sent.",
+      "as_of": "2026-12-12",
+      "decision_deadline": "2026-12-14",
+      "budget_usd": "135",
+      "objective": "cost_per_outcome",
+      "success_event": "confirmed_eligible_gift_claim",
+      "outcome_value_usd": "",
+      "incentive_cost_usd": "",
+      "secondary_metric": "rejected_eligible_area_claim_rate",
+      "secondary_operator": "<=",
+      "secondary_limit_pct": "8"
+    },
+    "candidate_summary": [
+      {
+        "ad_variant_id": "ad_21",
+        "scope_id": "scope_706",
+        "region": "Greater London",
+        "audience": "Gift shoppers who opened the Secret Santa poster map",
+        "eligible": true,
+        "scope_cap_usd": 135.0,
+        "ad_cap_usd": 135.0,
+        "delivery_ids": [
+          "delivery_1393"
+        ],
+        "spend_usd": 627.75,
+        "qualifying_outcomes": 153,
+        "primary_metric": "cost_per_outcome",
+        "primary_value": 4.1029,
+        "attributed_value_usd": null,
+        "net_value_after_incentives_usd": null,
+        "roas": null,
+        "primary_status": "confirmed",
+        "secondary_metric": "rejected_eligible_area_claim_rate",
+        "secondary_numerator": 24,
+        "secondary_denominator": 488,
+        "secondary_value_pct": 4.918,
+        "secondary_status": "confirmed",
+        "secondary_operator": "<=",
+        "secondary_limit_pct": 8.0,
+        "meets_secondary_limit": true,
+        "fundable": true,
+        "exclusion_reasons": [],
+        "source_ids": [
+          "outcome-report_2934",
+          "secondary-report_1462",
+          "delivery_1393"
+        ],
+        "creative": {
+          "copy": "What if you could send a free gift, in secret, to someone special? Look out for a poster near you…",
+          "cta": "Learn More",
+          "media_path": "media/cadbury/secret-santa-jeff-6s-1654608049659933.mp4"
+        },
+        "rank_in_scope": 1,
+        "recommended_for_scope": true,
+        "recommended_allocation_usd": 135.0
+      },
+      {
+        "ad_variant_id": "ad_23",
+        "scope_id": "scope_706",
+        "region": "Greater London",
+        "audience": "Gift shoppers who opened the Secret Santa poster map",
+        "eligible": true,
+        "scope_cap_usd": 135.0,
+        "ad_cap_usd": 135.0,
+        "delivery_ids": [
+          "delivery_1394"
+        ],
+        "spend_usd": 627.75,
+        "qualifying_outcomes": 81,
+        "primary_metric": "cost_per_outcome",
+        "primary_value": 7.75,
+        "attributed_value_usd": null,
+        "net_value_after_incentives_usd": null,
+        "roas": null,
+        "primary_status": "confirmed",
+        "secondary_metric": "rejected_eligible_area_claim_rate",
+        "secondary_numerator": 9,
+        "secondary_denominator": 261,
+        "secondary_value_pct": 3.4483,
+        "secondary_status": "confirmed",
+        "secondary_operator": "<=",
+        "secondary_limit_pct": 8.0,
+        "meets_secondary_limit": true,
+        "fundable": true,
+        "exclusion_reasons": [],
+        "source_ids": [
+          "outcome-report_2936",
+          "secondary-report_1463",
+          "delivery_1394"
+        ],
+        "creative": {
+          "copy": "What if you could send a free gift, in secret, to someone special? Look out for a poster near you…",
+          "cta": "Learn More",
+          "media_path": "media/cadbury/secret-santa-shushing-santa-10s-4489686971290814.mp4"
+        },
+        "rank_in_scope": 2,
+        "recommended_for_scope": false
+      },
+      {
+        "ad_variant_id": "ad_23",
+        "scope_id": "scope_707",
+        "region": "Greater London",
+        "audience": "Gift shoppers who opened the Secret Santa poster map",
+        "eligible": true,
+        "scope_cap_usd": 0.0,
+        "ad_cap_usd": 0.0,
+        "delivery_ids": [
+          "delivery_1396"
+        ],
+        "spend_usd": 627.75,
+        "qualifying_outcomes": 189,
+        "primary_metric": "cost_per_outcome",
+        "primary_value": 3.3214,
+        "attributed_value_usd": null,
+        "net_value_after_incentives_usd": null,
+        "roas": null,
+        "primary_status": "confirmed",
+        "secondary_metric": "rejected_eligible_area_claim_rate",
+        "secondary_numerator": 18,
+        "secondary_denominator": 513,
+        "secondary_value_pct": 3.5088,
+        "secondary_status": "confirmed",
+        "secondary_operator": "<=",
+        "secondary_limit_pct": 8.0,
+        "meets_secondary_limit": true,
+        "fundable": false,
+        "exclusion_reasons": [
+          "no_spend_capacity"
+        ],
+        "source_ids": [
+          "outcome-report_2940",
+          "secondary-report_1465",
+          "delivery_1396"
+        ],
+        "creative": {
+          "copy": "What if you could send a free gift, in secret, to someone special? Look out for a poster near you…",
+          "cta": "Learn More",
+          "media_path": "media/cadbury/secret-santa-shushing-santa-10s-4489686971290814.mp4"
+        }
+      },
+      {
+        "ad_variant_id": "ad_23",
+        "scope_id": "scope_708",
+        "region": "West Midlands",
+        "audience": "Gift shoppers who opened the Secret Santa poster map",
+        "eligible": false,
+        "scope_cap_usd": null,
+        "ad_cap_usd": 0.0,
+        "delivery_ids": [
+          "delivery_1398"
+        ],
+        "spend_usd": 1185.57,
+        "qualifying_outcomes": 261,
+        "primary_metric": "cost_per_outcome",
+        "primary_value": 4.5424,
+        "attributed_value_usd": null,
+        "net_value_after_incentives_usd": null,
+        "roas": null,
+        "primary_status": "confirmed",
+        "secondary_metric": "rejected_eligible_area_claim_rate",
+        "secondary_numerator": 36,
+        "secondary_denominator": 720,
+        "secondary_value_pct": 5.0,
+        "secondary_status": "confirmed",
+        "secondary_operator": "<=",
+        "secondary_limit_pct": 8.0,
+        "meets_secondary_limit": true,
+        "fundable": false,
+        "exclusion_reasons": [
+          "scope_ineligible",
+          "no_spend_capacity"
+        ],
+        "source_ids": [
+          "outcome-report_2944",
+          "secondary-report_1467",
+          "delivery_1398"
+        ],
+        "creative": {
+          "copy": "What if you could send a free gift, in secret, to someone special? Look out for a poster near you…",
+          "cta": "Learn More",
+          "media_path": "media/cadbury/secret-santa-shushing-santa-10s-4489686971290814.mp4"
+        }
+      },
+      {
+        "ad_variant_id": "ad_21",
+        "scope_id": "scope_707",
+        "region": "Greater London",
+        "audience": "Gift shoppers who opened the Secret Santa poster map",
+        "eligible": true,
+        "scope_cap_usd": 0.0,
+        "ad_cap_usd": 0.0,
+        "delivery_ids": [
+          "delivery_1395"
+        ],
+        "spend_usd": 627.75,
+        "qualifying_outcomes": 72,
+        "primary_metric": "cost_per_outcome",
+        "primary_value": 8.7188,
+        "attributed_value_usd": null,
+        "net_value_after_incentives_usd": null,
+        "roas": null,
+        "primary_status": "confirmed",
+        "secondary_metric": "rejected_eligible_area_claim_rate",
+        "secondary_numerator": 30,
+        "secondary_denominator": 534,
+        "secondary_value_pct": 5.618,
+        "secondary_status": "confirmed",
+        "secondary_operator": "<=",
+        "secondary_limit_pct": 8.0,
+        "meets_secondary_limit": true,
+        "fundable": false,
+        "exclusion_reasons": [
+          "no_spend_capacity"
+        ],
+        "source_ids": [
+          "outcome-report_2938",
+          "secondary-report_1464",
+          "delivery_1395"
+        ],
+        "creative": {
+          "copy": "What if you could send a free gift, in secret, to someone special? Look out for a poster near you…",
+          "cta": "Learn More",
+          "media_path": "media/cadbury/secret-santa-jeff-6s-1654608049659933.mp4"
+        }
+      },
+      {
+        "ad_variant_id": "ad_21",
+        "scope_id": "scope_708",
+        "region": "West Midlands",
+        "audience": "Gift shoppers who opened the Secret Santa poster map",
+        "eligible": false,
+        "scope_cap_usd": null,
+        "ad_cap_usd": 0.0,
+        "delivery_ids": [
+          "delivery_1397"
+        ],
+        "spend_usd": 1673.82,
+        "qualifying_outcomes": 180,
+        "primary_metric": "cost_per_outcome",
+        "primary_value": 9.299,
+        "attributed_value_usd": null,
+        "net_value_after_incentives_usd": null,
+        "roas": null,
+        "primary_status": "confirmed",
+        "secondary_metric": "rejected_eligible_area_claim_rate",
+        "secondary_numerator": 27,
+        "secondary_denominator": 576,
+        "secondary_value_pct": 4.6875,
+        "secondary_status": "confirmed",
+        "secondary_operator": "<=",
+        "secondary_limit_pct": 8.0,
+        "meets_secondary_limit": true,
+        "fundable": false,
+        "exclusion_reasons": [
+          "scope_ineligible",
+          "no_spend_capacity"
+        ],
+        "source_ids": [
+          "outcome-report_2942",
+          "secondary-report_1466",
+          "delivery_1397"
+        ],
+        "creative": {
+          "copy": "What if you could send a free gift, in secret, to someone special? Look out for a poster near you…",
+          "cta": "Learn More",
+          "media_path": "media/cadbury/secret-santa-jeff-6s-1654608049659933.mp4"
+        }
+      }
+    ]
+  },
+  "plan": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_21",
+        "scope_id": "scope_706",
+        "allocation_usd": 135.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [],
+    "rationale": "Evidence-based allocation with conservative constraint checks."
+  },
+  "verification_issues": [],
+  "elapsed_seconds": 5.46
+}

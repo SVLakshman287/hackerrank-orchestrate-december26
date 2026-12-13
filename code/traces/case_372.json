@@ -1,0 +1,1189 @@
+{
+  "case_id": "case_372",
+  "request": {
+    "case_id": "case_372",
+    "campaign_id": "campaign_25",
+    "question": "Where would the next spend be backed by the most efficient qualified delivery for retained Soundgear Clips orders? Explain which breakdown matters. Count paid, fulfilled Soundgear Clips orders that customers keep through the return window.",
+    "as_of": "2026-07-17",
+    "decision_deadline": "2026-07-20",
+    "budget_usd": "150",
+    "objective": "cost_per_outcome",
+    "success_event": "retained_eligible_soundgear_clips_order",
+    "outcome_value_usd": "",
+    "incentive_cost_usd": "",
+    "secondary_metric": "eligible_soundgear_clips_return_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": "10"
+  },
+  "model": "gemini-2.5-flash",
+  "evidence": {
+    "brief": "",
+    "scopes_and_limits": {
+      "scopes": [
+        {
+          "scope_id": "scope_885",
+          "case_id": "case_372",
+          "country": "US",
+          "region": "California",
+          "audience": "JBL shoppers who opened the clips fit guide",
+          "platform": "Facebook",
+          "channel": "facebook_feed",
+          "device": "mobile",
+          "os": "iOS",
+          "language": "en-US",
+          "age_band": "18-24",
+          "eligible": 0,
+          "max_spend_usd": null
+        },
+        {
+          "scope_id": "scope_886",
+          "case_id": "case_372",
+          "country": "US",
+          "region": "California",
+          "audience": "JBL shoppers who opened the clips fit guide",
+          "platform": "Facebook",
+          "channel": "facebook_feed",
+          "device": "desktop",
+          "os": "web",
+          "language": "en-US",
+          "age_band": "18-24",
+          "eligible": 1,
+          "max_spend_usd": 150.0
+        },
+        {
+          "scope_id": "scope_887",
+          "case_id": "case_372",
+          "country": "US",
+          "region": "Florida",
+          "audience": "JBL shoppers who opened the clips fit guide",
+          "platform": "Facebook",
+          "channel": "facebook_feed",
+          "device": "mobile",
+          "os": "Android",
+          "language": "en-US",
+          "age_band": "18-24",
+          "eligible": 0,
+          "max_spend_usd": null
+        }
+      ],
+      "ad_limits": []
+    },
+    "deliveries": [
+      {
+        "delivery_id": "delivery_1670",
+        "scope_id": "scope_885",
+        "delivery_date": "2026-02-12",
+        "impressions": 72160,
+        "clicks": 2391,
+        "interactions": 3306,
+        "video_starts": 18601,
+        "spend_usd": 979.77,
+        "ad_id": "ad_117"
+      },
+      {
+        "delivery_id": "delivery_1671",
+        "scope_id": "scope_885",
+        "delivery_date": "2026-02-12",
+        "impressions": 81394,
+        "clicks": 2484,
+        "interactions": 3130,
+        "video_starts": 18843,
+        "spend_usd": 979.77,
+        "ad_id": "ad_118"
+      },
+      {
+        "delivery_id": "delivery_1672",
+        "scope_id": "scope_886",
+        "delivery_date": "2026-02-12",
+        "impressions": 54629,
+        "clicks": 2101,
+        "interactions": 2781,
+        "video_starts": 14234,
+        "spend_usd": 979.77,
+        "ad_id": "ad_117"
+      },
+      {
+        "delivery_id": "delivery_1673",
+        "scope_id": "scope_886",
+        "delivery_date": "2026-02-12",
+        "impressions": 77025,
+        "clicks": 2301,
+        "interactions": 2969,
+        "video_starts": 11165,
+        "spend_usd": 979.77,
+        "ad_id": "ad_118"
+      },
+      {
+        "delivery_id": "delivery_1674",
+        "scope_id": "scope_887",
+        "delivery_date": "2026-02-12",
+        "impressions": 181220,
+        "clicks": 3272,
+        "interactions": 3960,
+        "video_starts": 42471,
+        "spend_usd": 2612.61,
+        "ad_id": "ad_117"
+      },
+      {
+        "delivery_id": "delivery_1675",
+        "scope_id": "scope_887",
+        "delivery_date": "2026-02-12",
+        "impressions": 128008,
+        "clicks": 4303,
+        "interactions": 5497,
+        "video_starts": 23617,
+        "spend_usd": 1850.64,
+        "ad_id": "ad_118"
+      },
+      {
+        "delivery_id": "delivery_746",
+        "scope_id": "scope_283",
+        "delivery_date": "2026-07-07",
+        "impressions": 38316,
+        "clicks": 632,
+        "interactions": 832,
+        "video_starts": null,
+        "spend_usd": 527.68,
+        "ad_id": "ad_119"
+      },
+      {
+        "delivery_id": "delivery_747",
+        "scope_id": "scope_284",
+        "delivery_date": "2026-07-08",
+        "impressions": 47546,
+        "clicks": 973,
+        "interactions": 1162,
+        "video_starts": null,
+        "spend_usd": 865.13,
+        "ad_id": "ad_119"
+      },
+      {
+        "delivery_id": "delivery_748",
+        "scope_id": "scope_285",
+        "delivery_date": "2026-07-07",
+        "impressions": 57761,
+        "clicks": 1035,
+        "interactions": 1422,
+        "video_starts": null,
+        "spend_usd": 509.49,
+        "ad_id": "ad_122"
+      },
+      {
+        "delivery_id": "delivery_749",
+        "scope_id": "scope_286",
+        "delivery_date": "2026-07-08",
+        "impressions": 64829,
+        "clicks": 792,
+        "interactions": 1008,
+        "video_starts": null,
+        "spend_usd": 805.56,
+        "ad_id": "ad_122"
+      },
+      {
+        "delivery_id": "delivery_2014",
+        "scope_id": "scope_1117",
+        "delivery_date": "2026-07-07",
+        "impressions": 32484,
+        "clicks": 1104,
+        "interactions": 1428,
+        "video_starts": null,
+        "spend_usd": 338.36,
+        "ad_id": "ad_122"
+      },
+      {
+        "delivery_id": "delivery_2203",
+        "scope_id": "scope_1254",
+        "delivery_date": "2026-07-07",
+        "impressions": 77407,
+        "clicks": 1518,
+        "interactions": 3036,
+        "video_starts": null,
+        "spend_usd": 893.09,
+        "ad_id": "ad_122"
+      }
+    ],
+    "outcomes": [
+      {
+        "report_id": "outcome-report_1093",
+        "delivery_id": "delivery_746",
+        "event": "next_step_started",
+        "stage": "funnel",
+        "count": 336,
+        "reported_on": "2026-07-10",
+        "settles_on": null,
+        "measurement_definition": "Tracked starts of the next step in the peer exercise."
+      },
+      {
+        "report_id": "outcome-report_1094",
+        "delivery_id": "delivery_746",
+        "event": "retained_aeroclip_order",
+        "stage": "outcome",
+        "count": 56,
+        "reported_on": "2026-07-10",
+        "settles_on": null,
+        "measurement_definition": "A paid eligible AeroClip order remained after the return window."
+      },
+      {
+        "report_id": "outcome-report_1095",
+        "delivery_id": "delivery_747",
+        "event": "next_step_started",
+        "stage": "funnel",
+        "count": 273,
+        "reported_on": "2026-07-11",
+        "settles_on": null,
+        "measurement_definition": "Tracked starts of the next step in the peer exercise."
+      },
+      {
+        "report_id": "outcome-report_1096",
+        "delivery_id": "delivery_747",
+        "event": "retained_aeroclip_order",
+        "stage": "outcome",
+        "count": 56,
+        "reported_on": "2026-07-11",
+        "settles_on": null,
+        "measurement_definition": "A paid eligible AeroClip order remained after the return window."
+      },
+      {
+        "report_id": "outcome-report_1097",
+        "delivery_id": "delivery_748",
+        "event": "next_step_started",
+        "stage": "funnel",
+        "count": 306,
+        "reported_on": "2026-07-10",
+        "settles_on": null,
+        "measurement_definition": "Tracked starts of the next step in the peer exercise."
+      },
+      {
+        "report_id": "outcome-report_1098",
+        "delivery_id": "delivery_748",
+        "event": "retained_aeroclip_order",
+        "stage": "outcome",
+        "count": 153,
+        "reported_on": "2026-07-10",
+        "settles_on": null,
+        "measurement_definition": "A paid eligible AeroClip order remained after the return window."
+      },
+      {
+        "report_id": "outcome-report_1099",
+        "delivery_id": "delivery_749",
+        "event": "next_step_started",
+        "stage": "funnel",
+        "count": 768,
+        "reported_on": "2026-07-11",
+        "settles_on": null,
+        "measurement_definition": "Tracked starts of the next step in the peer exercise."
+      },
+      {
+        "report_id": "outcome-report_1100",
+        "delivery_id": "delivery_749",
+        "event": "retained_aeroclip_order",
+        "stage": "outcome",
+        "count": 144,
+        "reported_on": "2026-07-11",
+        "settles_on": null,
+        "measurement_definition": "A paid eligible AeroClip order remained after the return window."
+      },
+      {
+        "report_id": "outcome-report_3510",
+        "delivery_id": "delivery_1670",
+        "event": "soundgear_order_placed",
+        "stage": "funnel",
+        "count": 735,
+        "reported_on": "2026-02-13",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_3511",
+        "delivery_id": "delivery_1670",
+        "event": "retained_eligible_soundgear_clips_order",
+        "stage": "outcome",
+        "count": 165,
+        "reported_on": "2026-02-19",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_3512",
+        "delivery_id": "delivery_1671",
+        "event": "soundgear_order_placed",
+        "stage": "funnel",
+        "count": 765,
+        "reported_on": "2026-02-14",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_3513",
+        "delivery_id": "delivery_1671",
+        "event": "retained_eligible_soundgear_clips_order",
+        "stage": "outcome",
+        "count": 77,
+        "reported_on": "2026-02-19",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_3514",
+        "delivery_id": "delivery_1672",
+        "event": "soundgear_order_placed",
+        "stage": "funnel",
+        "count": 407,
+        "reported_on": "2026-02-15",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_3515",
+        "delivery_id": "delivery_1672",
+        "event": "retained_eligible_soundgear_clips_order",
+        "stage": "outcome",
+        "count": 66,
+        "reported_on": "2026-02-19",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_3516",
+        "delivery_id": "delivery_1673",
+        "event": "soundgear_order_placed",
+        "stage": "funnel",
+        "count": 550,
+        "reported_on": "2026-02-13",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_3517",
+        "delivery_id": "delivery_1673",
+        "event": "retained_eligible_soundgear_clips_order",
+        "stage": "outcome",
+        "count": 209,
+        "reported_on": "2026-02-19",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_3518",
+        "delivery_id": "delivery_1674",
+        "event": "soundgear_order_placed",
+        "stage": "funnel",
+        "count": 429,
+        "reported_on": "2026-02-15",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_3519",
+        "delivery_id": "delivery_1674",
+        "event": "retained_eligible_soundgear_clips_order",
+        "stage": "outcome",
+        "count": 198,
+        "reported_on": "2026-02-19",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_3520",
+        "delivery_id": "delivery_1675",
+        "event": "soundgear_order_placed",
+        "stage": "funnel",
+        "count": 1480,
+        "reported_on": "2026-02-14",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_3521",
+        "delivery_id": "delivery_1675",
+        "event": "retained_eligible_soundgear_clips_order",
+        "stage": "outcome",
+        "count": 297,
+        "reported_on": "2026-02-19",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_4231",
+        "delivery_id": "delivery_2014",
+        "event": "outbound_click",
+        "stage": "funnel",
+        "count": 1104,
+        "reported_on": "2026-07-08",
+        "settles_on": null,
+        "measurement_definition": "Paid outbound clicks. Reporting window 2026-07-01 through 2026-07-07."
+      },
+      {
+        "report_id": "outcome-report_4232",
+        "delivery_id": "delivery_2014",
+        "event": "retained_aeroclip_order",
+        "stage": "outcome",
+        "count": 32,
+        "reported_on": "2026-07-10",
+        "settles_on": null,
+        "measurement_definition": "Anker soundcore campaign outcome. A paid eligible AeroClip order remained after the return window."
+      },
+      {
+        "report_id": "outcome-report_4628",
+        "delivery_id": "delivery_2203",
+        "event": "engagement_interaction",
+        "stage": "funnel",
+        "count": 3036,
+        "reported_on": "2026-07-08",
+        "settles_on": null,
+        "measurement_definition": "All counted interactions, including clicks and reactions. Reporting window 2026-06-24 through 2026-07-07."
+      },
+      {
+        "report_id": "outcome-report_4629",
+        "delivery_id": "delivery_2203",
+        "event": "retained_aeroclip_order",
+        "stage": "outcome",
+        "count": 88,
+        "reported_on": "2026-07-10",
+        "settles_on": null,
+        "measurement_definition": "Anker soundcore campaign outcome. A paid eligible AeroClip order remained after the return window."
+      }
+    ],
+    "secondary_reports": [
+      {
+        "report_id": "secondary-report_608",
+        "delivery_id": "delivery_746",
+        "metric": "return_rate",
+        "numerator": 32,
+        "denominator": 168,
+        "window_days": 7,
+        "reported_on": "2026-07-15",
+        "settles_on": null
+      },
+      {
+        "report_id": "secondary-report_609",
+        "delivery_id": "delivery_747",
+        "metric": "return_rate",
+        "numerator": 21,
+        "denominator": 147,
+        "window_days": 7,
+        "reported_on": "2026-07-16",
+        "settles_on": null
+      },
+      {
+        "report_id": "secondary-report_610",
+        "delivery_id": "delivery_748",
+        "metric": "return_rate",
+        "numerator": 27,
+        "denominator": 189,
+        "window_days": 7,
+        "reported_on": "2026-07-15",
+        "settles_on": null
+      },
+      {
+        "report_id": "secondary-report_611",
+        "delivery_id": "delivery_749",
+        "metric": "return_rate",
+        "numerator": 12,
+        "denominator": 252,
+        "window_days": 7,
+        "reported_on": "2026-07-16",
+        "settles_on": null
+      },
+      {
+        "report_id": "secondary-report_1739",
+        "delivery_id": "delivery_1670",
+        "metric": "eligible_soundgear_clips_return_rate",
+        "numerator": 56,
+        "denominator": 735,
+        "window_days": 7,
+        "reported_on": "2026-02-21",
+        "settles_on": null
+      },
+      {
+        "report_id": "secondary-report_1740",
+        "delivery_id": "delivery_1671",
+        "metric": "eligible_soundgear_clips_return_rate",
+        "numerator": 63,
+        "denominator": 765,
+        "window_days": 7,
+        "reported_on": "2026-02-20",
+        "settles_on": null
+      },
+      {
+        "report_id": "secondary-report_1741",
+        "delivery_id": "delivery_1672",
+        "metric": "eligible_soundgear_clips_return_rate",
+        "numerator": 33,
+        "denominator": 407,
+        "window_days": 7,
+        "reported_on": "2026-02-19",
+        "settles_on": null
+      },
+      {
+        "report_id": "secondary-report_1742",
+        "delivery_id": "delivery_1673",
+        "metric": "eligible_soundgear_clips_return_rate",
+        "numerator": 33,
+        "denominator": 550,
+        "window_days": 7,
+        "reported_on": "2026-02-20",
+        "settles_on": null
+      },
+      {
+        "report_id": "secondary-report_1743",
+        "delivery_id": "delivery_1674",
+        "metric": "eligible_soundgear_clips_return_rate",
+        "numerator": 22,
+        "denominator": 429,
+        "window_days": 7,
+        "reported_on": "2026-02-21",
+        "settles_on": null
+      },
+      {
+        "report_id": "secondary-report_1744",
+        "delivery_id": "delivery_1675",
+        "metric": "eligible_soundgear_clips_return_rate",
+        "numerator": 110,
+        "denominator": 1480,
+        "window_days": 7,
+        "reported_on": "2026-02-22",
+        "settles_on": null
+      }
+    ],
+    "ab_tests": [],
+    "video_segments": [],
+    "ads": [
+      {
+        "ad_id": "ad_121",
+        "campaign_id": "campaign_25",
+        "ad_copy": "Long distance sisters = saying yes to any excuse to be together 🥹 Grateful she’s always down for the adventure!!",
+        "cta": "Shop now",
+        "media_path": "media/jbl/soundgear-sisters-getaway-1148597707925628.mp4",
+        "ad_source": "campaign",
+        "brand": "JBL"
+      },
+      {
+        "ad_id": "ad_118",
+        "campaign_id": "campaign_25",
+        "ad_copy": "Heading out for a walk or a workout? See how JBL Soundgear Clips sit on the ear in an everyday setting.",
+        "cta": "Shop now",
+        "media_path": "media/jbl/soundgear-sisters-training-1022795287549995.mp4",
+        "ad_source": "campaign",
+        "brand": "JBL"
+      },
+      {
+        "ad_id": "ad_120",
+        "campaign_id": "campaign_25",
+        "ad_copy": "Somehow this turned into sister training camp 😭 @jblaudio Soundgear Clips keeping the vibes up #JBLPartner Kyra Megan Green",
+        "cta": "Shop now",
+        "media_path": "media/jbl/soundgear-sisters-training-1022795287549995.mp4",
+        "ad_source": "campaign",
+        "brand": "JBL"
+      },
+      {
+        "ad_id": "ad_122",
+        "campaign_id": "campaign_25",
+        "ad_copy": "The world's clearest open-ear clip-on earbuds for calls, Mrwhosetheboss Tested. Anker soundcore AeroClip 2 Clear calls, open ears.",
+        "cta": "Shop now",
+        "media_path": "media/anker-soundcore/aeroclip-reviewer-call-clarity-preview-2595000334340609.jpg",
+        "ad_source": "peer",
+        "brand": "Anker soundcore"
+      },
+      {
+        "ad_id": "ad_117",
+        "campaign_id": "campaign_25",
+        "ad_copy": "Curious what open-ear clips look like on? Take a closer look at the fit of JBL Soundgear Clips.",
+        "cta": "Shop now",
+        "media_path": "media/jbl/soundgear-sisters-getaway-1148597707925628.mp4",
+        "ad_source": "campaign",
+        "brand": "JBL"
+      },
+      {
+        "ad_id": "ad_119",
+        "campaign_id": "campaign_25",
+        "ad_copy": "🎨Open-ear and on-trend. AeroClip 2 pairs the clearest calls with a look for every outfit. Calls Clear, Looks Fire Style meets clarity.",
+        "cta": "Shop now",
+        "media_path": "media/anker-soundcore/aeroclip-open-ear-lifestyle-preview-1018299103893792.jpg",
+        "ad_source": "peer",
+        "brand": "Anker soundcore"
+      },
+      {
+        "ad_id": "ad_181",
+        "campaign_id": "campaign_25",
+        "ad_copy": "See how the clip sits around your ear before choosing a pair.\nCurious what open-ear clips look like on? Take a closer look at the fit of JBL Soundgear Clips.",
+        "cta": "Shop now",
+        "media_path": "media/jbl/soundgear-sisters-getaway-1148597707925628.mp4",
+        "ad_source": "campaign",
+        "brand": "JBL"
+      },
+      {
+        "ad_id": "ad_200",
+        "campaign_id": "campaign_25",
+        "ad_copy": "See how JBL Soundgear Clips sit on the ear during an everyday workout.",
+        "cta": "Shop now",
+        "media_path": "media/jbl/soundgear-sisters-training-1022795287549995.mp4",
+        "ad_source": "campaign",
+        "brand": "JBL"
+      },
+      {
+        "ad_id": "ad_201",
+        "campaign_id": "campaign_25",
+        "ad_copy": "See how JBL Soundgear Clips sit on the ear during an everyday workout.",
+        "cta": "Shop now",
+        "media_path": "media/jbl/soundgear-sisters-training-1022795287549995.mp4",
+        "ad_source": "campaign",
+        "brand": "JBL"
+      }
+    ],
+    "creative_analysis": {
+      "media/jbl/soundgear-sisters-getaway-1148597707925628.mp4": {
+        "status": "analyzed",
+        "model": "gemini-2.5-flash",
+        "analysis": {
+          "canvas": "vertical",
+          "index": [
+            {
+              "scene": "Two women at an airport, hugging each other.",
+              "objects": "luggage, airport terminal",
+              "timestamp": "0:00",
+              "on-screen text": "Being a long distance sister is not for the weak, it should actually be illegal",
+              "offer": "JBL Soundgear Clips",
+              "CTA": "None",
+              "audience cues": "emotional connection, travel vibe",
+              "testable edit": "Start with a high-energy clip of the sisters enjoying the festival to hook the viewer earlier."
+            },
+            {
+              "scene": "The women are riding in a car, smiling and talking.",
+              "objects": "car interior, seatbelts",
+              "timestamp": "0:02",
+              "on-screen text": "so I will ask her to do the most random things with me",
+              "offer": "JBL Soundgear Clips",
+              "CTA": "None",
+              "audience cues": "sisterly bond, casual atmosphere",
+              "testable edit": "Add text overlay highlighting the specific product feature being shown."
+            },
+            {
+              "scene": "One woman is sitting at a restaurant table, holding a bag.",
+              "objects": "restaurant table, menu, handbag",
+              "timestamp": "0:05",
+              "on-screen text": "and you already know I'm bringing my JBL Soundgear Clips because road trip with the sister!",
+              "offer": "JBL Soundgear Clips",
+              "CTA": "None",
+              "audience cues": "road trip theme, excitement",
+              "testable edit": "Include a quick product closeup shot to emphasize the JBL Soundgear Clips."
+            },
+            {
+              "scene": "The women dancing outdoors near a venue.",
+              "objects": "venue entrance, festival signs",
+              "timestamp": "0:08",
+              "on-screen text": "let's go to Salt Lake City and do a 5K and then let's go to a music festival after!",
+              "offer": "JBL Soundgear Clips",
+              "CTA": "None",
+              "audience cues": "festival atmosphere, active lifestyle",
+              "testable edit": "Show the 5K running scene earlier to emphasize the versatility of the product."
+            },
+            {
+              "scene": "The women getting ready in a hotel room.",
+              "objects": "hotel room bed, makeup",
+              "timestamp": "0:13",
+              "on-screen text": "She also cooked with this hairstyle. Should I do stuff like this more? I feel like I'm so basic with my hair.",
+              "offer": "JBL Soundgear Clips",
+              "CTA": "None",
+              "audience cues": "getting ready, beauty routine",
+              "testable edit": "Add a split-screen showing both sisters styling their hair simultaneously."
+            },
+            {
+              "scene": "The women wearing JBL earbuds at a festival.",
+              "objects": "festival crowd, stage lights",
+              "timestamp": "0:18",
+              "on-screen text": "But JBL actually had an activation at the festival which was so much fun.",
+              "offer": "JBL Soundgear Clips",
+              "CTA": "None",
+              "audience cues": "festival excitement, brand interaction",
+              "testable edit": "Feature the festival activation booth more prominently in the background."
+            },
+            {
+              "scene": "Running in a 5K race outdoors.",
+              "objects": "running gear, street, race bibs",
+              "timestamp": "0:29",
+              "on-screen text": "And then the next day it was the 5K. I was terrified because my sister is like really good at running and I'm definitely a beginner.",
+              "offer": "JBL Soundgear Clips",
+              "CTA": "None",
+              "audience cues": "fitness challenge, supportive sister",
+              "testable edit": "Highlight the audio clarity of the earbuds while they are running."
+            },
+            {
+              "scene": "Saying goodbye at the airport terminal.",
+              "objects": "airport terminal, luggage",
+              "timestamp": "0:39",
+              "on-screen text": "And then sadly it was time to say goodbye. My fiancé picked me up from the airport. But yeah, I'm just grateful I have a yes sister.",
+              "offer": "JBL Soundgear Clips",
+              "CTA": "None",
+              "audience cues": "sentimental ending, travel theme",
+              "testable edit": "End with a quick recap of the trip's highlights before the goodbye scene."
+            }
+          ]
+        }
+      },
+      "media/jbl/soundgear-sisters-training-1022795287549995.mp4": {
+        "status": "analyzed",
+        "model": "gemini-2.5-flash",
+        "analysis": {
+          "scenes_or_objects": [
+            "Two women running and training outdoors with their runner sister in Salt Lake City.",
+            "A DJ at a running event mixing music on a setup labeled 'Breakaway'.",
+            "A crowd of people gathered outside at a JBL event, dancing, socializing, and enjoying the atmosphere.",
+            "A product booth or activation station with JBL branding, displaying small accessories like keychains and charms.",
+            "The two women interacting with the crowd, trying out the open-sound technology of JBL earbuds, and enjoying the run and activities together."
+          ],
+          "opening_or_timestamp_moments": [
+            "0:00",
+            "0:04",
+            "0:12",
+            "0:16",
+            "0:20",
+            "0:24",
+            "0:26",
+            "0:30",
+            "0:35",
+            "0:44",
+            "0:48"
+          ],
+          "on_screen_text_copy": [
+            "Signed up for a 5K with my runner sister... accidentally joined training camp",
+            "...her two seconds later"
+          ],
+          "offer": "JBL Soundgear Clips Open-Sound Earbuds",
+          "cta": "Check out JBL Soundgear Clips Open-Sound Earbuds for active lifestyles.",
+          "audience_cues": [
+            "Enthusiastic and energetic reactions from the runners",
+            "Cheering and clapping from the crowd",
+            "Smiling and laughing throughout the video"
+          ],
+          "possible_testable_edit": [
+            "Highlight the JBL earbuds earlier in the video to increase product visibility.",
+            "Add more close-up shots of the keychains and accessories at the activation station."
+          ]
+        }
+      },
+      "media/anker-soundcore/aeroclip-reviewer-call-clarity-preview-2595000334340609.jpg": {
+        "status": "analyzed",
+        "model": "gemini-2.5-flash",
+        "analysis": {
+          "scenes_objects": [
+            "A man holding up an Anker electronic accessory (looks like earbuds or clip-on device) directly toward the camera, indoor setting with a round decorative object on the wall behind him."
+          ],
+          "opening_timestamp_moments": {
+            "00:00": "Man holds up product close to the camera with focus on the object while the man's face is blurred in the background."
+          },
+          "on_screen_text_copy": [
+            "The Anker"
+          ],
+          "offer": null,
+          "cta": null,
+          "audience_cues": [
+            "Direct eye contact and product demonstration aimed at the viewer"
+          ],
+          "possible_testable_edit": "Swap the focus from the product in the foreground to the person's face at the very beginning to test viewer engagement."
+        }
+      },
+      "media/anker-soundcore/aeroclip-open-ear-lifestyle-preview-1018299103893792.jpg": {
+        "status": "analyzed",
+        "model": "gemini-2.5-flash",
+        "analysis": {
+          "scenes_objects": [
+            "Close-up shot of a person inserting a jeweled, flower-shaped wireless earbud into their ear.",
+            "Branded Anker logo visible in the top left corner throughout the frame."
+          ],
+          "opening_timestamp": "0:00",
+          "on_screen_text": "ANKER",
+          "offer": null,
+          "cta": null,
+          "audience_cues": [
+            "Focus on fashion-forward, jewelry-like tech accessories targeting female consumers."
+          ],
+          "testable_edit": "A/B test the first frame with an even closer macro shot of the gemstone glittering before insertion."
+        }
+      }
+    },
+    "peer_scopes": [
+      {
+        "scope_id": "scope_283",
+        "case_id": null,
+        "country": "US",
+        "region": "California",
+        "audience": "eligible open-ear earbud shoppers",
+        "platform": "Facebook",
+        "channel": "facebook_feed",
+        "device": "mobile",
+        "os": "iOS",
+        "language": "en",
+        "age_band": "18+",
+        "eligible": null,
+        "max_spend_usd": null
+      },
+      {
+        "scope_id": "scope_284",
+        "case_id": null,
+        "country": "US",
+        "region": "Florida",
+        "audience": "eligible open-ear earbud shoppers",
+        "platform": "Instagram",
+        "channel": "instagram_feed",
+        "device": "mobile",
+        "os": "Android",
+        "language": "en",
+        "age_band": "18+",
+        "eligible": null,
+        "max_spend_usd": null
+      },
+      {
+        "scope_id": "scope_285",
+        "case_id": null,
+        "country": "US",
+        "region": "California",
+        "audience": "eligible open-ear earbud shoppers",
+        "platform": "Facebook",
+        "channel": "facebook_feed",
+        "device": "mobile",
+        "os": "iOS",
+        "language": "en",
+        "age_band": "18+",
+        "eligible": null,
+        "max_spend_usd": null
+      },
+      {
+        "scope_id": "scope_286",
+        "case_id": null,
+        "country": "US",
+        "region": "Florida",
+        "audience": "eligible open-ear earbud shoppers",
+        "platform": "Instagram",
+        "channel": "instagram_feed",
+        "device": "mobile",
+        "os": "Android",
+        "language": "en",
+        "age_band": "18+",
+        "eligible": null,
+        "max_spend_usd": null
+      },
+      {
+        "scope_id": "scope_1117",
+        "case_id": null,
+        "country": "US",
+        "region": "California",
+        "audience": "Earbud shoppers looking at how Soundgear Clips fit",
+        "platform": "Facebook",
+        "channel": "facebook_feed",
+        "device": "mobile",
+        "os": "iOS",
+        "language": "en-US",
+        "age_band": "18+",
+        "eligible": null,
+        "max_spend_usd": null
+      },
+      {
+        "scope_id": "scope_1254",
+        "case_id": null,
+        "country": "US",
+        "region": "California",
+        "audience": "Earbud shoppers looking at how Soundgear Clips fit",
+        "platform": "Facebook",
+        "channel": "facebook_feed",
+        "device": "mobile",
+        "os": "iOS",
+        "language": "en-US",
+        "age_band": "18+",
+        "eligible": null,
+        "max_spend_usd": null
+      }
+    ],
+    "request": {
+      "case_id": "case_372",
+      "campaign_id": "campaign_25",
+      "question": "Where would the next spend be backed by the most efficient qualified delivery for retained Soundgear Clips orders? Explain which breakdown matters. Count paid, fulfilled Soundgear Clips orders that customers keep through the return window.",
+      "as_of": "2026-07-17",
+      "decision_deadline": "2026-07-20",
+      "budget_usd": "150",
+      "objective": "cost_per_outcome",
+      "success_event": "retained_eligible_soundgear_clips_order",
+      "outcome_value_usd": "",
+      "incentive_cost_usd": "",
+      "secondary_metric": "eligible_soundgear_clips_return_rate",
+      "secondary_operator": "<=",
+      "secondary_limit_pct": "10"
+    },
+    "candidate_summary": [
+      {
+        "ad_variant_id": "ad_118",
+        "scope_id": "scope_886",
+        "region": "California",
+        "audience": "JBL shoppers who opened the clips fit guide",
+        "eligible": true,
+        "scope_cap_usd": 150.0,
+        "ad_cap_usd": 150.0,
+        "delivery_ids": [
+          "delivery_1673"
+        ],
+        "spend_usd": 979.77,
+        "qualifying_outcomes": 209,
+        "primary_metric": "cost_per_outcome",
+        "primary_value": 4.6879,
+        "attributed_value_usd": null,
+        "net_value_after_incentives_usd": null,
+        "roas": null,
+        "primary_status": "confirmed",
+        "secondary_metric": "eligible_soundgear_clips_return_rate",
+        "secondary_numerator": 33,
+        "secondary_denominator": 550,
+        "secondary_value_pct": 6.0,
+        "secondary_status": "confirmed",
+        "secondary_operator": "<=",
+        "secondary_limit_pct": 10.0,
+        "meets_secondary_limit": true,
+        "fundable": true,
+        "exclusion_reasons": [],
+        "source_ids": [
+          "outcome-report_3517",
+          "secondary-report_1742",
+          "delivery_1673"
+        ],
+        "creative": {
+          "copy": "Heading out for a walk or a workout? See how JBL Soundgear Clips sit on the ear in an everyday setting.",
+          "cta": "Shop now",
+          "media_path": "media/jbl/soundgear-sisters-training-1022795287549995.mp4"
+        },
+        "rank_in_scope": 1,
+        "recommended_for_scope": true,
+        "recommended_allocation_usd": 150.0
+      },
+      {
+        "ad_variant_id": "ad_117",
+        "scope_id": "scope_886",
+        "region": "California",
+        "audience": "JBL shoppers who opened the clips fit guide",
+        "eligible": true,
+        "scope_cap_usd": 150.0,
+        "ad_cap_usd": 150.0,
+        "delivery_ids": [
+          "delivery_1672"
+        ],
+        "spend_usd": 979.77,
+        "qualifying_outcomes": 66,
+        "primary_metric": "cost_per_outcome",
+        "primary_value": 14.845,
+        "attributed_value_usd": null,
+        "net_value_after_incentives_usd": null,
+        "roas": null,
+        "primary_status": "confirmed",
+        "secondary_metric": "eligible_soundgear_clips_return_rate",
+        "secondary_numerator": 33,
+        "secondary_denominator": 407,
+        "secondary_value_pct": 8.1081,
+        "secondary_status": "confirmed",
+        "secondary_operator": "<=",
+        "secondary_limit_pct": 10.0,
+        "meets_secondary_limit": true,
+        "fundable": true,
+        "exclusion_reasons": [],
+        "source_ids": [
+          "outcome-report_3515",
+          "secondary-report_1741",
+          "delivery_1672"
+        ],
+        "creative": {
+          "copy": "Curious what open-ear clips look like on? Take a closer look at the fit of JBL Soundgear Clips.",
+          "cta": "Shop now",
+          "media_path": "media/jbl/soundgear-sisters-getaway-1148597707925628.mp4"
+        },
+        "rank_in_scope": 2,
+        "recommended_for_scope": false
+      },
+      {
+        "ad_variant_id": "ad_117",
+        "scope_id": "scope_885",
+        "region": "California",
+        "audience": "JBL shoppers who opened the clips fit guide",
+        "eligible": false,
+        "scope_cap_usd": null,
+        "ad_cap_usd": 0.0,
+        "delivery_ids": [
+          "delivery_1670"
+        ],
+        "spend_usd": 979.77,
+        "qualifying_outcomes": 165,
+        "primary_metric": "cost_per_outcome",
+        "primary_value": 5.938,
+        "attributed_value_usd": null,
+        "net_value_after_incentives_usd": null,
+        "roas": null,
+        "primary_status": "confirmed",
+        "secondary_metric": "eligible_soundgear_clips_return_rate",
+        "secondary_numerator": 56,
+        "secondary_denominator": 735,
+        "secondary_value_pct": 7.619,
+        "secondary_status": "confirmed",
+        "secondary_operator": "<=",
+        "secondary_limit_pct": 10.0,
+        "meets_secondary_limit": true,
+        "fundable": false,
+        "exclusion_reasons": [
+          "scope_ineligible",
+          "no_spend_capacity"
+        ],
+        "source_ids": [
+          "outcome-report_3511",
+          "secondary-report_1739",
+          "delivery_1670"
+        ],
+        "creative": {
+          "copy": "Curious what open-ear clips look like on? Take a closer look at the fit of JBL Soundgear Clips.",
+          "cta": "Shop now",
+          "media_path": "media/jbl/soundgear-sisters-getaway-1148597707925628.mp4"
+        }
+      },
+      {
+        "ad_variant_id": "ad_118",
+        "scope_id": "scope_887",
+        "region": "Florida",
+        "audience": "JBL shoppers who opened the clips fit guide",
+        "eligible": false,
+        "scope_cap_usd": null,
+        "ad_cap_usd": 0.0,
+        "delivery_ids": [
+          "delivery_1675"
+        ],
+        "spend_usd": 1850.64,
+        "qualifying_outcomes": 297,
+        "primary_metric": "cost_per_outcome",
+        "primary_value": 6.2311,
+        "attributed_value_usd": null,
+        "net_value_after_incentives_usd": null,
+        "roas": null,
+        "primary_status": "confirmed",
+        "secondary_metric": "eligible_soundgear_clips_return_rate",
+        "secondary_numerator": 110,
+        "secondary_denominator": 1480,
+        "secondary_value_pct": 7.4324,
+        "secondary_status": "confirmed",
+        "secondary_operator": "<=",
+        "secondary_limit_pct": 10.0,
+        "meets_secondary_limit": true,
+        "fundable": false,
+        "exclusion_reasons": [
+          "scope_ineligible",
+          "no_spend_capacity"
+        ],
+        "source_ids": [
+          "outcome-report_3521",
+          "secondary-report_1744",
+          "delivery_1675"
+        ],
+        "creative": {
+          "copy": "Heading out for a walk or a workout? See how JBL Soundgear Clips sit on the ear in an everyday setting.",
+          "cta": "Shop now",
+          "media_path": "media/jbl/soundgear-sisters-training-1022795287549995.mp4"
+        }
+      },
+      {
+        "ad_variant_id": "ad_118",
+        "scope_id": "scope_885",
+        "region": "California",
+        "audience": "JBL shoppers who opened the clips fit guide",
+        "eligible": false,
+        "scope_cap_usd": null,
+        "ad_cap_usd": 0.0,
+        "delivery_ids": [
+          "delivery_1671"
+        ],
+        "spend_usd": 979.77,
+        "qualifying_outcomes": 77,
+        "primary_metric": "cost_per_outcome",
+        "primary_value": 12.7243,
+        "attributed_value_usd": null,
+        "net_value_after_incentives_usd": null,
+        "roas": null,
+        "primary_status": "confirmed",
+        "secondary_metric": "eligible_soundgear_clips_return_rate",
+        "secondary_numerator": 63,
+        "secondary_denominator": 765,
+        "secondary_value_pct": 8.2353,
+        "secondary_status": "confirmed",
+        "secondary_operator": "<=",
+        "secondary_limit_pct": 10.0,
+        "meets_secondary_limit": true,
+        "fundable": false,
+        "exclusion_reasons": [
+          "scope_ineligible",
+          "no_spend_capacity"
+        ],
+        "source_ids": [
+          "outcome-report_3513",
+          "secondary-report_1740",
+          "delivery_1671"
+        ],
+        "creative": {
+          "copy": "Heading out for a walk or a workout? See how JBL Soundgear Clips sit on the ear in an everyday setting.",
+          "cta": "Shop now",
+          "media_path": "media/jbl/soundgear-sisters-training-1022795287549995.mp4"
+        }
+      },
+      {
+        "ad_variant_id": "ad_117",
+        "scope_id": "scope_887",
+        "region": "Florida",
+        "audience": "JBL shoppers who opened the clips fit guide",
+        "eligible": false,
+        "scope_cap_usd": null,
+        "ad_cap_usd": 0.0,
+        "delivery_ids": [
+          "delivery_1674"
+        ],
+        "spend_usd": 2612.61,
+        "qualifying_outcomes": 198,
+        "primary_metric": "cost_per_outcome",
+        "primary_value": 13.195,
+        "attributed_value_usd": null,
+        "net_value_after_incentives_usd": null,
+        "roas": null,
+        "primary_status": "confirmed",
+        "secondary_metric": "eligible_soundgear_clips_return_rate",
+        "secondary_numerator": 22,
+        "secondary_denominator": 429,
+        "secondary_value_pct": 5.1282,
+        "secondary_status": "confirmed",
+        "secondary_operator": "<=",
+        "secondary_limit_pct": 10.0,
+        "meets_secondary_limit": true,
+        "fundable": false,
+        "exclusion_reasons": [
+          "scope_ineligible",
+          "no_spend_capacity"
+        ],
+        "source_ids": [
+          "outcome-report_3519",
+          "secondary-report_1743",
+          "delivery_1674"
+        ],
+        "creative": {
+          "copy": "Curious what open-ear clips look like on? Take a closer look at the fit of JBL Soundgear Clips.",
+          "cta": "Shop now",
+          "media_path": "media/jbl/soundgear-sisters-getaway-1148597707925628.mp4"
+        }
+      }
+    ]
+  },
+  "plan": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_118",
+        "scope_id": "scope_886",
+        "allocation_usd": 150.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [],
+    "rationale": "Evidence-based allocation with conservative constraint checks."
+  },
+  "verification_issues": [],
+  "elapsed_seconds": 9.754
+}

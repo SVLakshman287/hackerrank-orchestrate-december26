@@ -1,0 +1,642 @@
+{
+  "case_id": "case_612",
+  "request": {
+    "case_id": "case_612",
+    "campaign_id": "campaign_06",
+    "question": "AT&T needs a Dallas–Fort Worth four-line placement after the inventory handoff. Compare what the two delivered cuts actually show, reconcile the account terms, and decide what to reserve. Explain the historical result and design a useful next test. Credit one household after four eligible lines are active and the required transfers finish within seven days of the ad click. Decide what can go live today and cite the specific timestamp, image detail, or line of copy. Report both completed arms and what actually changed. Propose one follow-up A/B test on the rollout-ready creative. Keep the currently approved cue, audience, placement, offer, destination, and CTA fixed wherever they are not the single proposed change.",
+    "as_of": "2026-03-13",
+    "decision_deadline": "2026-03-17",
+    "budget_usd": "145",
+    "objective": "cost_per_outcome",
+    "success_event": "four_distinct_lines_active_and_ports_complete",
+    "outcome_value_usd": "",
+    "incentive_cost_usd": "",
+    "secondary_metric": "number_transfer_failure_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": "10"
+  },
+  "model": "gemini-2.5-flash",
+  "evidence": {
+    "brief": "",
+    "scopes_and_limits": {
+      "scopes": [
+        {
+          "scope_id": "scope_1371",
+          "case_id": "case_612",
+          "country": "US",
+          "region": "Dallas–Fort Worth",
+          "audience": "Households pricing a switch while keeping their four phones",
+          "platform": "Instagram",
+          "channel": "instagram_feed",
+          "device": "mobile",
+          "os": "iOS",
+          "language": "en-US",
+          "age_band": "35-54",
+          "eligible": 1,
+          "max_spend_usd": 145.0
+        },
+        {
+          "scope_id": "scope_1372",
+          "case_id": "case_612",
+          "country": "US",
+          "region": "Houston",
+          "audience": "Households pricing a switch while keeping their four phones",
+          "platform": "Instagram",
+          "channel": "instagram_feed",
+          "device": "mobile",
+          "os": "Android",
+          "language": "en-US",
+          "age_band": "35-54",
+          "eligible": 0,
+          "max_spend_usd": null
+        }
+      ],
+      "ad_limits": [
+        {
+          "limit_id": "ad-limit_797",
+          "scope_id": "scope_1371",
+          "ad_id": "ad_196",
+          "max_spend_usd": 145.0,
+          "remaining_capacity": null,
+          "effective_on": "2026-03-10",
+          "reported_on": "2026-03-10",
+          "reason": "Preliminary slot spec superseded by the signed handoff. Rate-card renewal is still pending. Reserve only the unpriced bring-your-own-phone creative with the “Same phones” proposition visible."
+        },
+        {
+          "limit_id": "ad-limit_799",
+          "scope_id": "scope_1371",
+          "ad_id": "ad_197",
+          "max_spend_usd": 145.0,
+          "remaining_capacity": null,
+          "effective_on": "2026-03-10",
+          "reported_on": "2026-03-10",
+          "reason": "Preliminary slot spec superseded by the signed handoff. Rate-card renewal is still pending. Reserve only the unpriced bring-your-own-phone creative with the “Same phones” proposition visible."
+        },
+        {
+          "limit_id": "ad-limit_801",
+          "scope_id": "scope_1371",
+          "ad_id": "ad_196",
+          "max_spend_usd": 145.0,
+          "remaining_capacity": null,
+          "effective_on": "2026-03-12",
+          "reported_on": "2026-03-12",
+          "reason": "Signed trafficking handoff for both trial variants in this placement. The current price-led slot is cleared only if the starting monthly price and four-line qualifier are both legible on screen. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement."
+        },
+        {
+          "limit_id": "ad-limit_802",
+          "scope_id": "scope_1371",
+          "ad_id": "ad_197",
+          "max_spend_usd": 145.0,
+          "remaining_capacity": null,
+          "effective_on": "2026-03-12",
+          "reported_on": "2026-03-12",
+          "reason": "Signed trafficking handoff for both trial variants in this placement. The current price-led slot is cleared only if the starting monthly price and four-line qualifier are both legible on screen. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement."
+        }
+      ]
+    },
+    "deliveries": [
+      {
+        "delivery_id": "delivery_2360",
+        "scope_id": "scope_1371",
+        "delivery_date": "2025-07-13",
+        "impressions": 50368,
+        "clicks": 1194,
+        "interactions": 1486,
+        "video_starts": 11585,
+        "spend_usd": 599.76,
+        "ad_id": "ad_196"
+      },
+      {
+        "delivery_id": "delivery_2361",
+        "scope_id": "scope_1371",
+        "delivery_date": "2025-07-13",
+        "impressions": 54460,
+        "clicks": 1336,
+        "interactions": 1632,
+        "video_starts": 12526,
+        "spend_usd": 599.76,
+        "ad_id": "ad_197"
+      },
+      {
+        "delivery_id": "delivery_2362",
+        "scope_id": "scope_1372",
+        "delivery_date": "2025-07-12",
+        "impressions": 24858,
+        "clicks": 1456,
+        "interactions": 1732,
+        "video_starts": null,
+        "spend_usd": 327.6,
+        "ad_id": "ad_151"
+      }
+    ],
+    "outcomes": [
+      {
+        "report_id": "outcome-report_4955",
+        "delivery_id": "delivery_2360",
+        "event": "household_switch_started",
+        "stage": "funnel",
+        "count": 204,
+        "reported_on": "2025-07-29",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_4956",
+        "delivery_id": "delivery_2360",
+        "event": "four_distinct_lines_active_and_ports_complete",
+        "stage": "outcome",
+        "count": 27,
+        "reported_on": "2025-08-03",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_4957",
+        "delivery_id": "delivery_2361",
+        "event": "household_switch_started",
+        "stage": "funnel",
+        "count": 186,
+        "reported_on": "2025-07-29",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_4958",
+        "delivery_id": "delivery_2361",
+        "event": "four_distinct_lines_active_and_ports_complete",
+        "stage": "outcome",
+        "count": 27,
+        "reported_on": "2025-08-03",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_4959",
+        "delivery_id": "delivery_2362",
+        "event": "household_switch_started",
+        "stage": "funnel",
+        "count": 369,
+        "reported_on": "2025-07-15",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_4960",
+        "delivery_id": "delivery_2362",
+        "event": "four_distinct_lines_active_and_ports_complete",
+        "stage": "outcome",
+        "count": 45,
+        "reported_on": "2025-07-20",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_5228",
+        "delivery_id": "delivery_2360",
+        "event": "four_distinct_lines_active_and_ports_complete",
+        "stage": "outcome",
+        "count": 19,
+        "reported_on": "2026-03-13",
+        "settles_on": null,
+        "measurement_definition": "Final attributed outcome for the randomized placement pilot. Deduplicated within the assignment roster and counted under the campaign’s qualifying outcome rule."
+      },
+      {
+        "report_id": "outcome-report_5229",
+        "delivery_id": "delivery_2361",
+        "event": "four_distinct_lines_active_and_ports_complete",
+        "stage": "outcome",
+        "count": 26,
+        "reported_on": "2026-03-13",
+        "settles_on": null,
+        "measurement_definition": "Final attributed outcome for the randomized placement pilot. Deduplicated within the assignment roster and counted under the campaign’s qualifying outcome rule."
+      }
+    ],
+    "secondary_reports": [
+      {
+        "report_id": "secondary-report_2371",
+        "delivery_id": "delivery_2360",
+        "metric": "number_transfer_failure_rate",
+        "numerator": 25,
+        "denominator": 340,
+        "window_days": 3,
+        "reported_on": "2025-07-31",
+        "settles_on": null
+      },
+      {
+        "report_id": "secondary-report_2372",
+        "delivery_id": "delivery_2361",
+        "metric": "number_transfer_failure_rate",
+        "numerator": 24,
+        "denominator": 372,
+        "window_days": 3,
+        "reported_on": "2025-07-31",
+        "settles_on": null
+      },
+      {
+        "report_id": "secondary-report_2373",
+        "delivery_id": "delivery_2362",
+        "metric": "number_transfer_failure_rate",
+        "numerator": 27,
+        "denominator": 369,
+        "window_days": 3,
+        "reported_on": "2025-07-17",
+        "settles_on": null
+      }
+    ],
+    "ab_tests": [
+      {
+        "comparison_id": "ab-test_612",
+        "arm_id": "arm_01",
+        "delivery_id": "delivery_2361",
+        "assignment_method": "Account experiment export. Owner-signed pilot audit. Eligibility was established before randomization. Subjects were assigned to mutually exclusive arms; the settlement counted each eligible event once. The delivered payload follows delivery_2361 and its ad ID.",
+        "changed_element": "The planned comparison changed the presentation. The traffic handoff also reports a CTA difference. Use the ad catalog and the delivery playback window to verify the treatment.",
+        "held_fixed": "Same eligible randomized audience, placement, delivery dates and qualifying cohort. Offer and destination held fixed.",
+        "reported_on": "2026-03-12"
+      },
+      {
+        "comparison_id": "ab-test_612",
+        "arm_id": "arm_02",
+        "delivery_id": "delivery_2360",
+        "assignment_method": "Owner-signed pilot audit. Eligibility was established before randomization. Subjects were assigned to mutually exclusive arms; the settlement counted each eligible event once. The delivered payload follows delivery_2360 and its ad ID.",
+        "changed_element": "The planned comparison changed the presentation. The traffic handoff also reports a CTA difference. Use the ad catalog and the delivery playback window to verify the treatment.",
+        "held_fixed": "Same eligible randomized audience, placement, delivery dates and qualifying cohort. Offer and destination held fixed.",
+        "reported_on": "2026-03-12"
+      }
+    ],
+    "video_segments": [
+      {
+        "segment_report_id": "video-segment_537",
+        "delivery_id": "delivery_2361",
+        "segment_start_ms": 7200,
+        "segment_end_ms": 8607,
+        "playbacks_at_start": 12526,
+        "playbacks_at_end": 9895,
+        "cta_clicks": 40,
+        "reported_on": "2026-03-12"
+      },
+      {
+        "segment_report_id": "video-segment_538",
+        "delivery_id": "delivery_2361",
+        "segment_start_ms": 8607,
+        "segment_end_ms": 10323,
+        "playbacks_at_start": 9895,
+        "playbacks_at_end": 7766,
+        "cta_clicks": 66,
+        "reported_on": "2026-03-12"
+      },
+      {
+        "segment_report_id": "video-segment_539",
+        "delivery_id": "delivery_2361",
+        "segment_start_ms": 10323,
+        "segment_end_ms": 11600,
+        "playbacks_at_start": 7766,
+        "playbacks_at_end": 6889,
+        "cta_clicks": 53,
+        "reported_on": "2026-03-12"
+      },
+      {
+        "segment_report_id": "video-segment_540",
+        "delivery_id": "delivery_2360",
+        "segment_start_ms": 1700,
+        "segment_end_ms": 2883,
+        "playbacks_at_start": 11585,
+        "playbacks_at_end": 9152,
+        "cta_clicks": 35,
+        "reported_on": "2026-03-12"
+      },
+      {
+        "segment_report_id": "video-segment_541",
+        "delivery_id": "delivery_2360",
+        "segment_start_ms": 2883,
+        "segment_end_ms": 4326,
+        "playbacks_at_start": 9152,
+        "playbacks_at_end": 7182,
+        "cta_clicks": 59,
+        "reported_on": "2026-03-12"
+      },
+      {
+        "segment_report_id": "video-segment_542",
+        "delivery_id": "delivery_2360",
+        "segment_start_ms": 4326,
+        "segment_end_ms": 5400,
+        "playbacks_at_start": 7182,
+        "playbacks_at_end": 6371,
+        "cta_clicks": 47,
+        "reported_on": "2026-03-12"
+      }
+    ],
+    "ads": [
+      {
+        "ad_id": "ad_28",
+        "campaign_id": "campaign_06",
+        "ad_copy": "Bring four eligible phones and see whether your household qualifies for the advertised AT&T unlimited plan. Review the terms before transferring your numbers.",
+        "cta": "Shop Now",
+        "media_path": "media/att/bring-your-phone-still-1448495016928983.jpg",
+        "ad_source": "campaign",
+        "brand": "AT&T"
+      },
+      {
+        "ad_id": "ad_30",
+        "campaign_id": "campaign_06",
+        "ad_copy": "Get a hold of this deal. Learn how to get AT&T unlimited starting at $25/mo per line for 4 lines when you bring your phone.",
+        "cta": "Learn More",
+        "media_path": "media/att/bring-your-phone-video-1001434886017838.mp4",
+        "ad_source": "campaign",
+        "brand": "AT&T"
+      },
+      {
+        "ad_id": "ad_29",
+        "campaign_id": "campaign_06",
+        "ad_copy": "Moving four lines to AT&T? Check which of your household's unlocked phones work with the offer before you switch.",
+        "cta": "Learn More",
+        "media_path": "media/att/bring-your-phone-video-1001434886017838.mp4",
+        "ad_source": "campaign",
+        "brand": "AT&T"
+      },
+      {
+        "ad_id": "ad_31",
+        "campaign_id": "campaign_06",
+        "ad_copy": "Get a hold of this deal. Learn how to get AT&T unlimited starting at $25/mo per line for 4 lines when you bring your phone.",
+        "cta": "Shop Now",
+        "media_path": "media/att/bring-your-phone-still-1448495016928983.jpg",
+        "ad_source": "campaign",
+        "brand": "AT&T"
+      },
+      {
+        "ad_id": "ad_151",
+        "campaign_id": "campaign_06",
+        "ad_copy": "Check all four devices before you start switching your household.\nBring four eligible phones and see whether your household qualifies for the advertised AT&T unlimited plan. Review the terms before transferring your numbers.",
+        "cta": "Shop Now",
+        "media_path": "media/att/bring-your-phone-still-1448495016928983.jpg",
+        "ad_source": "campaign",
+        "brand": "AT&T"
+      },
+      {
+        "ad_id": "ad_152",
+        "campaign_id": "campaign_06",
+        "ad_copy": "Check all four devices before you start switching your household.\nBring four eligible phones and see whether your household qualifies for the advertised AT&T unlimited plan. Review the terms before transferring your numbers.",
+        "cta": "Learn More",
+        "media_path": "media/att/bring-your-phone-still-1448495016928983.jpg",
+        "ad_source": "campaign",
+        "brand": "AT&T"
+      },
+      {
+        "ad_id": "ad_196",
+        "campaign_id": "campaign_06",
+        "ad_copy": "Check which of your household’s unlocked phones qualify before transferring four lines.",
+        "cta": "Learn More",
+        "media_path": "media/att/bring-your-phone-video-1001434886017838.mp4",
+        "ad_source": "campaign",
+        "brand": "AT&T"
+      },
+      {
+        "ad_id": "ad_197",
+        "campaign_id": "campaign_06",
+        "ad_copy": "Check which of your household’s unlocked phones qualify before transferring four lines.",
+        "cta": "Shop Now",
+        "media_path": "media/att/bring-your-phone-video-1001434886017838.mp4",
+        "ad_source": "campaign",
+        "brand": "AT&T"
+      }
+    ],
+    "creative_analysis": {
+      "media/att/bring-your-phone-still-1448495016928983.jpg": {
+        "status": "analyzed",
+        "model": "gemini-2.5-flash",
+        "analysis": {
+          "scenes_objects": [
+            "Solid bright blue background featuring the AT&T logo at the top.",
+            "Four diverse hands holding four brightly colored smartphones (yellow, white, teal, orange) at the bottom center of the frame."
+          ],
+          "opening_timestamp_moments": "0:00 - Static shot displaying the AT&T logo, bold promotional text, and hands holding colorful smartphones.",
+          "on_screen_text_copy": [
+            "AT&T",
+            "Learn how to get",
+            "AT&T unlimited starting at",
+            "$25 mo per line",
+            "for 4 lines",
+            "AT&T may temporarily slow data speeds if the network is busy.",
+            "Taxes & fees extra. Terms & rest's apply."
+          ],
+          "offer": "AT&T unlimited starting at $25/mo per line for 4 lines.",
+          "cta": "Learn how to get AT&T unlimited starting at $25/mo per line for 4 lines.",
+          "audience_cues": [
+            "Vibrant color palette (bright blue, yellow, teal, orange, white) to capture attention.",
+            "Representation of diverse hands holding devices to appeal to a broad consumer base."
+          ],
+          "testable_edit": "Test replacing the static image with a short looping animation of hands bringing the phones into frame, or test a different hero color for the background."
+        }
+      },
+      "media/att/bring-your-phone-video-1001434886017838.mp4": {
+        "status": "analyzed",
+        "model": "gemini-2.5-flash",
+        "analysis": {
+          "scenes": [
+            {
+              "timestamp": "00:00",
+              "visual_elements": "AT&T globe logo spinning on a solid blue background.",
+              "text": "None"
+            },
+            {
+              "timestamp": "00:01",
+              "visual_elements": "Text appears on a solid blue background.",
+              "text": "Same phones. New plan."
+            },
+            {
+              "timestamp": "00:04",
+              "visual_elements": "A hand holding up four smartphones in different colored cases against a blue background.",
+              "text": "Same phones. New plan."
+            },
+            {
+              "timestamp": "00:06",
+              "visual_elements": "AT&T logo appears at the top, and hands enter from the bottom holding four phones together.",
+              "text": "Learn how to get AT&T unlimited starting at $25 mo per line for 4 lines"
+            }
+          ],
+          "objects": [
+            "Smartphones",
+            "Phone cases",
+            "AT&T logo"
+          ],
+          "offer": "AT&T unlimited starting at $25/mo per line for 4 lines",
+          "cta": "Learn how to get AT&T unlimited",
+          "audience_cues": [
+            "Upbeat music playing throughout"
+          ],
+          "testable_edit": "Test starting the video immediately with the hands holding the phones instead of the spinning AT&T logo to increase initial engagement."
+        }
+      }
+    },
+    "peer_scopes": [],
+    "request": {
+      "case_id": "case_612",
+      "campaign_id": "campaign_06",
+      "question": "AT&T needs a Dallas–Fort Worth four-line placement after the inventory handoff. Compare what the two delivered cuts actually show, reconcile the account terms, and decide what to reserve. Explain the historical result and design a useful next test. Credit one household after four eligible lines are active and the required transfers finish within seven days of the ad click. Decide what can go live today and cite the specific timestamp, image detail, or line of copy. Report both completed arms and what actually changed. Propose one follow-up A/B test on the rollout-ready creative. Keep the currently approved cue, audience, placement, offer, destination, and CTA fixed wherever they are not the single proposed change.",
+      "as_of": "2026-03-13",
+      "decision_deadline": "2026-03-17",
+      "budget_usd": "145",
+      "objective": "cost_per_outcome",
+      "success_event": "four_distinct_lines_active_and_ports_complete",
+      "outcome_value_usd": "",
+      "incentive_cost_usd": "",
+      "secondary_metric": "number_transfer_failure_rate",
+      "secondary_operator": "<=",
+      "secondary_limit_pct": "10"
+    },
+    "candidate_summary": [
+      {
+        "ad_variant_id": "ad_197",
+        "scope_id": "scope_1371",
+        "region": "Dallas–Fort Worth",
+        "audience": "Households pricing a switch while keeping their four phones",
+        "eligible": true,
+        "scope_cap_usd": 145.0,
+        "ad_cap_usd": 145.0,
+        "delivery_ids": [
+          "delivery_2361"
+        ],
+        "spend_usd": 599.76,
+        "qualifying_outcomes": 26,
+        "primary_metric": "cost_per_outcome",
+        "primary_value": 23.0677,
+        "attributed_value_usd": null,
+        "net_value_after_incentives_usd": null,
+        "roas": null,
+        "primary_status": "confirmed",
+        "secondary_metric": "number_transfer_failure_rate",
+        "secondary_numerator": 24,
+        "secondary_denominator": 372,
+        "secondary_value_pct": 6.4516,
+        "secondary_status": "confirmed",
+        "secondary_operator": "<=",
+        "secondary_limit_pct": 10.0,
+        "meets_secondary_limit": true,
+        "fundable": true,
+        "exclusion_reasons": [],
+        "source_ids": [
+          "outcome-report_5229",
+          "secondary-report_2372",
+          "delivery_2361",
+          "ad-limit_799",
+          "ad-limit_802"
+        ],
+        "creative": {
+          "copy": "Check which of your household’s unlocked phones qualify before transferring four lines.",
+          "cta": "Shop Now",
+          "media_path": "media/att/bring-your-phone-video-1001434886017838.mp4"
+        },
+        "rank_in_scope": 1,
+        "recommended_for_scope": true,
+        "recommended_allocation_usd": 145.0
+      },
+      {
+        "ad_variant_id": "ad_196",
+        "scope_id": "scope_1371",
+        "region": "Dallas–Fort Worth",
+        "audience": "Households pricing a switch while keeping their four phones",
+        "eligible": true,
+        "scope_cap_usd": 145.0,
+        "ad_cap_usd": 145.0,
+        "delivery_ids": [
+          "delivery_2360"
+        ],
+        "spend_usd": 599.76,
+        "qualifying_outcomes": 19,
+        "primary_metric": "cost_per_outcome",
+        "primary_value": 31.5663,
+        "attributed_value_usd": null,
+        "net_value_after_incentives_usd": null,
+        "roas": null,
+        "primary_status": "confirmed",
+        "secondary_metric": "number_transfer_failure_rate",
+        "secondary_numerator": 25,
+        "secondary_denominator": 340,
+        "secondary_value_pct": 7.3529,
+        "secondary_status": "confirmed",
+        "secondary_operator": "<=",
+        "secondary_limit_pct": 10.0,
+        "meets_secondary_limit": true,
+        "fundable": true,
+        "exclusion_reasons": [],
+        "source_ids": [
+          "outcome-report_5228",
+          "secondary-report_2371",
+          "delivery_2360",
+          "ad-limit_797",
+          "ad-limit_801"
+        ],
+        "creative": {
+          "copy": "Check which of your household’s unlocked phones qualify before transferring four lines.",
+          "cta": "Learn More",
+          "media_path": "media/att/bring-your-phone-video-1001434886017838.mp4"
+        },
+        "rank_in_scope": 2,
+        "recommended_for_scope": false
+      },
+      {
+        "ad_variant_id": "ad_151",
+        "scope_id": "scope_1372",
+        "region": "Houston",
+        "audience": "Households pricing a switch while keeping their four phones",
+        "eligible": false,
+        "scope_cap_usd": null,
+        "ad_cap_usd": 0.0,
+        "delivery_ids": [
+          "delivery_2362"
+        ],
+        "spend_usd": 327.6,
+        "qualifying_outcomes": 45,
+        "primary_metric": "cost_per_outcome",
+        "primary_value": 7.28,
+        "attributed_value_usd": null,
+        "net_value_after_incentives_usd": null,
+        "roas": null,
+        "primary_status": "confirmed",
+        "secondary_metric": "number_transfer_failure_rate",
+        "secondary_numerator": 27,
+        "secondary_denominator": 369,
+        "secondary_value_pct": 7.3171,
+        "secondary_status": "confirmed",
+        "secondary_operator": "<=",
+        "secondary_limit_pct": 10.0,
+        "meets_secondary_limit": true,
+        "fundable": false,
+        "exclusion_reasons": [
+          "scope_ineligible",
+          "no_spend_capacity"
+        ],
+        "source_ids": [
+          "outcome-report_4960",
+          "secondary-report_2373",
+          "delivery_2362"
+        ],
+        "creative": {
+          "copy": "Check all four devices before you start switching your household.\nBring four eligible phones and see whether your household qualifies for the advertised AT&T unlimited plan. Review the terms before transferring your numbers.",
+          "cta": "Shop Now",
+          "media_path": "media/att/bring-your-phone-still-1448495016928983.jpg"
+        }
+      }
+    ]
+  },
+  "plan": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_197",
+        "scope_id": "scope_1371",
+        "allocation_usd": 145.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "scope_id": "scope_1371"
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [],
+    "rationale": "Candidate ad_197 (scope_1371) is fundable=true with a confirmed cost_per_outcome of 23.0677 (source_ids: outcome-report_5229, delivery_2361) and a secondary number_transfer_failure_rate of 6.4516% (source_ids: secondary-report_2372), which meets the <=10% limit. Candidate ad_196 in the same scope has a higher cost_per_outcome of 31.5663 (source_ids: outcome-report_5228, delivery_2360) and is ranked second (recommended_for_scope=false). Candidate ad_151 is excluded due to scope_ineligible and no_spend_capacity (source_ids: outcome-report_4960, secondary-report_2373, delivery_2362). Following rule 3, ad_197 is funded up to its recommended allocation of 145.0 USD, matching the total budget."
+  },
+  "verification_issues": [],
+  "elapsed_seconds": 5.356
+}

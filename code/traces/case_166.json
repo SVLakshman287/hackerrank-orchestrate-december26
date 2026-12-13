@@ -1,0 +1,540 @@
+{
+  "case_id": "case_166",
+  "request": {
+    "case_id": "case_166",
+    "campaign_id": "campaign_24",
+    "question": "The account team credits a single creative edit for the improvement in verified first published working projects. What can we claim and where could we repeat it? Count one first published project per builder after its URL and prescribed workflow are verified.",
+    "as_of": "2026-02-07",
+    "decision_deadline": "2026-02-10",
+    "budget_usd": "145",
+    "objective": "cost_per_outcome",
+    "success_event": "verified_first_published_working_project",
+    "outcome_value_usd": "",
+    "incentive_cost_usd": "",
+    "secondary_metric": "post_publish_verification_failure_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": "10"
+  },
+  "model": "gemini-2.5-flash",
+  "evidence": {
+    "brief": "",
+    "scopes_and_limits": {
+      "scopes": [
+        {
+          "scope_id": "scope_223",
+          "case_id": "case_166",
+          "country": "US",
+          "region": "Northeast",
+          "audience": "New builders working from the supplied Lovable brief",
+          "platform": "YouTube",
+          "channel": "youtube_in_feed",
+          "device": "mobile",
+          "os": "iOS",
+          "language": "en-US",
+          "age_band": "35-44",
+          "eligible": 1,
+          "max_spend_usd": 145.0
+        },
+        {
+          "scope_id": "scope_224",
+          "case_id": "case_166",
+          "country": "US",
+          "region": "West Coast",
+          "audience": "New builders working from the supplied Lovable brief",
+          "platform": "YouTube",
+          "channel": "youtube_in_feed",
+          "device": "mobile",
+          "os": "Android",
+          "language": "en-US",
+          "age_band": "35-44",
+          "eligible": 0,
+          "max_spend_usd": null
+        }
+      ],
+      "ad_limits": []
+    },
+    "deliveries": [
+      {
+        "delivery_id": "delivery_669",
+        "scope_id": "scope_223",
+        "delivery_date": "2025-12-03",
+        "impressions": 97365,
+        "clicks": 3743,
+        "interactions": 4964,
+        "video_starts": 6795,
+        "spend_usd": 1050.3,
+        "ad_id": "ad_113"
+      },
+      {
+        "delivery_id": "delivery_670",
+        "scope_id": "scope_223",
+        "delivery_date": "2025-12-03",
+        "impressions": 97365,
+        "clicks": 4198,
+        "interactions": 5019,
+        "video_starts": 12645,
+        "spend_usd": 1050.3,
+        "ad_id": "ad_179"
+      },
+      {
+        "delivery_id": "delivery_671",
+        "scope_id": "scope_224",
+        "delivery_date": "2025-12-03",
+        "impressions": 72678,
+        "clicks": 3515,
+        "interactions": 4525,
+        "video_starts": 8469,
+        "spend_usd": 892.71,
+        "ad_id": "ad_114"
+      }
+    ],
+    "outcomes": [
+      {
+        "report_id": "outcome-report_1393",
+        "delivery_id": "delivery_669",
+        "event": "starter_project_created",
+        "stage": "funnel",
+        "count": 2187,
+        "reported_on": "2025-12-06",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_1394",
+        "delivery_id": "delivery_669",
+        "event": "verified_first_published_working_project",
+        "stage": "outcome",
+        "count": 99,
+        "reported_on": "2025-12-07",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_1395",
+        "delivery_id": "delivery_670",
+        "event": "starter_project_created",
+        "stage": "funnel",
+        "count": 2340,
+        "reported_on": "2025-12-05",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_1396",
+        "delivery_id": "delivery_670",
+        "event": "verified_first_published_working_project",
+        "stage": "outcome",
+        "count": 225,
+        "reported_on": "2025-12-07",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_1397",
+        "delivery_id": "delivery_671",
+        "event": "starter_project_created",
+        "stage": "funnel",
+        "count": 2194,
+        "reported_on": "2025-12-05",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_1398",
+        "delivery_id": "delivery_671",
+        "event": "verified_first_published_working_project",
+        "stage": "outcome",
+        "count": 270,
+        "reported_on": "2025-12-07",
+        "settles_on": null,
+        "measurement_definition": null
+      }
+    ],
+    "secondary_reports": [
+      {
+        "report_id": "secondary-report_764",
+        "delivery_id": "delivery_669",
+        "metric": "post_publish_verification_failure_rate",
+        "numerator": 99,
+        "denominator": 1125,
+        "window_days": 3,
+        "reported_on": "2025-12-13",
+        "settles_on": null
+      },
+      {
+        "report_id": "secondary-report_765",
+        "delivery_id": "delivery_670",
+        "metric": "post_publish_verification_failure_rate",
+        "numerator": 63,
+        "denominator": 738,
+        "window_days": 3,
+        "reported_on": "2025-12-13",
+        "settles_on": null
+      },
+      {
+        "report_id": "secondary-report_766",
+        "delivery_id": "delivery_671",
+        "metric": "post_publish_verification_failure_rate",
+        "numerator": 90,
+        "denominator": 1044,
+        "window_days": 3,
+        "reported_on": "2025-12-13",
+        "settles_on": null
+      }
+    ],
+    "ab_tests": [
+      {
+        "comparison_id": "ab-test_166",
+        "arm_id": "arm_01",
+        "delivery_id": "delivery_669",
+        "assignment_method": "Arm A drew its control group at random from “New builders working from the supplied Lovable brief”. Lovable ran this ad in Northeast on 2025-12-03.",
+        "changed_element": "This is the Lovable control in Northeast. The caption opens with “Ready to share your first Lovable project? Verify that the required workflow works, then publish it and…” The ad has no CTA label. Arm B contains the change. Added an opening line to the existing ad copy.",
+        "held_fixed": "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, CTA label, and total arm spend. The Lovable control ran on YouTube in feed in Northeast on 2025-12-03.",
+        "reported_on": "2025-12-12"
+      },
+      {
+        "comparison_id": "ab-test_166",
+        "arm_id": "arm_02",
+        "delivery_id": "delivery_670",
+        "assignment_method": "Arm B received a randomized share of “New builders working from the supplied Lovable brief”. Lovable ran this ad in Northeast on 2025-12-03.",
+        "changed_element": "This is the Lovable treatment in Northeast. The caption opens with “Run the required workflow before publishing your first project.” The ad has no CTA label. Added an opening line to the existing ad copy.",
+        "held_fixed": "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, CTA label, and total arm spend. The Lovable treatment ran on YouTube in feed in Northeast on 2025-12-03.",
+        "reported_on": "2025-12-12"
+      }
+    ],
+    "video_segments": [],
+    "ads": [
+      {
+        "ad_id": "ad_116",
+        "campaign_id": "campaign_24",
+        "ad_copy": null,
+        "cta": null,
+        "media_path": "media/lovable/tools-that-fit-15s-2671352843267916.mp4",
+        "ad_source": "campaign",
+        "brand": "Lovable"
+      },
+      {
+        "ad_id": "ad_113",
+        "campaign_id": "campaign_24",
+        "ad_copy": "Ready to share your first Lovable project? Verify that the required workflow works, then publish it and check the URL.",
+        "cta": null,
+        "media_path": "media/lovable/tools-that-fit-15s-2671352843267916.mp4",
+        "ad_source": "campaign",
+        "brand": "Lovable"
+      },
+      {
+        "ad_id": "ad_115",
+        "campaign_id": "campaign_24",
+        "ad_copy": null,
+        "cta": null,
+        "media_path": "media/lovable/tools-that-fit-35s-1553684446562893.mp4",
+        "ad_source": "campaign",
+        "brand": "Lovable"
+      },
+      {
+        "ad_id": "ad_114",
+        "campaign_id": "campaign_24",
+        "ad_copy": "Start with the example brief and build a working version in Lovable. Check the starter workflow before you publish.",
+        "cta": null,
+        "media_path": "media/lovable/tools-that-fit-15s-2671352843267916.mp4",
+        "ad_source": "campaign",
+        "brand": "Lovable"
+      },
+      {
+        "ad_id": "ad_179",
+        "campaign_id": "campaign_24",
+        "ad_copy": "Run the required workflow before publishing your first project.\nReady to share your first Lovable project? Verify that the required workflow works, then publish it and check the URL.",
+        "cta": null,
+        "media_path": "media/lovable/tools-that-fit-15s-2671352843267916.mp4",
+        "ad_source": "campaign",
+        "brand": "Lovable"
+      },
+      {
+        "ad_id": "ad_180",
+        "campaign_id": "campaign_24",
+        "ad_copy": "Run the required workflow before publishing your first project.\nReady to share your first Lovable project? Verify that the required workflow works, then publish it and check the URL.",
+        "cta": "Learn More",
+        "media_path": "media/lovable/tools-that-fit-15s-2671352843267916.mp4",
+        "ad_source": "campaign",
+        "brand": "Lovable"
+      },
+      {
+        "ad_id": "ad_199",
+        "campaign_id": "campaign_24",
+        "ad_copy": "Build the assigned starter workflow, check that it works, and verify the URL after you publish.",
+        "cta": null,
+        "media_path": "media/lovable/tools-that-fit-15s-2671352843267916.mp4",
+        "ad_source": "campaign",
+        "brand": "Lovable"
+      },
+      {
+        "ad_id": "ad_198",
+        "campaign_id": "campaign_24",
+        "ad_copy": "Build the assigned starter workflow, check that it works, and verify the URL after you publish.",
+        "cta": null,
+        "media_path": "media/lovable/tools-that-fit-15s-2671352843267916.mp4",
+        "ad_source": "campaign",
+        "brand": "Lovable"
+      }
+    ],
+    "creative_analysis": {
+      "media/lovable/tools-that-fit-15s-2671352843267916.mp4": {
+        "status": "analyzed",
+        "model": "gemini-2.5-flash",
+        "analysis": {
+          "scenes_objects": [
+            "Animated group chat screen with shift-swapping messages",
+            "Prompt typing box: 'Create a shared shift schedule with attendance and leave'",
+            "Clean shift management dashboard showing team members, calendar dates, shifts, and time-off requests",
+            "Branded outro screen with Lovable logo"
+          ],
+          "opening_timestamp_moments": {
+            "00:00": "Still sorting shifts in the group chat?"
+          },
+          "on_screen_text_copy": [
+            "Still sorting shifts in the group chat?",
+            "Create a shared shift schedule with attendance and leave",
+            "One schedule the whole team can see",
+            "Build what you need with Lovable"
+          ],
+          "offer": "Create a shared shift schedule with attendance and leave",
+          "cta": "Build what you need with Lovable",
+          "audience_cues": [
+            "Typing animation simulating prompt generation",
+            "Interactive UI elements (hover/cursor movement, checking in, approving time off)"
+          ],
+          "testable_edit": "Test starting directly with the dashboard UI instead of the group chat animation to see if it increases immediate clarity."
+        }
+      },
+      "media/lovable/tools-that-fit-35s-1553684446562893.mp4": {
+        "status": "analyzed",
+        "model": "gemini-2.5-flash",
+        "analysis": {
+          "scenes_objects": [
+            {
+              "timestamp": "00:00",
+              "description": "A man talking directly to the camera in a room with paintings and shelves in the background"
+            },
+            {
+              "timestamp": "00:07",
+              "description": "A laptop screen showing a website builder interface (Lovable)"
+            },
+            {
+              "timestamp": "00:18",
+              "description": "The man holding a red smartphone and speaking"
+            },
+            {
+              "timestamp": "00:23",
+              "description": "Close-up of laptop screen displaying a chat bot and calendar appointment interaction"
+            },
+            {
+              "timestamp": "00:30",
+              "description": "The man holding the red smartphone, concluding the video"
+            }
+          ],
+          "on_screen_text": [
+            "if you run a salon",
+            "half of your clients",
+            "book appointments",
+            "after you've closed.",
+            "they've already booked",
+            "somewhere else.",
+            "So I built this on Lovable.",
+            "I asked it to build",
+            "a booking assistant",
+            "customers,",
+            "checks availability,",
+            "and takes deposits.",
+            "And I didn't set",
+            "anything up",
+            "for the AI part,",
+            "I just asked for it.",
+            "Now I'll be the customer.",
+            "“Hi, how much is",
+            "a balayage and do",
+            "you have anything",
+            "for Thursday?”",
+            "It clearly understood",
+            "my voice note,",
+            "answered with prices,",
+            "and found a slot",
+            "and sent a deposit link.",
+            "And I just wake up",
+            "to the booking.",
+            "Your phone should",
+            "not be your receptionist",
+            "build one on Lovable.",
+            "The links down below."
+          ],
+          "offer": "AI booking assistant for salons built via Lovable",
+          "cta": "Build an AI booking assistant on Lovable (link in bio/description)",
+          "audience_cues": "Salons, small business owners, service providers losing bookings after hours",
+          "testable_edit": "Replace the man's initial direct-to-camera intro with a screen recording of late-night missed calls/messages to hook business owners instantly."
+        }
+      }
+    },
+    "peer_scopes": [],
+    "request": {
+      "case_id": "case_166",
+      "campaign_id": "campaign_24",
+      "question": "The account team credits a single creative edit for the improvement in verified first published working projects. What can we claim and where could we repeat it? Count one first published project per builder after its URL and prescribed workflow are verified.",
+      "as_of": "2026-02-07",
+      "decision_deadline": "2026-02-10",
+      "budget_usd": "145",
+      "objective": "cost_per_outcome",
+      "success_event": "verified_first_published_working_project",
+      "outcome_value_usd": "",
+      "incentive_cost_usd": "",
+      "secondary_metric": "post_publish_verification_failure_rate",
+      "secondary_operator": "<=",
+      "secondary_limit_pct": "10"
+    },
+    "candidate_summary": [
+      {
+        "ad_variant_id": "ad_179",
+        "scope_id": "scope_223",
+        "region": "Northeast",
+        "audience": "New builders working from the supplied Lovable brief",
+        "eligible": true,
+        "scope_cap_usd": 145.0,
+        "ad_cap_usd": 145.0,
+        "delivery_ids": [
+          "delivery_670"
+        ],
+        "spend_usd": 1050.3,
+        "qualifying_outcomes": 225,
+        "primary_metric": "cost_per_outcome",
+        "primary_value": 4.668,
+        "attributed_value_usd": null,
+        "net_value_after_incentives_usd": null,
+        "roas": null,
+        "primary_status": "confirmed",
+        "secondary_metric": "post_publish_verification_failure_rate",
+        "secondary_numerator": 63,
+        "secondary_denominator": 738,
+        "secondary_value_pct": 8.5366,
+        "secondary_status": "confirmed",
+        "secondary_operator": "<=",
+        "secondary_limit_pct": 10.0,
+        "meets_secondary_limit": true,
+        "fundable": true,
+        "exclusion_reasons": [],
+        "source_ids": [
+          "outcome-report_1396",
+          "secondary-report_765",
+          "delivery_670"
+        ],
+        "creative": {
+          "copy": "Run the required workflow before publishing your first project.\nReady to share your first Lovable project? Verify that the required workflow works, then publish it and check the URL.",
+          "cta": null,
+          "media_path": "media/lovable/tools-that-fit-15s-2671352843267916.mp4"
+        },
+        "rank_in_scope": 1,
+        "recommended_for_scope": true,
+        "recommended_allocation_usd": 145.0
+      },
+      {
+        "ad_variant_id": "ad_113",
+        "scope_id": "scope_223",
+        "region": "Northeast",
+        "audience": "New builders working from the supplied Lovable brief",
+        "eligible": true,
+        "scope_cap_usd": 145.0,
+        "ad_cap_usd": 145.0,
+        "delivery_ids": [
+          "delivery_669"
+        ],
+        "spend_usd": 1050.3,
+        "qualifying_outcomes": 99,
+        "primary_metric": "cost_per_outcome",
+        "primary_value": 10.6091,
+        "attributed_value_usd": null,
+        "net_value_after_incentives_usd": null,
+        "roas": null,
+        "primary_status": "confirmed",
+        "secondary_metric": "post_publish_verification_failure_rate",
+        "secondary_numerator": 99,
+        "secondary_denominator": 1125,
+        "secondary_value_pct": 8.8,
+        "secondary_status": "confirmed",
+        "secondary_operator": "<=",
+        "secondary_limit_pct": 10.0,
+        "meets_secondary_limit": true,
+        "fundable": true,
+        "exclusion_reasons": [],
+        "source_ids": [
+          "outcome-report_1394",
+          "secondary-report_764",
+          "delivery_669"
+        ],
+        "creative": {
+          "copy": "Ready to share your first Lovable project? Verify that the required workflow works, then publish it and check the URL.",
+          "cta": null,
+          "media_path": "media/lovable/tools-that-fit-15s-2671352843267916.mp4"
+        },
+        "rank_in_scope": 2,
+        "recommended_for_scope": false
+      },
+      {
+        "ad_variant_id": "ad_114",
+        "scope_id": "scope_224",
+        "region": "West Coast",
+        "audience": "New builders working from the supplied Lovable brief",
+        "eligible": false,
+        "scope_cap_usd": null,
+        "ad_cap_usd": 0.0,
+        "delivery_ids": [
+          "delivery_671"
+        ],
+        "spend_usd": 892.71,
+        "qualifying_outcomes": 270,
+        "primary_metric": "cost_per_outcome",
+        "primary_value": 3.3063,
+        "attributed_value_usd": null,
+        "net_value_after_incentives_usd": null,
+        "roas": null,
+        "primary_status": "confirmed",
+        "secondary_metric": "post_publish_verification_failure_rate",
+        "secondary_numerator": 90,
+        "secondary_denominator": 1044,
+        "secondary_value_pct": 8.6207,
+        "secondary_status": "confirmed",
+        "secondary_operator": "<=",
+        "secondary_limit_pct": 10.0,
+        "meets_secondary_limit": true,
+        "fundable": false,
+        "exclusion_reasons": [
+          "scope_ineligible",
+          "no_spend_capacity"
+        ],
+        "source_ids": [
+          "outcome-report_1398",
+          "secondary-report_766",
+          "delivery_671"
+        ],
+        "creative": {
+          "copy": "Start with the example brief and build a working version in Lovable. Check the starter workflow before you publish.",
+          "cta": null,
+          "media_path": "media/lovable/tools-that-fit-15s-2671352843267916.mp4"
+        }
+      }
+    ]
+  },
+  "plan": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_179",
+        "scope_id": "scope_223",
+        "allocation_usd": 145.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [],
+    "rationale": "We can claim that adding an opening instruction line (\"Run the required workflow before publishing your first project.\") while keeping the media asset, audience eligibility, platform, and delivery dates fixed isolates the changed element and improves performance in Northeast (scope_223). Ad variant ad_179 achieved 225 qualifying outcomes at a cost of $4.668 per outcome, with a post-publish verification failure rate of 8.5366%, meeting the secondary limit of <=10% [outcome-report_1396, secondary-report_765, delivery_670]. Ad variant ad_113 ranked second with 99 outcomes at $10.6091 per outcome [outcome-report_1394, secondary-report_764, delivery_669]. Ad variant ad_114 in scope_224 is ineligible and has no spend capacity [outcome-report_1398, secondary-report_766, delivery_671]. We can repeat the successful creative edit in Northeast (scope_223), which is the only eligible scope. Ad_179 is funded up to its recommended allocation of $145.0, perfectly exhausting the campaign budget."
+  },
+  "verification_issues": [],
+  "elapsed_seconds": 5.495
+}

@@ -1,0 +1,738 @@
+{
+  "case_id": "case_283",
+  "request": {
+    "case_id": "case_283",
+    "campaign_id": "campaign_09",
+    "question": "Can we use Google Pixel to set an engagement target for the next creative test? Which client spend still makes sense for retained Fold8 switcher orders? Use delivery_2143 as the reference extract for this review. Suggest one idea from the peer creative and cite the detail that inspired it. Count one paid and fulfilled Fold8 switcher order per eligible household if the order is kept through the return window.",
+    "as_of": "2026-03-28",
+    "decision_deadline": "2026-03-31",
+    "budget_usd": "160",
+    "objective": "cost_per_outcome",
+    "success_event": "retained_eligible_fold8_switcher_order",
+    "outcome_value_usd": "",
+    "incentive_cost_usd": "",
+    "secondary_metric": "eligible_fold8_return_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": "10"
+  },
+  "model": "gemini-2.5-flash",
+  "evidence": {
+    "brief": "",
+    "scopes_and_limits": {
+      "scopes": [
+        {
+          "scope_id": "scope_1210",
+          "case_id": "case_283",
+          "country": "US",
+          "region": "California",
+          "audience": "Fold8 shoppers checking how to move photos and files",
+          "platform": "Facebook",
+          "channel": "facebook_feed",
+          "device": "mobile",
+          "os": "iOS",
+          "language": "en-US",
+          "age_band": "18+",
+          "eligible": 1,
+          "max_spend_usd": 160.0
+        },
+        {
+          "scope_id": "scope_1211",
+          "case_id": "case_283",
+          "country": "US",
+          "region": "Texas",
+          "audience": "Fold8 shoppers checking how to move photos and files",
+          "platform": "Facebook",
+          "channel": "facebook_feed",
+          "device": "mobile",
+          "os": "Android",
+          "language": "en-US",
+          "age_band": "18+",
+          "eligible": 0,
+          "max_spend_usd": null
+        }
+      ],
+      "ad_limits": []
+    },
+    "deliveries": [
+      {
+        "delivery_id": "delivery_2140",
+        "scope_id": "scope_1210",
+        "delivery_date": "2026-03-17",
+        "impressions": 111917,
+        "clicks": 2574,
+        "interactions": 3497,
+        "video_starts": 24206,
+        "spend_usd": 1349.4,
+        "ad_id": "ad_41"
+      },
+      {
+        "delivery_id": "delivery_2141",
+        "scope_id": "scope_1210",
+        "delivery_date": "2026-03-17",
+        "impressions": 94604,
+        "clicks": 2751,
+        "interactions": 3484,
+        "video_starts": 24492,
+        "spend_usd": 1349.4,
+        "ad_id": "ad_42"
+      },
+      {
+        "delivery_id": "delivery_2142",
+        "scope_id": "scope_1211",
+        "delivery_date": "2026-02-17",
+        "impressions": 82122,
+        "clicks": 2306,
+        "interactions": 2964,
+        "video_starts": 27404,
+        "spend_usd": 1589.25,
+        "ad_id": "ad_42"
+      },
+      {
+        "delivery_id": "delivery_728",
+        "scope_id": "scope_265",
+        "delivery_date": "2026-03-19",
+        "impressions": 90176,
+        "clicks": 2148,
+        "interactions": 2796,
+        "video_starts": null,
+        "spend_usd": 1493.52,
+        "ad_id": "ad_44"
+      },
+      {
+        "delivery_id": "delivery_729",
+        "scope_id": "scope_266",
+        "delivery_date": "2026-03-18",
+        "impressions": 94592,
+        "clicks": 1989,
+        "interactions": 2509,
+        "video_starts": null,
+        "spend_usd": 1250.08,
+        "ad_id": "ad_44"
+      },
+      {
+        "delivery_id": "delivery_2064",
+        "scope_id": "scope_1153",
+        "delivery_date": "2026-03-17",
+        "impressions": 141135,
+        "clicks": 3045,
+        "interactions": 6210,
+        "video_starts": null,
+        "spend_usd": 1531.2,
+        "ad_id": "ad_44"
+      },
+      {
+        "delivery_id": "delivery_2143",
+        "scope_id": "scope_1209",
+        "delivery_date": "2026-03-17",
+        "impressions": 101050,
+        "clicks": 4140,
+        "interactions": 5300,
+        "video_starts": null,
+        "spend_usd": 1080.0,
+        "ad_id": "ad_44"
+      }
+    ],
+    "outcomes": [
+      {
+        "report_id": "outcome-report_1057",
+        "delivery_id": "delivery_728",
+        "event": "next_step_started",
+        "stage": "funnel",
+        "count": 492,
+        "reported_on": "2026-03-22",
+        "settles_on": null,
+        "measurement_definition": "Tracked starts of the next step in the peer exercise."
+      },
+      {
+        "report_id": "outcome-report_1058",
+        "delivery_id": "delivery_728",
+        "event": "completed_messaging_feature_demo",
+        "stage": "outcome",
+        "count": 156,
+        "reported_on": "2026-03-22",
+        "settles_on": null,
+        "measurement_definition": "A verified completion of the messaging feature demo."
+      },
+      {
+        "report_id": "outcome-report_1059",
+        "delivery_id": "delivery_729",
+        "event": "next_step_started",
+        "stage": "funnel",
+        "count": 572,
+        "reported_on": "2026-03-21",
+        "settles_on": null,
+        "measurement_definition": "Tracked starts of the next step in the peer exercise."
+      },
+      {
+        "report_id": "outcome-report_1060",
+        "delivery_id": "delivery_729",
+        "event": "completed_messaging_feature_demo",
+        "stage": "outcome",
+        "count": 104,
+        "reported_on": "2026-03-21",
+        "settles_on": null,
+        "measurement_definition": "A verified completion of the messaging feature demo."
+      },
+      {
+        "report_id": "outcome-report_4337",
+        "delivery_id": "delivery_2064",
+        "event": "engagement_interaction",
+        "stage": "funnel",
+        "count": 6210,
+        "reported_on": "2026-03-18",
+        "settles_on": null,
+        "measurement_definition": "All counted interactions, including clicks and reactions. Reporting window 2026-03-04 through 2026-03-17."
+      },
+      {
+        "report_id": "outcome-report_4338",
+        "delivery_id": "delivery_2064",
+        "event": "completed_messaging_feature_demo",
+        "stage": "outcome",
+        "count": 120,
+        "reported_on": "2026-03-20",
+        "settles_on": null,
+        "measurement_definition": "Google Pixel campaign outcome. A verified completion of the messaging feature demo."
+      },
+      {
+        "report_id": "outcome-report_4493",
+        "delivery_id": "delivery_2140",
+        "event": "featured_fold8_order_placed",
+        "stage": "funnel",
+        "count": 507,
+        "reported_on": "2026-03-18",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_4494",
+        "delivery_id": "delivery_2140",
+        "event": "retained_eligible_fold8_switcher_order",
+        "stage": "outcome",
+        "count": 195,
+        "reported_on": "2026-03-25",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_4495",
+        "delivery_id": "delivery_2141",
+        "event": "featured_fold8_order_placed",
+        "stage": "funnel",
+        "count": 567,
+        "reported_on": "2026-03-19",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_4496",
+        "delivery_id": "delivery_2141",
+        "event": "retained_eligible_fold8_switcher_order",
+        "stage": "outcome",
+        "count": 143,
+        "reported_on": "2026-03-25",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_4497",
+        "delivery_id": "delivery_2142",
+        "event": "featured_fold8_order_placed",
+        "stage": "funnel",
+        "count": 494,
+        "reported_on": "2026-02-19",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_4498",
+        "delivery_id": "delivery_2142",
+        "event": "retained_eligible_fold8_switcher_order",
+        "stage": "outcome",
+        "count": 325,
+        "reported_on": "2026-02-25",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_4499",
+        "delivery_id": "delivery_2140",
+        "event": "outbound_click",
+        "stage": "funnel",
+        "count": 2574,
+        "reported_on": "2026-03-18",
+        "settles_on": null,
+        "measurement_definition": "Paid outbound clicks. Reporting window 2026-03-11 through 2026-03-17."
+      },
+      {
+        "report_id": "outcome-report_4500",
+        "delivery_id": "delivery_2143",
+        "event": "outbound_click",
+        "stage": "funnel",
+        "count": 4140,
+        "reported_on": "2026-03-18",
+        "settles_on": null,
+        "measurement_definition": "Paid outbound clicks. Reporting window 2026-03-11 through 2026-03-17."
+      },
+      {
+        "report_id": "outcome-report_4501",
+        "delivery_id": "delivery_2143",
+        "event": "completed_messaging_feature_demo",
+        "stage": "outcome",
+        "count": 80,
+        "reported_on": "2026-03-20",
+        "settles_on": null,
+        "measurement_definition": "Google Pixel campaign outcome. A verified completion of the messaging feature demo."
+      }
+    ],
+    "secondary_reports": [
+      {
+        "report_id": "secondary-report_590",
+        "delivery_id": "delivery_728",
+        "metric": "demo_error_rate",
+        "numerator": 0,
+        "denominator": 252,
+        "window_days": 3,
+        "reported_on": "2026-03-23",
+        "settles_on": null
+      },
+      {
+        "report_id": "secondary-report_591",
+        "delivery_id": "delivery_729",
+        "metric": "demo_error_rate",
+        "numerator": 0,
+        "denominator": 273,
+        "window_days": 3,
+        "reported_on": "2026-03-22",
+        "settles_on": null
+      },
+      {
+        "report_id": "secondary-report_2185",
+        "delivery_id": "delivery_2140",
+        "metric": "eligible_fold8_return_rate",
+        "numerator": 39,
+        "denominator": 507,
+        "window_days": 7,
+        "reported_on": "2026-03-25",
+        "settles_on": null
+      },
+      {
+        "report_id": "secondary-report_2186",
+        "delivery_id": "delivery_2141",
+        "metric": "eligible_fold8_return_rate",
+        "numerator": 45,
+        "denominator": 567,
+        "window_days": 7,
+        "reported_on": "2026-03-25",
+        "settles_on": null
+      },
+      {
+        "report_id": "secondary-report_2187",
+        "delivery_id": "delivery_2142",
+        "metric": "eligible_fold8_return_rate",
+        "numerator": 38,
+        "denominator": 494,
+        "window_days": 7,
+        "reported_on": "2026-02-24",
+        "settles_on": null
+      }
+    ],
+    "ab_tests": [],
+    "video_segments": [],
+    "ads": [
+      {
+        "ad_id": "ad_41",
+        "campaign_id": "campaign_09",
+        "ad_copy": "Curious what happens to your group chats when you switch? See how conversations carry over to the Galaxy Z Fold8.",
+        "cta": "Learn More",
+        "media_path": "media/samsung/fold8-keep-group-chats-1127073049896464.mp4",
+        "ad_source": "campaign",
+        "brand": "Samsung"
+      },
+      {
+        "ad_id": "ad_42",
+        "campaign_id": "campaign_09",
+        "ad_copy": "Share photos with your friends on different phones. See how Quick Share works on the Galaxy Z Fold8.",
+        "cta": "Learn More",
+        "media_path": "media/samsung/fold8-quick-share-2640137879781161.mp4",
+        "ad_source": "campaign",
+        "brand": "Samsung"
+      },
+      {
+        "ad_id": "ad_45",
+        "campaign_id": "campaign_09",
+        "ad_copy": "Easy sharing takes weight off your chest. Quick Share is AirDrop capable on Galaxy Z Fold8. The all-new Galaxy Z Fold8 It’s time to switch",
+        "cta": "Learn More",
+        "media_path": "media/samsung/fold8-quick-share-2640137879781161.mp4",
+        "ad_source": "campaign",
+        "brand": "Samsung"
+      },
+      {
+        "ad_id": "ad_44",
+        "campaign_id": "campaign_09",
+        "ad_copy": "Your inner circle just got brighter. HiLight now glows with Google Messages and @WhatsApp 🔦",
+        "cta": "Learn more",
+        "media_path": "media/google-pixel/hilight-messaging-feature-preview-1961730711459941.jpg",
+        "ad_source": "peer",
+        "brand": "Google Pixel"
+      },
+      {
+        "ad_id": "ad_43",
+        "campaign_id": "campaign_09",
+        "ad_copy": "Switch teams, not group chats. Keep your crew and the conversations going on Galaxy Z Fold8. The all-new Galaxy Z Fold8 It’s time to switch",
+        "cta": "Learn More",
+        "media_path": "media/samsung/fold8-keep-group-chats-1127073049896464.mp4",
+        "ad_source": "campaign",
+        "brand": "Samsung"
+      },
+      {
+        "ad_id": "ad_156",
+        "campaign_id": "campaign_09",
+        "ad_copy": "See what happens to your group chats when you switch to the Fold8.\nCurious what happens to your group chats when you switch? See how conversations carry over to the Galaxy Z Fold8.",
+        "cta": "Learn More",
+        "media_path": "media/samsung/fold8-keep-group-chats-1127073049896464.mp4",
+        "ad_source": "campaign",
+        "brand": "Samsung"
+      },
+      {
+        "ad_id": "ad_195",
+        "campaign_id": "campaign_09",
+        "ad_copy": "Explore what you can do on the Galaxy Z Fold8.",
+        "cta": "Learn More",
+        "media_path": "media/samsung/fold8-quick-share-2640137879781161.mp4",
+        "ad_source": "campaign",
+        "brand": "Samsung"
+      },
+      {
+        "ad_id": "ad_194",
+        "campaign_id": "campaign_09",
+        "ad_copy": "Explore what you can do on the Galaxy Z Fold8.",
+        "cta": "Learn More",
+        "media_path": "media/samsung/fold8-quick-share-2640137879781161.mp4",
+        "ad_source": "campaign",
+        "brand": "Samsung"
+      }
+    ],
+    "creative_analysis": {
+      "media/samsung/fold8-keep-group-chats-1127073049896464.mp4": {
+        "status": "analyzed",
+        "model": "gemini-2.5-flash",
+        "analysis": {
+          "scenes_objects": [
+            "A therapist office scene with a woman therapist and two men sitting on a couch.",
+            "One man holds a smartphone and talks about RCS messaging features.",
+            "Product shot of two Samsung Galaxy Z Fold phones on a wooden table."
+          ],
+          "opening_timestamp_moments": [
+            {
+              "timestamp": "00:00",
+              "description": "Woman therapist listening intently with Samsung presents on-screen text."
+            }
+          ],
+          "on_screen_text_copy": [
+            "Samsung presents",
+            "The all-new Galaxy Z Fold8 Ultra | Fold8 with RCS Messaging"
+          ],
+          "offer": "Upgrade to a better phone, keep the group chats",
+          "cta": "Samsung logo at the end",
+          "audience_cues": [
+            "Humorous therapy group setting discussing green bubble anxiety.",
+            "Conversational tone highlighting smartphone features like emoji reactions and high-res transfers."
+          ],
+          "testable_edit": "Test starting the video directly with the product reveal instead of the therapist skit."
+        }
+      },
+      "media/samsung/fold8-quick-share-2640137879781161.mp4": {
+        "status": "analyzed",
+        "model": "gemini-2.5-flash",
+        "analysis": {
+          "scenes": [
+            {
+              "timestamp": "00:00 - 00:02",
+              "description": "A woman and a man are sitting together on a couch, talking about switching phones."
+            },
+            {
+              "timestamp": "00:02 - 00:07",
+              "description": "Close-up of the man explaining his desire to freely airdrop and share photos with friends."
+            },
+            {
+              "timestamp": "00:07 - 00:11",
+              "description": "Demonstration of the Quick Share feature on a Samsung phone, highlighting its compatibility with airdrop."
+            },
+            {
+              "timestamp": "00:11 - 00:14",
+              "description": "The man expresses readiness to switch after learning about Quick Share, removing his shirt for comedic effect."
+            },
+            {
+              "timestamp": "00:14 - 00:15",
+              "description": "Display of the Samsung logo on a black screen."
+            }
+          ],
+          "objects": [
+            "Samsung Galaxy Z Fold8",
+            "Smartphones",
+            "Couch"
+          ],
+          "opening_moments": "A woman and man on a couch discussing phone switching.",
+          "on_screen_text": [
+            "Samsung presents switchers",
+            "Quick Share",
+            "The all-new Galaxy Z Fold8 Ultra | Fold8 with Quick Share",
+            "Samsung"
+          ],
+          "offer": "Introduction to the new Samsung Galaxy Z Fold8 with Quick Share feature.",
+          "cta": "Explore the all-new Galaxy Z Fold8 with Quick Share.",
+          "audience_cues": [
+            "Conversational tone",
+            "Humorous elements"
+          ],
+          "testable_edit": "Test different introductory hooks, such as starting directly with the phone feature demonstration instead of the conversation, to see if it improves viewer retention."
+        }
+      },
+      "media/google-pixel/hilight-messaging-feature-preview-1961730711459941.jpg": {
+        "status": "analyzed",
+        "model": "gemini-2.5-flash",
+        "analysis": {
+          "scenes_objects": [
+            "A close-up shot of a dark-faced smartwatch with a reddish-brown band against a pinkish background",
+            "A messaging bubble graphic overlaying the bottom of the smartwatch screen"
+          ],
+          "opening_timestamp_moments": {
+            "0:00": "Static image displaying the smartwatch with a glowing teal light reflection and a messaging bubble overlay"
+          },
+          "on_screen_text_copy": [
+            "You're glowing",
+            "10:01 AM"
+          ],
+          "offer": null,
+          "cta": null,
+          "audience_cues": [],
+          "possible_testable_edit": "Change the messaging app interface style or add a reply message bubble to create a conversation loop."
+        }
+      }
+    },
+    "peer_scopes": [
+      {
+        "scope_id": "scope_265",
+        "case_id": null,
+        "country": "US",
+        "region": "California",
+        "audience": "eligible Android feature explorers",
+        "platform": "Facebook",
+        "channel": "facebook_feed",
+        "device": "mobile",
+        "os": "iOS",
+        "language": "en",
+        "age_band": "18+",
+        "eligible": null,
+        "max_spend_usd": null
+      },
+      {
+        "scope_id": "scope_266",
+        "case_id": null,
+        "country": "US",
+        "region": "Texas",
+        "audience": "eligible Android feature explorers",
+        "platform": "Instagram",
+        "channel": "instagram_feed",
+        "device": "mobile",
+        "os": "Android",
+        "language": "en",
+        "age_band": "18+",
+        "eligible": null,
+        "max_spend_usd": null
+      },
+      {
+        "scope_id": "scope_1153",
+        "case_id": null,
+        "country": "US",
+        "region": "California",
+        "audience": "Fold8 shoppers checking how to move photos and files",
+        "platform": "Facebook",
+        "channel": "facebook_feed",
+        "device": "mobile",
+        "os": "iOS",
+        "language": "en-US",
+        "age_band": "18+",
+        "eligible": null,
+        "max_spend_usd": null
+      },
+      {
+        "scope_id": "scope_1209",
+        "case_id": null,
+        "country": "US",
+        "region": "California",
+        "audience": "Fold8 shoppers checking how to move photos and files",
+        "platform": "Facebook",
+        "channel": "facebook_feed",
+        "device": "mobile",
+        "os": "iOS",
+        "language": "en-US",
+        "age_band": "18+",
+        "eligible": null,
+        "max_spend_usd": null
+      }
+    ],
+    "request": {
+      "case_id": "case_283",
+      "campaign_id": "campaign_09",
+      "question": "Can we use Google Pixel to set an engagement target for the next creative test? Which client spend still makes sense for retained Fold8 switcher orders? Use delivery_2143 as the reference extract for this review. Suggest one idea from the peer creative and cite the detail that inspired it. Count one paid and fulfilled Fold8 switcher order per eligible household if the order is kept through the return window.",
+      "as_of": "2026-03-28",
+      "decision_deadline": "2026-03-31",
+      "budget_usd": "160",
+      "objective": "cost_per_outcome",
+      "success_event": "retained_eligible_fold8_switcher_order",
+      "outcome_value_usd": "",
+      "incentive_cost_usd": "",
+      "secondary_metric": "eligible_fold8_return_rate",
+      "secondary_operator": "<=",
+      "secondary_limit_pct": "10"
+    },
+    "candidate_summary": [
+      {
+        "ad_variant_id": "ad_41",
+        "scope_id": "scope_1210",
+        "region": "California",
+        "audience": "Fold8 shoppers checking how to move photos and files",
+        "eligible": true,
+        "scope_cap_usd": 160.0,
+        "ad_cap_usd": 160.0,
+        "delivery_ids": [
+          "delivery_2140"
+        ],
+        "spend_usd": 1349.4,
+        "qualifying_outcomes": 195,
+        "primary_metric": "cost_per_outcome",
+        "primary_value": 6.92,
+        "attributed_value_usd": null,
+        "net_value_after_incentives_usd": null,
+        "roas": null,
+        "primary_status": "confirmed",
+        "secondary_metric": "eligible_fold8_return_rate",
+        "secondary_numerator": 39,
+        "secondary_denominator": 507,
+        "secondary_value_pct": 7.6923,
+        "secondary_status": "confirmed",
+        "secondary_operator": "<=",
+        "secondary_limit_pct": 10.0,
+        "meets_secondary_limit": true,
+        "fundable": true,
+        "exclusion_reasons": [],
+        "source_ids": [
+          "outcome-report_4494",
+          "secondary-report_2185",
+          "delivery_2140"
+        ],
+        "creative": {
+          "copy": "Curious what happens to your group chats when you switch? See how conversations carry over to the Galaxy Z Fold8.",
+          "cta": "Learn More",
+          "media_path": "media/samsung/fold8-keep-group-chats-1127073049896464.mp4"
+        },
+        "rank_in_scope": 1,
+        "recommended_for_scope": true,
+        "recommended_allocation_usd": 160.0
+      },
+      {
+        "ad_variant_id": "ad_42",
+        "scope_id": "scope_1210",
+        "region": "California",
+        "audience": "Fold8 shoppers checking how to move photos and files",
+        "eligible": true,
+        "scope_cap_usd": 160.0,
+        "ad_cap_usd": 160.0,
+        "delivery_ids": [
+          "delivery_2141"
+        ],
+        "spend_usd": 1349.4,
+        "qualifying_outcomes": 143,
+        "primary_metric": "cost_per_outcome",
+        "primary_value": 9.4364,
+        "attributed_value_usd": null,
+        "net_value_after_incentives_usd": null,
+        "roas": null,
+        "primary_status": "confirmed",
+        "secondary_metric": "eligible_fold8_return_rate",
+        "secondary_numerator": 45,
+        "secondary_denominator": 567,
+        "secondary_value_pct": 7.9365,
+        "secondary_status": "confirmed",
+        "secondary_operator": "<=",
+        "secondary_limit_pct": 10.0,
+        "meets_secondary_limit": true,
+        "fundable": true,
+        "exclusion_reasons": [],
+        "source_ids": [
+          "outcome-report_4496",
+          "secondary-report_2186",
+          "delivery_2141"
+        ],
+        "creative": {
+          "copy": "Share photos with your friends on different phones. See how Quick Share works on the Galaxy Z Fold8.",
+          "cta": "Learn More",
+          "media_path": "media/samsung/fold8-quick-share-2640137879781161.mp4"
+        },
+        "rank_in_scope": 2,
+        "recommended_for_scope": false
+      },
+      {
+        "ad_variant_id": "ad_42",
+        "scope_id": "scope_1211",
+        "region": "Texas",
+        "audience": "Fold8 shoppers checking how to move photos and files",
+        "eligible": false,
+        "scope_cap_usd": null,
+        "ad_cap_usd": 0.0,
+        "delivery_ids": [
+          "delivery_2142"
+        ],
+        "spend_usd": 1589.25,
+        "qualifying_outcomes": 325,
+        "primary_metric": "cost_per_outcome",
+        "primary_value": 4.89,
+        "attributed_value_usd": null,
+        "net_value_after_incentives_usd": null,
+        "roas": null,
+        "primary_status": "confirmed",
+        "secondary_metric": "eligible_fold8_return_rate",
+        "secondary_numerator": 38,
+        "secondary_denominator": 494,
+        "secondary_value_pct": 7.6923,
+        "secondary_status": "confirmed",
+        "secondary_operator": "<=",
+        "secondary_limit_pct": 10.0,
+        "meets_secondary_limit": true,
+        "fundable": false,
+        "exclusion_reasons": [
+          "scope_ineligible",
+          "no_spend_capacity"
+        ],
+        "source_ids": [
+          "outcome-report_4498",
+          "secondary-report_2187",
+          "delivery_2142"
+        ],
+        "creative": {
+          "copy": "Share photos with your friends on different phones. See how Quick Share works on the Galaxy Z Fold8.",
+          "cta": "Learn More",
+          "media_path": "media/samsung/fold8-quick-share-2640137879781161.mp4"
+        }
+      }
+    ]
+  },
+  "plan": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_41",
+        "scope_id": "scope_1210",
+        "allocation_usd": 160.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [],
+    "rationale": "Evidence-based allocation with conservative constraint checks."
+  },
+  "verification_issues": [],
+  "elapsed_seconds": 10.331
+}

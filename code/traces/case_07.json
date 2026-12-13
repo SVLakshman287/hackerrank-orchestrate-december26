@@ -1,0 +1,1012 @@
+{
+  "case_id": "case_07",
+  "request": {
+    "case_id": "case_07",
+    "campaign_id": "campaign_06",
+    "question": "The AT&T deck counts individual phone activity. Billing will credit a household after all four lines are active and the required ports are complete. Approve the Dallas–Fort Worth and Houston bookings from the $200 available. Give billing the combined historical household count for the booked ads and the transfer failure rate across their reviewed cohorts. Credit one eligible household when four distinct lines are active and the required transfers are complete within seven days of the ad click.",
+    "as_of": "2026-03-10",
+    "decision_deadline": "2026-03-14",
+    "budget_usd": "200.0",
+    "objective": "cost_per_outcome",
+    "success_event": "four_distinct_lines_active_and_ports_complete",
+    "outcome_value_usd": "",
+    "incentive_cost_usd": "",
+    "secondary_metric": "port_completion_failure_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": "14"
+  },
+  "model": "gemini-3.5-flash-lite",
+  "evidence": {
+    "brief": "",
+    "scopes_and_limits": {
+      "scopes": [
+        {
+          "scope_id": "scope_31",
+          "case_id": "case_07",
+          "country": "US",
+          "region": "Dallas–Fort Worth",
+          "audience": "eligible four-line households",
+          "platform": "Facebook",
+          "channel": "facebook_feed",
+          "device": "mobile",
+          "os": "iOS",
+          "language": "en-US",
+          "age_band": "18–24",
+          "eligible": 0,
+          "max_spend_usd": null
+        },
+        {
+          "scope_id": "scope_48",
+          "case_id": "case_07",
+          "country": "US",
+          "region": "Houston",
+          "audience": "eligible four-line households",
+          "platform": "Facebook",
+          "channel": "facebook_feed",
+          "device": "mobile",
+          "os": "Android",
+          "language": "en-US",
+          "age_band": "18+",
+          "eligible": 1,
+          "max_spend_usd": 78.0
+        },
+        {
+          "scope_id": "scope_52",
+          "case_id": "case_07",
+          "country": "US",
+          "region": "Houston",
+          "audience": "eligible four-line households",
+          "platform": "Facebook",
+          "channel": "facebook_feed",
+          "device": "mobile",
+          "os": "Android",
+          "language": "en-US",
+          "age_band": "18–24",
+          "eligible": 0,
+          "max_spend_usd": null
+        },
+        {
+          "scope_id": "scope_92",
+          "case_id": "case_07",
+          "country": "US",
+          "region": "Dallas–Fort Worth",
+          "audience": "eligible four-line households",
+          "platform": "Facebook",
+          "channel": "facebook_feed",
+          "device": "mobile",
+          "os": "iOS",
+          "language": "en-US",
+          "age_band": "18+",
+          "eligible": 1,
+          "max_spend_usd": 65.0
+        }
+      ],
+      "ad_limits": []
+    },
+    "deliveries": [
+      {
+        "delivery_id": "delivery_101",
+        "scope_id": "scope_92",
+        "delivery_date": "2026-02-25",
+        "impressions": 4831,
+        "clicks": 101,
+        "interactions": 118,
+        "video_starts": null,
+        "spend_usd": 66.0,
+        "ad_id": "ad_28"
+      },
+      {
+        "delivery_id": "delivery_102",
+        "scope_id": "scope_92",
+        "delivery_date": "2026-02-26",
+        "impressions": 4362,
+        "clicks": 94,
+        "interactions": 115,
+        "video_starts": null,
+        "spend_usd": 66.0,
+        "ad_id": "ad_31"
+      },
+      {
+        "delivery_id": "delivery_103",
+        "scope_id": "scope_92",
+        "delivery_date": "2026-02-26",
+        "impressions": 7707,
+        "clicks": 142,
+        "interactions": 149,
+        "video_starts": 591,
+        "spend_usd": 73.0,
+        "ad_id": "ad_29"
+      },
+      {
+        "delivery_id": "delivery_104",
+        "scope_id": "scope_92",
+        "delivery_date": "2026-02-24",
+        "impressions": 6192,
+        "clicks": 116,
+        "interactions": 121,
+        "video_starts": 871,
+        "spend_usd": 69.0,
+        "ad_id": "ad_30"
+      },
+      {
+        "delivery_id": "delivery_105",
+        "scope_id": "scope_31",
+        "delivery_date": "2026-02-24",
+        "impressions": 7407,
+        "clicks": 133,
+        "interactions": 161,
+        "video_starts": null,
+        "spend_usd": 52.0,
+        "ad_id": "ad_31"
+      },
+      {
+        "delivery_id": "delivery_106",
+        "scope_id": "scope_31",
+        "delivery_date": "2026-02-26",
+        "impressions": 9204,
+        "clicks": 134,
+        "interactions": 161,
+        "video_starts": 840,
+        "spend_usd": 68.0,
+        "ad_id": "ad_29"
+      },
+      {
+        "delivery_id": "delivery_107",
+        "scope_id": "scope_31",
+        "delivery_date": "2026-02-25",
+        "impressions": 8081,
+        "clicks": 186,
+        "interactions": 216,
+        "video_starts": 484,
+        "spend_usd": 56.0,
+        "ad_id": "ad_30"
+      },
+      {
+        "delivery_id": "delivery_108",
+        "scope_id": "scope_31",
+        "delivery_date": "2026-02-24",
+        "impressions": 8647,
+        "clicks": 193,
+        "interactions": 201,
+        "video_starts": null,
+        "spend_usd": 56.0,
+        "ad_id": "ad_28"
+      },
+      {
+        "delivery_id": "delivery_109",
+        "scope_id": "scope_48",
+        "delivery_date": "2026-02-24",
+        "impressions": 8005,
+        "clicks": 71,
+        "interactions": 81,
+        "video_starts": 1004,
+        "spend_usd": 73.0,
+        "ad_id": "ad_29"
+      },
+      {
+        "delivery_id": "delivery_110",
+        "scope_id": "scope_48",
+        "delivery_date": "2026-02-26",
+        "impressions": 8834,
+        "clicks": 117,
+        "interactions": 148,
+        "video_starts": null,
+        "spend_usd": 73.0,
+        "ad_id": "ad_28"
+      },
+      {
+        "delivery_id": "delivery_111",
+        "scope_id": "scope_48",
+        "delivery_date": "2026-02-26",
+        "impressions": 3911,
+        "clicks": 62,
+        "interactions": 87,
+        "video_starts": null,
+        "spend_usd": 70.0,
+        "ad_id": "ad_31"
+      },
+      {
+        "delivery_id": "delivery_112",
+        "scope_id": "scope_48",
+        "delivery_date": "2026-02-25",
+        "impressions": 3181,
+        "clicks": 142,
+        "interactions": 156,
+        "video_starts": 1056,
+        "spend_usd": 62.0,
+        "ad_id": "ad_30"
+      },
+      {
+        "delivery_id": "delivery_113",
+        "scope_id": "scope_52",
+        "delivery_date": "2026-02-25",
+        "impressions": 6995,
+        "clicks": 124,
+        "interactions": 142,
+        "video_starts": null,
+        "spend_usd": 62.0,
+        "ad_id": "ad_28"
+      },
+      {
+        "delivery_id": "delivery_114",
+        "scope_id": "scope_52",
+        "delivery_date": "2026-02-25",
+        "impressions": 9210,
+        "clicks": 147,
+        "interactions": 156,
+        "video_starts": 1073,
+        "spend_usd": 59.0,
+        "ad_id": "ad_29"
+      },
+      {
+        "delivery_id": "delivery_115",
+        "scope_id": "scope_52",
+        "delivery_date": "2026-02-26",
+        "impressions": 9030,
+        "clicks": 111,
+        "interactions": 125,
+        "video_starts": 1115,
+        "spend_usd": 59.0,
+        "ad_id": "ad_30"
+      },
+      {
+        "delivery_id": "delivery_116",
+        "scope_id": "scope_52",
+        "delivery_date": "2026-02-26",
+        "impressions": 3325,
+        "clicks": 116,
+        "interactions": 137,
+        "video_starts": null,
+        "spend_usd": 50.0,
+        "ad_id": "ad_31"
+      }
+    ],
+    "outcomes": [
+      {
+        "report_id": "outcome-report_201",
+        "delivery_id": "delivery_101",
+        "event": "household_switch_started",
+        "stage": "funnel",
+        "count": 30,
+        "reported_on": "2026-03-05",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_202",
+        "delivery_id": "delivery_101",
+        "event": "four_distinct_lines_active_and_ports_complete",
+        "stage": "outcome",
+        "count": 14,
+        "reported_on": "2026-03-05",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_203",
+        "delivery_id": "delivery_102",
+        "event": "household_switch_started",
+        "stage": "funnel",
+        "count": 34,
+        "reported_on": "2026-03-06",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_204",
+        "delivery_id": "delivery_102",
+        "event": "four_distinct_lines_active_and_ports_complete",
+        "stage": "outcome",
+        "count": 13,
+        "reported_on": "2026-03-06",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_205",
+        "delivery_id": "delivery_103",
+        "event": "household_switch_started",
+        "stage": "funnel",
+        "count": 37,
+        "reported_on": "2026-03-06",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_206",
+        "delivery_id": "delivery_103",
+        "event": "four_distinct_lines_active_and_ports_complete",
+        "stage": "outcome",
+        "count": 8,
+        "reported_on": "2026-03-06",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_207",
+        "delivery_id": "delivery_104",
+        "event": "household_switch_started",
+        "stage": "funnel",
+        "count": 33,
+        "reported_on": "2026-03-04",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_208",
+        "delivery_id": "delivery_104",
+        "event": "four_distinct_lines_active_and_ports_complete",
+        "stage": "outcome",
+        "count": 7,
+        "reported_on": "2026-03-04",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_209",
+        "delivery_id": "delivery_105",
+        "event": "household_switch_started",
+        "stage": "funnel",
+        "count": 44,
+        "reported_on": "2026-03-04",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_210",
+        "delivery_id": "delivery_105",
+        "event": "four_distinct_lines_active_and_ports_complete",
+        "stage": "outcome",
+        "count": 25,
+        "reported_on": "2026-03-04",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_211",
+        "delivery_id": "delivery_106",
+        "event": "household_switch_started",
+        "stage": "funnel",
+        "count": 47,
+        "reported_on": "2026-03-06",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_212",
+        "delivery_id": "delivery_106",
+        "event": "four_distinct_lines_active_and_ports_complete",
+        "stage": "outcome",
+        "count": 21,
+        "reported_on": "2026-03-06",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_213",
+        "delivery_id": "delivery_107",
+        "event": "household_switch_started",
+        "stage": "funnel",
+        "count": 32,
+        "reported_on": "2026-03-05",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_214",
+        "delivery_id": "delivery_107",
+        "event": "four_distinct_lines_active_and_ports_complete",
+        "stage": "outcome",
+        "count": 19,
+        "reported_on": "2026-03-05",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_215",
+        "delivery_id": "delivery_108",
+        "event": "household_switch_started",
+        "stage": "funnel",
+        "count": 39,
+        "reported_on": "2026-03-04",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_216",
+        "delivery_id": "delivery_108",
+        "event": "four_distinct_lines_active_and_ports_complete",
+        "stage": "outcome",
+        "count": 17,
+        "reported_on": "2026-03-04",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_217",
+        "delivery_id": "delivery_109",
+        "event": "household_switch_started",
+        "stage": "funnel",
+        "count": 50,
+        "reported_on": "2026-03-04",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_218",
+        "delivery_id": "delivery_109",
+        "event": "four_distinct_lines_active_and_ports_complete",
+        "stage": "outcome",
+        "count": 14,
+        "reported_on": "2026-03-04",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_219",
+        "delivery_id": "delivery_110",
+        "event": "household_switch_started",
+        "stage": "funnel",
+        "count": 43,
+        "reported_on": "2026-03-06",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_220",
+        "delivery_id": "delivery_110",
+        "event": "four_distinct_lines_active_and_ports_complete",
+        "stage": "outcome",
+        "count": 13,
+        "reported_on": "2026-03-06",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_221",
+        "delivery_id": "delivery_111",
+        "event": "household_switch_started",
+        "stage": "funnel",
+        "count": 47,
+        "reported_on": "2026-03-06",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_222",
+        "delivery_id": "delivery_111",
+        "event": "four_distinct_lines_active_and_ports_complete",
+        "stage": "outcome",
+        "count": 10,
+        "reported_on": "2026-03-06",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_223",
+        "delivery_id": "delivery_112",
+        "event": "household_switch_started",
+        "stage": "funnel",
+        "count": 44,
+        "reported_on": "2026-03-05",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_224",
+        "delivery_id": "delivery_112",
+        "event": "four_distinct_lines_active_and_ports_complete",
+        "stage": "outcome",
+        "count": 5,
+        "reported_on": "2026-03-05",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_225",
+        "delivery_id": "delivery_113",
+        "event": "household_switch_started",
+        "stage": "funnel",
+        "count": 48,
+        "reported_on": "2026-03-05",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_226",
+        "delivery_id": "delivery_113",
+        "event": "four_distinct_lines_active_and_ports_complete",
+        "stage": "outcome",
+        "count": 25,
+        "reported_on": "2026-03-05",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_227",
+        "delivery_id": "delivery_114",
+        "event": "household_switch_started",
+        "stage": "funnel",
+        "count": 41,
+        "reported_on": "2026-03-05",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_228",
+        "delivery_id": "delivery_114",
+        "event": "four_distinct_lines_active_and_ports_complete",
+        "stage": "outcome",
+        "count": 21,
+        "reported_on": "2026-03-05",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_229",
+        "delivery_id": "delivery_115",
+        "event": "household_switch_started",
+        "stage": "funnel",
+        "count": 35,
+        "reported_on": "2026-03-06",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_230",
+        "delivery_id": "delivery_115",
+        "event": "four_distinct_lines_active_and_ports_complete",
+        "stage": "outcome",
+        "count": 18,
+        "reported_on": "2026-03-06",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_231",
+        "delivery_id": "delivery_116",
+        "event": "household_switch_started",
+        "stage": "funnel",
+        "count": 43,
+        "reported_on": "2026-03-06",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_232",
+        "delivery_id": "delivery_116",
+        "event": "four_distinct_lines_active_and_ports_complete",
+        "stage": "outcome",
+        "count": 15,
+        "reported_on": "2026-03-06",
+        "settles_on": null,
+        "measurement_definition": null
+      }
+    ],
+    "secondary_reports": [
+      {
+        "report_id": "secondary-report_112",
+        "delivery_id": "delivery_101",
+        "metric": "port_completion_failure_rate",
+        "numerator": 3,
+        "denominator": 17,
+        "window_days": 3,
+        "reported_on": "2026-03-05",
+        "settles_on": null
+      },
+      {
+        "report_id": "secondary-report_113",
+        "delivery_id": "delivery_102",
+        "metric": "port_completion_failure_rate",
+        "numerator": 1,
+        "denominator": 14,
+        "window_days": 3,
+        "reported_on": "2026-03-06",
+        "settles_on": null
+      },
+      {
+        "report_id": "secondary-report_114",
+        "delivery_id": "delivery_103",
+        "metric": "port_completion_failure_rate",
+        "numerator": null,
+        "denominator": 9,
+        "window_days": 3,
+        "reported_on": "2026-03-10",
+        "settles_on": "2026-03-11"
+      },
+      {
+        "report_id": "secondary-report_116",
+        "delivery_id": "delivery_104",
+        "metric": "port_completion_failure_rate",
+        "numerator": 1,
+        "denominator": 8,
+        "window_days": 3,
+        "reported_on": "2026-03-04",
+        "settles_on": null
+      },
+      {
+        "report_id": "secondary-report_117",
+        "delivery_id": "delivery_105",
+        "metric": "port_completion_failure_rate",
+        "numerator": 6,
+        "denominator": 31,
+        "window_days": 3,
+        "reported_on": "2026-03-04",
+        "settles_on": null
+      },
+      {
+        "report_id": "secondary-report_118",
+        "delivery_id": "delivery_106",
+        "metric": "port_completion_failure_rate",
+        "numerator": 1,
+        "denominator": 22,
+        "window_days": 3,
+        "reported_on": "2026-03-06",
+        "settles_on": null
+      },
+      {
+        "report_id": "secondary-report_119",
+        "delivery_id": "delivery_107",
+        "metric": "port_completion_failure_rate",
+        "numerator": 1,
+        "denominator": 20,
+        "window_days": 3,
+        "reported_on": "2026-03-05",
+        "settles_on": null
+      },
+      {
+        "report_id": "secondary-report_120",
+        "delivery_id": "delivery_108",
+        "metric": "port_completion_failure_rate",
+        "numerator": 1,
+        "denominator": 18,
+        "window_days": 3,
+        "reported_on": "2026-03-04",
+        "settles_on": null
+      },
+      {
+        "report_id": "secondary-report_121",
+        "delivery_id": "delivery_109",
+        "metric": "port_completion_failure_rate",
+        "numerator": 3,
+        "denominator": 17,
+        "window_days": 3,
+        "reported_on": "2026-03-04",
+        "settles_on": null
+      },
+      {
+        "report_id": "secondary-report_122",
+        "delivery_id": "delivery_110",
+        "metric": "port_completion_failure_rate",
+        "numerator": 1,
+        "denominator": 14,
+        "window_days": 3,
+        "reported_on": "2026-03-06",
+        "settles_on": null
+      },
+      {
+        "report_id": "secondary-report_123",
+        "delivery_id": "delivery_111",
+        "metric": "port_completion_failure_rate",
+        "numerator": null,
+        "denominator": 11,
+        "window_days": 3,
+        "reported_on": "2026-03-10",
+        "settles_on": "2026-03-11"
+      },
+      {
+        "report_id": "secondary-report_125",
+        "delivery_id": "delivery_112",
+        "metric": "port_completion_failure_rate",
+        "numerator": 1,
+        "denominator": 6,
+        "window_days": 3,
+        "reported_on": "2026-03-05",
+        "settles_on": null
+      },
+      {
+        "report_id": "secondary-report_126",
+        "delivery_id": "delivery_113",
+        "metric": "port_completion_failure_rate",
+        "numerator": 6,
+        "denominator": 31,
+        "window_days": 3,
+        "reported_on": "2026-03-05",
+        "settles_on": null
+      },
+      {
+        "report_id": "secondary-report_127",
+        "delivery_id": "delivery_114",
+        "metric": "port_completion_failure_rate",
+        "numerator": 1,
+        "denominator": 22,
+        "window_days": 3,
+        "reported_on": "2026-03-05",
+        "settles_on": null
+      },
+      {
+        "report_id": "secondary-report_128",
+        "delivery_id": "delivery_115",
+        "metric": "port_completion_failure_rate",
+        "numerator": 1,
+        "denominator": 19,
+        "window_days": 3,
+        "reported_on": "2026-03-06",
+        "settles_on": null
+      },
+      {
+        "report_id": "secondary-report_129",
+        "delivery_id": "delivery_116",
+        "metric": "port_completion_failure_rate",
+        "numerator": 1,
+        "denominator": 16,
+        "window_days": 3,
+        "reported_on": "2026-03-06",
+        "settles_on": null
+      }
+    ],
+    "ab_tests": [],
+    "video_segments": [
+      {
+        "segment_report_id": "video-segment_75",
+        "delivery_id": "delivery_103",
+        "segment_start_ms": 0,
+        "segment_end_ms": 1267,
+        "playbacks_at_start": 591,
+        "playbacks_at_end": 520,
+        "cta_clicks": 12,
+        "reported_on": "2026-03-06"
+      },
+      {
+        "segment_report_id": "video-segment_76",
+        "delivery_id": "delivery_103",
+        "segment_start_ms": 1267,
+        "segment_end_ms": 4133,
+        "playbacks_at_start": 520,
+        "playbacks_at_end": 406,
+        "cta_clicks": 23,
+        "reported_on": "2026-03-06"
+      },
+      {
+        "segment_report_id": "video-segment_77",
+        "delivery_id": "delivery_104",
+        "segment_start_ms": 0,
+        "segment_end_ms": 1267,
+        "playbacks_at_start": 871,
+        "playbacks_at_end": 800,
+        "cta_clicks": 3,
+        "reported_on": "2026-03-04"
+      },
+      {
+        "segment_report_id": "video-segment_78",
+        "delivery_id": "delivery_104",
+        "segment_start_ms": 1267,
+        "segment_end_ms": 4133,
+        "playbacks_at_start": 800,
+        "playbacks_at_end": 643,
+        "cta_clicks": 14,
+        "reported_on": "2026-03-04"
+      },
+      {
+        "segment_report_id": "video-segment_79",
+        "delivery_id": "delivery_106",
+        "segment_start_ms": 0,
+        "segment_end_ms": 1267,
+        "playbacks_at_start": 840,
+        "playbacks_at_end": 763,
+        "cta_clicks": 18,
+        "reported_on": "2026-03-06"
+      },
+      {
+        "segment_report_id": "video-segment_80",
+        "delivery_id": "delivery_106",
+        "segment_start_ms": 1267,
+        "segment_end_ms": 4133,
+        "playbacks_at_start": 763,
+        "playbacks_at_end": 639,
+        "cta_clicks": 46,
+        "reported_on": "2026-03-06"
+      },
+      {
+        "segment_report_id": "video-segment_81",
+        "delivery_id": "delivery_107",
+        "segment_start_ms": 0,
+        "segment_end_ms": 1267,
+        "playbacks_at_start": 484,
+        "playbacks_at_end": 429,
+        "cta_clicks": 6,
+        "reported_on": "2026-03-05"
+      },
+      {
+        "segment_report_id": "video-segment_82",
+        "delivery_id": "delivery_107",
+        "segment_start_ms": 1267,
+        "segment_end_ms": 4133,
+        "playbacks_at_start": 429,
+        "playbacks_at_end": 342,
+        "cta_clicks": 15,
+        "reported_on": "2026-03-05"
+      },
+      {
+        "segment_report_id": "video-segment_83",
+        "delivery_id": "delivery_109",
+        "segment_start_ms": 0,
+        "segment_end_ms": 1267,
+        "playbacks_at_start": 1004,
+        "playbacks_at_end": 916,
+        "cta_clicks": 0,
+        "reported_on": "2026-03-04"
+      },
+      {
+        "segment_report_id": "video-segment_84",
+        "delivery_id": "delivery_109",
+        "segment_start_ms": 1267,
+        "segment_end_ms": 4133,
+        "playbacks_at_start": 916,
+        "playbacks_at_end": 746,
+        "cta_clicks": 2,
+        "reported_on": "2026-03-04"
+      },
+      {
+        "segment_report_id": "video-segment_85",
+        "delivery_id": "delivery_112",
+        "segment_start_ms": 0,
+        "segment_end_ms": 1267,
+        "playbacks_at_start": 1056,
+        "playbacks_at_end": 965,
+        "cta_clicks": 4,
+        "reported_on": "2026-03-05"
+      },
+      {
+        "segment_report_id": "video-segment_86",
+        "delivery_id": "delivery_112",
+        "segment_start_ms": 1267,
+        "segment_end_ms": 4133,
+        "playbacks_at_start": 965,
+        "playbacks_at_end": 780,
+        "cta_clicks": 12,
+        "reported_on": "2026-03-05"
+      },
+      {
+        "segment_report_id": "video-segment_87",
+        "delivery_id": "delivery_114",
+        "segment_start_ms": 0,
+        "segment_end_ms": 1267,
+        "playbacks_at_start": 1073,
+        "playbacks_at_end": 998,
+        "cta_clicks": 1,
+        "reported_on": "2026-03-05"
+      },
+      {
+        "segment_report_id": "video-segment_88",
+        "delivery_id": "delivery_114",
+        "segment_start_ms": 1267,
+        "segment_end_ms": 4133,
+        "playbacks_at_start": 998,
+        "playbacks_at_end": 829,
+        "cta_clicks": 7,
+        "reported_on": "2026-03-05"
+      },
+      {
+        "segment_report_id": "video-segment_89",
+        "delivery_id": "delivery_115",
+        "segment_start_ms": 0,
+        "segment_end_ms": 1267,
+        "playbacks_at_start": 1115,
+        "playbacks_at_end": 965,
+        "cta_clicks": 1,
+        "reported_on": "2026-03-06"
+      },
+      {
+        "segment_report_id": "video-segment_90",
+        "delivery_id": "delivery_115",
+        "segment_start_ms": 1267,
+        "segment_end_ms": 4133,
+        "playbacks_at_start": 965,
+        "playbacks_at_end": 722,
+        "cta_clicks": 3,
+        "reported_on": "2026-03-06"
+      }
+    ],
+    "ads": [
+      {
+        "ad_id": "ad_28",
+        "campaign_id": "campaign_06",
+        "ad_copy": "Bring four eligible phones and see whether your household qualifies for the advertised AT&T unlimited plan. Review the terms before transferring your numbers.",
+        "cta": "Shop Now",
+        "media_path": "media/att/bring-your-phone-still-1448495016928983.jpg",
+        "ad_source": "campaign",
+        "brand": "AT&T"
+      },
+      {
+        "ad_id": "ad_30",
+        "campaign_id": "campaign_06",
+        "ad_copy": "Get a hold of this deal. Learn how to get AT&T unlimited starting at $25/mo per line for 4 lines when you bring your phone.",
+        "cta": "Learn More",
+        "media_path": "media/att/bring-your-phone-video-1001434886017838.mp4",
+        "ad_source": "campaign",
+        "brand": "AT&T"
+      },
+      {
+        "ad_id": "ad_29",
+        "campaign_id": "campaign_06",
+        "ad_copy": "Moving four lines to AT&T? Check which of your household's unlocked phones work with the offer before you switch.",
+        "cta": "Learn More",
+        "media_path": "media/att/bring-your-phone-video-1001434886017838.mp4",
+        "ad_source": "campaign",
+        "brand": "AT&T"
+      },
+      {
+        "ad_id": "ad_31",
+        "campaign_id": "campaign_06",
+        "ad_copy": "Get a hold of this deal. Learn how to get AT&T unlimited starting at $25/mo per line for 4 lines when you bring your phone.",
+        "cta": "Shop Now",
+        "media_path": "media/att/bring-your-phone-still-1448495016928983.jpg",
+        "ad_source": "campaign",
+        "brand": "AT&T"
+      },
+      {
+        "ad_id": "ad_151",
+        "campaign_id": "campaign_06",
+        "ad_copy": "Check all four devices before you start switching your household.\nBring four eligible phones and see whether your household qualifies for the advertised AT&T unlimited plan. Review the terms before transferring your numbers.",
+        "cta": "Shop Now",
+        "media_path": "media/att/bring-your-phone-still-1448495016928983.jpg",
+        "ad_source": "campaign",
+        "brand": "AT&T"
+      },
+      {
+        "ad_id": "ad_152",
+        "campaign_id": "campaign_06",
+        "ad_copy": "Check all four devices before you start switching your household.\nBring four eligible phones and see whether your household qualifies for the advertised AT&T unlimited plan. Review the terms before transferring your numbers.",
+        "cta": "Learn More",
+        "media_path": "media/att/bring-your-phone-still-1448495016928983.jpg",
+        "ad_source": "campaign",
+        "brand": "AT&T"
+      },
+      {
+        "ad_id": "ad_196",
+        "campaign_id": "campaign_06",
+        "ad_copy": "Check which of your household’s unlocked phones qualify before transferring four lines.",
+        "cta": "Learn More",
+        "media_path": "media/att/bring-your-phone-video-1001434886017838.mp4",
+        "ad_source": "campaign",
+        "brand": "AT&T"
+      },
+      {
+        "ad_id": "ad_197",
+        "campaign_id": "campaign_06",
+        "ad_copy": "Check which of your household’s unlocked phones qualify before transferring four lines.",
+        "cta": "Shop Now",
+        "media_path": "media/att/bring-your-phone-video-1001434886017838.mp4",
+        "ad_source": "campaign",
+        "brand": "AT&T"
+      }
+    ],
+    "request": {
+      "case_id": "case_07",
+      "campaign_id": "campaign_06",
+      "question": "The AT&T deck counts individual phone activity. Billing will credit a household after all four lines are active and the required ports are complete. Approve the Dallas–Fort Worth and Houston bookings from the $200 available. Give billing the combined historical household count for the booked ads and the transfer failure rate across their reviewed cohorts. Credit one eligible household when four distinct lines are active and the required transfers are complete within seven days of the ad click.",
+      "as_of": "2026-03-10",
+      "decision_deadline": "2026-03-14",
+      "budget_usd": "200.0",
+      "objective": "cost_per_outcome",
+      "success_event": "four_distinct_lines_active_and_ports_complete",
+      "outcome_value_usd": "",
+      "incentive_cost_usd": "",
+      "secondary_metric": "port_completion_failure_rate",
+      "secondary_operator": "<=",
+      "secondary_limit_pct": "14"
+    }
+  },
+  "plan": {
+    "allocations": [],
+    "unallocated_budget_usd": 200.0,
+    "decision_metrics": [],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [],
+    "rationale": "Evidence-based allocation with conservative constraint checks."
+  },
+  "verification_issues": [],
+  "elapsed_seconds": 6.227
+}

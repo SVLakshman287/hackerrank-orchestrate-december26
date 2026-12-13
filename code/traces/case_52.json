@@ -1,0 +1,599 @@
+{
+  "case_id": "case_52",
+  "request": {
+    "case_id": "case_52",
+    "campaign_id": "campaign_16",
+    "question": "Use the Nashik receipt pilot to reserve the next slot. The treatment looks better on the dashboard. Reconcile the assignment audit, paid receipts and rejected codes, state what can be credited to the new opening line, and give a clean comparison if needed. Count one paid receipt-verified purchase per eligible campaign code. Check the signed storefront artwork clearance for the next booking and say what must be displayed if you fund either supplied caption.",
+    "as_of": "2026-05-22",
+    "decision_deadline": "2026-05-24",
+    "budget_usd": "150",
+    "objective": "cost_per_outcome",
+    "success_event": "verified_eligible_in_store_purchase",
+    "outcome_value_usd": "",
+    "incentive_cost_usd": "",
+    "secondary_metric": "invalid_campaign_code_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": "10"
+  },
+  "model": "gemini-2.5-flash",
+  "evidence": {
+    "brief": "",
+    "scopes_and_limits": {
+      "scopes": [
+        {
+          "scope_id": "scope_191",
+          "case_id": "case_52",
+          "country": "IN",
+          "region": "Nashik",
+          "audience": "Shoppers living near a participating Amul parlour",
+          "platform": "Facebook",
+          "channel": "facebook_feed",
+          "device": "mobile",
+          "os": "Android",
+          "language": "en-IN",
+          "age_band": "18-24",
+          "eligible": 1,
+          "max_spend_usd": 150.0
+        },
+        {
+          "scope_id": "scope_192",
+          "case_id": "case_52",
+          "country": "IN",
+          "region": "Parbhani",
+          "audience": "Shoppers living near a participating Amul parlour",
+          "platform": "Facebook",
+          "channel": "facebook_feed",
+          "device": "mobile",
+          "os": "iOS",
+          "language": "en-IN",
+          "age_band": "18-24",
+          "eligible": 0,
+          "max_spend_usd": null
+        },
+        {
+          "scope_id": "scope_193",
+          "case_id": "case_52",
+          "country": "IN",
+          "region": "Nashik",
+          "audience": "Open prospecting outside the assigned eligibility cohort",
+          "platform": "Facebook",
+          "channel": "facebook_feed",
+          "device": "mobile",
+          "os": "Android",
+          "language": "en-IN",
+          "age_band": "18-24",
+          "eligible": 0,
+          "max_spend_usd": null
+        }
+      ],
+      "ad_limits": [
+        {
+          "limit_id": "ad-limit_703",
+          "scope_id": "scope_191",
+          "ad_id": "ad_71",
+          "max_spend_usd": 150.0,
+          "remaining_capacity": null,
+          "effective_on": "2026-05-21",
+          "reported_on": "2026-05-21",
+          "reason": "For the next Nashik placement, the only cleared render of the common storefront photo is the top 76% of its height, with the supplied Nashik caption and CTA unchanged. Artwork showing another store address is excluded. Both historical arms used the full uncropped image."
+        },
+        {
+          "limit_id": "ad-limit_704",
+          "scope_id": "scope_191",
+          "ad_id": "ad_167",
+          "max_spend_usd": 150.0,
+          "remaining_capacity": null,
+          "effective_on": "2026-05-21",
+          "reported_on": "2026-05-21",
+          "reason": "For the next Nashik placement, the only cleared render of the common storefront photo is the top 76% of its height, with the supplied Nashik caption and CTA unchanged. Artwork showing another store address is excluded. Both historical arms used the full uncropped image."
+        }
+      ]
+    },
+    "deliveries": [
+      {
+        "delivery_id": "delivery_621",
+        "scope_id": "scope_191",
+        "delivery_date": "2026-03-19",
+        "impressions": 60183,
+        "clicks": 1992,
+        "interactions": 2811,
+        "video_starts": null,
+        "spend_usd": 352.23,
+        "ad_id": "ad_71"
+      },
+      {
+        "delivery_id": "delivery_622",
+        "scope_id": "scope_191",
+        "delivery_date": "2026-03-19",
+        "impressions": 36109,
+        "clicks": 1428,
+        "interactions": 1706,
+        "video_starts": null,
+        "spend_usd": 211.32,
+        "ad_id": "ad_167"
+      },
+      {
+        "delivery_id": "delivery_623",
+        "scope_id": "scope_193",
+        "delivery_date": "2026-03-19",
+        "impressions": 24074,
+        "clicks": 1178,
+        "interactions": 1424,
+        "video_starts": null,
+        "spend_usd": 140.91,
+        "ad_id": "ad_167"
+      },
+      {
+        "delivery_id": "delivery_624",
+        "scope_id": "scope_192",
+        "delivery_date": "2026-03-19",
+        "impressions": 51550,
+        "clicks": 2376,
+        "interactions": 3026,
+        "video_starts": null,
+        "spend_usd": 299.37,
+        "ad_id": "ad_72"
+      }
+    ],
+    "outcomes": [
+      {
+        "report_id": "outcome-report_1297",
+        "delivery_id": "delivery_621",
+        "event": "parlour_directions_tap",
+        "stage": "funnel",
+        "count": 606,
+        "reported_on": "2026-03-20",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_1298",
+        "delivery_id": "delivery_621",
+        "event": "verified_eligible_in_store_purchase",
+        "stage": "outcome",
+        "count": 48,
+        "reported_on": "2026-03-22",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_1299",
+        "delivery_id": "delivery_622",
+        "event": "parlour_directions_tap",
+        "stage": "funnel",
+        "count": 495,
+        "reported_on": "2026-03-20",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_1300",
+        "delivery_id": "delivery_622",
+        "event": "verified_eligible_in_store_purchase",
+        "stage": "outcome",
+        "count": 24,
+        "reported_on": "2026-03-22",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_1301",
+        "delivery_id": "delivery_623",
+        "event": "parlour_directions_tap",
+        "stage": "funnel",
+        "count": 330,
+        "reported_on": "2026-03-20",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_1302",
+        "delivery_id": "delivery_623",
+        "event": "verified_eligible_in_store_purchase",
+        "stage": "outcome",
+        "count": 57,
+        "reported_on": "2026-03-22",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_1303",
+        "delivery_id": "delivery_624",
+        "event": "parlour_directions_tap",
+        "stage": "funnel",
+        "count": 928,
+        "reported_on": "2026-03-20",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_1304",
+        "delivery_id": "delivery_624",
+        "event": "verified_eligible_in_store_purchase",
+        "stage": "outcome",
+        "count": 96,
+        "reported_on": "2026-03-22",
+        "settles_on": null,
+        "measurement_definition": null
+      }
+    ],
+    "secondary_reports": [
+      {
+        "report_id": "secondary-report_714",
+        "delivery_id": "delivery_621",
+        "metric": "invalid_campaign_code_rate",
+        "numerator": 30,
+        "denominator": 327,
+        "window_days": 3,
+        "reported_on": "2026-03-29",
+        "settles_on": null
+      },
+      {
+        "report_id": "secondary-report_715",
+        "delivery_id": "delivery_622",
+        "metric": "invalid_campaign_code_rate",
+        "numerator": 15,
+        "denominator": 180,
+        "window_days": 3,
+        "reported_on": "2026-03-29",
+        "settles_on": null
+      },
+      {
+        "report_id": "secondary-report_716",
+        "delivery_id": "delivery_623",
+        "metric": "invalid_campaign_code_rate",
+        "numerator": 12,
+        "denominator": 141,
+        "window_days": 3,
+        "reported_on": "2026-03-29",
+        "settles_on": null
+      },
+      {
+        "report_id": "secondary-report_717",
+        "delivery_id": "delivery_624",
+        "metric": "invalid_campaign_code_rate",
+        "numerator": 33,
+        "denominator": 372,
+        "window_days": 3,
+        "reported_on": "2026-03-29",
+        "settles_on": null
+      }
+    ],
+    "ab_tests": [
+      {
+        "comparison_id": "ab-test_52",
+        "arm_id": "arm_01",
+        "delivery_id": "delivery_621",
+        "assignment_method": "Main control delivery. The supplemental store-code batch was invited from the open countertop QR list and contains repeat shoppers from the assigned panel. Receipt counts reconcile within each delivery only. No cross-list receipt or shopper key has been signed off.",
+        "changed_element": "The incumbent retains the original first sentence.",
+        "held_fixed": "Design controls and observed settings: offer and CTA, same media and original body copy, same market, channel and delivery dates.",
+        "reported_on": "2026-05-22"
+      },
+      {
+        "comparison_id": "ab-test_52",
+        "arm_id": "arm_02",
+        "delivery_id": "delivery_622",
+        "assignment_method": "First treatment delivery. The supplemental store-code batch was invited from the open countertop QR list and contains repeat shoppers from the assigned panel. Receipt counts reconcile within each delivery only. No cross-list receipt or shopper key has been signed off.",
+        "changed_element": "The caption adds “Visit the Panchvati parlour in Nashik for this campaign.” before the original first sentence.",
+        "held_fixed": "Design controls and observed settings: offer and CTA, same media and original body copy, same market, channel and delivery dates.",
+        "reported_on": "2026-05-22"
+      },
+      {
+        "comparison_id": "ab-test_52",
+        "arm_id": "arm_02",
+        "delivery_id": "delivery_623",
+        "assignment_method": "Refill delivery under the treatment label. Scope recorded separately from the main panel. The supplemental store-code batch was invited from the open countertop QR list and contains repeat shoppers from the assigned panel. Receipt counts reconcile within each delivery only. No cross-list receipt or shopper key has been signed off.",
+        "changed_element": "The caption adds “Visit the Panchvati parlour in Nashik for this campaign.” before the original first sentence.",
+        "held_fixed": "Design controls and observed settings: offer and CTA, same media and original body copy, same market, channel and delivery dates.",
+        "reported_on": "2026-05-22"
+      }
+    ],
+    "video_segments": [],
+    "ads": [
+      {
+        "ad_id": "ad_73",
+        "campaign_id": "campaign_16",
+        "ad_copy": "Milky Goodness. Creamy Treats. Have it all at Amul Parlour near you. Visit us to add a wide range of Amul Products to your cart.",
+        "cta": "Learn more",
+        "media_path": "media/amul/parbhani-parlour-1705825387657865.jpg",
+        "ad_source": "campaign",
+        "brand": "Amul"
+      },
+      {
+        "ad_id": "ad_74",
+        "campaign_id": "campaign_16",
+        "ad_copy": "A feast for all ice cream lovers at Panchvati, Nashik Scoop up your joys. Amul Scooping Parlour makes it's way to your next door.",
+        "cta": "Learn more",
+        "media_path": "media/amul/nashik-scooping-parlour-1931441694681199.jpg",
+        "ad_source": "campaign",
+        "brand": "Amul"
+      },
+      {
+        "ad_id": "ad_72",
+        "campaign_id": "campaign_16",
+        "ad_copy": "Near a participating Amul parlour in Parbhani? Drop in to see the scoops and treats available in store.",
+        "cta": "Learn more",
+        "media_path": "media/amul/parbhani-parlour-1705825387657865.jpg",
+        "ad_source": "campaign",
+        "brand": "Amul"
+      },
+      {
+        "ad_id": "ad_71",
+        "campaign_id": "campaign_16",
+        "ad_copy": "In Panchvati, Nashik? Visit the Amul Scooping Parlour and pick a flavour at the counter.",
+        "cta": "Learn more",
+        "media_path": "media/amul/nashik-scooping-parlour-1931441694681199.jpg",
+        "ad_source": "campaign",
+        "brand": "Amul"
+      },
+      {
+        "ad_id": "ad_167",
+        "campaign_id": "campaign_16",
+        "ad_copy": "Visit the Panchvati parlour in Nashik for this campaign.\nIn Panchvati, Nashik? Visit the Amul Scooping Parlour and pick a flavour at the counter.",
+        "cta": "Learn more",
+        "media_path": "media/amul/nashik-scooping-parlour-1931441694681199.jpg",
+        "ad_source": "campaign",
+        "brand": "Amul"
+      },
+      {
+        "ad_id": "ad_188",
+        "campaign_id": "campaign_16",
+        "ad_copy": "पंचवटी, नाशिकमध्ये आहात? अमूल स्कूपिंग पार्लरला भेट द्या आणि काउंटरवर तुमच्या आवडीचा फ्लेवर निवडा.",
+        "cta": "Learn more",
+        "media_path": "media/amul/nashik-scooping-parlour-1931441694681199.jpg",
+        "ad_source": "campaign",
+        "brand": "Amul"
+      }
+    ],
+    "creative_analysis": {
+      "media/amul/parbhani-parlour-1705825387657865.jpg": {
+        "status": "analyzed",
+        "model": "gemini-2.5-flash",
+        "analysis": {
+          "scenes_objects": [
+            "Animated blue sky background with stylized clouds.",
+            "Illustration of an Amul store/parlour front with red exterior, striped awnings, and the Amul girl mascot on top.",
+            "Two store employees wearing red shirts inside the storefront.",
+            "Shelves stocked with various Amul products visible inside the store.",
+            "Red location pin icon near the bottom center."
+          ],
+          "opening_timestamp_moments": "Static image",
+          "on_screen_text_copy": [
+            "ALL OF AMUL. ALL IN ONE PLACE.",
+            "AMUL PARLOUR NOW OPEN AT",
+            "VIDYA NAGAR, NANDKHEDA ROAD, PARBHANI, MAHARASHTRA -431401"
+          ],
+          "offer": "None",
+          "cta": "None explicitly stated",
+          "audience_cues": "Local residents of Vidya Nagar, Nandkheda Road, Parbhani, Maharashtra looking for Amul products",
+          "possible_testable_edit": "Change the static background to a short video clip showing actual customers entering and buying products at the new parlour."
+        }
+      },
+      "media/amul/nashik-scooping-parlour-1931441694681199.jpg": {
+        "status": "analyzed",
+        "model": "gemini-2.5-flash",
+        "analysis": {
+          "scenes_objects": "An image featuring the exterior and interior view of an Amul Ice-cream Parlour, with yellow chairs and tables inside, surrounded by ice cream graphics and brand logos.",
+          "opening_timestamp_moments": "0s",
+          "on_screen_text_copy": "YOUR FAVOURITE FLAVOURS, NOW CLOSER TO YOU. PLOT NO.-29, GUTTA NO-170, MAHAVEER NAGAR CIDCO WALUJ MAHANAGAR, SAMBHAJINAGAR, MAHARASHTRA-431136",
+          "offer": "None",
+          "cta": "None",
+          "audience_cues": "Ice cream lovers, local residents looking for a nearby parlour.",
+          "testable_edit": "Add a clear Call to Action (CTA) like 'Visit Now' or include a promotional offer to drive store visits."
+        }
+      }
+    },
+    "peer_scopes": [],
+    "request": {
+      "case_id": "case_52",
+      "campaign_id": "campaign_16",
+      "question": "Use the Nashik receipt pilot to reserve the next slot. The treatment looks better on the dashboard. Reconcile the assignment audit, paid receipts and rejected codes, state what can be credited to the new opening line, and give a clean comparison if needed. Count one paid receipt-verified purchase per eligible campaign code. Check the signed storefront artwork clearance for the next booking and say what must be displayed if you fund either supplied caption.",
+      "as_of": "2026-05-22",
+      "decision_deadline": "2026-05-24",
+      "budget_usd": "150",
+      "objective": "cost_per_outcome",
+      "success_event": "verified_eligible_in_store_purchase",
+      "outcome_value_usd": "",
+      "incentive_cost_usd": "",
+      "secondary_metric": "invalid_campaign_code_rate",
+      "secondary_operator": "<=",
+      "secondary_limit_pct": "10"
+    },
+    "candidate_summary": [
+      {
+        "ad_variant_id": "ad_71",
+        "scope_id": "scope_191",
+        "region": "Nashik",
+        "audience": "Shoppers living near a participating Amul parlour",
+        "eligible": true,
+        "scope_cap_usd": 150.0,
+        "ad_cap_usd": 150.0,
+        "delivery_ids": [
+          "delivery_621"
+        ],
+        "spend_usd": 352.23,
+        "qualifying_outcomes": 48,
+        "primary_metric": "cost_per_outcome",
+        "primary_value": 7.3381,
+        "attributed_value_usd": null,
+        "net_value_after_incentives_usd": null,
+        "roas": null,
+        "primary_status": "confirmed",
+        "secondary_metric": "invalid_campaign_code_rate",
+        "secondary_numerator": 30,
+        "secondary_denominator": 327,
+        "secondary_value_pct": 9.1743,
+        "secondary_status": "confirmed",
+        "secondary_operator": "<=",
+        "secondary_limit_pct": 10.0,
+        "meets_secondary_limit": true,
+        "fundable": true,
+        "exclusion_reasons": [],
+        "source_ids": [
+          "outcome-report_1298",
+          "secondary-report_714",
+          "delivery_621",
+          "ad-limit_703"
+        ],
+        "creative": {
+          "copy": "In Panchvati, Nashik? Visit the Amul Scooping Parlour and pick a flavour at the counter.",
+          "cta": "Learn more",
+          "media_path": "media/amul/nashik-scooping-parlour-1931441694681199.jpg"
+        },
+        "rank_in_scope": 1,
+        "recommended_for_scope": true,
+        "recommended_allocation_usd": 150.0
+      },
+      {
+        "ad_variant_id": "ad_167",
+        "scope_id": "scope_191",
+        "region": "Nashik",
+        "audience": "Shoppers living near a participating Amul parlour",
+        "eligible": true,
+        "scope_cap_usd": 150.0,
+        "ad_cap_usd": 150.0,
+        "delivery_ids": [
+          "delivery_622"
+        ],
+        "spend_usd": 211.32,
+        "qualifying_outcomes": 24,
+        "primary_metric": "cost_per_outcome",
+        "primary_value": 8.805,
+        "attributed_value_usd": null,
+        "net_value_after_incentives_usd": null,
+        "roas": null,
+        "primary_status": "confirmed",
+        "secondary_metric": "invalid_campaign_code_rate",
+        "secondary_numerator": 15,
+        "secondary_denominator": 180,
+        "secondary_value_pct": 8.3333,
+        "secondary_status": "confirmed",
+        "secondary_operator": "<=",
+        "secondary_limit_pct": 10.0,
+        "meets_secondary_limit": true,
+        "fundable": true,
+        "exclusion_reasons": [],
+        "source_ids": [
+          "outcome-report_1300",
+          "secondary-report_715",
+          "delivery_622",
+          "ad-limit_704"
+        ],
+        "creative": {
+          "copy": "Visit the Panchvati parlour in Nashik for this campaign.\nIn Panchvati, Nashik? Visit the Amul Scooping Parlour and pick a flavour at the counter.",
+          "cta": "Learn more",
+          "media_path": "media/amul/nashik-scooping-parlour-1931441694681199.jpg"
+        },
+        "rank_in_scope": 2,
+        "recommended_for_scope": false
+      },
+      {
+        "ad_variant_id": "ad_167",
+        "scope_id": "scope_193",
+        "region": "Nashik",
+        "audience": "Open prospecting outside the assigned eligibility cohort",
+        "eligible": false,
+        "scope_cap_usd": null,
+        "ad_cap_usd": 0.0,
+        "delivery_ids": [
+          "delivery_623"
+        ],
+        "spend_usd": 140.91,
+        "qualifying_outcomes": 57,
+        "primary_metric": "cost_per_outcome",
+        "primary_value": 2.4721,
+        "attributed_value_usd": null,
+        "net_value_after_incentives_usd": null,
+        "roas": null,
+        "primary_status": "confirmed",
+        "secondary_metric": "invalid_campaign_code_rate",
+        "secondary_numerator": 12,
+        "secondary_denominator": 141,
+        "secondary_value_pct": 8.5106,
+        "secondary_status": "confirmed",
+        "secondary_operator": "<=",
+        "secondary_limit_pct": 10.0,
+        "meets_secondary_limit": true,
+        "fundable": false,
+        "exclusion_reasons": [
+          "scope_ineligible",
+          "no_spend_capacity"
+        ],
+        "source_ids": [
+          "outcome-report_1302",
+          "secondary-report_716",
+          "delivery_623"
+        ],
+        "creative": {
+          "copy": "Visit the Panchvati parlour in Nashik for this campaign.\nIn Panchvati, Nashik? Visit the Amul Scooping Parlour and pick a flavour at the counter.",
+          "cta": "Learn more",
+          "media_path": "media/amul/nashik-scooping-parlour-1931441694681199.jpg"
+        }
+      },
+      {
+        "ad_variant_id": "ad_72",
+        "scope_id": "scope_192",
+        "region": "Parbhani",
+        "audience": "Shoppers living near a participating Amul parlour",
+        "eligible": false,
+        "scope_cap_usd": null,
+        "ad_cap_usd": 0.0,
+        "delivery_ids": [
+          "delivery_624"
+        ],
+        "spend_usd": 299.37,
+        "qualifying_outcomes": 96,
+        "primary_metric": "cost_per_outcome",
+        "primary_value": 3.1184,
+        "attributed_value_usd": null,
+        "net_value_after_incentives_usd": null,
+        "roas": null,
+        "primary_status": "confirmed",
+        "secondary_metric": "invalid_campaign_code_rate",
+        "secondary_numerator": 33,
+        "secondary_denominator": 372,
+        "secondary_value_pct": 8.871,
+        "secondary_status": "confirmed",
+        "secondary_operator": "<=",
+        "secondary_limit_pct": 10.0,
+        "meets_secondary_limit": true,
+        "fundable": false,
+        "exclusion_reasons": [
+          "scope_ineligible",
+          "no_spend_capacity"
+        ],
+        "source_ids": [
+          "outcome-report_1304",
+          "secondary-report_717",
+          "delivery_624"
+        ],
+        "creative": {
+          "copy": "Near a participating Amul parlour in Parbhani? Drop in to see the scoops and treats available in store.",
+          "cta": "Learn more",
+          "media_path": "media/amul/parbhani-parlour-1705825387657865.jpg"
+        }
+      }
+    ]
+  },
+  "plan": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_71",
+        "scope_id": "scope_191",
+        "allocation_usd": 150.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "scope_id": "scope_191"
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [],
+    "rationale": "Evidence-based allocation with conservative constraint checks."
+  },
+  "verification_issues": [],
+  "elapsed_seconds": 2.668
+}

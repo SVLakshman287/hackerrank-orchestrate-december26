@@ -1,0 +1,433 @@
+{
+  "case_id": "case_64",
+  "request": {
+    "case_id": "case_64",
+    "campaign_id": "campaign_28",
+    "question": "Which existing ad can we fund under the placement review, and what exactly should we keep visible? Should the draft-to-publish step appear before the high-level benefit? Placement approval requires the shipped creative to use views-without-conversions creative and copy. Count each eligible organization once when its first campaign is verified as published in the sandbox.",
+    "as_of": "2026-08-27",
+    "decision_deadline": "2026-08-30",
+    "budget_usd": "120",
+    "objective": "cost_per_outcome",
+    "success_event": "verified_first_sandbox_campaign_published",
+    "outcome_value_usd": "",
+    "incentive_cost_usd": "",
+    "secondary_metric": "first_sandbox_publish_failure_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": "10"
+  },
+  "model": "gemini-2.5-flash",
+  "evidence": {
+    "brief": "",
+    "scopes_and_limits": {
+      "scopes": [
+        {
+          "scope_id": "scope_1089",
+          "case_id": "case_64",
+          "country": "US",
+          "region": "Texas",
+          "audience": "Marketing leads who have yet to publish their first sandbox ad",
+          "platform": "LinkedIn",
+          "channel": "linkedin_feed",
+          "device": "desktop",
+          "os": "macOS",
+          "language": "en-US",
+          "age_band": "18+",
+          "eligible": 1,
+          "max_spend_usd": 120.0
+        },
+        {
+          "scope_id": "scope_1090",
+          "case_id": "case_64",
+          "country": "US",
+          "region": "New York",
+          "audience": "Marketing leads who have yet to publish their first sandbox ad",
+          "platform": "LinkedIn",
+          "channel": "linkedin_feed",
+          "device": "desktop",
+          "os": "macOS",
+          "language": "en-US",
+          "age_band": "18+",
+          "eligible": 0,
+          "max_spend_usd": null
+        }
+      ],
+      "ad_limits": []
+    },
+    "deliveries": [
+      {
+        "delivery_id": "delivery_1971",
+        "scope_id": "scope_1089",
+        "delivery_date": "2025-11-17",
+        "impressions": 23605,
+        "clicks": 776,
+        "interactions": 920,
+        "video_starts": null,
+        "spend_usd": 294.12,
+        "ad_id": "ad_131"
+      },
+      {
+        "delivery_id": "delivery_1972",
+        "scope_id": "scope_1089",
+        "delivery_date": "2025-11-17",
+        "impressions": 21640,
+        "clicks": 784,
+        "interactions": 924,
+        "video_starts": null,
+        "spend_usd": 294.12,
+        "ad_id": "ad_132"
+      },
+      {
+        "delivery_id": "delivery_1973",
+        "scope_id": "scope_1090",
+        "delivery_date": "2025-11-03",
+        "impressions": 26469,
+        "clicks": 1512,
+        "interactions": 1780,
+        "video_starts": null,
+        "spend_usd": 358.24,
+        "ad_id": "ad_134"
+      }
+    ],
+    "outcomes": [
+      {
+        "report_id": "outcome-report_4141",
+        "delivery_id": "delivery_1971",
+        "event": "sandbox_campaign_draft_created",
+        "stage": "funnel",
+        "count": 204,
+        "reported_on": "2025-11-18",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_4142",
+        "delivery_id": "delivery_1971",
+        "event": "verified_first_sandbox_campaign_published",
+        "stage": "outcome",
+        "count": 36,
+        "reported_on": "2025-11-21",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_4143",
+        "delivery_id": "delivery_1972",
+        "event": "sandbox_campaign_draft_created",
+        "stage": "funnel",
+        "count": 252,
+        "reported_on": "2025-11-19",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_4144",
+        "delivery_id": "delivery_1972",
+        "event": "verified_first_sandbox_campaign_published",
+        "stage": "outcome",
+        "count": 36,
+        "reported_on": "2025-11-21",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_4145",
+        "delivery_id": "delivery_1973",
+        "event": "sandbox_campaign_draft_created",
+        "stage": "funnel",
+        "count": 568,
+        "reported_on": "2025-11-05",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_4146",
+        "delivery_id": "delivery_1973",
+        "event": "verified_first_sandbox_campaign_published",
+        "stage": "outcome",
+        "count": 60,
+        "reported_on": "2025-11-07",
+        "settles_on": null,
+        "measurement_definition": null
+      }
+    ],
+    "secondary_reports": [
+      {
+        "report_id": "secondary-report_2038",
+        "delivery_id": "delivery_1971",
+        "metric": "first_sandbox_publish_failure_rate",
+        "numerator": 16,
+        "denominator": 204,
+        "window_days": 3,
+        "reported_on": "2025-11-21",
+        "settles_on": null
+      },
+      {
+        "report_id": "secondary-report_2039",
+        "delivery_id": "delivery_1972",
+        "metric": "first_sandbox_publish_failure_rate",
+        "numerator": 16,
+        "denominator": 252,
+        "window_days": 3,
+        "reported_on": "2025-11-24",
+        "settles_on": null
+      },
+      {
+        "report_id": "secondary-report_2040",
+        "delivery_id": "delivery_1973",
+        "metric": "first_sandbox_publish_failure_rate",
+        "numerator": 44,
+        "denominator": 568,
+        "window_days": 3,
+        "reported_on": "2025-11-09",
+        "settles_on": null
+      }
+    ],
+    "ab_tests": [],
+    "video_segments": [],
+    "ads": [
+      {
+        "ad_id": "ad_132",
+        "campaign_id": "campaign_28",
+        "ad_copy": "3M+ views and no conversions? Smells a lot like bullspend. LinkedIn Ads",
+        "cta": "Try the campaign exercise",
+        "media_path": "media/linkedin/views-without-conversions-1132163459198338.jpg",
+        "ad_source": "campaign",
+        "brand": "LinkedIn"
+      },
+      {
+        "ad_id": "ad_133",
+        "campaign_id": "campaign_28",
+        "ad_copy": "Some things are designed to look good. Others are designed to work. Most marketing budgets confuse the two. Drive revenue with LinkedIn Ads.",
+        "cta": "Learn More",
+        "media_path": "media/linkedin/designed-to-work-1117316390974202.jpg",
+        "ad_source": "campaign",
+        "brand": "LinkedIn"
+      },
+      {
+        "ad_id": "ad_134",
+        "campaign_id": "campaign_28",
+        "ad_copy": "3M+ views and no conversions? Smells a lot like bullspend. LinkedIn Ads",
+        "cta": "Learn More",
+        "media_path": "media/linkedin/views-without-conversions-1132163459198338.jpg",
+        "ad_source": "campaign",
+        "brand": "LinkedIn"
+      },
+      {
+        "ad_id": "ad_131",
+        "campaign_id": "campaign_28",
+        "ad_copy": "New to LinkedIn Campaign Manager? Use the sandbox exercise to take your first campaign from draft to published.",
+        "cta": "Learn More",
+        "media_path": "media/linkedin/designed-to-work-1117316390974202.jpg",
+        "ad_source": "campaign",
+        "brand": "LinkedIn"
+      },
+      {
+        "ad_id": "ad_184",
+        "campaign_id": "campaign_28",
+        "ad_copy": "Create a draft in the sandbox, then publish your first test campaign.\nNew to LinkedIn Campaign Manager? Use the sandbox exercise to take your first campaign from draft to published.",
+        "cta": "Learn More",
+        "media_path": "media/linkedin/designed-to-work-1117316390974202.jpg",
+        "ad_source": "campaign",
+        "brand": "LinkedIn"
+      }
+    ],
+    "creative_analysis": {
+      "media/linkedin/views-without-conversions-1132163459198338.jpg": {
+        "status": "analyzed",
+        "model": "gemini-2.5-flash",
+        "analysis": {
+          "scenes_objects": [
+            "A woman in a modern office kitchen setting holding a white coffee mug.",
+            "A steaming chemistry flask surrounded by coffee beans on a wooden tray in the foreground.",
+            "Smoke or steam rising past the woman's hand as she gestures."
+          ],
+          "opening_timestamp": "0:00",
+          "on_screen_text": "Cut the bull$pend. LinkedIn",
+          "offer": null,
+          "cta": null,
+          "audience_cues": [
+            "Office professional demographic",
+            "Casual workplace setting"
+          ],
+          "testable_edit": "Change the headline text to focus on a specific ROI statistic instead of the pun 'bull$pend'."
+        }
+      },
+      "media/linkedin/designed-to-work-1117316390974202.jpg": {
+        "status": "analyzed",
+        "model": "gemini-2.5-flash",
+        "analysis": {
+          "scenes_objects": "A man in an orange sweater and blue pants reclining awkwardly in a modern, light-green sculptural chair while typing on a laptop resting on his lap.",
+          "opening_timestamp": "0:00",
+          "on_screen_text": "Cut the bull$pend.",
+          "offer": "None",
+          "cta": "None",
+          "audience_cues": "Humorous depiction of unprofessional remote work setups to capture professional B2B audiences.",
+          "testable_edit": "Test a variation replacing 'bull$pend' with a clearer statement about marketing ROI."
+        }
+      }
+    },
+    "peer_scopes": [],
+    "request": {
+      "case_id": "case_64",
+      "campaign_id": "campaign_28",
+      "question": "Which existing ad can we fund under the placement review, and what exactly should we keep visible? Should the draft-to-publish step appear before the high-level benefit? Placement approval requires the shipped creative to use views-without-conversions creative and copy. Count each eligible organization once when its first campaign is verified as published in the sandbox.",
+      "as_of": "2026-08-27",
+      "decision_deadline": "2026-08-30",
+      "budget_usd": "120",
+      "objective": "cost_per_outcome",
+      "success_event": "verified_first_sandbox_campaign_published",
+      "outcome_value_usd": "",
+      "incentive_cost_usd": "",
+      "secondary_metric": "first_sandbox_publish_failure_rate",
+      "secondary_operator": "<=",
+      "secondary_limit_pct": "10"
+    },
+    "candidate_summary": [
+      {
+        "ad_variant_id": "ad_131",
+        "scope_id": "scope_1089",
+        "region": "Texas",
+        "audience": "Marketing leads who have yet to publish their first sandbox ad",
+        "eligible": true,
+        "scope_cap_usd": 120.0,
+        "ad_cap_usd": 120.0,
+        "delivery_ids": [
+          "delivery_1971"
+        ],
+        "spend_usd": 294.12,
+        "qualifying_outcomes": 36,
+        "primary_metric": "cost_per_outcome",
+        "primary_value": 8.17,
+        "attributed_value_usd": null,
+        "net_value_after_incentives_usd": null,
+        "roas": null,
+        "primary_status": "confirmed",
+        "secondary_metric": "first_sandbox_publish_failure_rate",
+        "secondary_numerator": 16,
+        "secondary_denominator": 204,
+        "secondary_value_pct": 7.8431,
+        "secondary_status": "confirmed",
+        "secondary_operator": "<=",
+        "secondary_limit_pct": 10.0,
+        "meets_secondary_limit": true,
+        "fundable": true,
+        "exclusion_reasons": [],
+        "source_ids": [
+          "outcome-report_4142",
+          "secondary-report_2038",
+          "delivery_1971"
+        ],
+        "creative": {
+          "copy": "New to LinkedIn Campaign Manager? Use the sandbox exercise to take your first campaign from draft to published.",
+          "cta": "Learn More",
+          "media_path": "media/linkedin/designed-to-work-1117316390974202.jpg"
+        },
+        "rank_in_scope": 1,
+        "recommended_for_scope": true,
+        "recommended_allocation_usd": 120.0
+      },
+      {
+        "ad_variant_id": "ad_132",
+        "scope_id": "scope_1089",
+        "region": "Texas",
+        "audience": "Marketing leads who have yet to publish their first sandbox ad",
+        "eligible": true,
+        "scope_cap_usd": 120.0,
+        "ad_cap_usd": 120.0,
+        "delivery_ids": [
+          "delivery_1972"
+        ],
+        "spend_usd": 294.12,
+        "qualifying_outcomes": 36,
+        "primary_metric": "cost_per_outcome",
+        "primary_value": 8.17,
+        "attributed_value_usd": null,
+        "net_value_after_incentives_usd": null,
+        "roas": null,
+        "primary_status": "confirmed",
+        "secondary_metric": "first_sandbox_publish_failure_rate",
+        "secondary_numerator": 16,
+        "secondary_denominator": 252,
+        "secondary_value_pct": 6.3492,
+        "secondary_status": "confirmed",
+        "secondary_operator": "<=",
+        "secondary_limit_pct": 10.0,
+        "meets_secondary_limit": true,
+        "fundable": true,
+        "exclusion_reasons": [],
+        "source_ids": [
+          "outcome-report_4144",
+          "secondary-report_2039",
+          "delivery_1972"
+        ],
+        "creative": {
+          "copy": "3M+ views and no conversions? Smells a lot like bullspend. LinkedIn Ads",
+          "cta": "Try the campaign exercise",
+          "media_path": "media/linkedin/views-without-conversions-1132163459198338.jpg"
+        },
+        "rank_in_scope": 2,
+        "recommended_for_scope": false
+      },
+      {
+        "ad_variant_id": "ad_134",
+        "scope_id": "scope_1090",
+        "region": "New York",
+        "audience": "Marketing leads who have yet to publish their first sandbox ad",
+        "eligible": false,
+        "scope_cap_usd": null,
+        "ad_cap_usd": 0.0,
+        "delivery_ids": [
+          "delivery_1973"
+        ],
+        "spend_usd": 358.24,
+        "qualifying_outcomes": 60,
+        "primary_metric": "cost_per_outcome",
+        "primary_value": 5.9707,
+        "attributed_value_usd": null,
+        "net_value_after_incentives_usd": null,
+        "roas": null,
+        "primary_status": "confirmed",
+        "secondary_metric": "first_sandbox_publish_failure_rate",
+        "secondary_numerator": 44,
+        "secondary_denominator": 568,
+        "secondary_value_pct": 7.7465,
+        "secondary_status": "confirmed",
+        "secondary_operator": "<=",
+        "secondary_limit_pct": 10.0,
+        "meets_secondary_limit": true,
+        "fundable": false,
+        "exclusion_reasons": [
+          "scope_ineligible",
+          "no_spend_capacity"
+        ],
+        "source_ids": [
+          "outcome-report_4146",
+          "secondary-report_2040",
+          "delivery_1973"
+        ],
+        "creative": {
+          "copy": "3M+ views and no conversions? Smells a lot like bullspend. LinkedIn Ads",
+          "cta": "Learn More",
+          "media_path": "media/linkedin/views-without-conversions-1132163459198338.jpg"
+        }
+      }
+    ]
+  },
+  "plan": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_131",
+        "scope_id": "scope_1089",
+        "allocation_usd": 120.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [],
+    "rationale": "Funded ad_131 in scope_1089 as it is the highest-ranked fundable candidate meeting all criteria, including a confirmed cost_per_outcome of 8.17 and a secondary failure rate of 7.8431% (< 10% limit), supported by sources outcome-report_4142, secondary-report_2038, and delivery_1971. Ad_132 in scope_1089 is excluded because it was not recommended for the scope. Ad_134 in scope_1090 is excluded due to scope ineligibility and lack of spend capacity."
+  },
+  "verification_issues": [],
+  "elapsed_seconds": 12.019
+}

@@ -1,0 +1,425 @@
+{
+  "case_id": "case_559",
+  "request": {
+    "case_id": "case_559",
+    "campaign_id": "campaign_11",
+    "question": "Can we commit the last $125 today? The client needs net contribution from retained eligible playsets and wants a plan before the booking deadline. Require at least 11 confirmed outcomes before funding an unproven option. Count paid, fulfilled orders for eligible playsets that customers keep through the return window.",
+    "as_of": "2026-12-16",
+    "decision_deadline": "2026-12-19",
+    "budget_usd": "125",
+    "objective": "net_value",
+    "success_event": "retained_eligible_playset_order",
+    "outcome_value_usd": "26.0",
+    "incentive_cost_usd": "",
+    "secondary_metric": "late_gift_delivery_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": "8"
+  },
+  "model": "gemini-2.5-flash",
+  "evidence": {
+    "brief": "",
+    "scopes_and_limits": {
+      "scopes": [
+        {
+          "scope_id": "scope_622",
+          "case_id": "case_559",
+          "country": "US",
+          "region": "Northeast",
+          "audience": "Adults comparing Cozy Cottage and Country Home as gifts",
+          "platform": "YouTube",
+          "channel": "youtube_in_feed",
+          "device": "tablet",
+          "os": "iPadOS",
+          "language": "en-US",
+          "age_band": "45-54",
+          "eligible": 1,
+          "max_spend_usd": 125.0
+        }
+      ],
+      "ad_limits": [
+        {
+          "limit_id": "ad-limit_121",
+          "scope_id": "scope_622",
+          "ad_id": "ad_51",
+          "max_spend_usd": 62.0,
+          "remaining_capacity": null,
+          "effective_on": "2026-12-15",
+          "reported_on": "2026-12-15",
+          "reason": "Current approved ceiling for this delivery line."
+        }
+      ]
+    },
+    "deliveries": [
+      {
+        "delivery_id": "delivery_1262",
+        "scope_id": "scope_622",
+        "delivery_date": "2026-12-05",
+        "impressions": 7753,
+        "clicks": 326,
+        "interactions": 419,
+        "video_starts": 1621,
+        "spend_usd": 115.06,
+        "ad_id": "ad_50"
+      },
+      {
+        "delivery_id": "delivery_1263",
+        "scope_id": "scope_622",
+        "delivery_date": "2026-12-05",
+        "impressions": 7337,
+        "clicks": 360,
+        "interactions": 423,
+        "video_starts": 1514,
+        "spend_usd": 115.06,
+        "ad_id": "ad_51"
+      }
+    ],
+    "outcomes": [
+      {
+        "report_id": "outcome-report_2648",
+        "delivery_id": "delivery_1262",
+        "event": "playset_order_placed",
+        "stage": "funnel",
+        "count": 99,
+        "reported_on": "2026-12-06",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_2649",
+        "delivery_id": "delivery_1263",
+        "event": "playset_order_placed",
+        "stage": "funnel",
+        "count": 88,
+        "reported_on": "2026-12-06",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_2650",
+        "delivery_id": "delivery_1263",
+        "event": "retained_eligible_playset_order",
+        "stage": "outcome",
+        "count": 13,
+        "reported_on": "2026-12-12",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_2651",
+        "delivery_id": "delivery_1262",
+        "event": "retained_eligible_playset_order",
+        "stage": "outcome",
+        "count": null,
+        "reported_on": "2026-12-13",
+        "settles_on": "2026-12-20",
+        "measurement_definition": "Qualification review still open for this cohort."
+      }
+    ],
+    "secondary_reports": [
+      {
+        "report_id": "secondary-report_1331",
+        "delivery_id": "delivery_1262",
+        "metric": "late_gift_delivery_rate",
+        "numerator": 6,
+        "denominator": 99,
+        "window_days": 3,
+        "reported_on": "2026-12-09",
+        "settles_on": null
+      },
+      {
+        "report_id": "secondary-report_1332",
+        "delivery_id": "delivery_1263",
+        "metric": "late_gift_delivery_rate",
+        "numerator": 5,
+        "denominator": 88,
+        "window_days": 3,
+        "reported_on": "2026-12-11",
+        "settles_on": null
+      }
+    ],
+    "ab_tests": [],
+    "video_segments": [],
+    "ads": [
+      {
+        "ad_id": "ad_52",
+        "campaign_id": "campaign_11",
+        "ad_copy": "Discover the Calico Critters Red Roof Cozy Cottage—your new home-sweet-home in Calico Village! 🏡✨",
+        "cta": "Shop now",
+        "media_path": "media/barnes-and-noble/calico-critters-cozy-cottage-1540755104503237.mp4",
+        "ad_source": "campaign",
+        "brand": "Barnes & Noble"
+      },
+      {
+        "ad_id": "ad_53",
+        "campaign_id": "campaign_11",
+        "ad_copy": "Welcome to imaginative learning! 🏠 The Red Roof Country Home playset inspires creative storytelling, nurturing social skills & emotional intelligence.",
+        "cta": "Shop Now",
+        "media_path": "media/barnes-and-noble/calico-critters-country-home-1589523562945412.mp4",
+        "ad_source": "campaign",
+        "brand": "Barnes & Noble"
+      },
+      {
+        "ad_id": "ad_50",
+        "campaign_id": "campaign_11",
+        "ad_copy": "Shopping for a Calico Critters fan? Take a closer look at the Cozy Cottage playset and check delivery before you order.",
+        "cta": "Shop now",
+        "media_path": "media/barnes-and-noble/calico-critters-cozy-cottage-1540755104503237.mp4",
+        "ad_source": "campaign",
+        "brand": "Barnes & Noble"
+      },
+      {
+        "ad_id": "ad_51",
+        "campaign_id": "campaign_11",
+        "ad_copy": "Set the scene for a new story with the Calico Critters Country Home playset. See what comes in the set at Barnes & Noble.",
+        "cta": "Shop Now",
+        "media_path": "media/barnes-and-noble/calico-critters-country-home-1589523562945412.mp4",
+        "ad_source": "campaign",
+        "brand": "Barnes & Noble"
+      },
+      {
+        "ad_id": "ad_159",
+        "campaign_id": "campaign_11",
+        "ad_copy": "Check when the Cozy Cottage playset can arrive before ordering.\nShopping for a Calico Critters fan? Take a closer look at the Cozy Cottage playset and check delivery before you order.",
+        "cta": "Shop now",
+        "media_path": "media/barnes-and-noble/calico-critters-cozy-cottage-1540755104503237.mp4",
+        "ad_source": "campaign",
+        "brand": "Barnes & Noble"
+      }
+    ],
+    "creative_analysis": {
+      "media/barnes-and-noble/calico-critters-cozy-cottage-1540755104503237.mp4": {
+        "status": "analyzed",
+        "model": "gemini-2.5-flash",
+        "analysis": {
+          "scenes_and_objects": [
+            "00:00 - 00:01: Calico Critters logo and assortment of animal figurines in front of a dollhouse.",
+            "00:01 - 00:03: Young boy opening the door of the Red Roof Cozy Cottage dollhouse.",
+            "00:03 - 00:05: Young girl looking at the dollhouse with a rabbit figurine on the balcony.",
+            "00:05 - 00:06: Exterior view of the Red Roof Cozy Cottage with a rabbit figurine outside.",
+            "00:06 - 00:08: Split screen showing rabbit figurine opening a door and sitting on a sofa.",
+            "00:08 - 00:09: Split screen showing rabbit figurine in bed and another in a bathroom.",
+            "00:09 - 00:11: Young girl smiling while holding a rabbit figurine.",
+            "00:11 - 00:14: Product packaging and interior view of the Red Roof Cozy Cottage Starter House."
+          ],
+          "opening_or_timestamp_moments": {
+            "opening_logo": "00:00",
+            "boy_interaction": "00:01",
+            "girl_interaction": "00:03",
+            "product_reveal": "00:11"
+          },
+          "on_screen_text_and_copy": [
+            "Calico Critters",
+            "Actual product may differ in design and specifications",
+            "Red Roof Cozy Cottage Starter House / Premier chalet douillet au toit rouge"
+          ],
+          "offer": "Red Roof Cozy Cottage Starter House toy",
+          "cta": "None explicitly stated",
+          "audience_cues": [
+            "Children playing with toys",
+            "Upbeat and cheerful background music",
+            "Friendly voiceover introducing the toy"
+          ],
+          "testable_edit": "Test starting the video directly with the child interacting with the dollhouse at 00:01 instead of the group shot at 00:00 to immediately engage viewers."
+        }
+      },
+      "media/barnes-and-noble/calico-critters-country-home-1589523562945412.mp4": {
+        "status": "analyzed",
+        "model": "gemini-2.5-flash",
+        "analysis": {
+          "timestamp_moments": [
+            {
+              "timestamp": "00:00",
+              "scene": "A Calico Critters red roof country home on a table with a holiday theme."
+            },
+            {
+              "timestamp": "00:04",
+              "scene": "The dollhouse opens up to reveal rooms inside, populated with Calico Critters toys."
+            },
+            {
+              "timestamp": "00:05",
+              "scene": "A young girl plays with the Calico Critters dollhouse set, arranging characters."
+            },
+            {
+              "timestamp": "00:07",
+              "scene": "Close-up of Calico Critters figurines interacting with toys like a stroller and light switch."
+            },
+            {
+              "timestamp": "00:10",
+              "scene": "Calico Critters characters dressed in holiday clothes gathering outside a house in the snow."
+            },
+            {
+              "timestamp": "00:12",
+              "scene": "Characters inside the decorated house holding presents near a Christmas tree."
+            },
+            {
+              "timestamp": "00:14",
+              "scene": "Figures playing piano and dancing in the holiday-decorated dollhouse."
+            },
+            {
+              "timestamp": "00:20",
+              "scene": "Wide shot of the dollhouse with all characters gathered for the holidays."
+            },
+            {
+              "timestamp": "00:24",
+              "scene": "Two Calico Critters characters looking out a window at night."
+            },
+            {
+              "timestamp": "00:25",
+              "scene": "A young girl holding a Calico Critter figurine, smiling."
+            },
+            {
+              "timestamp": "00:26",
+              "scene": "Product shot of the Calico Critters Red Roof Country Home Gift Set - Secret Attic Playroom box."
+            }
+          ],
+          "objects": [
+            "Calico Critters Red Roof Country Home",
+            "Calico Critters figurines (rabbits, koalas, cats, elephant)",
+            "Holiday decorations (Christmas tree, presents, lights)",
+            "Toy piano",
+            "Product packaging"
+          ],
+          "on_screen_text": [
+            "Calico Critters",
+            "Each set sold separately.",
+            "Batteries not included.",
+            "Dramatization used for advertising purpose.",
+            "Red Roof Country Home Gift Set - Secret Attic Playroom"
+          ],
+          "offer": "Calico Critters Red Roof Country Home Gift Set - Secret Attic Playroom",
+          "cta": "Buy Calico Critters Red Roof Country Home Gift Set",
+          "audience_cues": [
+            "Young girl playing with the toy set",
+            "Festive holiday music and narration"
+          ],
+          "testable_edit": "Test starting the video with the girl playing with the dollhouse instead of the house intro."
+        }
+      }
+    },
+    "peer_scopes": [],
+    "request": {
+      "case_id": "case_559",
+      "campaign_id": "campaign_11",
+      "question": "Can we commit the last $125 today? The client needs net contribution from retained eligible playsets and wants a plan before the booking deadline. Require at least 11 confirmed outcomes before funding an unproven option. Count paid, fulfilled orders for eligible playsets that customers keep through the return window.",
+      "as_of": "2026-12-16",
+      "decision_deadline": "2026-12-19",
+      "budget_usd": "125",
+      "objective": "net_value",
+      "success_event": "retained_eligible_playset_order",
+      "outcome_value_usd": "26.0",
+      "incentive_cost_usd": "",
+      "secondary_metric": "late_gift_delivery_rate",
+      "secondary_operator": "<=",
+      "secondary_limit_pct": "8"
+    },
+    "candidate_summary": [
+      {
+        "ad_variant_id": "ad_51",
+        "scope_id": "scope_622",
+        "region": "Northeast",
+        "audience": "Adults comparing Cozy Cottage and Country Home as gifts",
+        "eligible": true,
+        "scope_cap_usd": 125.0,
+        "ad_cap_usd": 62.0,
+        "delivery_ids": [
+          "delivery_1263"
+        ],
+        "spend_usd": 115.06,
+        "qualifying_outcomes": 13,
+        "primary_metric": "net_value",
+        "primary_value": 13,
+        "attributed_value_usd": 338.0,
+        "net_value_after_incentives_usd": 338.0,
+        "roas": 2.9376,
+        "primary_status": "confirmed",
+        "secondary_metric": "late_gift_delivery_rate",
+        "secondary_numerator": 5,
+        "secondary_denominator": 88,
+        "secondary_value_pct": 5.6818,
+        "secondary_status": "confirmed",
+        "secondary_operator": "<=",
+        "secondary_limit_pct": 8.0,
+        "meets_secondary_limit": true,
+        "fundable": true,
+        "exclusion_reasons": [],
+        "source_ids": [
+          "outcome-report_2650",
+          "secondary-report_1332",
+          "delivery_1263",
+          "ad-limit_121"
+        ],
+        "creative": {
+          "copy": "Set the scene for a new story with the Calico Critters Country Home playset. See what comes in the set at Barnes & Noble.",
+          "cta": "Shop Now",
+          "media_path": "media/barnes-and-noble/calico-critters-country-home-1589523562945412.mp4"
+        },
+        "rank_in_scope": 1,
+        "recommended_for_scope": true,
+        "recommended_allocation_usd": 62.0
+      },
+      {
+        "ad_variant_id": "ad_50",
+        "scope_id": "scope_622",
+        "region": "Northeast",
+        "audience": "Adults comparing Cozy Cottage and Country Home as gifts",
+        "eligible": true,
+        "scope_cap_usd": 125.0,
+        "ad_cap_usd": 125.0,
+        "delivery_ids": [
+          "delivery_1262"
+        ],
+        "spend_usd": 115.06,
+        "qualifying_outcomes": null,
+        "primary_metric": "net_value",
+        "primary_value": 0,
+        "attributed_value_usd": 0.0,
+        "net_value_after_incentives_usd": 0.0,
+        "roas": 0.0,
+        "primary_status": "pending",
+        "secondary_metric": "late_gift_delivery_rate",
+        "secondary_numerator": 6,
+        "secondary_denominator": 99,
+        "secondary_value_pct": 6.0606,
+        "secondary_status": "confirmed",
+        "secondary_operator": "<=",
+        "secondary_limit_pct": 8.0,
+        "meets_secondary_limit": true,
+        "fundable": false,
+        "exclusion_reasons": [
+          "primary_outcome_pending",
+          "no_confirmed_outcomes"
+        ],
+        "source_ids": [
+          "secondary-report_1331",
+          "delivery_1262"
+        ],
+        "creative": {
+          "copy": "Shopping for a Calico Critters fan? Take a closer look at the Cozy Cottage playset and check delivery before you order.",
+          "cta": "Shop now",
+          "media_path": "media/barnes-and-noble/calico-critters-cozy-cottage-1540755104503237.mp4"
+        }
+      }
+    ]
+  },
+  "plan": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_51",
+        "scope_id": "scope_622",
+        "allocation_usd": 62.0
+      }
+    ],
+    "unallocated_budget_usd": 63.0,
+    "decision_metrics": [
+      {
+        "scope_id": "scope_622"
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [],
+    "rationale": "Evidence-based allocation with conservative constraint checks."
+  },
+  "verification_issues": [],
+  "elapsed_seconds": 4.947
+}
